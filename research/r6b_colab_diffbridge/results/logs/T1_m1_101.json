@@ -1,0 +1,81 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T1",
+  "arm": "m1",
+  "seed": 101,
+  "epochs": 4,
+  "cache": null,
+  "trainable_parameters": 204914,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.7250520884990692,
+      "seconds": 2.8863603810000313,
+      "peak_allocated_bytes": 3758379520,
+      "peak_reserved_bytes": 3892314112,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 2.0011162757873535,
+          "readout.1.bias": 0.04413285106420517,
+          "readout.4.weight": 0.4995129406452179,
+          "readout.4.bias": 0.2377559393644333,
+          "bridge.base": 0.6790919899940491,
+          "bridge.project.0.weight": 0.01127499621361494,
+          "bridge.project.3.weight": 1.4066259860992432
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.695333257317543,
+      "seconds": 2.933553441000072,
+      "peak_allocated_bytes": 3758379520,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 3,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6651232987642288,
+      "seconds": 2.9957009140000537,
+      "peak_allocated_bytes": 3758379520,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 4,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.5979707986116409,
+      "seconds": 2.997475174999977,
+      "peak_allocated_bytes": 3758379520,
+      "peak_reserved_bytes": 3892314112
+    }
+  ],
+  "worlds": [
+    "T1.train.Cavioni",
+    "T1.train.Denazzo",
+    "T1.train.Illvera",
+    "T1.train.Jenissa",
+    "T1.train.Kevossa",
+    "T1.train.Lurvallo",
+    "T1.train.Morvessa",
+    "T1.train.Nerallo",
+    "T1.train.Orlanni",
+    "T1.train.Pirrato",
+    "T1.train.Pralutta",
+    "T1.train.Savetto",
+    "T1.train.Tossona",
+    "T1.train.Ussalto",
+    "T1.train.Velmora",
+    "T1.train.Zennavo"
+  ],
+  "mid_layers": [],
+  "prefix_slots": 4,
+  "weights_sha256": "31bcae9a707dcefc35feda1ee8197ccf39e3240fb1d9f9c11f9ee7d8383bfb3b"
+}

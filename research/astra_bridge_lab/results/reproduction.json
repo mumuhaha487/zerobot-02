@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "command": "python -B run_all.py",
+  "inputs": "Fresh directory: experiment .py files, requirements and neutral-corpus JSON only; pinned model/tokenizer files hard-linked. No first-run checkpoint or result copied.",
+  "replay_directory_relative_to_lab": "model_cache\\replay_20261203_independent_01",
+  "software": {
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "torch_num_threads": 4,
+  "interop_threads": 1,
+  "clock": "perf_counter times from run_all.py, rounded .01s per stage; total sums them",
+  "stage_seconds": {
+    "profile_b1": 26.29,
+    "b2": 37.95,
+    "routing": 10.09,
+    "prior": 44.05,
+    "reward_ablation": 9.06,
+    "summarize": 0.08,
+    "validate": 0.13
+  },
+  "sum_stage_seconds": 127.65,
+  "all_copied_sources_still_match": true,
+  "input_sha256": {
+    "b2.py": "4521ed2cd700f2b1eb60bebbf883df1f8db59af2dbac224f3a46c7df1754f7c3",
+    "model_io.py": "bb891f71abbeaf734d8f8b55e52cb630407b9bdeec3d045dac4fd23bcba03079",
+    "phase_task.py": "02524c4fbb096d3d272845789579f02e5aa60d901be3b620499ad8f9e19080d5",
+    "prior.py": "71fc027a9b120a14a3a1b21154807268a277b6e93aef12c6d77e2e9432cfbe08",
+    "profile_b1.py": "5690c35fdb177ebcd85a8f36bba472ce6e59f6fb68412d1f09156f0a638047b3",
+    "reward_ablation.py": "5a70bbb80ffce78b132005001e18f459e7cd3f828bb6ace5e1abc4f30ed0258c",
+    "routing.py": "4d1fbd0b41059644ff3162009aef7228bede7a5cf527011401ad778195ade3d7",
+    "run_all.py": "f212458a98f155f12e9b7accdf31c83379186c32b4b429c3245928e14ca1069b",
+    "summarize.py": "cb9018a4d9dc9e30875a7fc19a17e6e60e47cac5778ce0b05e0008a32a5a3ba4",
+    "validate.py": "0d714d5e377a1ade16dc21319fa799b17cd8d97a380347e13ffc6d3fec30c179",
+    "prior_corpus.json": "91c8a39853b8164be18b245a10e52e9c5a1981c7320a9d775057904bd22212de",
+    "requirements.txt": "b0fe21e740402a6ede27ec7906bc47997fc6eb8afd0ecbc55848471c5085d9eb"
+  },
+  "weights_same_file_object": true,
+  "weights_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "checks": {
+    "B1_equivalence_and_hash": {
+      "numeric_leaf_count": 18,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "B2_per_block_and_ordering": {
+      "numeric_leaf_count": 1064,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "B2_scores_diagnostics_all": {
+      "numeric_leaf_count": 2228,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "B2_prefix_training": {
+      "numeric_leaf_count": 46,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "B2_fresh_forward_audit_raw_phase_and_iteration": {
+      "numeric_leaf_count": 274,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "B2_decompressed_raw_trials_bytewise": true,
+    "D3_counts_blocks": {
+      "numeric_leaf_count": 5304,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "D3_aggregates_and_estimates": {
+      "numeric_leaf_count": 292,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "D3_all_except_wall_clock": {
+      "numeric_leaf_count": 473,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "reward_training_blocks_estimates_and_live_actions": {
+      "numeric_leaf_count": 1121,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "prior_summary_kl_ppl": {
+      "numeric_leaf_count": 50,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "prior_all_except_wall_clock": {
+      "numeric_leaf_count": 1009,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    },
+    "validation": {
+      "numeric_leaf_count": 4,
+      "numeric_differences": 0,
+      "max_abs_numeric_difference": 0,
+      "non_numeric_or_structure_differences": 0,
+      "examples": [],
+      "exact": true
+    }
+  },
+  "separate_wall_clock_comparison": {
+    "description": "Wall-clock times are reported, not determinism gates. Numbers are [first run, independent clean replay].",
+    "B1_TTFT_p50_ms": [
+      57.77695,
+      56.8865
+    ],
+    "B1_TPOT_p50_ms": [
+      42.3596,
+      40.76515
+    ],
+    "B2_full_feedback_ready_p50_ms": [
+      149.5937,
+      149.0288
+    ],
+    "B2_full_feedback_within_200ms": [
+      16,
+      16
+    ]
+  }
+}

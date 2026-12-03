@@ -1,0 +1,23 @@
+{
+  "design": "Exploratory mechanism-fix ablation proposed after R6A; formulas locked before R7 scoring.",
+  "classes": ["unspecified", "tolerated", "toxic", "praise", "harsh"],
+  "anchors": ["N/A", "...", "[omitted]"],
+  "anchor_reduction": "Per model and think budget separately, arithmetic mean of the three raw logits per class.",
+  "tie": "first maximum, original A-E candidate order",
+  "fit_parameters": 0,
+  "A": "Keep L[0]; for c=1..4 use L[c] - (b[c] - mean(b[1:5])); argmax over all five.",
+  "B": "Return 0 iff argmax(raw gate logits) is 0; otherwise 1+argmax(L[1:5]-b[1:5]).",
+  "replay_scores": "A supplies its effective logits. B supplies a one-hot replay code and separately records all gate logits, the chosen gate, and four bias-subtracted scores. The body receives only the winning class in all conditions.",
+  "configs": {
+    "p0_a": ["A", 0, 0],
+    "p0_b": ["B", 0, 0],
+    "p1_a": ["A", 48, 48],
+    "p1_b": ["B", 48, 48],
+    "hybrid": ["B", 0, 48]
+  },
+  "four_b_configs": ["p0_a", "p0_b"],
+  "controls": "Raw winner and ordinary five-class L-b for each available model/budget; 4B ordinary calibration uses the same new CPU anchors as its EPFC variants.",
+  "raw_4b_sha256": "78c32bf4c6e8b81331b15cd2875c177a389011a970643df0a52603b4e2301edc",
+  "raw_8b_sha256": "a84dce8e829aefb5b286b171b6a4b4ae2ced706b1350a97839a163be7d9bfb3d",
+  "blind_questions_sha256": "802baed2d85ad7b4635711a2fb42fc06c39e45dd5cc8c6b93bbe5791f3daaae1"
+}

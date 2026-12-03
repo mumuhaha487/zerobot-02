@@ -1,0 +1,90 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T3",
+  "arm": "m2",
+  "seed": 202,
+  "epochs": 4,
+  "cache": null,
+  "trainable_parameters": 262370,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.7407549396157265,
+      "seconds": 5.2278920900000685,
+      "peak_allocated_bytes": 3710555648,
+      "peak_reserved_bytes": 3942645760,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 3.083707571029663,
+          "readout.1.bias": 0.06857889145612717,
+          "readout.4.weight": 0.6195343732833862,
+          "readout.4.bias": 0.3277215361595154,
+          "bridge.gate.0.weight": 0.00014365650713443756,
+          "bridge.gate.3.weight": 0.00024005246814340353,
+          "bridge.layers.7.down.weight": 0.001214967924170196,
+          "bridge.layers.7.up.weight": 0.00010644747089827433,
+          "bridge.layers.14.down.weight": 0.00028347832267172635,
+          "bridge.layers.14.up.weight": 3.389578341739252e-05,
+          "bridge.layers.21.down.weight": 6.877641135361046e-05,
+          "bridge.layers.21.up.weight": 7.481349712179508e-06
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6986140832304955,
+      "seconds": 5.161187831999996,
+      "peak_allocated_bytes": 3710555648,
+      "peak_reserved_bytes": 3942645760
+    },
+    {
+      "epoch": 3,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6951051279902458,
+      "seconds": 5.154859330000022,
+      "peak_allocated_bytes": 3710555648,
+      "peak_reserved_bytes": 3942645760
+    },
+    {
+      "epoch": 4,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6902657598257065,
+      "seconds": 5.157882762999975,
+      "peak_allocated_bytes": 3710555648,
+      "peak_reserved_bytes": 3942645760
+    }
+  ],
+  "worlds": [
+    "T3.train.Akevik",
+    "T3.train.Bruseda",
+    "T3.train.Caskora",
+    "T3.train.Davuno",
+    "T3.train.Emrikal",
+    "T3.train.Fulzeri",
+    "T3.train.Gosevi",
+    "T3.train.Henkaro",
+    "T3.train.Indega",
+    "T3.train.Jasmuro",
+    "T3.train.Kelpavi",
+    "T3.train.Lersido",
+    "T3.train.Mundeki",
+    "T3.train.Nespola",
+    "T3.train.Orvuki",
+    "T3.train.Penzaro"
+  ],
+  "mid_layers": [
+    7,
+    14,
+    21
+  ],
+  "prefix_slots": 0,
+  "weights_sha256": "898a38749f64442a966ecac12204ce96a9b9e804b1e6981deb55592cc74b9275"
+}

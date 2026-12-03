@@ -1,0 +1,84 @@
+{
+  "phase_bits": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "array_order": "00,01,10,11; cue, no request",
+  "z": [
+    [
+      5.0,
+      0.0,
+      5.0,
+      0.0,
+      -1.0
+    ],
+    [
+      5.0,
+      0.0,
+      0.0,
+      5.0,
+      -1.0
+    ],
+    [
+      0.0,
+      5.0,
+      5.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      5.0,
+      0.0,
+      5.0,
+      -1.0
+    ]
+  ],
+  "neutral_z": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0
+    ]
+  ],
+  "semantic_status": "phase code only. Cue states are in task support; zero-input neutral has no cue spikes and is out of training support. No affect/PAD labels.",
+  "rank": 8,
+  "rms": 0.13466304540634155,
+  "q_source": "model_io.fixed_query(lm)",
+  "train_seed": 71001,
+  "optimizer_steps": 8,
+  "distinct_training_inputs": 8,
+  "auxiliary_single_step_training_CE": [
+    1.4481889009475708,
+    1.508201241493225,
+    1.245140790939331,
+    0.8589799404144287,
+    0.6575546860694885,
+    0.5677869915962219,
+    0.5181136727333069,
+    0.4936172068119049
+  ],
+  "text": [
+    "5,0,5,0;n",
+    "5,0,0,5;n",
+    "0,5,5,0;n",
+    "0,5,0,5;n"
+  ],
+  "text_protocol": "literal ASCII, no BOS/q-star/template; text_ids(tokenizer,z)"
+}

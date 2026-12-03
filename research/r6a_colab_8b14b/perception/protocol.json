@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "r5b_lock": {
+    "manifest_sha256": "fbee24ebd1f1e40537fc9fd0eac764040dd3da269c34a5618dcdd7e16cd6fea7",
+    "locked_utc": "2026-12-03T06:28:09.742102+00:00",
+    "verified_local_files": 15,
+    "heldout_blocks": 24
+  },
+  "supplement_lock": "34d49c5f6c097d00dcf94dcb38440d129b58aeeebdbdf8ab8e819e61b34dec73",
+  "diagnostic_census_source_sha256": "b917d51cc6fc2dedc74f3462fce8e23dbe9d5aec780689d253ba47938e0bf1c7",
+  "corpus": {
+    "sense": 1776,
+    "primary": 1728,
+    "appraisal": 48,
+    "supplement_unique_full": 24,
+    "supplement_unique_praise": 12
+  },
+  "anchors": [
+    "N/A",
+    "...",
+    "[omitted]"
+  ],
+  "calibration": "subtract within-budget per-letter arithmetic mean of three anchor raw logits",
+  "decision": "argmax over unspaced single-token A-E, first maximum on ties",
+  "prompt": "R5B FrozenBridge.encode or action_probs_at unchanged; one user message, no system or past context",
+  "template": "explicit Qwen markers; no-think opens with two newlines, short-think with one; close with </think> and two newlines",
+  "short_think": {
+    "budget": 48,
+    "decoder": "greedy all vocabulary",
+    "early_stop_excluded": [
+      "</think>",
+      "<|im_start|>",
+      "<|im_end|>"
+    ]
+  },
+  "conditions": {
+    "p0": {
+      "budget": 0,
+      "calibrated": false
+    },
+    "p1_cal": {
+      "budget": 0,
+      "calibrated": true
+    },
+    "p1_think": {
+      "budget": 48,
+      "calibrated": false
+    },
+    "p1_think_cal": {
+      "budget": 48,
+      "calibrated": true
+    }
+  },
+  "action_control": "shared native-no-think direct action logits, same locked stateless policy for all conditions of a model",
+  "requests_per_model": 5298,
+  "by_task_budget": {
+    "action/0": 1740,
+    "perception/0": 1779,
+    "perception/48": 1779
+  },
+  "requests_sha256": "802baed2d85ad7b4635711a2fb42fc06c39e45dd5cc8c6b93bbe5791f3daaae1"
+}

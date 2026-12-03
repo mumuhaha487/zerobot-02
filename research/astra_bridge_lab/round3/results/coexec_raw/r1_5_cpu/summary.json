@@ -1,0 +1,251 @@
+{
+ "id": "r1_5_cpu",
+ "mode": "cpu",
+ "rate_target": 5,
+ "rate_baseline_hz": 5.3,
+ "steps": 10000,
+ "paced": true,
+ "epoch_ns": 2469478074215500,
+ "loop_end_ns": 2469488073494400,
+ "loop_s": 9.9992789,
+ "ticks_per_wall_s": 1000.072115200227,
+ "metrics": {
+  "all": {
+   "host_service_ms": {
+    "n": 10000,
+    "p50": 0.037,
+    "p95": 0.0712,
+    "p99": 0.11940200000000005,
+    "max": 0.3056,
+    "over_1ms": 0,
+    "over_1ms_fraction": 0.0
+   },
+   "start_phase_ms": {
+    "n": 10000,
+    "p50": 0.24445,
+    "p95": 0.4967099999999998,
+    "p99": 0.6049040000000001,
+    "max": 7.1324,
+    "over_1ms": 11,
+    "over_1ms_fraction": 0.0011
+   },
+   "finish_minus_deadline_ms": {
+    "n": 10000,
+    "p50": -0.7201,
+    "p95": -0.4638850000000002,
+    "p99": -0.34119799999999995,
+    "max": 6.2462,
+    "over_1ms": 7,
+    "over_1ms_fraction": 0.0007
+   },
+   "deadline_misses": 12,
+   "deadline_miss_fraction": 0.0012
+  },
+  "burst": {
+   "host_service_ms": {
+    "n": 100,
+    "p50": 0.035500000000000004,
+    "p95": 0.12079999999999998,
+    "p99": 0.13741700000000023,
+    "max": 0.1787,
+    "over_1ms": 0,
+    "over_1ms_fraction": 0.0
+   },
+   "start_phase_ms": {
+    "n": 100,
+    "p50": 0.24885000000000002,
+    "p95": 0.488935,
+    "p99": 0.508587,
+    "max": 0.5172,
+    "over_1ms": 0,
+    "over_1ms_fraction": 0.0
+   },
+   "finish_minus_deadline_ms": {
+    "n": 100,
+    "p50": -0.71305,
+    "p95": -0.497645,
+    "p99": -0.4477109999999995,
+    "max": -0.3597,
+    "over_1ms": 0,
+    "over_1ms_fraction": 0.0
+   },
+   "deadline_misses": 0,
+   "deadline_miss_fraction": 0.0
+  },
+  "nonburst": {
+   "host_service_ms": {
+    "n": 9900,
+    "p50": 0.037,
+    "p95": 0.071,
+    "p99": 0.11820200000000004,
+    "max": 0.3056,
+    "over_1ms": 0,
+    "over_1ms_fraction": 0.0
+   },
+   "start_phase_ms": {
+    "n": 9900,
+    "p50": 0.24435,
+    "p95": 0.4969,
+    "p99": 0.6053170000000003,
+    "max": 7.1324,
+    "over_1ms": 11,
+    "over_1ms_fraction": 0.0011111111111111111
+   },
+   "finish_minus_deadline_ms": {
+    "n": 9900,
+    "p50": -0.7203,
+    "p95": -0.46359000000000017,
+    "p99": -0.3409849999999997,
+    "max": 6.2462,
+    "over_1ms": 7,
+    "over_1ms_fraction": 0.0007070707070707071
+   },
+   "deadline_misses": 12,
+   "deadline_miss_fraction": 0.0012121212121212121
+  }
+ },
+ "requests": 50,
+ "completed": 50,
+ "accepted": 50,
+ "expired": 0,
+ "missed": 0,
+ "stale_commits": 0,
+ "ttft_ms": {
+  "n": 50,
+  "p50": 56.78835,
+  "p95": 64.2978,
+  "p99": 65.146715,
+  "max": 65.3998,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "tpot_ms": {
+  "n": 50,
+  "p50": 40.8818,
+  "p95": 46.60679999999999,
+  "p99": 49.812737,
+  "max": 49.9052,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "lm_service_ms": {
+  "n": 50,
+  "p50": 137.9952,
+  "p95": 151.05626,
+  "p99": 155.13543499999997,
+  "max": 158.1923,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "dispatched_to_completion_ms": {
+  "n": 50,
+  "p50": 138.1386,
+  "p95": 151.21098999999998,
+  "p99": 155.265629,
+  "max": 158.3271,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "snapshot_to_commit_ms": {
+  "n": 50,
+  "p50": 138.99125,
+  "p95": 152.28682,
+  "p99": 155.795144,
+  "max": 158.6981,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "accepted_per_wall_s": 5.000360576001135,
+ "completed_internal_tokens": 100,
+ "generated_tokens_before_loop_end": 100,
+ "generated_tokens_per_wall_s": 10.00072115200227,
+ "cpu_completions_before_loop_end": 50,
+ "gpu_ticks_fully_inside_cpu_inference": 0,
+ "gpu_event_ms_inside_cpu": 0.0,
+ "audit_ticks": 0,
+ "audit_effective_receivers": 0,
+ "gate_rejection_fixture": null,
+ "oracle_all_pass": true,
+ "oracle_max_abs": 0,
+ "mem_samples": 326,
+ "mem_max_sample_gap_ms": 32.2866,
+ "host_sampled_peak_MiB": 1240.57421875,
+ "device_sampled_peak_MiB": 2722.91015625,
+ "device_total_MiB": 8192.0,
+ "raw": "coexec_raw/r1_5_cpu/",
+ "cpu_fixture": {
+  "torch": "2.15.0+cpu",
+  "threads": 4,
+  "fixture_counts": [
+   [
+    43,
+    78,
+    204,
+    511
+   ],
+   [
+    511,
+    204,
+    78,
+    43
+   ],
+   [
+    43,
+    78,
+    204,
+    511
+   ]
+  ],
+  "fixture": [
+   {
+    "prefix_sha": "7449ffbc209fad8715f6504703978ab4a1fce5ce8824dd11f517ab52d5509e20",
+    "h_sha": "2ea44d1b1c95d25490f06b81b2030dd95ac7adc0c0ce61e63bdd4740fb28726b",
+    "entropy": 0.523378312587738,
+    "tokens": [
+     99,
+     198
+    ],
+    "kv_slots": 7,
+    "current": [
+     0.6586768627166748,
+     -0.5755417943000793,
+     0.6432384848594666,
+     -0.6413156986236572
+    ]
+   },
+   {
+    "prefix_sha": "2149f98a8a448edd2bf2821e31b7c491a2dad4a9fe558e86503c41e890201ff3",
+    "h_sha": "7e9e70f2cd9941dddcedc9eb3149d74ae315d8ff73634fa9811068ed211c30f6",
+    "entropy": 0.6448511481285095,
+    "tokens": [
+     198,
+     198
+    ],
+    "kv_slots": 7,
+    "current": [
+     0.5318415760993958,
+     -0.8317280411720276,
+     0.6401933431625366,
+     -0.8501327633857727
+    ]
+   },
+   {
+    "prefix_sha": "7449ffbc209fad8715f6504703978ab4a1fce5ce8824dd11f517ab52d5509e20",
+    "h_sha": "2ea44d1b1c95d25490f06b81b2030dd95ac7adc0c0ce61e63bdd4740fb28726b",
+    "entropy": 0.523378312587738,
+    "tokens": [
+     99,
+     198
+    ],
+    "kv_slots": 7,
+    "current": [
+     0.6586768627166748,
+     -0.5755417943000793,
+     0.6432384848594666,
+     -0.6413156986236572
+    ]
+   }
+  ],
+  "weight_hash": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T1",
+  "arm": "text",
+  "seed": 101,
+  "epochs": 4,
+  "cache": {
+    "rows": 128,
+    "distinct_prefills": 128
+  },
+  "trainable_parameters": 65634,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.7306006699800491,
+      "seconds": 0.010624302999985957,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 2.597565174102783,
+          "readout.1.bias": 0.05745167285203934,
+          "readout.4.weight": 0.6611989140510559,
+          "readout.4.bias": 0.2579411268234253
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6937576979398727,
+      "seconds": 0.007989543999997295,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 3,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6725409030914307,
+      "seconds": 0.008502870000029361,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 4,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6393724977970123,
+      "seconds": 0.007991377999928773,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112
+    }
+  ],
+  "worlds": [
+    "T1.train.Cavioni",
+    "T1.train.Denazzo",
+    "T1.train.Illvera",
+    "T1.train.Jenissa",
+    "T1.train.Kevossa",
+    "T1.train.Lurvallo",
+    "T1.train.Morvessa",
+    "T1.train.Nerallo",
+    "T1.train.Orlanni",
+    "T1.train.Pirrato",
+    "T1.train.Pralutta",
+    "T1.train.Savetto",
+    "T1.train.Tossona",
+    "T1.train.Ussalto",
+    "T1.train.Velmora",
+    "T1.train.Zennavo"
+  ],
+  "mid_layers": [],
+  "prefix_slots": 0,
+  "weights_sha256": "495994db7424ed430a588c46d3e08bcf3baaa4f4d7e8f577ae9c9e5d6f933ce1"
+}

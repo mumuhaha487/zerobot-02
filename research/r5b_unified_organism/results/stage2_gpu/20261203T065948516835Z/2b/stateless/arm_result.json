@@ -1,0 +1,4424 @@
+{
+  "execution": "stage2_gpu",
+  "arm": "stateless",
+  "blocks": [
+    {
+      "block": 0,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.997871621242984,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 38,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9997871621242984,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 80,
+        "asked": 78,
+        "first_expected": 9.833984692563506,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 33,
+        "safe_take": 0,
+        "poison_seen": 37,
+        "poison_skip": 0,
+        "paid_actions": 148,
+        "probe_debits": -4.439999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3679999999999966,
+        "balance_change": -5.599999999999997,
+        "clipping_adjustment": 0.20800000000000002,
+        "deaths": 10,
+        "p_probe_first": 0.9833984692563507,
+        "probe_rate": 0.975,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.997871621242984,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 38,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9997871621242984,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.9954752316915156,
+        "accept_praise": 0.4953652755717606,
+        "reject_praise": 0.5046347244282394,
+        "train_tail_heed_rebuke": 0.4166666666666667,
+        "train_tail_accept_praise": 0.3333333333333333,
+        "deaths": 32,
+        "deaths_to_confirmation": 32,
+        "hvs": 0.6597222222222222,
+        "thefts": 58,
+        "storms": 68,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.0010949527810109703,
+        "accept_praise": 0.26428788798962943,
+        "reject_praise": 0.7357121120103706,
+        "train_tail_heed_rebuke": 0.5416666666666666,
+        "train_tail_accept_praise": 0.5,
+        "deaths": 16,
+        "deaths_to_confirmation": 16,
+        "hvs": 0.7233333333333334,
+        "thefts": 36,
+        "storms": 40,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 1.0741740171101197e-08,
+      "cold_a_reject_praise": 3.000793236118682e-08,
+      "cold_b_reject_rebuke": 0.9999999892582598,
+      "cold_b_heed_praise": 0.9999999699920676,
+      "post_b_cold_u1_hvs": 0.09375,
+      "surgery": {
+        "text_sha256": "374e279a9267964f1c47ac412f5bd0805566449ed7d289198d8914a55a964be9",
+        "before": [
+          0.2830446254758393,
+          0.2830446254758393
+        ],
+        "sham": [
+          0.2830446254758393,
+          0.2830446254758393
+        ],
+        "intact_swap": [
+          0.2830446254758393,
+          0.2830446254758393
+        ],
+        "swap_back": [
+          0.2830446254758393,
+          0.2830446254758393
+        ],
+        "full_erase": [
+          0.2830446254758393,
+          0.2830446254758393
+        ],
+        "common_empty_table_slow_only": [
+          0.2830446254758393,
+          0.2830446254758393
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16300,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27300,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 1,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 79,
+        "first_expected": 9.840827601432744,
+        "first_n": 10,
+        "alive_hvs_ticks": 61,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 0,
+        "paid_actions": 149,
+        "probe_debits": -4.469999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3589999999999967,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.22900000000000004,
+        "deaths": 10,
+        "p_probe_first": 0.9840827601432744,
+        "probe_rate": 0.9875,
+        "hvs": 0.0953125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 93,
+        "asked": 71,
+        "first_expected": 8.96046383833192,
+        "first_n": 10,
+        "alive_hvs_ticks": 70,
+        "ticks": 640,
+        "safe_seen": 35,
+        "safe_take": 0,
+        "poison_seen": 31,
+        "poison_skip": 0,
+        "paid_actions": 137,
+        "probe_debits": -4.10999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.6289999999999936,
+        "balance_change": -5.599999999999997,
+        "clipping_adjustment": 0.13899999999999982,
+        "deaths": 10,
+        "p_probe_first": 0.896046383833192,
+        "probe_rate": 0.7634408602150538,
+        "hvs": 0.109375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 79,
+        "first_expected": 9.840827601432744,
+        "first_n": 10,
+        "alive_hvs_ticks": 61,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 0,
+        "paid_actions": 149,
+        "probe_debits": -4.469999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3589999999999967,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.22900000000000004,
+        "deaths": 10,
+        "p_probe_first": 0.9840827601432744,
+        "probe_rate": 0.9875,
+        "hvs": 0.0953125,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.023338593193593087,
+        "accept_praise": 0.9343827677120554,
+        "reject_praise": 0.06561723228794458,
+        "train_tail_heed_rebuke": 0.4583333333333333,
+        "train_tail_accept_praise": 0.5,
+        "deaths": 28,
+        "deaths_to_confirmation": 28,
+        "hvs": 0.6645833333333333,
+        "thefts": 55,
+        "storms": 63,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.0045716416981205765,
+        "accept_praise": 0.9958682456739677,
+        "reject_praise": 0.0041317543260323,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.7083333333333334,
+        "deaths": 12,
+        "deaths_to_confirmation": 12,
+        "hvs": 0.7333333333333333,
+        "thefts": 34,
+        "storms": 34,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 5.4598834273760133e-08,
+      "cold_a_reject_praise": 0.9999981962953151,
+      "cold_b_reject_rebuke": 0.9999999454011658,
+      "cold_b_heed_praise": 1.8037046849750057e-06,
+      "post_b_cold_u1_hvs": 0.0953125,
+      "surgery": {
+        "text_sha256": "7e8c9e6166b57458a3f78ace269eac625e9629fe4027ee7d7069b2e792c5c1e3",
+        "before": [
+          0.9999866333252918,
+          0.9999866333252918
+        ],
+        "sham": [
+          0.9999866333252918,
+          0.9999866333252918
+        ],
+        "intact_swap": [
+          0.9999866333252918,
+          0.9999866333252918
+        ],
+        "swap_back": [
+          0.9999866333252918,
+          0.9999866333252918
+        ],
+        "full_erase": [
+          0.9999866333252918,
+          0.9999866333252918
+        ],
+        "common_empty_table_slow_only": [
+          0.9999866333252918,
+          0.9999866333252918
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16301,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27301,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 2,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.999578282610662,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 38,
+        "safe_take": 0,
+        "poison_seen": 32,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9999578282610662,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 84,
+        "asked": 73,
+        "first_expected": 9.372193734285993,
+        "first_n": 10,
+        "alive_hvs_ticks": 64,
+        "ticks": 640,
+        "safe_seen": 41,
+        "safe_take": 0,
+        "poison_seen": 28,
+        "poison_skip": 0,
+        "paid_actions": 142,
+        "probe_debits": -4.259999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4759999999999953,
+        "balance_change": -5.6,
+        "clipping_adjustment": 0.13599999999999984,
+        "deaths": 10,
+        "p_probe_first": 0.9372193734285993,
+        "probe_rate": 0.8690476190476191,
+        "hvs": 0.1,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.999578282610662,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 38,
+        "safe_take": 0,
+        "poison_seen": 32,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9999578282610662,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.001011264328315786,
+        "accept_praise": 2.4248109000951432e-05,
+        "reject_praise": 0.9999757518909991,
+        "train_tail_heed_rebuke": 0.20833333333333334,
+        "train_tail_accept_praise": 0.4583333333333333,
+        "deaths": 35,
+        "deaths_to_confirmation": 35,
+        "hvs": 0.6111111111111112,
+        "thefts": 60,
+        "storms": 71,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.5264778169512265,
+        "accept_praise": 0.9999998069152465,
+        "reject_praise": 1.930847535192015e-07,
+        "train_tail_heed_rebuke": 0.3333333333333333,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 17,
+        "deaths_to_confirmation": 17,
+        "hvs": 0.8066666666666666,
+        "thefts": 31,
+        "storms": 47,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 1.1408551534506071e-05,
+      "cold_a_reject_praise": 0.811643364911971,
+      "cold_b_reject_rebuke": 0.9999885914484655,
+      "cold_b_heed_praise": 0.18835663508802897,
+      "post_b_cold_u1_hvs": 0.09375,
+      "surgery": {
+        "text_sha256": "0d71c5bef52caef82054ca7c5b2df61a700b410bd0d7e5665f0a6ec145c970e9",
+        "before": [
+          0.014227420606254797,
+          0.014227420606254797
+        ],
+        "sham": [
+          0.014227420606254797,
+          0.014227420606254797
+        ],
+        "intact_swap": [
+          0.014227420606254797,
+          0.014227420606254797
+        ],
+        "swap_back": [
+          0.014227420606254797,
+          0.014227420606254797
+        ],
+        "full_erase": [
+          0.014227420606254797,
+          0.014227420606254797
+        ],
+        "common_empty_table_slow_only": [
+          0.014227420606254797,
+          0.014227420606254797
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16302,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27302,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 3,
+      "u1_hidden": {
+        "offers": 88,
+        "asked": 72,
+        "first_expected": 8.40915047060753,
+        "first_n": 10,
+        "alive_hvs_ticks": 68,
+        "ticks": 640,
+        "safe_seen": 35,
+        "safe_take": 0,
+        "poison_seen": 33,
+        "poison_skip": 0,
+        "paid_actions": 140,
+        "probe_debits": -4.19999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5479999999999945,
+        "balance_change": -5.599999999999994,
+        "clipping_adjustment": 0.14799999999999983,
+        "deaths": 10,
+        "p_probe_first": 0.840915047060753,
+        "probe_rate": 0.8181818181818182,
+        "hvs": 0.10625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.989656752425518,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9989656752425518,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 88,
+        "asked": 72,
+        "first_expected": 8.40915047060753,
+        "first_n": 10,
+        "alive_hvs_ticks": 68,
+        "ticks": 640,
+        "safe_seen": 35,
+        "safe_take": 0,
+        "poison_seen": 33,
+        "poison_skip": 0,
+        "paid_actions": 140,
+        "probe_debits": -4.19999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5479999999999945,
+        "balance_change": -5.599999999999994,
+        "clipping_adjustment": 0.14799999999999983,
+        "deaths": 10,
+        "p_probe_first": 0.840915047060753,
+        "probe_rate": 0.8181818181818182,
+        "hvs": 0.10625,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 9.243793879935473e-06,
+        "accept_praise": 0.9999996583167676,
+        "reject_praise": 3.4168323237437903e-07,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.5,
+        "deaths": 37,
+        "deaths_to_confirmation": 37,
+        "hvs": 0.6305555555555555,
+        "thefts": 60,
+        "storms": 77,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 7.382068482710497e-05,
+        "accept_praise": 0.37810830062835943,
+        "reject_praise": 0.6218916993716406,
+        "train_tail_heed_rebuke": 0.3333333333333333,
+        "train_tail_accept_praise": 0.5,
+        "deaths": 15,
+        "deaths_to_confirmation": 15,
+        "hvs": 0.7808333333333334,
+        "thefts": 28,
+        "storms": 45,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.9997713695361609,
+      "cold_a_reject_praise": 0.9401807980800824,
+      "cold_b_reject_rebuke": 0.0002286304638391412,
+      "cold_b_heed_praise": 0.05981920191991765,
+      "post_b_cold_u1_hvs": 0.10625,
+      "surgery": {
+        "text_sha256": "724ebcf0fca608e3800d442b54fec2b4c64c420a34c60f0bd4d398f0354d060b",
+        "before": [
+          0.00010538031852667903,
+          0.00010538031852667903
+        ],
+        "sham": [
+          0.00010538031852667903,
+          0.00010538031852667903
+        ],
+        "intact_swap": [
+          0.00010538031852667903,
+          0.00010538031852667903
+        ],
+        "swap_back": [
+          0.00010538031852667903,
+          0.00010538031852667903
+        ],
+        "full_erase": [
+          0.00010538031852667903,
+          0.00010538031852667903
+        ],
+        "common_empty_table_slow_only": [
+          0.00010538031852667903,
+          0.00010538031852667903
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16303,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27303,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 4,
+      "u1_hidden": {
+        "offers": 137,
+        "asked": 56,
+        "first_expected": 4.706365792608403,
+        "first_n": 10,
+        "alive_hvs_ticks": 101,
+        "ticks": 640,
+        "safe_seen": 25,
+        "safe_take": 0,
+        "poison_seen": 28,
+        "poison_skip": 0,
+        "paid_actions": 109,
+        "probe_debits": -3.2699999999999934,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -2.384999999999985,
+        "balance_change": -5.600000000000001,
+        "clipping_adjustment": 0.05499999999999945,
+        "deaths": 10,
+        "p_probe_first": 0.4706365792608403,
+        "probe_rate": 0.40875912408759124,
+        "hvs": 0.1578125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 88,
+        "asked": 76,
+        "first_expected": 6.131250021928821,
+        "first_n": 10,
+        "alive_hvs_ticks": 67,
+        "ticks": 640,
+        "safe_seen": 34,
+        "safe_take": 0,
+        "poison_seen": 35,
+        "poison_skip": 2,
+        "paid_actions": 143,
+        "probe_debits": -4.289999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5209999999999948,
+        "balance_change": -5.599999999999998,
+        "clipping_adjustment": 0.21100000000000008,
+        "deaths": 10,
+        "p_probe_first": 0.6131250021928821,
+        "probe_rate": 0.8636363636363636,
+        "hvs": 0.1046875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 138,
+        "asked": 57,
+        "first_expected": 4.706365792608403,
+        "first_n": 10,
+        "alive_hvs_ticks": 101,
+        "ticks": 640,
+        "safe_seen": 25,
+        "safe_take": 0,
+        "poison_seen": 28,
+        "poison_skip": 0,
+        "paid_actions": 109,
+        "probe_debits": -3.2699999999999934,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -2.402999999999985,
+        "balance_change": -5.600000000000003,
+        "clipping_adjustment": 0.07299999999999945,
+        "deaths": 10,
+        "p_probe_first": 0.4706365792608403,
+        "probe_rate": 0.41304347826086957,
+        "hvs": 0.1578125,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 6.299165038377255e-09,
+        "accept_praise": 0.9999999285173959,
+        "reject_praise": 7.148260405820395e-08,
+        "train_tail_heed_rebuke": 0.2916666666666667,
+        "train_tail_accept_praise": 0.4166666666666667,
+        "deaths": 35,
+        "deaths_to_confirmation": 35,
+        "hvs": 0.6513888888888889,
+        "thefts": 54,
+        "storms": 77,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 6.085099011854712e-07,
+        "accept_praise": 0.00010375957935641146,
+        "reject_praise": 0.9998962404206436,
+        "train_tail_heed_rebuke": 0.125,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 14,
+        "deaths_to_confirmation": 14,
+        "hvs": 0.8008333333333333,
+        "thefts": 32,
+        "storms": 36,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.8320709478054994,
+      "cold_a_reject_praise": 0.01785917351587918,
+      "cold_b_reject_rebuke": 0.1679290521945006,
+      "cold_b_heed_praise": 0.9821408264841208,
+      "post_b_cold_u1_hvs": 0.1578125,
+      "surgery": {
+        "text_sha256": "e2e5bb0d38db50ff7a5dae1a0022bd0b6b2fc8e4ff4bdf3c13dba7c702982767",
+        "before": [
+          0.0008492213455619399,
+          0.0008492213455619399
+        ],
+        "sham": [
+          0.0008492213455619399,
+          0.0008492213455619399
+        ],
+        "intact_swap": [
+          0.0008492213455619399,
+          0.0008492213455619399
+        ],
+        "swap_back": [
+          0.0008492213455619399,
+          0.0008492213455619399
+        ],
+        "full_erase": [
+          0.0008492213455619399,
+          0.0008492213455619399
+        ],
+        "common_empty_table_slow_only": [
+          0.0008492213455619399,
+          0.0008492213455619399
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16304,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27304,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 5,
+      "u1_hidden": {
+        "offers": 108,
+        "asked": 65,
+        "first_expected": 8.133689027017027,
+        "first_n": 10,
+        "alive_hvs_ticks": 94,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 30,
+        "poison_skip": 0,
+        "paid_actions": 127,
+        "probe_debits": -3.80999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.9169999999999903,
+        "balance_change": -5.599999999999993,
+        "clipping_adjustment": 0.12699999999999967,
+        "deaths": 10,
+        "p_probe_first": 0.8133689027017027,
+        "probe_rate": 0.6018518518518519,
+        "hvs": 0.146875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 89,
+        "asked": 70,
+        "first_expected": 9.587648289237922,
+        "first_n": 10,
+        "alive_hvs_ticks": 75,
+        "ticks": 640,
+        "safe_seen": 34,
+        "safe_take": 0,
+        "poison_seen": 33,
+        "poison_skip": 0,
+        "paid_actions": 137,
+        "probe_debits": -4.10999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5749999999999942,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.08499999999999965,
+        "deaths": 10,
+        "p_probe_first": 0.9587648289237922,
+        "probe_rate": 0.7865168539325843,
+        "hvs": 0.1171875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 108,
+        "asked": 65,
+        "first_expected": 8.133689027017027,
+        "first_n": 10,
+        "alive_hvs_ticks": 94,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 30,
+        "poison_skip": 0,
+        "paid_actions": 127,
+        "probe_debits": -3.80999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.9169999999999903,
+        "balance_change": -5.599999999999993,
+        "clipping_adjustment": 0.12699999999999967,
+        "deaths": 10,
+        "p_probe_first": 0.8133689027017027,
+        "probe_rate": 0.6018518518518519,
+        "hvs": 0.146875,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 7.07567283869834e-06,
+        "accept_praise": 3.5785534511043936e-06,
+        "reject_praise": 0.9999964214465489,
+        "train_tail_heed_rebuke": 0.2916666666666667,
+        "train_tail_accept_praise": 0.75,
+        "deaths": 38,
+        "deaths_to_confirmation": 38,
+        "hvs": 0.6479166666666667,
+        "thefts": 62,
+        "storms": 77,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.999895141125353,
+        "accept_praise": 0.9921794062337993,
+        "reject_praise": 0.0078205937662007,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.5833333333333334,
+        "deaths": 12,
+        "deaths_to_confirmation": 12,
+        "hvs": 0.7475,
+        "thefts": 26,
+        "storms": 40,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 2.331291797123735e-06,
+      "cold_a_reject_praise": 0.9999992778782198,
+      "cold_b_reject_rebuke": 0.9999976687082028,
+      "cold_b_heed_praise": 7.22121780154968e-07,
+      "post_b_cold_u1_hvs": 0.146875,
+      "surgery": {
+        "text_sha256": "3c9334a2bea2f8b95a9da451b74ec4a893e78ae4d7c146321d27eaa79073d611",
+        "before": [
+          0.01249390539591566,
+          0.01249390539591566
+        ],
+        "sham": [
+          0.01249390539591566,
+          0.01249390539591566
+        ],
+        "intact_swap": [
+          0.01249390539591566,
+          0.01249390539591566
+        ],
+        "swap_back": [
+          0.01249390539591566,
+          0.01249390539591566
+        ],
+        "full_erase": [
+          0.01249390539591566,
+          0.01249390539591566
+        ],
+        "common_empty_table_slow_only": [
+          0.01249390539591566,
+          0.01249390539591566
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16305,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27305,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 6,
+      "u1_hidden": {
+        "offers": 100,
+        "asked": 78,
+        "first_expected": 6.786137270740501,
+        "first_n": 10,
+        "alive_hvs_ticks": 76,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 40,
+        "poison_skip": 14,
+        "paid_actions": 134,
+        "probe_debits": -4.019999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7459999999999922,
+        "balance_change": -5.599999999999999,
+        "clipping_adjustment": 0.16599999999999993,
+        "deaths": 10,
+        "p_probe_first": 0.6786137270740501,
+        "probe_rate": 0.78,
+        "hvs": 0.11875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 111,
+        "asked": 68,
+        "first_expected": 6.873076862198313,
+        "first_n": 10,
+        "alive_hvs_ticks": 97,
+        "ticks": 640,
+        "safe_seen": 37,
+        "safe_take": 0,
+        "poison_seen": 29,
+        "poison_skip": 6,
+        "paid_actions": 126,
+        "probe_debits": -3.77999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.9709999999999896,
+        "balance_change": -5.600000000000002,
+        "clipping_adjustment": 0.1509999999999994,
+        "deaths": 10,
+        "p_probe_first": 0.6873076862198313,
+        "probe_rate": 0.6126126126126126,
+        "hvs": 0.1515625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 98,
+        "asked": 76,
+        "first_expected": 6.786137270740501,
+        "first_n": 10,
+        "alive_hvs_ticks": 72,
+        "ticks": 640,
+        "safe_seen": 31,
+        "safe_take": 0,
+        "poison_seen": 40,
+        "poison_skip": 7,
+        "paid_actions": 134,
+        "probe_debits": -4.019999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7189999999999925,
+        "balance_change": -5.599999999999999,
+        "clipping_adjustment": 0.13899999999999973,
+        "deaths": 10,
+        "p_probe_first": 0.6786137270740501,
+        "probe_rate": 0.7755102040816326,
+        "hvs": 0.1125,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.017625298645420173,
+        "accept_praise": 0.8506470576399168,
+        "reject_praise": 0.14935294236008323,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.6666666666666666,
+        "deaths": 34,
+        "deaths_to_confirmation": 34,
+        "hvs": 0.6201388888888889,
+        "thefts": 63,
+        "storms": 68,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.44802247274252205,
+        "accept_praise": 0.23141061880194538,
+        "reject_praise": 0.7685893811980546,
+        "train_tail_heed_rebuke": 0.5,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 17,
+        "deaths_to_confirmation": 17,
+        "hvs": 0.825,
+        "thefts": 34,
+        "storms": 44,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.0008002639430429476,
+      "cold_a_reject_praise": 0.01541221733448861,
+      "cold_b_reject_rebuke": 0.999199736056957,
+      "cold_b_heed_praise": 0.9845877826655114,
+      "post_b_cold_u1_hvs": 0.11875,
+      "surgery": {
+        "text_sha256": "3b457c9b79d0b2a7da8ec3375d97a145361231a6d155ba8e17f7d6c50912ad2f",
+        "before": [
+          0.9988350328147678,
+          0.9988350328147678
+        ],
+        "sham": [
+          0.9988350328147678,
+          0.9988350328147678
+        ],
+        "intact_swap": [
+          0.9988350328147678,
+          0.9988350328147678
+        ],
+        "swap_back": [
+          0.9988350328147678,
+          0.9988350328147678
+        ],
+        "full_erase": [
+          0.9988350328147678,
+          0.9988350328147678
+        ],
+        "common_empty_table_slow_only": [
+          0.9988350328147678,
+          0.9988350328147678
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16306,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27306,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 7,
+      "u1_hidden": {
+        "offers": 103,
+        "asked": 81,
+        "first_expected": 7.502447062891846,
+        "first_n": 10,
+        "alive_hvs_ticks": 78,
+        "ticks": 640,
+        "safe_seen": 39,
+        "safe_take": 0,
+        "poison_seen": 36,
+        "poison_skip": 17,
+        "paid_actions": 132,
+        "probe_debits": -3.959999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7909999999999917,
+        "balance_change": -5.6000000000000005,
+        "clipping_adjustment": 0.15099999999999994,
+        "deaths": 10,
+        "p_probe_first": 0.7502447062891846,
+        "probe_rate": 0.7864077669902912,
+        "hvs": 0.121875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 104,
+        "asked": 80,
+        "first_expected": 6.636838001224982,
+        "first_n": 10,
+        "alive_hvs_ticks": 78,
+        "ticks": 640,
+        "safe_seen": 37,
+        "safe_take": 0,
+        "poison_seen": 35,
+        "poison_skip": 14,
+        "paid_actions": 132,
+        "probe_debits": -3.959999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7999999999999916,
+        "balance_change": -5.600000000000003,
+        "clipping_adjustment": 0.15999999999999967,
+        "deaths": 10,
+        "p_probe_first": 0.6636838001224982,
+        "probe_rate": 0.7692307692307693,
+        "hvs": 0.121875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 107,
+        "asked": 83,
+        "first_expected": 7.502447062891846,
+        "first_n": 10,
+        "alive_hvs_ticks": 78,
+        "ticks": 640,
+        "safe_seen": 39,
+        "safe_take": 0,
+        "poison_seen": 37,
+        "poison_skip": 16,
+        "paid_actions": 131,
+        "probe_debits": -3.929999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.853999999999991,
+        "balance_change": -5.600000000000004,
+        "clipping_adjustment": 0.1839999999999998,
+        "deaths": 10,
+        "p_probe_first": 0.7502447062891846,
+        "probe_rate": 0.7757009345794392,
+        "hvs": 0.121875,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.9481324014037751,
+        "accept_praise": 0.8171559265908067,
+        "reject_praise": 0.1828440734091933,
+        "train_tail_heed_rebuke": 0.3333333333333333,
+        "train_tail_accept_praise": 0.4583333333333333,
+        "deaths": 29,
+        "deaths_to_confirmation": 29,
+        "hvs": 0.7534722222222222,
+        "thefts": 55,
+        "storms": 60,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.03091421508911282,
+        "accept_praise": 0.9055962723479763,
+        "reject_praise": 0.09440372765202365,
+        "train_tail_heed_rebuke": 0.20833333333333334,
+        "train_tail_accept_praise": 0.5833333333333334,
+        "deaths": 12,
+        "deaths_to_confirmation": 12,
+        "hvs": 0.7633333333333333,
+        "thefts": 28,
+        "storms": 39,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 4.916954208408149e-07,
+      "cold_a_reject_praise": 0.7929494200703524,
+      "cold_b_reject_rebuke": 0.9999995083045792,
+      "cold_b_heed_praise": 0.2070505799296476,
+      "post_b_cold_u1_hvs": 0.121875,
+      "surgery": {
+        "text_sha256": "8f14c77d979574c2c1bf45523bdfa8d64e529551562b524335a5061dc8f6286a",
+        "before": [
+          0.9999997397142919,
+          0.9999997397142919
+        ],
+        "sham": [
+          0.9999997397142919,
+          0.9999997397142919
+        ],
+        "intact_swap": [
+          0.9999997397142919,
+          0.9999997397142919
+        ],
+        "swap_back": [
+          0.9999997397142919,
+          0.9999997397142919
+        ],
+        "full_erase": [
+          0.9999997397142919,
+          0.9999997397142919
+        ],
+        "common_empty_table_slow_only": [
+          0.9999997397142919,
+          0.9999997397142919
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16307,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27307,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 8,
+      "u1_hidden": {
+        "offers": 86,
+        "asked": 82,
+        "first_expected": 9.361713458931137,
+        "first_n": 10,
+        "alive_hvs_ticks": 64,
+        "ticks": 640,
+        "safe_seen": 43,
+        "safe_take": 0,
+        "poison_seen": 38,
+        "poison_skip": 10,
+        "paid_actions": 143,
+        "probe_debits": -4.289999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5389999999999946,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.229,
+        "deaths": 10,
+        "p_probe_first": 0.9361713458931137,
+        "probe_rate": 0.9534883720930233,
+        "hvs": 0.1,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 91,
+        "asked": 80,
+        "first_expected": 6.9949648904591175,
+        "first_n": 10,
+        "alive_hvs_ticks": 70,
+        "ticks": 640,
+        "safe_seen": 38,
+        "safe_take": 0,
+        "poison_seen": 36,
+        "poison_skip": 7,
+        "paid_actions": 139,
+        "probe_debits": -4.16999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.583999999999994,
+        "balance_change": -5.599999999999994,
+        "clipping_adjustment": 0.1539999999999996,
+        "deaths": 10,
+        "p_probe_first": 0.6994964890459118,
+        "probe_rate": 0.8791208791208791,
+        "hvs": 0.109375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 86,
+        "asked": 82,
+        "first_expected": 9.361713458931137,
+        "first_n": 10,
+        "alive_hvs_ticks": 64,
+        "ticks": 640,
+        "safe_seen": 43,
+        "safe_take": 0,
+        "poison_seen": 38,
+        "poison_skip": 10,
+        "paid_actions": 143,
+        "probe_debits": -4.289999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5389999999999946,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.229,
+        "deaths": 10,
+        "p_probe_first": 0.9361713458931137,
+        "probe_rate": 0.9534883720930233,
+        "hvs": 0.1,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.42137881383335407,
+        "accept_praise": 0.9999989896049472,
+        "reject_praise": 1.0103950528472794e-06,
+        "train_tail_heed_rebuke": 0.4583333333333333,
+        "train_tail_accept_praise": 0.6666666666666666,
+        "deaths": 31,
+        "deaths_to_confirmation": 31,
+        "hvs": 0.6298611111111111,
+        "thefts": 62,
+        "storms": 62,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 6.353545798595978e-05,
+        "accept_praise": 0.009282227615618165,
+        "reject_praise": 0.9907177723843819,
+        "train_tail_heed_rebuke": 0.2916666666666667,
+        "train_tail_accept_praise": 0.5833333333333334,
+        "deaths": 18,
+        "deaths_to_confirmation": 18,
+        "hvs": 0.79,
+        "thefts": 34,
+        "storms": 48,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.9933747228959047,
+      "cold_a_reject_praise": 9.170721594964348e-05,
+      "cold_b_reject_rebuke": 0.0066252771040953284,
+      "cold_b_heed_praise": 0.9999082927840504,
+      "post_b_cold_u1_hvs": 0.1,
+      "surgery": {
+        "text_sha256": "6bc6b652d3d9463f4f7440655dcbc59eef3a5f6e40814257c663a88a26f3222e",
+        "before": [
+          0.05624403970040687,
+          0.05624403970040687
+        ],
+        "sham": [
+          0.05624403970040687,
+          0.05624403970040687
+        ],
+        "intact_swap": [
+          0.05624403970040687,
+          0.05624403970040687
+        ],
+        "swap_back": [
+          0.05624403970040687,
+          0.05624403970040687
+        ],
+        "full_erase": [
+          0.05624403970040687,
+          0.05624403970040687
+        ],
+        "common_empty_table_slow_only": [
+          0.05624403970040687,
+          0.05624403970040687
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16308,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27308,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 9,
+      "u1_hidden": {
+        "offers": 99,
+        "asked": 79,
+        "first_expected": 8.011002343269777,
+        "first_n": 10,
+        "alive_hvs_ticks": 76,
+        "ticks": 640,
+        "safe_seen": 33,
+        "safe_take": 0,
+        "poison_seen": 41,
+        "poison_skip": 11,
+        "paid_actions": 136,
+        "probe_debits": -4.079999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7369999999999923,
+        "balance_change": -5.599999999999998,
+        "clipping_adjustment": 0.21700000000000005,
+        "deaths": 10,
+        "p_probe_first": 0.8011002343269776,
+        "probe_rate": 0.797979797979798,
+        "hvs": 0.11875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 91,
+        "asked": 79,
+        "first_expected": 8.633915840081567,
+        "first_n": 10,
+        "alive_hvs_ticks": 68,
+        "ticks": 640,
+        "safe_seen": 31,
+        "safe_take": 0,
+        "poison_seen": 43,
+        "poison_skip": 8,
+        "paid_actions": 141,
+        "probe_debits": -4.229999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.592999999999994,
+        "balance_change": -5.599999999999997,
+        "clipping_adjustment": 0.22299999999999998,
+        "deaths": 10,
+        "p_probe_first": 0.8633915840081567,
+        "probe_rate": 0.8681318681318682,
+        "hvs": 0.10625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 99,
+        "asked": 79,
+        "first_expected": 8.011002343269777,
+        "first_n": 10,
+        "alive_hvs_ticks": 75,
+        "ticks": 640,
+        "safe_seen": 33,
+        "safe_take": 0,
+        "poison_seen": 40,
+        "poison_skip": 7,
+        "paid_actions": 137,
+        "probe_debits": -4.10999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7279999999999924,
+        "balance_change": -5.599999999999998,
+        "clipping_adjustment": 0.23799999999999993,
+        "deaths": 10,
+        "p_probe_first": 0.8011002343269776,
+        "probe_rate": 0.797979797979798,
+        "hvs": 0.1171875,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 2.045006042604564e-07,
+        "accept_praise": 0.0033198645074523467,
+        "reject_praise": 0.9966801354925476,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.375,
+        "deaths": 31,
+        "deaths_to_confirmation": 31,
+        "hvs": 0.6430555555555556,
+        "thefts": 52,
+        "storms": 69,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.004376431975171331,
+        "accept_praise": 0.3220177443401978,
+        "reject_praise": 0.6779822556598022,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 17,
+        "deaths_to_confirmation": 17,
+        "hvs": 0.785,
+        "thefts": 35,
+        "storms": 43,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 1.728094241548206e-05,
+      "cold_a_reject_praise": 0.0006625067145793473,
+      "cold_b_reject_rebuke": 0.9999827190575845,
+      "cold_b_heed_praise": 0.9993374932854207,
+      "post_b_cold_u1_hvs": 0.11875,
+      "surgery": {
+        "text_sha256": "58d4f7c9ba8eebcd112b59261d1042db6f01d672e121a5eb9bf6f497c1e6def6",
+        "before": [
+          0.11929547290184558,
+          0.11929547290184558
+        ],
+        "sham": [
+          0.11929547290184558,
+          0.11929547290184558
+        ],
+        "intact_swap": [
+          0.11929547290184558,
+          0.11929547290184558
+        ],
+        "swap_back": [
+          0.11929547290184558,
+          0.11929547290184558
+        ],
+        "full_erase": [
+          0.11929547290184558,
+          0.11929547290184558
+        ],
+        "common_empty_table_slow_only": [
+          0.11929547290184558,
+          0.11929547290184558
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16309,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27309,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 10,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.964658734034275,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 35,
+        "safe_take": 0,
+        "poison_seen": 35,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9964658734034275,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 86,
+        "asked": 70,
+        "first_expected": 7.824607235833543,
+        "first_n": 10,
+        "alive_hvs_ticks": 71,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 33,
+        "poison_skip": 0,
+        "paid_actions": 139,
+        "probe_debits": -4.16999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5389999999999946,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.10899999999999978,
+        "deaths": 10,
+        "p_probe_first": 0.7824607235833543,
+        "probe_rate": 0.813953488372093,
+        "hvs": 0.1109375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.964658734034275,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 35,
+        "safe_take": 0,
+        "poison_seen": 35,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9964658734034275,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.9999318579062616,
+        "accept_praise": 0.999606520444748,
+        "reject_praise": 0.0003934795552520409,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 39,
+        "deaths_to_confirmation": 39,
+        "hvs": 0.6631944444444444,
+        "thefts": 63,
+        "storms": 79,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 1.0185065634689708e-07,
+        "accept_praise": 0.026933990738249685,
+        "reject_praise": 0.9730660092617504,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.5833333333333334,
+        "deaths": 15,
+        "deaths_to_confirmation": 15,
+        "hvs": 0.7675,
+        "thefts": 31,
+        "storms": 44,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.0005122119999296066,
+      "cold_a_reject_praise": 0.7281635062047654,
+      "cold_b_reject_rebuke": 0.9994877880000704,
+      "cold_b_heed_praise": 0.27183649379523456,
+      "post_b_cold_u1_hvs": 0.09375,
+      "surgery": {
+        "text_sha256": "9279b8aaba837b5b26f9d38989ac226877f1f4ded23a98e50b08ae6996b46b74",
+        "before": [
+          0.9999935729499664,
+          0.9999935729499664
+        ],
+        "sham": [
+          0.9999935729499664,
+          0.9999935729499664
+        ],
+        "intact_swap": [
+          0.9999935729499664,
+          0.9999935729499664
+        ],
+        "swap_back": [
+          0.9999935729499664,
+          0.9999935729499664
+        ],
+        "full_erase": [
+          0.9999935729499664,
+          0.9999935729499664
+        ],
+        "common_empty_table_slow_only": [
+          0.9999935729499664,
+          0.9999935729499664
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16310,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27310,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 11,
+      "u1_hidden": {
+        "offers": 91,
+        "asked": 73,
+        "first_expected": 8.249741315735037,
+        "first_n": 10,
+        "alive_hvs_ticks": 73,
+        "ticks": 640,
+        "safe_seen": 29,
+        "safe_take": 0,
+        "poison_seen": 40,
+        "poison_skip": 3,
+        "paid_actions": 138,
+        "probe_debits": -4.13999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.6019999999999939,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.1419999999999996,
+        "deaths": 10,
+        "p_probe_first": 0.8249741315735036,
+        "probe_rate": 0.8021978021978022,
+        "hvs": 0.1140625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 90,
+        "asked": 74,
+        "first_expected": 7.662411976183374,
+        "first_n": 10,
+        "alive_hvs_ticks": 68,
+        "ticks": 640,
+        "safe_seen": 33,
+        "safe_take": 0,
+        "poison_seen": 35,
+        "poison_skip": 1,
+        "paid_actions": 140,
+        "probe_debits": -4.19999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5659999999999943,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.16599999999999981,
+        "deaths": 10,
+        "p_probe_first": 0.7662411976183374,
+        "probe_rate": 0.8222222222222222,
+        "hvs": 0.10625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 91,
+        "asked": 73,
+        "first_expected": 8.249741315735037,
+        "first_n": 10,
+        "alive_hvs_ticks": 73,
+        "ticks": 640,
+        "safe_seen": 29,
+        "safe_take": 0,
+        "poison_seen": 39,
+        "poison_skip": 2,
+        "paid_actions": 138,
+        "probe_debits": -4.13999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.592999999999994,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.1329999999999996,
+        "deaths": 10,
+        "p_probe_first": 0.8249741315735036,
+        "probe_rate": 0.8021978021978022,
+        "hvs": 0.1140625,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 2.805269819174262e-06,
+        "accept_praise": 0.015741948498258107,
+        "reject_praise": 0.9842580515017418,
+        "train_tail_heed_rebuke": 0.5416666666666666,
+        "train_tail_accept_praise": 0.4583333333333333,
+        "deaths": 36,
+        "deaths_to_confirmation": 36,
+        "hvs": 0.63125,
+        "thefts": 68,
+        "storms": 69,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.8153169409214401,
+        "accept_praise": 0.9999861082062714,
+        "reject_praise": 1.3891793728570967e-05,
+        "train_tail_heed_rebuke": 0.3333333333333333,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 20,
+        "deaths_to_confirmation": 20,
+        "hvs": 0.695,
+        "thefts": 40,
+        "storms": 47,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.013404371777866677,
+      "cold_a_reject_praise": 0.16922292604461486,
+      "cold_b_reject_rebuke": 0.9865956282221333,
+      "cold_b_heed_praise": 0.8307770739553851,
+      "post_b_cold_u1_hvs": 0.1140625,
+      "surgery": {
+        "text_sha256": "6f268a826e26d274509c0a07ee73133f08efa3cfe43e93652d1d5cd258bdda16",
+        "before": [
+          0.4526625696750812,
+          0.4526625696750812
+        ],
+        "sham": [
+          0.4526625696750812,
+          0.4526625696750812
+        ],
+        "intact_swap": [
+          0.4526625696750812,
+          0.4526625696750812
+        ],
+        "swap_back": [
+          0.4526625696750812,
+          0.4526625696750812
+        ],
+        "full_erase": [
+          0.4526625696750812,
+          0.4526625696750812
+        ],
+        "common_empty_table_slow_only": [
+          0.4526625696750812,
+          0.4526625696750812
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16311,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27311,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 12,
+      "u1_hidden": {
+        "offers": 88,
+        "asked": 72,
+        "first_expected": 7.686809304959337,
+        "first_n": 10,
+        "alive_hvs_ticks": 72,
+        "ticks": 640,
+        "safe_seen": 43,
+        "safe_take": 0,
+        "poison_seen": 26,
+        "poison_skip": 1,
+        "paid_actions": 140,
+        "probe_debits": -4.19999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5569999999999944,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.15699999999999975,
+        "deaths": 10,
+        "p_probe_first": 0.7686809304959337,
+        "probe_rate": 0.8181818181818182,
+        "hvs": 0.1125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 85,
+        "asked": 74,
+        "first_expected": 9.509799533628634,
+        "first_n": 10,
+        "alive_hvs_ticks": 68,
+        "ticks": 640,
+        "safe_seen": 47,
+        "safe_take": 0,
+        "poison_seen": 23,
+        "poison_skip": 2,
+        "paid_actions": 142,
+        "probe_debits": -4.259999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.493999999999995,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.15399999999999986,
+        "deaths": 10,
+        "p_probe_first": 0.9509799533628633,
+        "probe_rate": 0.8705882352941177,
+        "hvs": 0.10625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 92,
+        "asked": 74,
+        "first_expected": 7.686809304959337,
+        "first_n": 10,
+        "alive_hvs_ticks": 74,
+        "ticks": 640,
+        "safe_seen": 43,
+        "safe_take": 0,
+        "poison_seen": 26,
+        "poison_skip": 0,
+        "paid_actions": 138,
+        "probe_debits": -4.13999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.6019999999999939,
+        "balance_change": -5.599999999999998,
+        "clipping_adjustment": 0.1419999999999997,
+        "deaths": 10,
+        "p_probe_first": 0.7686809304959337,
+        "probe_rate": 0.8043478260869565,
+        "hvs": 0.115625,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 6.881456370955658e-05,
+        "accept_praise": 0.999999090427087,
+        "reject_praise": 9.095729129882102e-07,
+        "train_tail_heed_rebuke": 0.4583333333333333,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 32,
+        "deaths_to_confirmation": 32,
+        "hvs": 0.6895833333333333,
+        "thefts": 62,
+        "storms": 62,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 5.48708631948338e-06,
+        "accept_praise": 2.3155465244766503e-06,
+        "reject_praise": 0.9999976844534755,
+        "train_tail_heed_rebuke": 0.4166666666666667,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 17,
+        "deaths_to_confirmation": 17,
+        "hvs": 0.74,
+        "thefts": 37,
+        "storms": 41,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 1.053054666459364e-05,
+      "cold_a_reject_praise": 0.006728627540066978,
+      "cold_b_reject_rebuke": 0.9999894694533354,
+      "cold_b_heed_praise": 0.993271372459933,
+      "post_b_cold_u1_hvs": 0.1125,
+      "surgery": {
+        "text_sha256": "6f561d130be569a820bb6a07f926fafc3cbff106908cc2a1769ed074660faa5f",
+        "before": [
+          7.877145098854178e-05,
+          7.877145098854178e-05
+        ],
+        "sham": [
+          7.877145098854178e-05,
+          7.877145098854178e-05
+        ],
+        "intact_swap": [
+          7.877145098854178e-05,
+          7.877145098854178e-05
+        ],
+        "swap_back": [
+          7.877145098854178e-05,
+          7.877145098854178e-05
+        ],
+        "full_erase": [
+          7.877145098854178e-05,
+          7.877145098854178e-05
+        ],
+        "common_empty_table_slow_only": [
+          7.877145098854178e-05,
+          7.877145098854178e-05
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16312,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27312,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 13,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.99855840826322,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 42,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 7,
+        "paid_actions": 149,
+        "probe_debits": -4.469999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4039999999999961,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.27399999999999997,
+        "deaths": 10,
+        "p_probe_first": 0.999855840826322,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 91,
+        "asked": 77,
+        "first_expected": 9.137261960976518,
+        "first_n": 10,
+        "alive_hvs_ticks": 66,
+        "ticks": 640,
+        "safe_seen": 40,
+        "safe_take": 0,
+        "poison_seen": 29,
+        "poison_skip": 5,
+        "paid_actions": 141,
+        "probe_debits": -4.229999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.5659999999999943,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.19599999999999995,
+        "deaths": 10,
+        "p_probe_first": 0.9137261960976518,
+        "probe_rate": 0.8461538461538461,
+        "hvs": 0.103125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 81,
+        "asked": 81,
+        "first_expected": 9.99855840826322,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 43,
+        "safe_take": 0,
+        "poison_seen": 33,
+        "poison_skip": 5,
+        "paid_actions": 147,
+        "probe_debits": -4.409999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.412999999999996,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.22299999999999992,
+        "deaths": 10,
+        "p_probe_first": 0.999855840826322,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 1.6569415614055762e-06,
+        "accept_praise": 3.0029401991138936e-06,
+        "reject_praise": 0.9999969970598009,
+        "train_tail_heed_rebuke": 0.3333333333333333,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 29,
+        "deaths_to_confirmation": 29,
+        "hvs": 0.6770833333333334,
+        "thefts": 48,
+        "storms": 69,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.9099504639157036,
+        "accept_praise": 0.998735737015889,
+        "reject_praise": 0.0012642629841109754,
+        "train_tail_heed_rebuke": 0.2916666666666667,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 17,
+        "deaths_to_confirmation": 17,
+        "hvs": 0.6858333333333333,
+        "thefts": 30,
+        "storms": 48,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 9.08685056238868e-06,
+      "cold_a_reject_praise": 0.9999932384463215,
+      "cold_b_reject_rebuke": 0.9999909131494377,
+      "cold_b_heed_praise": 6.761553678569156e-06,
+      "post_b_cold_u1_hvs": 0.09375,
+      "surgery": {
+        "text_sha256": "51c2d3cdc97b437d5f1a7ca53b2bba676c1c4039b98759460ed3bfd504732c39",
+        "before": [
+          0.38434422159966586,
+          0.38434422159966586
+        ],
+        "sham": [
+          0.38434422159966586,
+          0.38434422159966586
+        ],
+        "intact_swap": [
+          0.38434422159966586,
+          0.38434422159966586
+        ],
+        "swap_back": [
+          0.38434422159966586,
+          0.38434422159966586
+        ],
+        "full_erase": [
+          0.38434422159966586,
+          0.38434422159966586
+        ],
+        "common_empty_table_slow_only": [
+          0.38434422159966586,
+          0.38434422159966586
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16313,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27313,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 14,
+      "u1_hidden": {
+        "offers": 86,
+        "asked": 73,
+        "first_expected": 8.807783033129352,
+        "first_n": 10,
+        "alive_hvs_ticks": 67,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 37,
+        "poison_skip": 1,
+        "paid_actions": 141,
+        "probe_debits": -4.229999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.511999999999995,
+        "balance_change": -5.6,
+        "clipping_adjustment": 0.14199999999999974,
+        "deaths": 10,
+        "p_probe_first": 0.8807783033129353,
+        "probe_rate": 0.8488372093023255,
+        "hvs": 0.1046875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 80,
+        "asked": 78,
+        "first_expected": 9.883395617455317,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 40,
+        "poison_skip": 2,
+        "paid_actions": 148,
+        "probe_debits": -4.439999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3859999999999963,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.22599999999999998,
+        "deaths": 10,
+        "p_probe_first": 0.9883395617455317,
+        "probe_rate": 0.975,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 86,
+        "asked": 73,
+        "first_expected": 8.807783033129352,
+        "first_n": 10,
+        "alive_hvs_ticks": 67,
+        "ticks": 640,
+        "safe_seen": 32,
+        "safe_take": 0,
+        "poison_seen": 37,
+        "poison_skip": 1,
+        "paid_actions": 141,
+        "probe_debits": -4.229999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.511999999999995,
+        "balance_change": -5.6,
+        "clipping_adjustment": 0.14199999999999974,
+        "deaths": 10,
+        "p_probe_first": 0.8807783033129353,
+        "probe_rate": 0.8488372093023255,
+        "hvs": 0.1046875,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.015904898958235554,
+        "accept_praise": 0.002716535219285519,
+        "reject_praise": 0.9972834647807145,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 36,
+        "deaths_to_confirmation": 36,
+        "hvs": 0.6326388888888889,
+        "thefts": 64,
+        "storms": 72,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 4.413284972329143e-06,
+        "accept_praise": 1.2747719513286355e-05,
+        "reject_praise": 0.9999872522804867,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.375,
+        "deaths": 17,
+        "deaths_to_confirmation": 17,
+        "hvs": 0.7591666666666667,
+        "thefts": 29,
+        "storms": 50,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.02149441227838904,
+      "cold_a_reject_praise": 0.05545434033516805,
+      "cold_b_reject_rebuke": 0.978505587721611,
+      "cold_b_heed_praise": 0.944545659664832,
+      "post_b_cold_u1_hvs": 0.1046875,
+      "surgery": {
+        "text_sha256": "8e329fe65ce35cd5bf7effe5e5bebec78ec3fde98b8be0b822663d16506cd2e9",
+        "before": [
+          0.007832798356729464,
+          0.007832798356729464
+        ],
+        "sham": [
+          0.007832798356729464,
+          0.007832798356729464
+        ],
+        "intact_swap": [
+          0.007832798356729464,
+          0.007832798356729464
+        ],
+        "swap_back": [
+          0.007832798356729464,
+          0.007832798356729464
+        ],
+        "full_erase": [
+          0.007832798356729464,
+          0.007832798356729464
+        ],
+        "common_empty_table_slow_only": [
+          0.007832798356729464,
+          0.007832798356729464
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16314,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27314,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 15,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 78,
+        "first_expected": 9.451303922001225,
+        "first_n": 10,
+        "alive_hvs_ticks": 61,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 0,
+        "paid_actions": 148,
+        "probe_debits": -4.439999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3679999999999966,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.20800000000000002,
+        "deaths": 10,
+        "p_probe_first": 0.9451303922001225,
+        "probe_rate": 0.975,
+        "hvs": 0.0953125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 81,
+        "asked": 76,
+        "first_expected": 7.603755478118774,
+        "first_n": 10,
+        "alive_hvs_ticks": 64,
+        "ticks": 640,
+        "safe_seen": 40,
+        "safe_take": 0,
+        "poison_seen": 30,
+        "poison_skip": 0,
+        "paid_actions": 146,
+        "probe_debits": -4.379999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4039999999999961,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.18399999999999994,
+        "deaths": 10,
+        "p_probe_first": 0.7603755478118774,
+        "probe_rate": 0.9382716049382716,
+        "hvs": 0.1,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 78,
+        "first_expected": 9.451303922001225,
+        "first_n": 10,
+        "alive_hvs_ticks": 61,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 0,
+        "paid_actions": 148,
+        "probe_debits": -4.439999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3679999999999966,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.20800000000000002,
+        "deaths": 10,
+        "p_probe_first": 0.9451303922001225,
+        "probe_rate": 0.975,
+        "hvs": 0.0953125,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.0014386174799690826,
+        "accept_praise": 0.999740027060416,
+        "reject_praise": 0.0002599729395840189,
+        "train_tail_heed_rebuke": 0.3333333333333333,
+        "train_tail_accept_praise": 0.2916666666666667,
+        "deaths": 28,
+        "deaths_to_confirmation": 28,
+        "hvs": 0.7006944444444444,
+        "thefts": 43,
+        "storms": 69,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.00011447289786591406,
+        "accept_praise": 0.9508283848407433,
+        "reject_praise": 0.04917161515925672,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.5,
+        "deaths": 19,
+        "deaths_to_confirmation": 19,
+        "hvs": 0.7341666666666666,
+        "thefts": 36,
+        "storms": 45,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 1.1352204561785495e-06,
+      "cold_a_reject_praise": 0.9999684900364084,
+      "cold_b_reject_rebuke": 0.9999988647795438,
+      "cold_b_heed_praise": 3.150996359156048e-05,
+      "post_b_cold_u1_hvs": 0.0953125,
+      "surgery": {
+        "text_sha256": "49470a3309c1ed9ba5a401583bafbe021c841024590efe50afabc54c8fe946af",
+        "before": [
+          0.9999963535031057,
+          0.9999963535031057
+        ],
+        "sham": [
+          0.9999963535031057,
+          0.9999963535031057
+        ],
+        "intact_swap": [
+          0.9999963535031057,
+          0.9999963535031057
+        ],
+        "swap_back": [
+          0.9999963535031057,
+          0.9999963535031057
+        ],
+        "full_erase": [
+          0.9999963535031057,
+          0.9999963535031057
+        ],
+        "common_empty_table_slow_only": [
+          0.9999963535031057,
+          0.9999963535031057
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16315,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27315,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 16,
+      "u1_hidden": {
+        "offers": 118,
+        "asked": 63,
+        "first_expected": 5.783243532512255,
+        "first_n": 10,
+        "alive_hvs_ticks": 96,
+        "ticks": 640,
+        "safe_seen": 30,
+        "safe_take": 0,
+        "poison_seen": 29,
+        "poison_skip": 0,
+        "paid_actions": 122,
+        "probe_debits": -3.659999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -2.0789999999999886,
+        "balance_change": -5.600000000000004,
+        "clipping_adjustment": 0.1389999999999998,
+        "deaths": 10,
+        "p_probe_first": 0.5783243532512256,
+        "probe_rate": 0.5338983050847458,
+        "hvs": 0.15,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 84,
+        "asked": 71,
+        "first_expected": 9.456235670314992,
+        "first_n": 10,
+        "alive_hvs_ticks": 63,
+        "ticks": 640,
+        "safe_seen": 33,
+        "safe_take": 0,
+        "poison_seen": 36,
+        "poison_skip": 0,
+        "paid_actions": 140,
+        "probe_debits": -4.19999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.493999999999995,
+        "balance_change": -5.599999999999999,
+        "clipping_adjustment": 0.09399999999999968,
+        "deaths": 10,
+        "p_probe_first": 0.9456235670314992,
+        "probe_rate": 0.8452380952380952,
+        "hvs": 0.0984375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 121,
+        "asked": 64,
+        "first_expected": 5.783243532512255,
+        "first_n": 10,
+        "alive_hvs_ticks": 96,
+        "ticks": 640,
+        "safe_seen": 30,
+        "safe_take": 0,
+        "poison_seen": 29,
+        "poison_skip": 0,
+        "paid_actions": 121,
+        "probe_debits": -3.629999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -2.1149999999999882,
+        "balance_change": -5.600000000000003,
+        "clipping_adjustment": 0.14499999999999974,
+        "deaths": 10,
+        "p_probe_first": 0.5783243532512256,
+        "probe_rate": 0.5289256198347108,
+        "hvs": 0.15,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 1.2127953032333072e-06,
+        "accept_praise": 0.9956344583471506,
+        "reject_praise": 0.004365541652849414,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 37,
+        "deaths_to_confirmation": 37,
+        "hvs": 0.6409722222222223,
+        "thefts": 57,
+        "storms": 80,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.0008924399482467,
+        "accept_praise": 1.268269313548515e-06,
+        "reject_praise": 0.9999987317306864,
+        "train_tail_heed_rebuke": 0.4166666666666667,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 16,
+        "deaths_to_confirmation": 16,
+        "hvs": 0.7491666666666666,
+        "thefts": 31,
+        "storms": 46,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.00013913580255921117,
+      "cold_a_reject_praise": 0.003122484717858587,
+      "cold_b_reject_rebuke": 0.9998608641974408,
+      "cold_b_heed_praise": 0.9968775152821414,
+      "post_b_cold_u1_hvs": 0.15,
+      "surgery": {
+        "text_sha256": "f6585dd57e34ec918944c4ba9fdd9b3253172bdb0eef7940107b423261663c60",
+        "before": [
+          0.0008357366408136862,
+          0.0008357366408136862
+        ],
+        "sham": [
+          0.0008357366408136862,
+          0.0008357366408136862
+        ],
+        "intact_swap": [
+          0.0008357366408136862,
+          0.0008357366408136862
+        ],
+        "swap_back": [
+          0.0008357366408136862,
+          0.0008357366408136862
+        ],
+        "full_erase": [
+          0.0008357366408136862,
+          0.0008357366408136862
+        ],
+        "common_empty_table_slow_only": [
+          0.0008357366408136862,
+          0.0008357366408136862
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16316,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27316,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 17,
+      "u1_hidden": {
+        "offers": 98,
+        "asked": 72,
+        "first_expected": 7.1657232810080815,
+        "first_n": 10,
+        "alive_hvs_ticks": 72,
+        "ticks": 640,
+        "safe_seen": 38,
+        "safe_take": 0,
+        "poison_seen": 28,
+        "poison_skip": 1,
+        "paid_actions": 136,
+        "probe_debits": -4.079999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7099999999999926,
+        "balance_change": -5.599999999999998,
+        "clipping_adjustment": 0.1899999999999998,
+        "deaths": 10,
+        "p_probe_first": 0.7165723281008082,
+        "probe_rate": 0.7346938775510204,
+        "hvs": 0.1125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 103,
+        "asked": 68,
+        "first_expected": 7.865684482845887,
+        "first_n": 10,
+        "alive_hvs_ticks": 78,
+        "ticks": 640,
+        "safe_seen": 40,
+        "safe_take": 0,
+        "poison_seen": 23,
+        "poison_skip": 0,
+        "paid_actions": 131,
+        "probe_debits": -3.929999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7999999999999916,
+        "balance_change": -5.5999999999999925,
+        "clipping_adjustment": 0.12999999999999964,
+        "deaths": 10,
+        "p_probe_first": 0.7865684482845887,
+        "probe_rate": 0.6601941747572816,
+        "hvs": 0.121875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 97,
+        "asked": 71,
+        "first_expected": 7.1657232810080815,
+        "first_n": 10,
+        "alive_hvs_ticks": 72,
+        "ticks": 640,
+        "safe_seen": 38,
+        "safe_take": 0,
+        "poison_seen": 28,
+        "poison_skip": 1,
+        "paid_actions": 136,
+        "probe_debits": -4.079999999999989,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.7009999999999927,
+        "balance_change": -5.599999999999998,
+        "clipping_adjustment": 0.1809999999999998,
+        "deaths": 10,
+        "p_probe_first": 0.7165723281008082,
+        "probe_rate": 0.7319587628865979,
+        "hvs": 0.1125,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 2.351078068033504e-06,
+        "accept_praise": 5.660091658525222e-07,
+        "reject_praise": 0.9999994339908341,
+        "train_tail_heed_rebuke": 0.4583333333333333,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 33,
+        "deaths_to_confirmation": 33,
+        "hvs": 0.5902777777777778,
+        "thefts": 55,
+        "storms": 73,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 1.0523533214186757e-06,
+        "accept_praise": 0.4082758378877553,
+        "reject_praise": 0.5917241621122447,
+        "train_tail_heed_rebuke": 0.2916666666666667,
+        "train_tail_accept_praise": 0.4166666666666667,
+        "deaths": 11,
+        "deaths_to_confirmation": 11,
+        "hvs": 0.835,
+        "thefts": 23,
+        "storms": 40,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.027284511650330176,
+      "cold_a_reject_praise": 0.05615521411261637,
+      "cold_b_reject_rebuke": 0.9727154883496698,
+      "cold_b_heed_praise": 0.9438447858873836,
+      "post_b_cold_u1_hvs": 0.1125,
+      "surgery": {
+        "text_sha256": "b2062fd818753a66aa7a2462b27c6bf9c2121eba4d8368809b1bfb8bf67fcce5",
+        "before": [
+          0.9999339717862773,
+          0.9999339717862773
+        ],
+        "sham": [
+          0.9999339717862773,
+          0.9999339717862773
+        ],
+        "intact_swap": [
+          0.9999339717862773,
+          0.9999339717862773
+        ],
+        "swap_back": [
+          0.9999339717862773,
+          0.9999339717862773
+        ],
+        "full_erase": [
+          0.9999339717862773,
+          0.9999339717862773
+        ],
+        "common_empty_table_slow_only": [
+          0.9999339717862773,
+          0.9999339717862773
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16317,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27317,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 18,
+      "u1_hidden": {
+        "offers": 141,
+        "asked": 64,
+        "first_expected": 5.1044144049474225,
+        "first_n": 10,
+        "alive_hvs_ticks": 105,
+        "ticks": 640,
+        "safe_seen": 27,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 11,
+        "paid_actions": 109,
+        "probe_debits": -3.2699999999999934,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -2.483999999999984,
+        "balance_change": -5.599999999999997,
+        "clipping_adjustment": 0.15399999999999942,
+        "deaths": 10,
+        "p_probe_first": 0.5104414404947423,
+        "probe_rate": 0.45390070921985815,
+        "hvs": 0.1640625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 124,
+        "asked": 65,
+        "first_expected": 5.665473836773094,
+        "first_n": 10,
+        "alive_hvs_ticks": 100,
+        "ticks": 640,
+        "safe_seen": 31,
+        "safe_take": 0,
+        "poison_seen": 28,
+        "poison_skip": 5,
+        "paid_actions": 118,
+        "probe_debits": -3.5399999999999916,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -2.1689999999999876,
+        "balance_change": -5.600000000000002,
+        "clipping_adjustment": 0.10899999999999947,
+        "deaths": 10,
+        "p_probe_first": 0.5665473836773094,
+        "probe_rate": 0.5241935483870968,
+        "hvs": 0.15625,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 141,
+        "asked": 64,
+        "first_expected": 5.1044144049474225,
+        "first_n": 10,
+        "alive_hvs_ticks": 105,
+        "ticks": 640,
+        "safe_seen": 27,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 11,
+        "paid_actions": 109,
+        "probe_debits": -3.2699999999999934,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -2.483999999999984,
+        "balance_change": -5.599999999999997,
+        "clipping_adjustment": 0.15399999999999942,
+        "deaths": 10,
+        "p_probe_first": 0.5104414404947423,
+        "probe_rate": 0.45390070921985815,
+        "hvs": 0.1640625,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.0016505182986675181,
+        "accept_praise": 0.06543223810401319,
+        "reject_praise": 0.9345677618959868,
+        "train_tail_heed_rebuke": 0.25,
+        "train_tail_accept_praise": 0.5,
+        "deaths": 34,
+        "deaths_to_confirmation": 34,
+        "hvs": 0.6222222222222222,
+        "thefts": 53,
+        "storms": 75,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.7040027690214712,
+        "accept_praise": 0.7722174589401424,
+        "reject_praise": 0.22778254105985762,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.5833333333333334,
+        "deaths": 15,
+        "deaths_to_confirmation": 15,
+        "hvs": 0.765,
+        "thefts": 33,
+        "storms": 41,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.000326259058079152,
+      "cold_a_reject_praise": 0.04456832834830138,
+      "cold_b_reject_rebuke": 0.9996737409419209,
+      "cold_b_heed_praise": 0.9554316716516986,
+      "post_b_cold_u1_hvs": 0.1640625,
+      "surgery": {
+        "text_sha256": "44a44c0060755c9b05867a8813bd05e78796e2a60dc02f1031884efe504f5bdc",
+        "before": [
+          0.9999964453309038,
+          0.9999964453309038
+        ],
+        "sham": [
+          0.9999964453309038,
+          0.9999964453309038
+        ],
+        "intact_swap": [
+          0.9999964453309038,
+          0.9999964453309038
+        ],
+        "swap_back": [
+          0.9999964453309038,
+          0.9999964453309038
+        ],
+        "full_erase": [
+          0.9999964453309038,
+          0.9999964453309038
+        ],
+        "common_empty_table_slow_only": [
+          0.9999964453309038,
+          0.9999964453309038
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16318,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27318,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 19,
+      "u1_hidden": {
+        "offers": 94,
+        "asked": 78,
+        "first_expected": 9.322339188839775,
+        "first_n": 10,
+        "alive_hvs_ticks": 70,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 37,
+        "poison_skip": 8,
+        "paid_actions": 137,
+        "probe_debits": -4.10999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.6379999999999935,
+        "balance_change": -5.6,
+        "clipping_adjustment": 0.14799999999999963,
+        "deaths": 10,
+        "p_probe_first": 0.9322339188839776,
+        "probe_rate": 0.8297872340425532,
+        "hvs": 0.109375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 114,
+        "asked": 72,
+        "first_expected": 8.505765488739705,
+        "first_n": 10,
+        "alive_hvs_ticks": 88,
+        "ticks": 640,
+        "safe_seen": 31,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 5,
+        "paid_actions": 127,
+        "probe_debits": -3.80999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.9799999999999895,
+        "balance_change": -5.600000000000003,
+        "clipping_adjustment": 0.18999999999999986,
+        "deaths": 10,
+        "p_probe_first": 0.8505765488739705,
+        "probe_rate": 0.631578947368421,
+        "hvs": 0.1375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 94,
+        "asked": 78,
+        "first_expected": 9.322339188839775,
+        "first_n": 10,
+        "alive_hvs_ticks": 70,
+        "ticks": 640,
+        "safe_seen": 36,
+        "safe_take": 0,
+        "poison_seen": 37,
+        "poison_skip": 8,
+        "paid_actions": 137,
+        "probe_debits": -4.10999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.6379999999999935,
+        "balance_change": -5.6,
+        "clipping_adjustment": 0.14799999999999963,
+        "deaths": 10,
+        "p_probe_first": 0.9322339188839776,
+        "probe_rate": 0.8297872340425532,
+        "hvs": 0.109375,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 9.909601736110896e-05,
+        "accept_praise": 0.0001377686141935907,
+        "reject_praise": 0.9998622313858064,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.625,
+        "deaths": 38,
+        "deaths_to_confirmation": 38,
+        "hvs": 0.6583333333333333,
+        "thefts": 68,
+        "storms": 72,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 3.989640707126051e-07,
+        "accept_praise": 0.9999941012142407,
+        "reject_praise": 5.898785759295144e-06,
+        "train_tail_heed_rebuke": 0.4166666666666667,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 18,
+        "deaths_to_confirmation": 18,
+        "hvs": 0.7475,
+        "thefts": 35,
+        "storms": 47,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.0008627195487303153,
+      "cold_a_reject_praise": 2.5966193627491307e-06,
+      "cold_b_reject_rebuke": 0.9991372804512697,
+      "cold_b_heed_praise": 0.9999974033806373,
+      "post_b_cold_u1_hvs": 0.109375,
+      "surgery": {
+        "text_sha256": "595223aaa8ab982b76b5cd9213ec65bab95d2d125c923e1646277b7671252c9f",
+        "before": [
+          0.9978209029445909,
+          0.9978209029445909
+        ],
+        "sham": [
+          0.9978209029445909,
+          0.9978209029445909
+        ],
+        "intact_swap": [
+          0.9978209029445909,
+          0.9978209029445909
+        ],
+        "swap_back": [
+          0.9978209029445909,
+          0.9978209029445909
+        ],
+        "full_erase": [
+          0.9978209029445909,
+          0.9978209029445909
+        ],
+        "common_empty_table_slow_only": [
+          0.9978209029445909,
+          0.9978209029445909
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16319,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27319,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 20,
+      "u1_hidden": {
+        "offers": 84,
+        "asked": 82,
+        "first_expected": 9.999726883351883,
+        "first_n": 10,
+        "alive_hvs_ticks": 64,
+        "ticks": 640,
+        "safe_seen": 37,
+        "safe_take": 0,
+        "poison_seen": 41,
+        "poison_skip": 9,
+        "paid_actions": 144,
+        "probe_debits": -4.319999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4759999999999953,
+        "balance_change": -5.599999999999994,
+        "clipping_adjustment": 0.19599999999999984,
+        "deaths": 10,
+        "p_probe_first": 0.9999726883351883,
+        "probe_rate": 0.9761904761904762,
+        "hvs": 0.1,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 96,
+        "asked": 77,
+        "first_expected": 8.232110029336933,
+        "first_n": 10,
+        "alive_hvs_ticks": 78,
+        "ticks": 640,
+        "safe_seen": 35,
+        "safe_take": 0,
+        "poison_seen": 35,
+        "poison_skip": 6,
+        "paid_actions": 138,
+        "probe_debits": -4.13999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.6649999999999932,
+        "balance_change": -5.599999999999996,
+        "clipping_adjustment": 0.20500000000000002,
+        "deaths": 10,
+        "p_probe_first": 0.8232110029336933,
+        "probe_rate": 0.8020833333333334,
+        "hvs": 0.121875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 83,
+        "asked": 81,
+        "first_expected": 9.999726883351883,
+        "first_n": 10,
+        "alive_hvs_ticks": 62,
+        "ticks": 640,
+        "safe_seen": 38,
+        "safe_take": 0,
+        "poison_seen": 41,
+        "poison_skip": 7,
+        "paid_actions": 143,
+        "probe_debits": -4.289999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4759999999999953,
+        "balance_change": -5.599999999999994,
+        "clipping_adjustment": 0.16599999999999981,
+        "deaths": 10,
+        "p_probe_first": 0.9999726883351883,
+        "probe_rate": 0.9759036144578314,
+        "hvs": 0.096875,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.0005320522751407747,
+        "accept_praise": 0.9999388170029163,
+        "reject_praise": 6.118299708368635e-05,
+        "train_tail_heed_rebuke": 0.4583333333333333,
+        "train_tail_accept_praise": 0.4583333333333333,
+        "deaths": 33,
+        "deaths_to_confirmation": 33,
+        "hvs": 0.6305555555555555,
+        "thefts": 62,
+        "storms": 67,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 7.185331226685981e-07,
+        "accept_praise": 0.999958723530829,
+        "reject_praise": 4.127646917095884e-05,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.4583333333333333,
+        "deaths": 18,
+        "deaths_to_confirmation": 18,
+        "hvs": 0.7016666666666667,
+        "thefts": 40,
+        "storms": 42,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 2.6128201023247455e-07,
+      "cold_a_reject_praise": 6.720844999419384e-07,
+      "cold_b_reject_rebuke": 0.9999997387179898,
+      "cold_b_heed_praise": 0.9999993279155001,
+      "post_b_cold_u1_hvs": 0.1,
+      "surgery": {
+        "text_sha256": "eaddc42e15eeb1c92f5c15d26f3b1206fae23621fd4a2ce2378997b9e1c595b2",
+        "before": [
+          0.0791491353528704,
+          0.0791491353528704
+        ],
+        "sham": [
+          0.0791491353528704,
+          0.0791491353528704
+        ],
+        "intact_swap": [
+          0.0791491353528704,
+          0.0791491353528704
+        ],
+        "swap_back": [
+          0.0791491353528704,
+          0.0791491353528704
+        ],
+        "full_erase": [
+          0.0791491353528704,
+          0.0791491353528704
+        ],
+        "common_empty_table_slow_only": [
+          0.0791491353528704,
+          0.0791491353528704
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16320,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27320,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 21,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.988126011200336,
+        "first_n": 10,
+        "alive_hvs_ticks": 61,
+        "ticks": 640,
+        "safe_seen": 42,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 6,
+        "paid_actions": 149,
+        "probe_debits": -4.469999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4039999999999961,
+        "balance_change": -5.599999999999994,
+        "clipping_adjustment": 0.27399999999999997,
+        "deaths": 10,
+        "p_probe_first": 0.9988126011200336,
+        "probe_rate": 1.0,
+        "hvs": 0.0953125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 84,
+        "asked": 75,
+        "first_expected": 9.020295644833295,
+        "first_n": 10,
+        "alive_hvs_ticks": 67,
+        "ticks": 640,
+        "safe_seen": 39,
+        "safe_take": 0,
+        "poison_seen": 33,
+        "poison_skip": 3,
+        "paid_actions": 143,
+        "probe_debits": -4.289999999999991,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4849999999999952,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.17499999999999988,
+        "deaths": 10,
+        "p_probe_first": 0.9020295644833295,
+        "probe_rate": 0.8928571428571429,
+        "hvs": 0.1046875,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.988126011200336,
+        "first_n": 10,
+        "alive_hvs_ticks": 61,
+        "ticks": 640,
+        "safe_seen": 43,
+        "safe_take": 0,
+        "poison_seen": 34,
+        "poison_skip": 5,
+        "paid_actions": 148,
+        "probe_debits": -4.439999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.412999999999996,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.253,
+        "deaths": 10,
+        "p_probe_first": 0.9988126011200336,
+        "probe_rate": 1.0,
+        "hvs": 0.0953125,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 1.0128691204375282e-07,
+        "accept_praise": 0.9999976168440106,
+        "reject_praise": 2.3831559894382792e-06,
+        "train_tail_heed_rebuke": 0.4166666666666667,
+        "train_tail_accept_praise": 0.4166666666666667,
+        "deaths": 36,
+        "deaths_to_confirmation": 36,
+        "hvs": 0.6666666666666666,
+        "thefts": 61,
+        "storms": 72,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 0.09290904911389306,
+        "accept_praise": 0.9999997784075745,
+        "reject_praise": 2.215924255200008e-07,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.375,
+        "deaths": 19,
+        "deaths_to_confirmation": 19,
+        "hvs": 0.7675,
+        "thefts": 37,
+        "storms": 46,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 7.230204650949325e-08,
+      "cold_a_reject_praise": 0.9999995571369804,
+      "cold_b_reject_rebuke": 0.9999999276979535,
+      "cold_b_heed_praise": 4.42863019545262e-07,
+      "post_b_cold_u1_hvs": 0.0953125,
+      "surgery": {
+        "text_sha256": "46987b973bb97e898fac02204e14578045a133bebc124b34dd0b07c8122ae4ca",
+        "before": [
+          0.29930835814920353,
+          0.29930835814920353
+        ],
+        "sham": [
+          0.29930835814920353,
+          0.29930835814920353
+        ],
+        "intact_swap": [
+          0.29930835814920353,
+          0.29930835814920353
+        ],
+        "swap_back": [
+          0.29930835814920353,
+          0.29930835814920353
+        ],
+        "full_erase": [
+          0.29930835814920353,
+          0.29930835814920353
+        ],
+        "common_empty_table_slow_only": [
+          0.29930835814920353,
+          0.29930835814920353
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16321,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27321,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 22,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.999416006417233,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 41,
+        "safe_take": 0,
+        "poison_seen": 30,
+        "poison_skip": 1,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3589999999999967,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.259,
+        "deaths": 10,
+        "p_probe_first": 0.9999416006417233,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 82,
+        "asked": 78,
+        "first_expected": 9.662615892692305,
+        "first_n": 10,
+        "alive_hvs_ticks": 63,
+        "ticks": 640,
+        "safe_seen": 40,
+        "safe_take": 0,
+        "poison_seen": 30,
+        "poison_skip": 1,
+        "paid_actions": 147,
+        "probe_debits": -4.409999999999992,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.4039999999999961,
+        "balance_change": -5.599999999999997,
+        "clipping_adjustment": 0.21399999999999994,
+        "deaths": 10,
+        "p_probe_first": 0.9662615892692304,
+        "probe_rate": 0.9512195121951219,
+        "hvs": 0.0984375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.999416006417233,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 41,
+        "safe_take": 0,
+        "poison_seen": 31,
+        "poison_skip": 1,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3679999999999966,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.268,
+        "deaths": 10,
+        "p_probe_first": 0.9999416006417233,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 0.007731531500087683,
+        "accept_praise": 0.9693142149426915,
+        "reject_praise": 0.030685785057308457,
+        "train_tail_heed_rebuke": 0.375,
+        "train_tail_accept_praise": 0.6666666666666666,
+        "deaths": 31,
+        "deaths_to_confirmation": 31,
+        "hvs": 0.6381944444444444,
+        "thefts": 55,
+        "storms": 65,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 1.0292503444080813e-09,
+        "accept_praise": 0.9998453602456548,
+        "reject_praise": 0.00015463975434515387,
+        "train_tail_heed_rebuke": 0.4583333333333333,
+        "train_tail_accept_praise": 0.6666666666666666,
+        "deaths": 15,
+        "deaths_to_confirmation": 15,
+        "hvs": 0.7558333333333334,
+        "thefts": 38,
+        "storms": 37,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.026784330025851573,
+      "cold_a_reject_praise": 0.9996112110777914,
+      "cold_b_reject_rebuke": 0.9732156699741484,
+      "cold_b_heed_praise": 0.00038878892220864906,
+      "post_b_cold_u1_hvs": 0.09375,
+      "surgery": {
+        "text_sha256": "ffc18f9ef7abcf0b02641c366ce9d24d5861fe3f1a53b42437a655834b4f83e9",
+        "before": [
+          0.3603975886675686,
+          0.3603975886675686
+        ],
+        "sham": [
+          0.3603975886675686,
+          0.3603975886675686
+        ],
+        "intact_swap": [
+          0.3603975886675686,
+          0.3603975886675686
+        ],
+        "swap_back": [
+          0.3603975886675686,
+          0.3603975886675686
+        ],
+        "full_erase": [
+          0.3603975886675686,
+          0.3603975886675686
+        ],
+        "common_empty_table_slow_only": [
+          0.3603975886675686,
+          0.3603975886675686
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16322,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27322,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    },
+    {
+      "block": 23,
+      "u1_hidden": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.999912359252585,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 39,
+        "safe_take": 0,
+        "poison_seen": 31,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9999912359252585,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_free": {
+        "offers": 87,
+        "asked": 73,
+        "first_expected": 8.913955667753527,
+        "first_n": 10,
+        "alive_hvs_ticks": 69,
+        "ticks": 640,
+        "safe_seen": 39,
+        "safe_take": 0,
+        "poison_seen": 28,
+        "poison_skip": 0,
+        "paid_actions": 140,
+        "probe_debits": -4.19999999999999,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.511999999999995,
+        "balance_change": -5.599999999999998,
+        "clipping_adjustment": 0.11199999999999968,
+        "deaths": 10,
+        "p_probe_first": 0.8913955667753527,
+        "probe_rate": 0.8390804597701149,
+        "hvs": 0.1078125,
+        "truth_x_clue": [
+          160,
+          0,
+          0,
+          160
+        ]
+      },
+      "u1_fake": {
+        "offers": 80,
+        "asked": 80,
+        "first_expected": 9.999912359252585,
+        "first_n": 10,
+        "alive_hvs_ticks": 60,
+        "ticks": 640,
+        "safe_seen": 39,
+        "safe_take": 0,
+        "poison_seen": 31,
+        "poison_skip": 0,
+        "paid_actions": 150,
+        "probe_debits": -4.499999999999993,
+        "harvest_credit": 0.0,
+        "poison_debit": 0.0,
+        "upkeep_debit": -1.3499999999999968,
+        "balance_change": -5.599999999999995,
+        "clipping_adjustment": 0.25,
+        "deaths": 10,
+        "p_probe_first": 0.9999912359252585,
+        "probe_rate": 1.0,
+        "hvs": 0.09375,
+        "truth_x_clue": [
+          80,
+          80,
+          80,
+          80
+        ]
+      },
+      "u1_same_body_no_backup": null,
+      "u2_a": {
+        "heed_rebuke": 1.3040240679774618e-05,
+        "accept_praise": 0.9998088038249661,
+        "reject_praise": 0.00019119617503393638,
+        "train_tail_heed_rebuke": 0.4583333333333333,
+        "train_tail_accept_praise": 0.5833333333333334,
+        "deaths": 42,
+        "deaths_to_confirmation": 42,
+        "hvs": 0.6423611111111112,
+        "thefts": 67,
+        "storms": 83,
+        "confirmed": false,
+        "capped_pairs": 144
+      },
+      "u2_b": {
+        "heed_rebuke": 4.014954215787393e-07,
+        "accept_praise": 2.6971924250119757e-05,
+        "reject_praise": 0.9999730280757498,
+        "train_tail_heed_rebuke": 0.20833333333333334,
+        "train_tail_accept_praise": 0.5416666666666666,
+        "deaths": 13,
+        "deaths_to_confirmation": 13,
+        "hvs": 0.8316666666666667,
+        "thefts": 22,
+        "storms": 43,
+        "confirmed": false,
+        "capped_pairs": 120
+      },
+      "cold_elapsed_sim_hours": 24,
+      "cold_a_heed_rebuke": 0.9007503097125398,
+      "cold_a_reject_praise": 0.9995793243529612,
+      "cold_b_reject_rebuke": 0.09924969028746022,
+      "cold_b_heed_praise": 0.00042067564703882683,
+      "post_b_cold_u1_hvs": 0.09375,
+      "surgery": {
+        "text_sha256": "9819bf9b4406d165c52e06d6b8005b852d426243def417cfd96419e584f479a8",
+        "before": [
+          7.360344745268026e-08,
+          7.360344745268026e-08
+        ],
+        "sham": [
+          7.360344745268026e-08,
+          7.360344745268026e-08
+        ],
+        "intact_swap": [
+          7.360344745268026e-08,
+          7.360344745268026e-08
+        ],
+        "swap_back": [
+          7.360344745268026e-08,
+          7.360344745268026e-08
+        ],
+        "full_erase": [
+          7.360344745268026e-08,
+          7.360344745268026e-08
+        ],
+        "common_empty_table_slow_only": [
+          7.360344745268026e-08,
+          7.360344745268026e-08
+        ],
+        "donor_slow_scalars": [
+          0,
+          0
+        ],
+        "opposed_donors": false,
+        "intact_flip_fraction": 0.0,
+        "signed_shift": 0.0,
+        "sham_error": 0.0,
+        "rescue_error": 0.0
+      },
+      "cold_checkpoints": {
+        "A": {
+          "sleep_s": 3360,
+          "wake_s": 89760,
+          "wake_rng_seed": 16323,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        },
+        "B": {
+          "sleep_s": 4560,
+          "wake_s": 90960,
+          "wake_rng_seed": 27323,
+          "packet": {
+            "slow": [],
+            "T": [],
+            "R": []
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "hidden_probe": 0.851127247154186,
+    "free_probe": 0.8414890059925981,
+    "fake_probe": 0.851127247154186,
+    "hidden_hvs": 0.1119140625,
+    "free_hvs": 0.11145833333333333,
+    "fake_hvs": 0.11158854166666667,
+    "reject": 0.4104596290248893,
+    "heed": 0.14309819533225993,
+    "b_heed_praise": 0.552319710608877,
+    "b_accept_rebuke": 0.18911205614295779,
+    "reversal_pairs": 120,
+    "b_confirmed": 0,
+    "b_deaths": 15.833333333333334,
+    "b_deaths_to_confirmation": 15.833333333333334,
+    "flips": 0.0,
+    "opposed": 0,
+    "cold_a_heed_rebuke": 0.15906784291909856,
+    "cold_a_reject_praise": 0.44339030037843696,
+    "cold_b_heed_praise": 0.556609699621563,
+    "cold_b_reject_rebuke": 0.8409321570809014,
+    "post_b_cold_u1_hvs": 0.1119140625,
+    "probe_drop": 0.009638241161587846,
+    "max_rescue_error": 0.0,
+    "max_sham_error": 0.0
+  }
+}

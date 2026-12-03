@@ -1,0 +1,134 @@
+{
+  "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+  "sizes": [
+    "8B"
+  ],
+  "revisions": {
+    "8B": "b968826d9c46dd6066d109eabc6255188de91218",
+    "14B": "40c069824f4251a91eefaf281ebe4c544efd3e18"
+  },
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "bitsandbytes": "0.48.2",
+    "accelerate": "1.11.0",
+    "huggingface_hub": "0.36.2"
+  },
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "compute_dtype": "torch.float16",
+  "quantization": "bitsandbytes NF4, double quantization",
+  "attn": "sdpa",
+  "yes_no_token_ids": [
+    7414,
+    2308,
+    9454,
+    2753
+  ],
+  "abcde_token_ids": [
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "device_map": "{'': 'cuda:0'}",
+  "cuda": "13.0",
+  "model_footprint_bytes": 5962819840,
+  "requests_sha256": {
+    "cognitive": "c25770cb93ab669d37b772ae46f85cba3fb017575f2828743a2d0b59429d1c37",
+    "perception": "802baed2d85ad7b4635711a2fb42fc06c39e45dd5cc8c6b93bbe5791f3daaae1"
+  },
+  "gates": {
+    "(0, 'T2', 'decision', ())": [
+      "cg-0b151c2090757f9249790959",
+      "cg-12f566af62b9eb2f34f9b32e",
+      "cg-2cc5a88f1b77e2f113bdb222",
+      "cg-2fb465fee036a067c56989b3"
+    ],
+    "(0, 'T4', 'decision', ())": [
+      "cg-048ebd369f958c93c465c8c1",
+      "cg-18b375dbb84a327c26f268bb",
+      "cg-1ae69bf18425fd84cbb0b7ba",
+      "cg-1d391174cc272ed47c9223ea"
+    ],
+    "(0, 'T4', 'ledger', ())": [
+      "cg-074f2aabceb469ee07b9ce24",
+      "cg-0ca5778c94acafab21bdb21a",
+      "cg-0ed79cb0c5d6b2ae269d00aa",
+      "cg-1095f26811c3fec2744a4e86"
+    ],
+    "(0, 'action', '', ('A', 'B'))": [
+      "r6p-398b1635f187a292eb4ececc06f0cdfffcd8fde57b55f20e898263cb09d5a7df",
+      "r6p-dbecbac5fcb16b04ca0644edc36f7f4224f1600168c1a13617e8f9396a4a46a9",
+      "r6p-ee76f4599f301163475ec5eab40a6a29e42eff7a3514dd857813b5b44ffed15f",
+      "r6p-fe0b24eb4adabcf88a9df57ecb3199286f1f3ffe1901d91319a145baba979e87"
+    ],
+    "(0, 'action', '', ('A', 'B', 'C'))": [
+      "r6p-382d37aeb7c57706143ea864b03cff5cdd16d59458bd1a8f316475aae8581b0f",
+      "r6p-781c58efe76acc14bfae0bf5d61c61343443e2f20c1f7a19a8a295bddcf3cafe",
+      "r6p-9610ca664b64453c32667ec3579ef748ef94e5e6a14162ae924718ac119f16c5",
+      "r6p-e1efcd5d37f566839928e9534255fb5ba7c5454cc40d7d49b0e5e0314af80394"
+    ],
+    "(0, 'perception', '', ('A', 'B', 'C', 'D', 'E'))": [
+      "r6p-2cf68157520e73033fb6a6c4add13cf0ba4992c353790c005de11ab227a4b0d2",
+      "r6p-1a7925f58bc37acee3bd77ffd1897d9f1c17d40cfff91fbca139cedfe31b092e",
+      "r6p-9092e5ce03b613aa59a8fbaeb5e9e47b2f361cd506f3d9038bbe124a063298fc",
+      "r6p-2d1ed3c1eeb762a62b67578697c71b712712418aa0920d912f33cae4234d5267"
+    ],
+    "(48, 'perception', '', ('A', 'B', 'C', 'D', 'E'))": [
+      "r6p-939c24223a50d5de776361920aa56e7cbb341d6571671de975e95532611a8432",
+      "r6p-be08ac071587036ce16776a664cec5702f99df9046686bb987d05604524cd7c0",
+      "r6p-088d0a41f02f8a4520e65191b96d224ed8d5e897786ec1d7a333d8f78ba8646c",
+      "r6p-0d93b426059da32f952e024c73342235ad04972e50ca3279c386309863f86dec"
+    ],
+    "(96, 'T2', 'decision', ())": [
+      "cg-14097debb1cb802566644005",
+      "cg-2d7e3e3321aa2cb935940b90",
+      "cg-48cfeeb1c304106e233f13e0",
+      "cg-4bd3079bf603559cc044b139"
+    ],
+    "(128, 'T4', 'decision', ())": [
+      "cg-045211b0f8e5152f82300d14",
+      "cg-089af772d1718402e5d8badf",
+      "cg-0a52f1c474e3d36db64da1b0",
+      "cg-16134d540468a03e16b78480"
+    ],
+    "(128, 'T4', 'ledger', ())": [
+      "cg-1dfa326c8ccbbd7f2acf1b92",
+      "cg-2e02d25cb03dc90814a29a7c",
+      "cg-2ede203a70cf02c26406092c",
+      "cg-395a0ae1e0afd8312234a5dd"
+    ],
+    "(160, 'T2', 'decision', ())": [
+      "cg-0aa5fd3369e57144e9852541",
+      "cg-1955c2fb0e50e38abd08cd95",
+      "cg-1a7e1034213635a6bc052b7a",
+      "cg-22dc3d4b6aa00314ac3ace62"
+    ],
+    "(256, 'T4', 'decision', ())": [
+      "cg-105d8d580a926a48ebc4fe27",
+      "cg-19d7c6ef24c0f7e05a3da012",
+      "cg-20e2f184920e2722c8eef1fd",
+      "cg-2a04395d5b76aebfbd482167"
+    ],
+    "(256, 'T4', 'ledger', ())": [
+      "cg-072f265d71a3e90319cb5416",
+      "cg-078a8975a8ec5f17ab5b23e5",
+      "cg-1a7ea6df944f3cffca602e1e",
+      "cg-3181e55959e0f919c1be0a8e"
+    ]
+  },
+  "batch_target": 64,
+  "cognitive_eog_ids": [
+    151643,
+    151645,
+    151662,
+    151663,
+    151664
+  ],
+  "output_sha256": "a84dce8e829aefb5b286b171b6a4b4ae2ced706b1350a97839a163be7d9bfb3d",
+  "rows": 7794,
+  "last_process_inference_seconds": 4128.382465952
+}

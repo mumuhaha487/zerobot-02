@@ -1,0 +1,79 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T3",
+  "arm": "fixed",
+  "seed": 101,
+  "epochs": 4,
+  "cache": null,
+  "trainable_parameters": 73826,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6983627602458,
+      "seconds": 6.88125181800001,
+      "peak_allocated_bytes": 3780563456,
+      "peak_reserved_bytes": 3942645760,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 1.5801538228988647,
+          "readout.1.bias": 0.034995656460523605,
+          "readout.4.weight": 0.30425935983657837,
+          "readout.4.bias": 0.14279626309871674,
+          "bridge.base": 0.22132059931755066
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6932035982608795,
+      "seconds": 6.87351766900008,
+      "peak_allocated_bytes": 3780563456,
+      "peak_reserved_bytes": 3942645760
+    },
+    {
+      "epoch": 3,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.7022311463952065,
+      "seconds": 6.81619411600002,
+      "peak_allocated_bytes": 3780563456,
+      "peak_reserved_bytes": 3942645760
+    },
+    {
+      "epoch": 4,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.681827001273632,
+      "seconds": 6.982210216999988,
+      "peak_allocated_bytes": 3780563456,
+      "peak_reserved_bytes": 3942645760
+    }
+  ],
+  "worlds": [
+    "T3.train.Akevik",
+    "T3.train.Bruseda",
+    "T3.train.Caskora",
+    "T3.train.Davuno",
+    "T3.train.Emrikal",
+    "T3.train.Fulzeri",
+    "T3.train.Gosevi",
+    "T3.train.Henkaro",
+    "T3.train.Indega",
+    "T3.train.Jasmuro",
+    "T3.train.Kelpavi",
+    "T3.train.Lersido",
+    "T3.train.Mundeki",
+    "T3.train.Nespola",
+    "T3.train.Orvuki",
+    "T3.train.Penzaro"
+  ],
+  "mid_layers": [],
+  "prefix_slots": 4,
+  "weights_sha256": "4464b049b57d5ec324070664b946d91a60e3858ef37c8aa8508a883a5425de09"
+}

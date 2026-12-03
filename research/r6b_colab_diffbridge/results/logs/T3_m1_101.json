@@ -1,0 +1,81 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T3",
+  "arm": "m1",
+  "seed": 101,
+  "epochs": 4,
+  "cache": null,
+  "trainable_parameters": 204962,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.704521507024765,
+      "seconds": 7.078491664000012,
+      "peak_allocated_bytes": 3782142976,
+      "peak_reserved_bytes": 3942645760,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 1.7636204957962036,
+          "readout.1.bias": 0.03912602365016937,
+          "readout.4.weight": 0.38177841901779175,
+          "readout.4.bias": 0.14055459201335907,
+          "bridge.base": 0.49980536103248596,
+          "bridge.project.0.weight": 0.011082097887992859,
+          "bridge.project.3.weight": 0.34076130390167236
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6928206384181976,
+      "seconds": 6.944910507000031,
+      "peak_allocated_bytes": 3782142976,
+      "peak_reserved_bytes": 3942645760
+    },
+    {
+      "epoch": 3,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6940692737698555,
+      "seconds": 7.593369788000018,
+      "peak_allocated_bytes": 3782142976,
+      "peak_reserved_bytes": 3942645760
+    },
+    {
+      "epoch": 4,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6849288195371628,
+      "seconds": 6.9277313420000155,
+      "peak_allocated_bytes": 3782142976,
+      "peak_reserved_bytes": 3942645760
+    }
+  ],
+  "worlds": [
+    "T3.train.Akevik",
+    "T3.train.Bruseda",
+    "T3.train.Caskora",
+    "T3.train.Davuno",
+    "T3.train.Emrikal",
+    "T3.train.Fulzeri",
+    "T3.train.Gosevi",
+    "T3.train.Henkaro",
+    "T3.train.Indega",
+    "T3.train.Jasmuro",
+    "T3.train.Kelpavi",
+    "T3.train.Lersido",
+    "T3.train.Mundeki",
+    "T3.train.Nespola",
+    "T3.train.Orvuki",
+    "T3.train.Penzaro"
+  ],
+  "mid_layers": [],
+  "prefix_slots": 4,
+  "weights_sha256": "90e6779e6799b7460644fc480ae35afa67e778e03eb7c3b3cf9d3da4f271aa6f"
+}

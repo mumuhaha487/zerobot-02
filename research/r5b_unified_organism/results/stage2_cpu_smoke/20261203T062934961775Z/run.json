@@ -1,0 +1,88 @@
+{
+  "execution": "stage2_cpu_smoke",
+  "blocks_per_arm": 1,
+  "lock": {
+    "manifest_sha256": "fbee24ebd1f1e40537fc9fd0eac764040dd3da269c34a5618dcdd7e16cd6fea7",
+    "locked_utc": "2026-12-03T06:28:09.742102+00:00",
+    "verified_local_files": 15,
+    "heldout_blocks": 24
+  },
+  "interface_evidence": {
+    "selection": "preregistered-default"
+  },
+  "interfaces": {
+    "2b": {
+      "interface": "native-no-think",
+      "think_tokens": 0
+    },
+    "4b": {
+      "interface": "native-no-think",
+      "think_tokens": 0
+    }
+  },
+  "completed": [
+    {
+      "model": "2b",
+      "arm": "dual",
+      "queries": 696,
+      "sense_cache_hits": 3316,
+      "action_cache_hits": 0,
+      "context_resets_including_close": 8
+    },
+    {
+      "model": "2b",
+      "arm": "model_free",
+      "queries": 663,
+      "sense_cache_hits": 2658,
+      "action_cache_hits": 0,
+      "context_resets_including_close": 8
+    },
+    {
+      "model": "2b",
+      "arm": "stateless",
+      "queries": 717,
+      "sense_cache_hits": 0,
+      "action_cache_hits": 2050,
+      "context_resets_including_close": 8
+    },
+    {
+      "model": "4b",
+      "arm": "dual",
+      "queries": 696,
+      "sense_cache_hits": 3316,
+      "action_cache_hits": 0,
+      "context_resets_including_close": 8
+    },
+    {
+      "model": "4b",
+      "arm": "model_free",
+      "queries": 663,
+      "sense_cache_hits": 2658,
+      "action_cache_hits": 0,
+      "context_resets_including_close": 8
+    },
+    {
+      "model": "4b",
+      "arm": "stateless",
+      "queries": 717,
+      "sense_cache_hits": 0,
+      "action_cache_hits": 2050,
+      "context_resets_including_close": 8
+    }
+  ],
+  "models": {
+    "2b": {
+      "backend": "fake-byte-hash",
+      "model": null
+    },
+    "4b": {
+      "backend": "fake-byte-hash",
+      "model": null
+    }
+  },
+  "status": "complete",
+  "cpu": {
+    "logical_cpu": 0,
+    "numeric_threads": 1
+  }
+}

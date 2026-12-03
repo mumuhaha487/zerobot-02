@@ -1,0 +1,81 @@
+{
+  "train_id": "3583cadf275a85278c1309dc8bc79fc7069abd962ac9834ffe23690bd3ac6866",
+  "task": "T3",
+  "arm": "text",
+  "seed": 202,
+  "epochs": 4,
+  "cache": {
+    "rows": 256,
+    "distinct_prefills": 256
+  },
+  "trainable_parameters": 82018,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.7949041575193405,
+      "seconds": 0.029130137000265677,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 13.350298881530762,
+          "readout.1.bias": 0.2679223418235779,
+          "readout.4.weight": 2.383904218673706,
+          "readout.4.bias": 0.6307603716850281
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6855611801147461,
+      "seconds": 0.02292008899985376,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800
+    },
+    {
+      "epoch": 3,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.7063309699296951,
+      "seconds": 0.01880272199969113,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800
+    },
+    {
+      "epoch": 4,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.708965353667736,
+      "seconds": 0.017372235000038927,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800
+    }
+  ],
+  "worlds": [
+    "T3.train.Akevik",
+    "T3.train.Bruseda",
+    "T3.train.Caskora",
+    "T3.train.Davuno",
+    "T3.train.Emrikal",
+    "T3.train.Fulzeri",
+    "T3.train.Gosevi",
+    "T3.train.Henkaro",
+    "T3.train.Indega",
+    "T3.train.Jasmuro",
+    "T3.train.Kelpavi",
+    "T3.train.Lersido",
+    "T3.train.Mundeki",
+    "T3.train.Nespola",
+    "T3.train.Orvuki",
+    "T3.train.Penzaro"
+  ],
+  "mid_layers": [],
+  "prefix_slots": 0,
+  "weights_sha256": "e4b64fb7f86ff40904ec4c57ad25b580175fa9d3d7ea464681ebb2e3f8570faf"
+}

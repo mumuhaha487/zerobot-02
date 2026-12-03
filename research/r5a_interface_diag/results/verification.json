@@ -1,0 +1,201 @@
+{
+  "lock_sha256": "616b6d11a6f6c546fac43c8b9e00115d07df15e308e5f84971ec9b0b2bd5f066",
+  "models": {
+    "2b": {
+      "t2": {
+        "model": "2b",
+        "trial_scores": 896,
+        "checked_family_tables": 28,
+        "mlp_actions_match_r4b": true,
+        "raw_actions_match_r4b": true,
+        "independent_ridge_max_abs_score_diff": {
+          "query_hidden_ridge": 7.008282842946301e-16,
+          "raw_ridge": 3.608224830031759e-16
+        },
+        "raw_r4b_max_abs_score_diff": 0.0,
+        "t2_sha256": "58107798adbe7b374b954b641f01b8788120ce2934da015cb8f6f8f481ff1035"
+      },
+      "t4": {
+        "model": "2b",
+        "task": "T4",
+        "decision_rows": 960,
+        "numeric_ledgers": 768,
+        "serial_latency_rows": 32,
+        "production_replay_rows": 40,
+        "production_replay_passed": true
+      },
+      "t2_replay_directions": 128,
+      "body": {
+        "T1": {
+          "model": "2b",
+          "task": "T1",
+          "rows": 192,
+          "heldout_decisions": 1152,
+          "arms": 6,
+          "contrasts": 7,
+          "artifact_hashes": 9
+        },
+        "T3": {
+          "model": "2b",
+          "task": "T3",
+          "rows": 384,
+          "heldout_decisions": 2304,
+          "arms": 6,
+          "contrasts": 7,
+          "artifact_hashes": 9
+        }
+      },
+      "serial_zero_rows": 320,
+      "same_length_neighbor_margin_delta": 0,
+      "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "source_hashes": {
+        "t2.json": "58107798adbe7b374b954b641f01b8788120ce2934da015cb8f6f8f481ff1035",
+        "t4.json": "a2821a0230160d44d3314f794de3ac2f86b3c831bc68f93e026143e6b7dda99a",
+        "zero_serial.json": "11fd412794e84fb56f53d019fb40b9e3c78bd5c30bc181c39c58aac49a89758e",
+        "T1_body.json": "2f84dfb6127fbff9ceb9e68b7a4312af500874d496b68ea107e67c471370b64d",
+        "T3_body.json": "0a5cc9e4a0610ca2582a6b6e59ebb0d9e066f7a9a4b8830f9bc8290644701620",
+        "t4_batch_replay.json": "2b87243bdf2c17a2286c24d6476e9d41ddcb759b97e4843b2ffd731679aa541a",
+        "t2_gpu_replay.json": "aad0d5dea453532355a0499b5ebce1b478da2bd79de22a6bf41af9c1028b278c",
+        "identity.json": "543aeca34e3de648bad7ea21b38d18d5e47c1912e3952b01024dac11d46b1028"
+      }
+    },
+    "4b": {
+      "t2": {
+        "model": "4b",
+        "trial_scores": 896,
+        "checked_family_tables": 28,
+        "mlp_actions_match_r4b": true,
+        "raw_actions_match_r4b": true,
+        "independent_ridge_max_abs_score_diff": {
+          "query_hidden_ridge": 2.220446049250313e-15,
+          "raw_ridge": 3.552713678800501e-15
+        },
+        "raw_r4b_max_abs_score_diff": 0.0,
+        "t2_sha256": "891072b6f46911e72357bf8cf2056c292547633ca0574783ba7578c2ed1ffafb"
+      },
+      "t4": {
+        "model": "4b",
+        "task": "T4",
+        "decision_rows": 960,
+        "numeric_ledgers": 768,
+        "serial_latency_rows": 32,
+        "production_replay_rows": 40,
+        "production_replay_passed": true
+      },
+      "t2_replay_directions": 128,
+      "body": {
+        "T1": {
+          "model": "4b",
+          "task": "T1",
+          "rows": 192,
+          "heldout_decisions": 1152,
+          "arms": 6,
+          "contrasts": 7,
+          "artifact_hashes": 9
+        },
+        "T3": {
+          "model": "4b",
+          "task": "T3",
+          "rows": 384,
+          "heldout_decisions": 2304,
+          "arms": 6,
+          "contrasts": 7,
+          "artifact_hashes": 9
+        }
+      },
+      "serial_zero_rows": 320,
+      "same_length_neighbor_margin_delta": 0,
+      "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "source_hashes": {
+        "t2.json": "891072b6f46911e72357bf8cf2056c292547633ca0574783ba7578c2ed1ffafb",
+        "t4.json": "3910201d676ede7379e2caa934be81f939755163af244fcb41fdb49a6f705ae5",
+        "zero_serial.json": "99becd03846eb56d286d2173a929ebca1e1dd7d169fca6b89d3807cbf050dc67",
+        "T1_body.json": "70b5d20c94cce535ae6882b62cd97bc9256aab0ad96364ced9bed60a01728b50",
+        "T3_body.json": "e74769daf234a3cd247dd8935cb7ae1e5a1e4ac598069222bfc568665acfd9ab",
+        "t4_batch_replay.json": "a0642528a68924e32b8b3dace4eeaccd0220dfcec0e6d1a74055a176b3fae273",
+        "t2_gpu_replay.json": "a5dba70cd515ab4c791b111196ff549543a11d82c8c74f37357638416b464bbd",
+        "identity.json": "f7827adabc9d11a982c7aeeb8cf5c7f939b12c72a831dd968e6b0f81adb6e17b"
+      }
+    }
+  },
+  "historical_phrases": {
+    "2b": {
+      "arms": {
+        "explore_check_32": {
+          "game of risk": 0,
+          "is a creature": 0,
+          "board game": 0
+        },
+        "explore_locked_32": {
+          "game of risk": 0,
+          "is a creature": 0,
+          "board game": 0
+        }
+      },
+      "n": 192,
+      "source": "8fd00989ce11ee9c57b1417f98410b30581c59dbef82880bb49335a5ff25d196"
+    },
+    "4b": {
+      "arms": {
+        "explore_check_32": {
+          "game of risk": 7,
+          "is a creature": 13,
+          "board game": 2
+        },
+        "explore_locked_32": {
+          "game of risk": 0,
+          "is a creature": 3,
+          "board game": 0
+        }
+      },
+      "n": 192,
+      "source": "824e7cdc4d45b8251111c2beaae1b517998e2c3d7b4cdfc65ffbf59313118c3d"
+    }
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "libraries": {
+      "numpy": "2.5.4",
+      "torch": "2.15.0+cpu",
+      "jinja2": "3.1.6",
+      "playwright": "1.65.2",
+      "pillow": "13.0.0"
+    }
+  },
+  "pilot": {
+    "rows": 192,
+    "previous_correct": 97,
+    "current_correct": 95,
+    "changed_actions": 48,
+    "same_final_ledgers": 192,
+    "sha256": "c15a6b4598dc9035cce1f2c6cc3421b35557eb5c3497cc9254d0499a02abde8a"
+  },
+  "figures": {
+    "t2_interfaces.svg": {
+      "labels": 36,
+      "clip": 0,
+      "collide": 0,
+      "distinct_colors": 251,
+      "sha256": "73a4c0cd243efece1663b89560c8b24349cebc21fd9de47b8106ce90e58125d9",
+      "png_sha256": "3eced0dc45aba29b53d8bd56ecf55cd5b8e67fada565bc9c5f8b1b9112a9ceff"
+    },
+    "t4_ledgers.svg": {
+      "labels": 26,
+      "clip": 0,
+      "collide": 0,
+      "distinct_colors": 254,
+      "sha256": "c6235685bd028579394350598a6475b5ebadd96c097bd715a7fec48728f8eaeb",
+      "png_sha256": "03f40c8729a0171f3cb89caf39b2648fc9bd973e16603f8d4228b925902d004f"
+    },
+    "body_contrasts.svg": {
+      "labels": 14,
+      "clip": 0,
+      "collide": 0,
+      "distinct_colors": 253,
+      "sha256": "fa080e244c6d0fcd85d65e2ae49570fb57acbb27bf53eee5c228424c0d8a5983",
+      "png_sha256": "200bd47ca0726a7b250cdb01322d478f1613918626c293a1ff4c5c0ca54b8273"
+    }
+  },
+  "passed": true
+}

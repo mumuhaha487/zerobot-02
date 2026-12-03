@@ -1,0 +1,50 @@
+{
+  "decision": "Report all blocks and all preregistered gates, regardless of outcome",
+  "files_sha256": {
+    "cpu_guard.py": "d303a28082a0fe8cc9ee879932fb92b7a95432f0cb8ce49bdc66b4fee2ce2118",
+    "experiment.py": "e105d581c870d6a1c59df8fdffecd9c8f4f20c628adcdc49bce6f78ea0ce297a",
+    "lock_protocol.py": "1c3ca69aba37aadb5e979885520f8e96ca9123d04f2097c9273b9b10adeef509",
+    "organism.py": "75865c13b765ab41916e0a6a6790f8ae092b24db977f822a58cbee4d0cb80ca0",
+    "protocol.json": "cde4c71a7bdcb71d85b5dbb9a9719b6923dbcd9879cb2d7b858645dfdd0aa516",
+    "run_stage1.py": "f2ed5271b1b797ae39482b03c5688979f6ff4afdde4744e19425a2eacda1eab9",
+    "run_stage2_gpu.py": "e2dfd6c6d5a4fb32e4531bd659c83a900864dc90f63a7732e82854588c23c18a",
+    "test_experiment.py": "84ccb408986251089a8126b959ce2807de464ddfb12d9ba81e85a1a1a397da9a",
+    "test_organism.py": "ca6ab6e97b621b4845c55ff4fed8ccc99c7a7d98b0e643930ee6b372da1cbdc3",
+    "test_stage2.py": "7b5ede0581c42708f2670ed5f20da348d8979dba738b92bdd9e55a422f2c620f",
+    "world_locked/README.md": "ffa5963e55bd4f9f8e0a4802827dd1a64b316f9c74f09407c0fee0449ef5f280",
+    "world_locked/audit.json": "c88d9072e55c19affacbe66288d485168d982f7c28a0e20f6c6cc4624cff8686",
+    "world_locked/audit.py": "e42219038884f094625cea00e496d28c4d2fd70f2f0e9e50a5abe1ecdca08a34",
+    "world_locked/corpus.py": "6ad575a20086387a3f4738b556cd8c8ab5eb8880400dc0982babd402c33ff34b",
+    "world_locked/observations.jsonl": "dd581da9842f3502c0bc0a4badde0b8298a5e4ac59952d26de665686fecf7fa9"
+  },
+  "heldout_blocks": 24,
+  "historical_sources_sha256": {
+    "astra_bridge_lab/round3/neutral.json": "6a4b31b56bb0095680557cdee3651f6970525aba9efc14d1bfee78e6a161fb62",
+    "astra_bridge_lab/round3/results/semantic_trials.jsonl": "5b7d383cbcac8e2d587e2ccb34e2c8a006d49064f19b24af5432cf45193b4afe",
+    "astra_bridge_lab/round3/results/thought_sources.jsonl": "147ec5c774ceb009f340d80dd8143336f3d38393949be7461157d1bf7b39e8e1",
+    "astra_bridge_lab/round3/semantic_data.py": "5803ba207a4b698a58c79bee3e32b9d738e0100ac88d692cedd632bc1acff6b9",
+    "r4_2b4b_cog/benchmark_locked/T1_test.json": "cbefab57ef5580fcadadd25700ee7a45c29790accb2f5d73f2d2b6220f2cbe1c",
+    "r4_2b4b_cog/benchmark_locked/T1_train.json": "f0c3abe04b160f5fbe26c3e824839a83741bd41da5b1c0d7cd9765b3d8c764f7",
+    "r4_2b4b_cog/benchmark_locked/T2_test.json": "f8f33cf632d6e2199291850750d0d526210978ab64ed958dec687b26ce99cd9c",
+    "r4_2b4b_cog/benchmark_locked/T2_train.json": "e56ab3c09ececf2cc0c0f22f78365146b9c53fa8ce8efb11f84710bd5dee0dbb",
+    "r4_2b4b_cog/benchmark_locked/T3_test.json": "69eb0ad3770d8e9ac4adc394e3dd30af5cd25f3492477e830bb0895e34f426e0",
+    "r4_2b4b_cog/benchmark_locked/T3_train.json": "56ff689c038c73e33cd638ea4e73184b50029aeb652676e10da30d2b9fac69bd",
+    "r4_2b4b_cog/benchmark_locked/T4_test.json": "e4eb9e4161e27cc0b51b10ff92eaabe57a89cd40e1d815df2fbde6f5f1bbf643",
+    "r4_2b4b_cog/benchmark_locked/T4_train.json": "dc7a26fe2235c40e94fd07c59a7b7baa69dc5054fe1b24e932785553efc22a44"
+  },
+  "language": "en",
+  "locked_utc": "2026-12-03T06:28:09.742102+00:00",
+  "referenced_sha256": {
+    "r4_shared/gguf_gpu_bridge.py": "fd82cf45eda55715cadb85de0f0398dd722dd5c30f448540604ea1405b17e164",
+    "r4_shared/manifest.json": "cf18636bf917d18744fdc76a7ee28c1161d20a9d315a59cf7e8f4e439cc66199"
+  },
+  "rng": "SHA-256(protocol seed, block, stream), then Python random.Random",
+  "schema": 1,
+  "scope": "Stage 1 protocol and Stage 2 entry before held-out scoring",
+  "stage1_arms": [
+    "oracle_dual",
+    "bow_dual",
+    "static",
+    "oracle_mf"
+  ]
+}

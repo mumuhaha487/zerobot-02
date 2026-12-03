@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "models": {
+    "2b": {
+      "alias": "2b",
+      "family": "Qwen3",
+      "base_model": "Qwen/Qwen3-1.7B",
+      "variant": "post-trained hybrid thinking/non-thinking (not Base)",
+      "quant": "Q4_K_M",
+      "repository": "bartowski/Qwen_Qwen3-1.7B-GGUF",
+      "revision": "dcb19155b962dbb6389f4691a982043a8e651022",
+      "sha256": "72c5c3cb38fa32d5256e2fe30d03e7a64c6c79e668ad84057e3bd66e250b24fb",
+      "size_bytes": 1282439584,
+      "filename": "Qwen_Qwen3-1.7B-Q4_K_M.gguf",
+      "path": "models/Qwen_Qwen3-1.7B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-1.7B-GGUF/resolve/dcb19155b962dbb6389f4691a982043a8e651022/Qwen_Qwen3-1.7B-Q4_K_M.gguf",
+      "mirror_url": "https://modelscope.cn/models/bartowski/Qwen_Qwen3-1.7B-GGUF/resolve/88c7af366a0a55ddfa728c2e91e1fd2f39a4f39e/Qwen_Qwen3-1.7B-Q4_K_M.gguf",
+      "hidden_dim": 2048,
+      "vocab_size": 151936,
+      "layers": 28,
+      "kv_heads": 8,
+      "key_dim": 128,
+      "value_dim": 128
+    },
+    "4b": {
+      "alias": "4b",
+      "family": "Qwen3",
+      "base_model": "Qwen/Qwen3-4B",
+      "variant": "post-trained hybrid thinking/non-thinking (not Base)",
+      "quant": "Q4_K_M",
+      "repository": "bartowski/Qwen_Qwen3-4B-GGUF",
+      "revision": "cb76885dc66d50759b207c5a48c4e78dfa00c638",
+      "sha256": "fbe1d5edd4ce802ae3ae7c7e4ab7d09789d697fdac1fc7929f8df4ca3c41bae3",
+      "size_bytes": 2497280960,
+      "filename": "Qwen_Qwen3-4B-Q4_K_M.gguf",
+      "path": "models/Qwen_Qwen3-4B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3-4B-GGUF/resolve/cb76885dc66d50759b207c5a48c4e78dfa00c638/Qwen_Qwen3-4B-Q4_K_M.gguf",
+      "mirror_url": "https://modelscope.cn/models/bartowski/Qwen_Qwen3-4B-GGUF/resolve/d2ee19ea50ec8c2aace15db131ecc9ab9c831cd3/Qwen_Qwen3-4B-Q4_K_M.gguf",
+      "hidden_dim": 2560,
+      "vocab_size": 151936,
+      "layers": 36,
+      "kv_heads": 8,
+      "key_dim": 128,
+      "value_dim": 128
+    }
+  },
+  "runtime": {
+    "repository": "ggml-org/llama.cpp",
+    "tag": "b6800",
+    "commit": "0398752dd450dfabdd1b9e289f6364c2600f6ab5",
+    "cuda": "12.4",
+    "directory": "llama_cuda",
+    "archives": [
+      {
+        "filename": "llama-b6800-bin-win-cuda-12.4-x64.zip",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b6800/llama-b6800-bin-win-cuda-12.4-x64.zip",
+        "sha256": "5614648cd7561c14f7e33c3799089ccc07bfe1c58dc5c03b6e4114a2ebb1dd4a",
+        "size_bytes": 176824462
+      },
+      {
+        "filename": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b6800/cudart-llama-bin-win-cuda-12.4-x64.zip",
+        "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+        "size_bytes": 391443627
+      }
+    ]
+  }
+}

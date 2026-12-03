@@ -1,0 +1,2782 @@
+{
+  "status": "complete",
+  "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "driver_api": 13040,
+  "python": "3.12.10",
+  "numpy": "2.5.4",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "started": "2026-12-03T11:24:00.758920+08:00",
+  "n": 100000,
+  "edges": 8000000,
+  "degree": 80,
+  "steps_per_condition": 10000,
+  "topology_seed": 731,
+  "workload_hash_seed": 73129,
+  "dst_sha256": "a5ef08d22eca6a2df5742c3cf0ce93018dd06dc6f745e5ede6dfdd67f517a269",
+  "ptx_sha256": "eb7ae493355e7aae8954f92c5897dd431715b6fdefabf296f87ca1fa7f6ee617",
+  "conditions": [
+    {
+      "mode": "batch",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_5_batch.npz",
+      "rate": 5,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 4.999274747474748,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 163680016,
+        "allocated_MiB": 156.09742736816406,
+        "driver_delta_MiB": 162.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7304380416,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5257",
+          "clocks.current.sm": "1290",
+          "temperature.gpu": "56",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5111",
+          "clocks.current.sm": "1290",
+          "temperature.gpu": "56",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5125",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "59",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 1.0787856997922063,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.055296000093221664,
+          "p95_ms": 0.09113600105047226,
+          "p99_ms": 1.1817370164394387,
+          "max_ms": 2.367487907409668,
+          "over_1ms": 105,
+          "over_1ms_rate": 0.0105
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.055296000093221664,
+          "p95_ms": 0.08806400001049042,
+          "p99_ms": 0.2313689628243462,
+          "max_ms": 2.332672119140625,
+          "over_1ms": 5,
+          "over_1ms_rate": 0.000505050505050505
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.230239987373352,
+          "p95_ms": 1.840844750404358,
+          "p99_ms": 2.086676373481752,
+          "max_ms": 2.367487907409668,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.5052639842033386,
+          "p95_ms": 1.703014427423477,
+          "p99_ms": 2.2285003805160515,
+          "max_ms": 2.367487907409668,
+          "over_1ms": 11,
+          "over_1ms_rate": 0.22
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.055296000093221664,
+          "p95_ms": 0.08800319954752918,
+          "p99_ms": 0.16630783975124344,
+          "max_ms": 2.332672119140625,
+          "over_1ms": 4,
+          "over_1ms_rate": 0.00040567951318458417
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.4976640045642853,
+          "p95_ms": 0.8671552091836928,
+          "p99_ms": 1.034424334168434,
+          "max_ms": 1.129472017288208,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.025
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.225216031074524,
+          "p95_ms": 1.6033872008323669,
+          "p99_ms": 1.9152620661258697,
+          "max_ms": 1.9680639505386353,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.6773120164871216,
+          "p95_ms": 2.239846301078796,
+          "p99_ms": 2.341959586143494,
+          "max_ms": 2.367487907409668,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.07919999999999999,
+          "p95_ms": 0.17162499999999964,
+          "p99_ms": 1.234302,
+          "max_ms": 2.7409999999999997,
+          "over_1ms": 108,
+          "over_1ms_rate": 0.0108
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.07909999999999999,
+          "p95_ms": 0.1428049999999999,
+          "p99_ms": 0.40292500000000053,
+          "max_ms": 2.5843,
+          "over_1ms": 8,
+          "over_1ms_rate": 0.0008080808080808081
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.3022999999999998,
+          "p95_ms": 1.9419049999999998,
+          "p99_ms": 2.1936290000000027,
+          "max_ms": 2.7409999999999997,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.54115,
+          "p95_ms": 1.8116699999999997,
+          "p99_ms": 2.470078999999999,
+          "max_ms": 2.7409999999999997,
+          "over_1ms": 11,
+          "over_1ms_rate": 0.22
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.07909999999999999,
+          "p95_ms": 0.1347,
+          "p99_ms": 0.3374919999999998,
+          "max_ms": 2.5843,
+          "over_1ms": 7,
+          "over_1ms_rate": 0.0007099391480730223
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.5361,
+          "p95_ms": 0.9258599999999999,
+          "p99_ms": 1.0741699999999998,
+          "max_ms": 1.1549,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.025
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.2971499999999998,
+          "p95_ms": 1.6636849999999999,
+          "p99_ms": 2.0499279999999995,
+          "max_ms": 2.072,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.7489499999999998,
+          "p95_ms": 2.4921949999999993,
+          "p99_ms": 2.691239,
+          "max_ms": 2.7409999999999997,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 7450181,
+      "pre_visits": 596014480,
+      "post_candidates": 595982983,
+      "total_gate_edges": 400000000,
+      "spike_count_sha256": "af27fb95a42db99a003943af70b198f04dc748c5b0efe259ce3060a2cca9f10e",
+      "incoming_count_sha256": "20dd0b25eede492f83d9367d1686ff0647f2b695aa2afe08dce425fee5ea905a",
+      "weights_min_max": [
+        -0.06984441727399826,
+        0.06816317141056061
+      ],
+      "weight_sha256": "540fa69fc0becbf3ef6986eb8782c5f235ed6f4f9ec20f98a243c772a687f4ee",
+      "mean_normal_candidate_visits": 79986.39929292929,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 0.96,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "shard",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_24_shard.npz",
+      "rate": 24,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 24.006725252525253,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 163680016,
+        "allocated_MiB": 156.09742736816406,
+        "driver_delta_MiB": 162.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7304380416,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5286",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "58",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5123",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "58",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5142",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "61",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 2.5150647000409663,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.18943999707698822,
+          "p95_ms": 0.22937600314617157,
+          "p99_ms": 1.2103782773017886,
+          "max_ms": 3.424384117126465,
+          "over_1ms": 108,
+          "over_1ms_rate": 0.0108
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.18943999707698822,
+          "p95_ms": 0.2252800017595291,
+          "p99_ms": 0.30413823127746603,
+          "max_ms": 3.424384117126465,
+          "over_1ms": 8,
+          "over_1ms_rate": 0.0008080808080808081
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.2405760288238525,
+          "p95_ms": 1.602508777379989,
+          "p99_ms": 1.933680690526963,
+          "max_ms": 2.071552038192749,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.19404800236225128,
+          "p95_ms": 1.2603711783885956,
+          "p99_ms": 1.4151270115375514,
+          "max_ms": 1.5134719610214233,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.2
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.18943999707698822,
+          "p95_ms": 0.2252800017595291,
+          "p99_ms": 0.3031040132045746,
+          "max_ms": 3.424384117126465,
+          "over_1ms": 8,
+          "over_1ms_rate": 0.0008113590263691683
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.18943999707698822,
+          "p95_ms": 0.24089600443839995,
+          "p99_ms": 0.41612288057804103,
+          "max_ms": 0.4628480076789856,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.2405760288238525,
+          "p95_ms": 1.694156819581985,
+          "p99_ms": 1.9476070892810822,
+          "max_ms": 2.071552038192749,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.238976001739502,
+          "p95_ms": 1.4231551706790921,
+          "p99_ms": 1.4954086029529572,
+          "max_ms": 1.5134719610214233,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.221,
+          "p95_ms": 0.39581999999999967,
+          "p99_ms": 1.2609029999999999,
+          "max_ms": 3.4678999999999998,
+          "over_1ms": 115,
+          "over_1ms_rate": 0.0115
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.2208,
+          "p95_ms": 0.3660399999999994,
+          "p99_ms": 0.4992040000000001,
+          "max_ms": 3.4678999999999998,
+          "over_1ms": 15,
+          "over_1ms_rate": 0.0015151515151515152
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.3033,
+          "p95_ms": 1.7962649999999998,
+          "p99_ms": 1.9761590000000007,
+          "max_ms": 2.1305,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.2258,
+          "p95_ms": 1.3256199999999998,
+          "p99_ms": 1.5435059999999996,
+          "max_ms": 1.6369,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.2
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.2208,
+          "p95_ms": 0.3649549999999992,
+          "p99_ms": 0.4993639999999999,
+          "max_ms": 3.4678999999999998,
+          "over_1ms": 15,
+          "over_1ms_rate": 0.0015212981744421906
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.21955,
+          "p95_ms": 0.38675499999999985,
+          "p99_ms": 0.473809,
+          "max_ms": 0.496,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.3033,
+          "p95_ms": 1.805915,
+          "p99_ms": 1.9917489999999998,
+          "max_ms": 2.1305,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.30235,
+          "p95_ms": 1.5511299999999997,
+          "p99_ms": 1.6197460000000001,
+          "max_ms": 1.6369,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 26267557,
+      "pre_visits": 2101404560,
+      "post_candidates": 2101364838,
+      "total_gate_edges": 392040000,
+      "spike_count_sha256": "cd1a4aa36f500e319e4c872dad099e9e4ed46b3c82a473b4cca647947236534e",
+      "incoming_count_sha256": "a5cfe7144dff257e59f4e5d884aec3a3558083926e3e5df1a64447dc38ed21c6",
+      "weights_min_max": [
+        -0.07073181122541428,
+        0.06925031542778015
+      ],
+      "weight_sha256": "be129e78ce408c7f8af2060d4c04c08a91ab0573c63546e8584c068095e1fdab",
+      "mean_normal_candidate_visits": 384104.7765656566,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 0.940896,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "dense",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_5_dense.npz",
+      "rate": 5,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 4.999274747474748,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 163680016,
+        "allocated_MiB": 156.09742736816406,
+        "driver_delta_MiB": 162.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7304380416,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5321",
+          "clocks.current.sm": "1605",
+          "temperature.gpu": "61",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5168",
+          "clocks.current.sm": "1605",
+          "temperature.gpu": "61",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5216",
+          "clocks.current.sm": "1410",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 5.849553900305182,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.4986880123615265,
+          "p95_ms": 0.8550400137901306,
+          "p99_ms": 1.040414773225785,
+          "max_ms": 4.2782721519470215,
+          "over_1ms": 121,
+          "over_1ms_rate": 0.0121
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.4986880123615265,
+          "p95_ms": 0.851967990398407,
+          "p99_ms": 1.0240410077571878,
+          "max_ms": 4.2782721519470215,
+          "over_1ms": 106,
+          "over_1ms_rate": 0.010707070707070707
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.6021119952201843,
+          "p95_ms": 1.0519040167331695,
+          "p99_ms": 1.1535257184505465,
+          "max_ms": 1.2031999826431274,
+          "over_1ms": 15,
+          "over_1ms_rate": 0.15
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.9436160027980804,
+          "p95_ms": 1.057331144809723,
+          "p99_ms": 1.5319142544269555,
+          "max_ms": 1.7080320119857788,
+          "over_1ms": 14,
+          "over_1ms_rate": 0.28
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.4986880123615265,
+          "p95_ms": 0.8366079926490784,
+          "p99_ms": 1.0107392179965966,
+          "max_ms": 4.2782721519470215,
+          "over_1ms": 102,
+          "over_1ms_rate": 0.010344827586206896
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.9333760142326355,
+          "p95_ms": 1.0470399856567374,
+          "p99_ms": 1.5678566539287564,
+          "max_ms": 1.7080320119857788,
+          "over_1ms": 4,
+          "over_1ms_rate": 0.1
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.5989440083503723,
+          "p95_ms": 1.0110976308584212,
+          "p99_ms": 1.1585433208942413,
+          "max_ms": 1.2031999826431274,
+          "over_1ms": 5,
+          "over_1ms_rate": 0.05555555555555555
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.041920006275177,
+          "p95_ms": 1.057331144809723,
+          "p99_ms": 1.0576997876167298,
+          "max_ms": 1.0577919483184814,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.5412,
+          "p95_ms": 0.9465049999999999,
+          "p99_ms": 1.2008130000000001,
+          "max_ms": 4.3919999999999995,
+          "over_1ms": 346,
+          "over_1ms_rate": 0.0346
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.5408,
+          "p95_ms": 0.9421049999999999,
+          "p99_ms": 1.1918380000000008,
+          "max_ms": 4.3919999999999995,
+          "over_1ms": 326,
+          "over_1ms_rate": 0.032929292929292926
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.6528499999999999,
+          "p95_ms": 1.1257049999999997,
+          "p99_ms": 1.289181,
+          "max_ms": 1.3071,
+          "over_1ms": 20,
+          "over_1ms_rate": 0.2
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.99735,
+          "p95_ms": 1.2372949999999996,
+          "p99_ms": 1.5980279999999991,
+          "max_ms": 1.7953999999999999,
+          "over_1ms": 24,
+          "over_1ms_rate": 0.48
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.5407,
+          "p95_ms": 0.9264649999999991,
+          "p99_ms": 1.1881789999999997,
+          "max_ms": 4.3919999999999995,
+          "over_1ms": 312,
+          "over_1ms_rate": 0.031643002028397565
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.9877,
+          "p95_ms": 1.1850249999999993,
+          "p99_ms": 1.6383079999999997,
+          "max_ms": 1.7953999999999999,
+          "over_1ms": 14,
+          "over_1ms_rate": 0.35
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.6472499999999999,
+          "p95_ms": 1.09368,
+          "p99_ms": 1.241952,
+          "max_ms": 1.3071,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.1111111111111111
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.0924999999999998,
+          "p95_ms": 1.2135799999999997,
+          "p99_ms": 1.273916,
+          "max_ms": 1.289,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 7450181,
+      "pre_visits": 596014480,
+      "post_candidates": 595982983,
+      "total_gate_edges": 400000000,
+      "spike_count_sha256": "af27fb95a42db99a003943af70b198f04dc748c5b0efe259ce3060a2cca9f10e",
+      "incoming_count_sha256": "20dd0b25eede492f83d9367d1686ff0647f2b695aa2afe08dce425fee5ea905a",
+      "weights_min_max": [
+        -0.06984441727399826,
+        0.06816316395998001
+      ],
+      "weight_sha256": "a4ee9d20848837b0bf5804486ead85fc20ff1ba1f967f09061763ad95c82a222",
+      "mean_normal_candidate_visits": 79986.39929292929,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 0.8,
+      "dense_eligibility_only_GB_per_sim_s": 64.0
+    },
+    {
+      "mode": "batch",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_24_batch.npz",
+      "rate": 24,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 24.006725252525253,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 163680016,
+        "allocated_MiB": 156.09742736816406,
+        "driver_delta_MiB": 162.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7304380416,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5387",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "63",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5225",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "63",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5133",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 2.4686691001988947,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.18432000279426575,
+          "p95_ms": 0.2252800017595291,
+          "p99_ms": 1.1929805040359502,
+          "max_ms": 2.614272117614746,
+          "over_1ms": 103,
+          "over_1ms_rate": 0.0103
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.18432000279426575,
+          "p95_ms": 0.22111999988555908,
+          "p99_ms": 0.37284704685211423,
+          "max_ms": 1.9671039581298828,
+          "over_1ms": 3,
+          "over_1ms_rate": 0.00030303030303030303
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.235967993736267,
+          "p95_ms": 1.961267226934433,
+          "p99_ms": 2.1337497591972374,
+          "max_ms": 2.614272117614746,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.6266880035400391,
+          "p95_ms": 1.8425344407558433,
+          "p99_ms": 2.297159719467162,
+          "max_ms": 2.614272117614746,
+          "over_1ms": 12,
+          "over_1ms_rate": 0.24
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.18432000279426575,
+          "p95_ms": 0.21913599967956543,
+          "p99_ms": 0.2912358400225638,
+          "max_ms": 1.9671039581298828,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.00010141987829614604
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.6246399879455566,
+          "p95_ms": 0.981606402993202,
+          "p99_ms": 1.160126073360443,
+          "max_ms": 1.241919994354248,
+          "over_1ms": 2,
+          "over_1ms_rate": 0.05
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.230847954750061,
+          "p95_ms": 1.8330112099647522,
+          "p99_ms": 2.0441395092010497,
+          "max_ms": 2.1288959980010986,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.6926720142364502,
+          "p95_ms": 2.3230464458465567,
+          "p99_ms": 2.5560269832611087,
+          "max_ms": 2.614272117614746,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.21359999999999998,
+          "p95_ms": 0.4067249999999996,
+          "p99_ms": 1.2229220000000003,
+          "max_ms": 2.7159999999999997,
+          "over_1ms": 107,
+          "over_1ms_rate": 0.0107
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.21339999999999998,
+          "p95_ms": 0.3847,
+          "p99_ms": 0.5481230000000005,
+          "max_ms": 2.1705,
+          "over_1ms": 7,
+          "over_1ms_rate": 0.0007070707070707071
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.29955,
+          "p95_ms": 2.0144749999999996,
+          "p99_ms": 2.3493040000000014,
+          "max_ms": 2.7159999999999997,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.67395,
+          "p95_ms": 1.8987449999999992,
+          "p99_ms": 2.3943639999999986,
+          "max_ms": 2.7159999999999997,
+          "over_1ms": 13,
+          "over_1ms_rate": 0.26
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.2133,
+          "p95_ms": 0.37810999999999984,
+          "p99_ms": 0.48506099999999963,
+          "max_ms": 2.1705,
+          "over_1ms": 4,
+          "over_1ms_rate": 0.00040567951318458417
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.66055,
+          "p95_ms": 1.0173899999999998,
+          "p99_ms": 1.2121819999999999,
+          "max_ms": 1.3004,
+          "over_1ms": 3,
+          "over_1ms_rate": 0.075
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.2959999999999998,
+          "p95_ms": 1.9054799999999998,
+          "p99_ms": 2.2987859999999998,
+          "max_ms": 2.3455999999999997,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.75375,
+          "p95_ms": 2.420619999999999,
+          "p99_ms": 2.656924,
+          "max_ms": 2.7159999999999997,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 26267557,
+      "pre_visits": 2101404560,
+      "post_candidates": 2101364838,
+      "total_gate_edges": 400000000,
+      "spike_count_sha256": "cd1a4aa36f500e319e4c872dad099e9e4ed46b3c82a473b4cca647947236534e",
+      "incoming_count_sha256": "a5cfe7144dff257e59f4e5d884aec3a3558083926e3e5df1a64447dc38ed21c6",
+      "weights_min_max": [
+        -0.07078976184129715,
+        0.06930327415466309
+      ],
+      "weight_sha256": "24b9713f9be3ae93eda94087718c34910e8351a6ccc60de643dd519a8e6d1baa",
+      "mean_normal_candidate_visits": 384104.7765656566,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 0.96,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "shard",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_5_shard.npz",
+      "rate": 5,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 4.999274747474748,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 163680016,
+        "allocated_MiB": 156.09742736816406,
+        "driver_delta_MiB": 162.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7304380416,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5295",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "63",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5133",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "63",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5133",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 1.0259052999317646,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.06143999844789505,
+          "p95_ms": 0.09117440097033921,
+          "p99_ms": 0.4639436712862641,
+          "max_ms": 1.9927040338516235,
+          "over_1ms": 100,
+          "over_1ms_rate": 0.01
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.06143999844789505,
+          "p95_ms": 0.09011200070381165,
+          "p99_ms": 0.14951424583792708,
+          "max_ms": 0.4567039906978607,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.242624044418335,
+          "p95_ms": 1.5195135951042174,
+          "p99_ms": 1.7767731618881237,
+          "max_ms": 1.9927040338516235,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.06284799799323082,
+          "p95_ms": 1.251752007007599,
+          "p99_ms": 1.5347507464885701,
+          "max_ms": 1.7745920419692993,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.2
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.06143999844789505,
+          "p95_ms": 0.09011200070381165,
+          "p99_ms": 0.14992384299635872,
+          "max_ms": 0.4567039906978607,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.06143999844789505,
+          "p95_ms": 0.08319999836385249,
+          "p99_ms": 0.09056256085634232,
+          "max_ms": 0.09216000139713287,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.242624044418335,
+          "p95_ms": 1.417113578319549,
+          "p99_ms": 1.631805484294891,
+          "max_ms": 1.9927040338516235,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.2415679693222046,
+          "p95_ms": 1.5543296277523035,
+          "p99_ms": 1.7305395591259003,
+          "max_ms": 1.7745920419692993,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.0836,
+          "p95_ms": 0.12789999999999999,
+          "p99_ms": 0.54107100000015,
+          "max_ms": 2.0534,
+          "over_1ms": 100,
+          "over_1ms_rate": 0.01
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.08349999999999999,
+          "p95_ms": 0.11582499999999964,
+          "p99_ms": 0.29811100000000024,
+          "max_ms": 0.5342,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 1.27995,
+          "p95_ms": 1.5559399999999999,
+          "p99_ms": 1.857974000000001,
+          "max_ms": 2.0534,
+          "over_1ms": 100,
+          "over_1ms_rate": 1.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.0849,
+          "p95_ms": 1.2883499999999999,
+          "p99_ms": 1.5907139999999989,
+          "max_ms": 1.8559999999999999,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.2
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.08349999999999999,
+          "p95_ms": 0.11582499999999964,
+          "p99_ms": 0.2985509999999998,
+          "max_ms": 0.5342,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.08034999999999999,
+          "p95_ms": 0.10767499999999983,
+          "p99_ms": 0.22270799999999993,
+          "max_ms": 0.25889999999999996,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 1.2806,
+          "p95_ms": 1.547995,
+          "p99_ms": 1.8560869999999998,
+          "max_ms": 2.0534,
+          "over_1ms": 90,
+          "over_1ms_rate": 1.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.27345,
+          "p95_ms": 1.6123699999999994,
+          "p99_ms": 1.807274,
+          "max_ms": 1.8559999999999999,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 7450181,
+      "pre_visits": 596014480,
+      "post_candidates": 595982983,
+      "total_gate_edges": 392040000,
+      "spike_count_sha256": "af27fb95a42db99a003943af70b198f04dc748c5b0efe259ce3060a2cca9f10e",
+      "incoming_count_sha256": "20dd0b25eede492f83d9367d1686ff0647f2b695aa2afe08dce425fee5ea905a",
+      "weights_min_max": [
+        -0.06979729980230331,
+        0.06820061802864075
+      ],
+      "weight_sha256": "b83ed77cb76359b4ce9d52cf1d9d895a872fd71b326b9c708cf706b3d80c8ef4",
+      "mean_normal_candidate_visits": 79986.39929292929,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 0.940896,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "dense",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_24_dense.npz",
+      "rate": 24,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 24.006725252525253,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 163680016,
+        "allocated_MiB": 156.09742736816406,
+        "driver_delta_MiB": 162.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7304380416,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5295",
+          "clocks.current.sm": "1515",
+          "temperature.gpu": "63",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5133",
+          "clocks.current.sm": "1515",
+          "temperature.gpu": "63",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5161",
+          "clocks.current.sm": "1485",
+          "temperature.gpu": "67",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 5.774848700035363,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.4997119903564453,
+          "p95_ms": 0.9195984274148934,
+          "p99_ms": 1.0823763358592988,
+          "max_ms": 1.9137599468231201,
+          "over_1ms": 167,
+          "over_1ms_rate": 0.0167
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.4997119903564453,
+          "p95_ms": 0.917550411820411,
+          "p99_ms": 1.0803302407264712,
+          "max_ms": 1.9137599468231201,
+          "over_1ms": 153,
+          "over_1ms_rate": 0.015454545454545455
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.5928959846496582,
+          "p95_ms": 1.0396160423755645,
+          "p99_ms": 1.469583336114884,
+          "max_ms": 1.58515202999115,
+          "over_1ms": 14,
+          "over_1ms_rate": 0.14
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.954367995262146,
+          "p95_ms": 1.5745536029338836,
+          "p99_ms": 1.8480764341354368,
+          "max_ms": 1.9137599468231201,
+          "over_1ms": 15,
+          "over_1ms_rate": 0.3
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.4997119903564453,
+          "p95_ms": 0.911238396167755,
+          "p99_ms": 1.0725478518009184,
+          "max_ms": 1.756160020828247,
+          "over_1ms": 148,
+          "over_1ms_rate": 0.015010141987829614
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.9465600252151489,
+          "p95_ms": 1.5725055694580072,
+          "p99_ms": 1.8614812326431274,
+          "max_ms": 1.9137599468231201,
+          "over_1ms": 5,
+          "over_1ms_rate": 0.125
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.591839998960495,
+          "p95_ms": 0.8272384017705908,
+          "p99_ms": 1.154761310815811,
+          "max_ms": 1.2185280323028564,
+          "over_1ms": 4,
+          "over_1ms_rate": 0.044444444444444446
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.037824034690857,
+          "p95_ms": 1.5326208055019377,
+          "p99_ms": 1.5746457850933075,
+          "max_ms": 1.58515202999115,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.5303,
+          "p95_ms": 0.9675999999999999,
+          "p99_ms": 1.1759060000000001,
+          "max_ms": 2.6309,
+          "over_1ms": 338,
+          "over_1ms_rate": 0.0338
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.53,
+          "p95_ms": 0.966,
+          "p99_ms": 1.1704029999999999,
+          "max_ms": 2.6309,
+          "over_1ms": 323,
+          "over_1ms_rate": 0.03262626262626263
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.6203,
+          "p95_ms": 1.1019349999999997,
+          "p99_ms": 1.648566,
+          "max_ms": 1.665,
+          "over_1ms": 15,
+          "over_1ms_rate": 0.15
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.9931,
+          "p95_ms": 1.6421,
+          "p99_ms": 2.0436099999999997,
+          "max_ms": 2.0930999999999997,
+          "over_1ms": 20,
+          "over_1ms_rate": 0.4
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.5298999999999999,
+          "p95_ms": 0.9618399999999994,
+          "p99_ms": 1.1609869999999998,
+          "max_ms": 2.6309,
+          "over_1ms": 313,
+          "over_1ms_rate": 0.031744421906693715
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.9780499999999999,
+          "p95_ms": 1.652284999999999,
+          "p99_ms": 2.0537099999999997,
+          "max_ms": 2.0930999999999997,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.25
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.6172,
+          "p95_ms": 0.9877799999999995,
+          "p99_ms": 1.3646249999999998,
+          "max_ms": 1.665,
+          "over_1ms": 5,
+          "over_1ms_rate": 0.05555555555555555
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.06305,
+          "p95_ms": 1.5936349999999997,
+          "p99_ms": 1.6374469999999999,
+          "max_ms": 1.6483999999999999,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 26267557,
+      "pre_visits": 2101404560,
+      "post_candidates": 2101364838,
+      "total_gate_edges": 400000000,
+      "spike_count_sha256": "cd1a4aa36f500e319e4c872dad099e9e4ed46b3c82a473b4cca647947236534e",
+      "incoming_count_sha256": "a5cfe7144dff257e59f4e5d884aec3a3558083926e3e5df1a64447dc38ed21c6",
+      "weights_min_max": [
+        -0.07078973203897476,
+        0.06930329650640488
+      ],
+      "weight_sha256": "c6d184b028428db17785162d15a9298dab86997e549a5b6093cb32c1925d7617",
+      "mean_normal_candidate_visits": 384104.7765656566,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 0.8,
+      "dense_eligibility_only_GB_per_sim_s": 64.0
+    },
+    {
+      "mode": "split_batch",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_5_split_batch.npz",
+      "rate": 5,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 4.999274747474748,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 259680016,
+        "allocated_MiB": 247.65016174316406,
+        "driver_delta_MiB": 256.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7205814272,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5323",
+          "clocks.current.sm": "1485",
+          "temperature.gpu": "67",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5067",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5067",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "65",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 0.733056700322777,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.03276799991726875,
+          "p95_ms": 0.07763520255684848,
+          "p99_ms": 0.4177919924259186,
+          "max_ms": 2.6755199432373047,
+          "over_1ms": 20,
+          "over_1ms_rate": 0.002
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.03276799991726875,
+          "p95_ms": 0.07475200295448303,
+          "p99_ms": 0.1904947248101241,
+          "max_ms": 1.5421439409255981,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.00101010101010101
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.41817599534988403,
+          "p95_ms": 1.3605887830257415,
+          "p99_ms": 2.108986651897433,
+          "max_ms": 2.6755199432373047,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.1
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.9726719856262207,
+          "p95_ms": 1.900697571039199,
+          "p99_ms": 2.3951145768165576,
+          "max_ms": 2.6755199432373047,
+          "over_1ms": 20,
+          "over_1ms_rate": 0.4
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.03276799991726875,
+          "p95_ms": 0.07372800260782242,
+          "p99_ms": 0.11264000087976456,
+          "max_ms": 0.7012159824371338,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.9564160108566284,
+          "p95_ms": 1.3623808503150936,
+          "p99_ms": 1.53615354180336,
+          "max_ms": 1.5421439409255981,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.25
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.4177919924259186,
+          "p95_ms": 0.47063038796186446,
+          "p99_ms": 0.6677606600522994,
+          "max_ms": 0.8509439826011658,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.367039978504181,
+          "p95_ms": 2.4180048108100887,
+          "p99_ms": 2.6240169167518617,
+          "max_ms": 2.6755199432373047,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.0545,
+          "p95_ms": 0.10969999999999999,
+          "p99_ms": 0.448501,
+          "max_ms": 2.7609,
+          "over_1ms": 25,
+          "over_1ms_rate": 0.0025
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.0544,
+          "p95_ms": 0.1023,
+          "p99_ms": 0.30391100000000026,
+          "max_ms": 1.5972,
+          "over_1ms": 15,
+          "over_1ms_rate": 0.0015151515151515152
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.4482499999999999,
+          "p95_ms": 1.414645,
+          "p99_ms": 2.153238000000003,
+          "max_ms": 2.7609,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.1
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 1.00055,
+          "p95_ms": 2.088615,
+          "p99_ms": 2.460137999999999,
+          "max_ms": 2.7609,
+          "over_1ms": 25,
+          "over_1ms_rate": 0.5
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.0544,
+          "p95_ms": 0.10049999999999999,
+          "p99_ms": 0.2709049999999999,
+          "max_ms": 0.7147,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.98535,
+          "p95_ms": 1.4177649999999995,
+          "p99_ms": 1.5832769999999998,
+          "max_ms": 1.5972,
+          "over_1ms": 15,
+          "over_1ms_rate": 0.375
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.44455,
+          "p95_ms": 0.5354099999999999,
+          "p99_ms": 0.884495,
+          "max_ms": 0.8885,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.41685,
+          "p95_ms": 2.484689999999999,
+          "p99_ms": 2.705658,
+          "max_ms": 2.7609,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 7450181,
+      "pre_visits": 596014480,
+      "post_candidates": 595982983,
+      "total_gate_edges": 400000000,
+      "spike_count_sha256": "af27fb95a42db99a003943af70b198f04dc748c5b0efe259ce3060a2cca9f10e",
+      "incoming_count_sha256": "20dd0b25eede492f83d9367d1686ff0647f2b695aa2afe08dce425fee5ea905a",
+      "weights_min_max": [
+        -0.06984442472457886,
+        0.06816317141056061
+      ],
+      "weight_sha256": "c3f63c7147c81751b60f131cf8932d4e2441a74a47205cf888704a7e2a196d20",
+      "mean_normal_candidate_visits": 79986.39929292929,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 1.44,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "split_shard",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_24_split_shard.npz",
+      "rate": 24,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 24.006725252525253,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 259680016,
+        "allocated_MiB": 247.65016174316406,
+        "driver_delta_MiB": 256.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7205814272,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5323",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "65",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5067",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5069",
+          "clocks.current.sm": "1680",
+          "temperature.gpu": "66",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 1.0548014002852142,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.0727040022611618,
+          "p95_ms": 0.10022400319576263,
+          "p99_ms": 0.4065279960632324,
+          "max_ms": 0.8929280042648315,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.0727040022611618,
+          "p95_ms": 0.09728000313043594,
+          "p99_ms": 0.1554579263925553,
+          "max_ms": 0.5580800175666809,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.43161600828170776,
+          "p95_ms": 0.6210559993982313,
+          "p99_ms": 0.8290611100196842,
+          "max_ms": 0.8929280042648315,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.07475200295448303,
+          "p95_ms": 0.4595199957489967,
+          "p99_ms": 0.6836940827965727,
+          "max_ms": 0.8929280042648315,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.0727040022611618,
+          "p95_ms": 0.09728000313043594,
+          "p99_ms": 0.15553472101688381,
+          "max_ms": 0.5580800175666809,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.07473600283265114,
+          "p95_ms": 0.07925759702920912,
+          "p99_ms": 0.09381344124674797,
+          "max_ms": 0.09814400225877762,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.43110400438308716,
+          "p95_ms": 0.5581311970949169,
+          "p99_ms": 0.7081164556741714,
+          "max_ms": 0.8284159898757935,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.45260800421237946,
+          "p95_ms": 0.700774402916431,
+          "p99_ms": 0.8544972839951516,
+          "max_ms": 0.8929280042648315,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.0905,
+          "p95_ms": 0.14179999999999998,
+          "p99_ms": 0.45021100000000025,
+          "max_ms": 3.46,
+          "over_1ms": 2,
+          "over_1ms_rate": 0.0002
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.0902,
+          "p95_ms": 0.13100499999999993,
+          "p99_ms": 0.323401,
+          "max_ms": 0.6859999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.4664,
+          "p95_ms": 0.7332499999999994,
+          "p99_ms": 1.1877520000000117,
+          "max_ms": 3.46,
+          "over_1ms": 2,
+          "over_1ms_rate": 0.02
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.09595,
+          "p95_ms": 0.5000699999999999,
+          "p99_ms": 0.8422329999999987,
+          "max_ms": 1.1648,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.02
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.0902,
+          "p95_ms": 0.1311,
+          "p99_ms": 0.32334099999999993,
+          "max_ms": 0.6859999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.09129999999999999,
+          "p95_ms": 0.11133499999999999,
+          "p99_ms": 0.26658299999999985,
+          "max_ms": 0.36419999999999997,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.46509999999999996,
+          "p95_ms": 0.7026549999999998,
+          "p99_ms": 1.2180899999999986,
+          "max_ms": 3.46,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.011111111111111112
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.48224999999999996,
+          "p95_ms": 0.8685649999999994,
+          "p99_ms": 1.1055530000000002,
+          "max_ms": 1.1648,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.1
+        }
+      },
+      "total_spikes": 26267557,
+      "pre_visits": 2101404560,
+      "post_candidates": 2101364838,
+      "total_gate_edges": 392040000,
+      "spike_count_sha256": "cd1a4aa36f500e319e4c872dad099e9e4ed46b3c82a473b4cca647947236534e",
+      "incoming_count_sha256": "a5cfe7144dff257e59f4e5d884aec3a3558083926e3e5df1a64447dc38ed21c6",
+      "weights_min_max": [
+        -0.07073181122541428,
+        0.06925032287836075
+      ],
+      "weight_sha256": "3cd8af12f1beffa3947ff4a27ac50ae2918bcee6e041c1241d7998dfb4d5bfcb",
+      "mean_normal_candidate_visits": 384104.7765656566,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 1.411344,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "split_shard",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_5_split_shard.npz",
+      "rate": 5,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 4.999274747474748,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 259680016,
+        "allocated_MiB": 247.65016174316406,
+        "driver_delta_MiB": 256.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7205814272,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5325",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5069",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5076",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "65",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 0.9208649997599423,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.04710400104522705,
+          "p95_ms": 0.09830400347709656,
+          "p99_ms": 0.41370623111724875,
+          "max_ms": 0.826367974281311,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.04710400104522705,
+          "p95_ms": 0.09625600278377533,
+          "p99_ms": 0.24270848020911262,
+          "max_ms": 0.5570560097694397,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.4310080111026764,
+          "p95_ms": 0.47984641194343564,
+          "p99_ms": 0.7209369575977331,
+          "max_ms": 0.826367974281311,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.06743999943137169,
+          "p95_ms": 0.4555263862013816,
+          "p99_ms": 0.5635891091823575,
+          "max_ms": 0.6328319907188416,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.04710400104522705,
+          "p95_ms": 0.09625600278377533,
+          "p99_ms": 0.24352768048644036,
+          "max_ms": 0.5570560097694397,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.057840000838041306,
+          "p95_ms": 0.09052160084247587,
+          "p99_ms": 0.13437696546316144,
+          "max_ms": 0.15744000673294067,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.43087999522686005,
+          "p95_ms": 0.4676608085632324,
+          "p99_ms": 0.7315865552425384,
+          "max_ms": 0.826367974281311,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.43878398835659027,
+          "p95_ms": 0.5692415893077849,
+          "p99_ms": 0.6201139104366302,
+          "max_ms": 0.6328319907188416,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.0793,
+          "p95_ms": 0.1434149999999998,
+          "p99_ms": 0.44561100000000026,
+          "max_ms": 1.2166,
+          "over_1ms": 2,
+          "over_1ms_rate": 0.0002
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.07909999999999999,
+          "p95_ms": 0.1311149999999998,
+          "p99_ms": 0.31250200000000006,
+          "max_ms": 1.1602999999999999,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.00010101010101010101
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.46504999999999996,
+          "p95_ms": 0.53544,
+          "p99_ms": 0.9026710000000016,
+          "max_ms": 1.2166,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.01
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.09195,
+          "p95_ms": 0.5003399999999999,
+          "p99_ms": 0.7242759999999993,
+          "max_ms": 0.8995,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.07909999999999999,
+          "p95_ms": 0.1311149999999998,
+          "p99_ms": 0.31258199999999997,
+          "max_ms": 1.1602999999999999,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.00010141987829614604
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.0844,
+          "p95_ms": 0.11952999999999983,
+          "p99_ms": 0.19434499999999996,
+          "max_ms": 0.20779999999999998,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.46455,
+          "p95_ms": 0.511965,
+          "p99_ms": 0.8185919999999998,
+          "max_ms": 1.2166,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.011111111111111112
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.46904999999999997,
+          "p95_ms": 0.7385799999999996,
+          "p99_ms": 0.867316,
+          "max_ms": 0.8995,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        }
+      },
+      "total_spikes": 7450181,
+      "pre_visits": 596014480,
+      "post_candidates": 595982983,
+      "total_gate_edges": 392040000,
+      "spike_count_sha256": "af27fb95a42db99a003943af70b198f04dc748c5b0efe259ce3060a2cca9f10e",
+      "incoming_count_sha256": "20dd0b25eede492f83d9367d1686ff0647f2b695aa2afe08dce425fee5ea905a",
+      "weights_min_max": [
+        -0.06979729980230331,
+        0.06820061802864075
+      ],
+      "weight_sha256": "e7a82f7843447b9217f9ddf492cd6de402c6bfaab941cbf5164a4721801b498e",
+      "mean_normal_candidate_visits": 79986.39929292929,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 1.411344,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "split_batch",
+      "workload": "paced",
+      "drive": null,
+      "raw": "a1_24_split_batch.npz",
+      "rate": 24,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 24.006725252525253,
+      "burst_fraction_per_tick": 0.25008990000000003,
+      "mem": {
+        "allocated_bytes": 259680016,
+        "allocated_MiB": 247.65016174316406,
+        "driver_delta_MiB": 256.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7205814272,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5387",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5149",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5154",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "65",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 0.9627255001105368,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.06143999844789505,
+          "p95_ms": 0.08601599931716919,
+          "p99_ms": 0.4188252803683283,
+          "max_ms": 2.145279884338379,
+          "over_1ms": 17,
+          "over_1ms_rate": 0.0017
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.06143999844789505,
+          "p95_ms": 0.08492959849536416,
+          "p99_ms": 0.1648742435872557,
+          "max_ms": 1.7149759531021118,
+          "over_1ms": 7,
+          "over_1ms_rate": 0.0007070707070707071
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.42444799840450287,
+          "p95_ms": 1.352643233537674,
+          "p99_ms": 1.4152777874469795,
+          "max_ms": 2.145279884338379,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.1
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.9881600141525269,
+          "p95_ms": 1.3954768180847168,
+          "p99_ms": 1.9344309580326071,
+          "max_ms": 2.145279884338379,
+          "over_1ms": 17,
+          "over_1ms_rate": 0.34
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.06143999844789505,
+          "p95_ms": 0.08396799862384796,
+          "p99_ms": 0.12185599654912949,
+          "max_ms": 0.4485119879245758,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.9871200025081635,
+          "p95_ms": 1.3501920163631438,
+          "p99_ms": 1.5844476532936094,
+          "max_ms": 1.7149759531021118,
+          "over_1ms": 7,
+          "over_1ms_rate": 0.175
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.419840008020401,
+          "p95_ms": 0.4508672028779983,
+          "p99_ms": 0.4879052680730819,
+          "max_ms": 0.6492159962654114,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.352672040462494,
+          "p95_ms": 1.8134607493877404,
+          "p99_ms": 2.0789160573482515,
+          "max_ms": 2.145279884338379,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.08109999999999999,
+          "p95_ms": 0.1336,
+          "p99_ms": 0.455502,
+          "max_ms": 2.1786,
+          "over_1ms": 41,
+          "over_1ms_rate": 0.0041
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.0804,
+          "p95_ms": 0.11620499999999992,
+          "p99_ms": 0.323401,
+          "max_ms": 1.7434999999999998,
+          "over_1ms": 31,
+          "over_1ms_rate": 0.0031313131313131315
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.45224999999999993,
+          "p95_ms": 1.36746,
+          "p99_ms": 1.4693640000000037,
+          "max_ms": 2.1786,
+          "over_1ms": 10,
+          "over_1ms_rate": 0.1
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 1.0181499999999999,
+          "p95_ms": 1.4463599999999999,
+          "p99_ms": 1.965400999999999,
+          "max_ms": 2.1786,
+          "over_1ms": 41,
+          "over_1ms_rate": 0.82
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.08024999999999999,
+          "p95_ms": 0.1122,
+          "p99_ms": 0.29628199999999993,
+          "max_ms": 0.697,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 1.0154,
+          "p95_ms": 1.3889049999999998,
+          "p99_ms": 1.6200649999999996,
+          "max_ms": 1.7434999999999998,
+          "over_1ms": 31,
+          "over_1ms_rate": 0.775
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.44884999999999997,
+          "p95_ms": 0.5049449999999999,
+          "p99_ms": 0.8476889999999999,
+          "max_ms": 0.9098999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 1.3734,
+          "p95_ms": 1.856219999999999,
+          "p99_ms": 2.114124,
+          "max_ms": 2.1786,
+          "over_1ms": 10,
+          "over_1ms_rate": 1.0
+        }
+      },
+      "total_spikes": 26267557,
+      "pre_visits": 2101404560,
+      "post_candidates": 2101364838,
+      "total_gate_edges": 400000000,
+      "spike_count_sha256": "cd1a4aa36f500e319e4c872dad099e9e4ed46b3c82a473b4cca647947236534e",
+      "incoming_count_sha256": "a5cfe7144dff257e59f4e5d884aec3a3558083926e3e5df1a64447dc38ed21c6",
+      "weights_min_max": [
+        -0.07078976184129715,
+        0.06930326670408249
+      ],
+      "weight_sha256": "2ce224b38c0d87988e458e5f5ce8b2cfef77052cd132d0bb8b8be8fcb719dcd8",
+      "mean_normal_candidate_visits": 384104.7765656566,
+      "mean_burst_candidate_visits": 4001321.1,
+      "gate_logical_GB_per_sim_s": 1.44,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "split_shard",
+      "workload": "izh",
+      "drive": 3.8046875,
+      "raw": "a1_5_split_shard_izh.npz",
+      "rate": 5,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 5.302485858585859,
+      "burst_fraction_per_tick": 0.25270380000000003,
+      "mem": {
+        "allocated_bytes": 260080016,
+        "allocated_MiB": 248.03163146972656,
+        "driver_delta_MiB": 256.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7205814272,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5395",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5139",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5138",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "65",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 0.9971579001285136,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.05417599901556969,
+          "p95_ms": 0.1001632027328014,
+          "p99_ms": 0.42905598878860474,
+          "max_ms": 1.2789440155029297,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.0001
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.05411199852824211,
+          "p95_ms": 0.09625600278377533,
+          "p99_ms": 0.25601025193929694,
+          "max_ms": 1.2789440155029297,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.00010101010101010101
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.4423680007457733,
+          "p95_ms": 0.5398528009653087,
+          "p99_ms": 0.9077759945392612,
+          "max_ms": 0.9584640264511108,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.06092800013720989,
+          "p95_ms": 0.44922239929437635,
+          "p99_ms": 0.6062675189971919,
+          "max_ms": 0.736191987991333,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.05411199852824211,
+          "p95_ms": 0.09625600278377533,
+          "p99_ms": 0.2564198431372641,
+          "max_ms": 1.2789440155029297,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.00010141987829614604
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.05478399991989136,
+          "p95_ms": 0.10587199777364717,
+          "p99_ms": 0.17608704581856727,
+          "max_ms": 0.19046400487422943,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.4423680007457733,
+          "p95_ms": 0.5200384140014648,
+          "p99_ms": 0.91289599776268,
+          "max_ms": 0.9584640264511108,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.4408319890499115,
+          "p95_ms": 0.6168735980987546,
+          "p99_ms": 0.7123283100128174,
+          "max_ms": 0.736191987991333,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.08549999999999999,
+          "p95_ms": 0.1681149999999998,
+          "p99_ms": 0.45480700000000013,
+          "max_ms": 1.3208,
+          "over_1ms": 2,
+          "over_1ms_rate": 0.0002
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.0853,
+          "p95_ms": 0.14251499999999978,
+          "p99_ms": 0.322902,
+          "max_ms": 1.3208,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.00010101010101010101
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.4769,
+          "p95_ms": 0.7167349999999998,
+          "p99_ms": 0.9416950000000003,
+          "max_ms": 1.0006,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.01
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.09309999999999999,
+          "p95_ms": 0.4838199999999999,
+          "p99_ms": 0.6502169999999994,
+          "max_ms": 0.7857999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.0853,
+          "p95_ms": 0.14251499999999978,
+          "p99_ms": 0.32298199999999994,
+          "max_ms": 1.3208,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.00010141987829614604
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.08545,
+          "p95_ms": 0.1297499999999999,
+          "p99_ms": 0.22920299999999993,
+          "max_ms": 0.2691,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.4809,
+          "p95_ms": 0.6892949999999999,
+          "p99_ms": 0.9476449999999998,
+          "max_ms": 1.0006,
+          "over_1ms": 1,
+          "over_1ms_rate": 0.011111111111111112
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.46745,
+          "p95_ms": 0.6612849999999997,
+          "p99_ms": 0.7608969999999999,
+          "max_ms": 0.7857999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        }
+      },
+      "total_spikes": 7776499,
+      "pre_visits": 622119920,
+      "post_candidates": 622365871,
+      "total_gate_edges": 392040000,
+      "spike_count_sha256": "9a8f1979783600cf82d67a9bf71ac7dbadf9cd7fb466613d99733fdb40d2fad0",
+      "incoming_count_sha256": "d9975d4a4f44a05fcc8ed66a64261726a1cd120cd6bf182dcd55f9b70afadea1",
+      "weights_min_max": [
+        -0.07765533030033112,
+        0.06920017302036285
+      ],
+      "weight_sha256": "396946b55294f353fa1b1fec58c6d4a5b5bac8f826cfb24f3b3b9fe1143a7f94",
+      "mean_normal_candidate_visits": 84865.59393939393,
+      "mean_burst_candidate_visits": 4043164.11,
+      "gate_logical_GB_per_sim_s": 1.411344,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    },
+    {
+      "mode": "split_shard",
+      "workload": "izh",
+      "drive": 8.75390625,
+      "raw": "a1_24_split_shard_izh.npz",
+      "rate": 24,
+      "ticks": 10000,
+      "burst_ticks": 100,
+      "mean_normal_hz": 24.221388888888885,
+      "burst_fraction_per_tick": 0.2621214,
+      "mem": {
+        "allocated_bytes": 260080016,
+        "allocated_MiB": 248.03163146972656,
+        "driver_delta_MiB": 256.0,
+        "driver_before": {
+          "free": 7474249728,
+          "total": 8589410304
+        },
+        "driver_after": {
+          "free": 7205814272,
+          "total": 8589410304
+        },
+        "smi_before_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5394",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_alloc": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5072",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "64",
+          "pstate": "P0"
+        },
+        "smi_after_run": {
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "driver_version": "616.92",
+          "memory.total": "8192",
+          "memory.free": "5056",
+          "clocks.current.sm": "1725",
+          "temperature.gpu": "65",
+          "pstate": "P0"
+        }
+      },
+      "loop_wall_s": 1.1416739001870155,
+      "event": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.08191999793052673,
+          "p95_ms": 0.1085439994931221,
+          "p99_ms": 0.43113472431898187,
+          "max_ms": 0.8683519959449768,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.08191999793052673,
+          "p95_ms": 0.1073935981839895,
+          "p99_ms": 0.19456992626190206,
+          "max_ms": 0.8683519959449768,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.45099200308322906,
+          "p95_ms": 0.5041664212942123,
+          "p99_ms": 0.7081676954030999,
+          "max_ms": 0.8673279881477356,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.0843839980661869,
+          "p95_ms": 0.4465088024735451,
+          "p99_ms": 0.4505193594098091,
+          "max_ms": 0.4524480104446411,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.08191999793052673,
+          "p95_ms": 0.10739199817180634,
+          "p99_ms": 0.19496672630310044,
+          "max_ms": 0.8683519959449768,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.08396799862384796,
+          "p95_ms": 0.10869759954512119,
+          "p99_ms": 0.11911167852580547,
+          "max_ms": 0.12390399724245071,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.45260798931121826,
+          "p95_ms": 0.5077504187822341,
+          "p99_ms": 0.724244492650032,
+          "max_ms": 0.8673279881477356,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.444815993309021,
+          "p95_ms": 0.45067680031061175,
+          "p99_ms": 0.4520937684178352,
+          "max_ms": 0.4524480104446411,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        }
+      },
+      "wall": {
+        "all": {
+          "n": 10000,
+          "p50_ms": 0.10039999999999999,
+          "p95_ms": 0.16730999999999985,
+          "p99_ms": 0.4678030000000001,
+          "max_ms": 0.9069999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal": {
+          "n": 9900,
+          "p50_ms": 0.09999999999999999,
+          "p95_ms": 0.14801499999999979,
+          "p99_ms": 0.3303150000000003,
+          "max_ms": 0.9059999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst": {
+          "n": 100,
+          "p50_ms": 0.47934999999999994,
+          "p95_ms": 0.6481499999999998,
+          "p99_ms": 0.7415710000000009,
+          "max_ms": 0.9069999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "boundary": {
+          "n": 50,
+          "p50_ms": 0.1046,
+          "p95_ms": 0.47713999999999995,
+          "p99_ms": 0.5767059999999997,
+          "max_ms": 0.6456,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_nonboundary": {
+          "n": 9860,
+          "p50_ms": 0.09999999999999999,
+          "p95_ms": 0.14750499999999991,
+          "p99_ms": 0.33091499999999974,
+          "max_ms": 0.9059999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "normal_boundary": {
+          "n": 40,
+          "p50_ms": 0.10069999999999998,
+          "p95_ms": 0.17081499999999986,
+          "p99_ms": 0.26119599999999993,
+          "max_ms": 0.286,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_nonboundary": {
+          "n": 90,
+          "p50_ms": 0.481,
+          "p95_ms": 0.6308549999999996,
+          "p99_ms": 0.7582809999999999,
+          "max_ms": 0.9069999999999999,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        },
+        "burst_boundary": {
+          "n": 10,
+          "p50_ms": 0.4739,
+          "p95_ms": 0.5823299999999998,
+          "p99_ms": 0.632946,
+          "max_ms": 0.6456,
+          "over_1ms": 0,
+          "over_1ms_rate": 0.0
+        }
+      },
+      "total_spikes": 26600389,
+      "pre_visits": 2128031120,
+      "post_candidates": 2128566425,
+      "total_gate_edges": 392040000,
+      "spike_count_sha256": "dcd36a5bad3ab0c45e84b77b5be66974219e6f83b1197cbf8cfda183e6ce8961",
+      "incoming_count_sha256": "b894b303f64976f2f2d5853f4edb7213ec75f90bf06a25c98b98284e23e1b9ae",
+      "weights_min_max": [
+        -0.07905049622058868,
+        0.07153511792421341
+      ],
+      "weight_sha256": "7c12a4b2ca7d1b727844b12a84b352c769eb5f6401ebe30a450f14c1046e0219",
+      "mean_normal_candidate_visits": 387596.34606060607,
+      "mean_burst_candidate_visits": 4193937.19,
+      "gate_logical_GB_per_sim_s": 1.411344,
+      "dense_eligibility_only_GB_per_sim_s": 0.0
+    }
+  ],
+  "izh_calibration": [
+    {
+      "target": 5,
+      "base": 9.0,
+      "normal_hz": 24.664309764309763
+    },
+    {
+      "target": 5,
+      "base": 5.5,
+      "normal_hz": 14.523905723905724
+    },
+    {
+      "target": 5,
+      "base": 3.75,
+      "normal_hz": 4.667003367003367
+    },
+    {
+      "target": 5,
+      "base": 4.625,
+      "normal_hz": 9.830639730639732
+    },
+    {
+      "target": 5,
+      "base": 4.1875,
+      "normal_hz": 7.281144781144781
+    },
+    {
+      "target": 5,
+      "base": 3.96875,
+      "normal_hz": 6.0138047138047135
+    },
+    {
+      "target": 5,
+      "base": 3.859375,
+      "normal_hz": 5.291919191919192
+    },
+    {
+      "target": 5,
+      "base": 3.8046875,
+      "normal_hz": 4.977777777777778
+    },
+    {
+      "target": 5,
+      "base": 3.83203125,
+      "normal_hz": 5.126599326599327
+    },
+    {
+      "target": 24,
+      "base": 9.0,
+      "normal_hz": 24.65084175084175
+    },
+    {
+      "target": 24,
+      "base": 5.5,
+      "normal_hz": 14.519191919191918
+    },
+    {
+      "target": 24,
+      "base": 7.25,
+      "normal_hz": 19.94107744107744
+    },
+    {
+      "target": 24,
+      "base": 8.125,
+      "normal_hz": 22.314141414141414
+    },
+    {
+      "target": 24,
+      "base": 8.5625,
+      "normal_hz": 23.492929292929293
+    },
+    {
+      "target": 24,
+      "base": 8.78125,
+      "normal_hz": 24.05993265993266
+    },
+    {
+      "target": 24,
+      "base": 8.671875,
+      "normal_hz": 23.782491582491584
+    },
+    {
+      "target": 24,
+      "base": 8.7265625,
+      "normal_hz": 23.902693602693603
+    },
+    {
+      "target": 24,
+      "base": 8.75390625,
+      "normal_hz": 23.980471380471382
+    }
+  ],
+  "numerics": {
+    "n": 40,
+    "degree": 8,
+    "steps": 1600,
+    "rate": 24,
+    "oracle": "dense float64",
+    "dense": {
+      "e": {
+        "max_abs": 5.111175192355766e-07,
+        "rms": 7.808517222548094e-08
+      },
+      "w": {
+        "max_abs": 2.834217217861923e-08,
+        "rms": 4.897030051648643e-09
+      },
+      "spike_mismatches": 0
+    },
+    "batch": {
+      "e": {
+        "max_abs": 1.4262243495585802e-08,
+        "rms": 2.5853682050355062e-09
+      },
+      "w": {
+        "max_abs": 2.915717346729796e-08,
+        "rms": 4.915709281567389e-09
+      },
+      "spike_mismatches": 0
+    },
+    "shard": {
+      "e": {
+        "max_abs": 1.4262243495585802e-08,
+        "rms": 2.5853682050355062e-09
+      },
+      "w": {
+        "max_abs": 3.231002128345484e-08,
+        "rms": 4.390842976447787e-09
+      },
+      "spike_mismatches": 0
+    },
+    "split_batch": {
+      "e": {
+        "max_abs": 3.544638151162412e-08,
+        "rms": 5.165305817668499e-09
+      },
+      "w": {
+        "max_abs": 2.915717346729796e-08,
+        "rms": 4.948809203414779e-09
+      },
+      "spike_mismatches": 0
+    },
+    "split_shard": {
+      "e": {
+        "max_abs": 3.544638151162412e-08,
+        "rms": 5.165305817668499e-09
+      },
+      "w": {
+        "max_abs": 3.231002128345484e-08,
+        "rms": 4.3643391815870795e-09
+      },
+      "spike_mismatches": 0
+    },
+    "shard_vs_batch_gpu_weights": {
+      "max_abs": 0.0004525184631347656,
+      "rms": 7.105839090029031e-05
+    },
+    "shard_vs_batch_gpu_weights_tick_1600": {
+      "max_abs": 0.00023546814918518066,
+      "rms": 7.88463832596404e-05
+    },
+    "batch_vs_dense_gpu_weights": {
+      "max_abs": 1.4901161193847656e-08,
+      "rms": 2.114456076318086e-09
+    },
+    "batch_vs_dense_gpu_eligibility": {
+      "max_abs": 5.21540641784668e-07,
+      "rms": 7.923156861608683e-08
+    },
+    "split_vs_standard_shard_gpu_weights": {
+      "max_abs": 7.450580596923828e-09,
+      "rms": 7.27330286053035e-10
+    },
+    "impulse": {
+      "e0": -0.0010000000474974513,
+      "e4s": -0.00013533528544940054,
+      "ratio": 0.13533527902131973,
+      "expected": 0.1353352832366127,
+      "relative_error": 3.114703628348536e-08
+    },
+    "pass": true
+  },
+  "ended": "2026-12-03T11:24:37.293257+08:00"
+}

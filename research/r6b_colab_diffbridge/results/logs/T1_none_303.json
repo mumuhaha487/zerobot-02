@@ -1,0 +1,81 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T1",
+  "arm": "none",
+  "seed": 303,
+  "epochs": 4,
+  "cache": {
+    "rows": 128,
+    "distinct_prefills": 64
+  },
+  "trainable_parameters": 65634,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.7361517995595932,
+      "seconds": 0.013814267000043401,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 3.6110665798187256,
+          "readout.1.bias": 0.08071613311767578,
+          "readout.4.weight": 0.9083654880523682,
+          "readout.4.bias": 0.38271328806877136
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6771343946456909,
+      "seconds": 0.009582239999986086,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 3,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6497497409582138,
+      "seconds": 0.009253683999986606,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 4,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6105533838272095,
+      "seconds": 0.009346366999920974,
+      "peak_allocated_bytes": 3460058112,
+      "peak_reserved_bytes": 3892314112
+    }
+  ],
+  "worlds": [
+    "T1.train.Cavioni",
+    "T1.train.Denazzo",
+    "T1.train.Illvera",
+    "T1.train.Jenissa",
+    "T1.train.Kevossa",
+    "T1.train.Lurvallo",
+    "T1.train.Morvessa",
+    "T1.train.Nerallo",
+    "T1.train.Orlanni",
+    "T1.train.Pirrato",
+    "T1.train.Pralutta",
+    "T1.train.Savetto",
+    "T1.train.Tossona",
+    "T1.train.Ussalto",
+    "T1.train.Velmora",
+    "T1.train.Zennavo"
+  ],
+  "mid_layers": [],
+  "prefix_slots": 0,
+  "weights_sha256": "7c5bc164141c9cce813feb48fdbf2532620a8d6640fdcdd0ae8961b9e827e25c"
+}

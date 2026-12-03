@@ -1,0 +1,64 @@
+{
+  "primary": "research/r5b_unified_organism/results/stage2_gpu/20261203T065948516835Z",
+  "profile": "research/r5b_unified_organism/stage2_handoff/native_5a.json",
+  "jobs": {
+    "supplement": {
+      "began_utc": "2026-12-03T08:20:43.447190+00:00",
+      "command": [
+        "supplement/probe.py",
+        "--authorize-gpu",
+        "--primary-run",
+        "research/r5b_unified_organism/results/stage2_gpu/20261203T065948516835Z",
+        "--profile-5a",
+        "research/r5b_unified_organism/stage2_handoff/native_5a.json"
+      ],
+      "ended_utc": "2026-12-03T08:38:48.865005+00:00",
+      "returncode": 0,
+      "result": "supplement\\results\\gpu\\20261203T082043615001Z\\result.json"
+    },
+    "capture": {
+      "began_utc": "2026-12-03T08:38:48.869988+00:00",
+      "command": [
+        "stage2_diagnostic/capture.py",
+        "--authorize-gpu",
+        "--main-run",
+        "research/r5b_unified_organism/results/stage2_gpu/20261203T065948516835Z",
+        "--profile-5a",
+        "research/r5b_unified_organism/stage2_handoff/native_5a.json"
+      ],
+      "ended_utc": "2026-12-03T08:41:16.691082+00:00",
+      "returncode": 0,
+      "result": "stage2_diagnostic\\results\\gpu\\20261203T083849124335Z\\capture.json"
+    },
+    "gpu_replay": {
+      "began_utc": "2026-12-03T08:41:16.694074+00:00",
+      "command": [
+        "stage2_replay/audit.py",
+        "--authorize-gpu",
+        "--cuda-device",
+        "0",
+        "--run",
+        "research/r5b_unified_organism/results/stage2_gpu/20261203T065948516835Z",
+        "--profile-5a",
+        "research/r5b_unified_organism/stage2_handoff/native_5a.json"
+      ],
+      "ended_utc": "2026-12-03T08:42:14.445265+00:00",
+      "returncode": 0,
+      "result": "stage2_replay\\runs\\20261203T084116898742Z\\report.json"
+    },
+    "cpu_replay": {
+      "began_utc": "2026-12-03T08:42:14.448293+00:00",
+      "command": [
+        "stage2_diagnostic/replay.py",
+        "--capture",
+        "research/r5b_unified_organism/stage2_diagnostic/results/gpu/20261203T083849124335Z"
+      ],
+      "ended_utc": "2026-12-03T08:44:12.628359+00:00",
+      "returncode": 0,
+      "result": "stage2_diagnostic\\results\\cpu_replay\\20261203T084214715584Z\\replay.json"
+    }
+  },
+  "figures": "stage2_handoff\\20261203T065948516835Z\\figures",
+  "status": "complete",
+  "updated_utc": "2026-12-03T08:44:12.840697+00:00"
+}

@@ -1,0 +1,102 @@
+.version 6.4
+.target sm_52
+.address_size 64
+
+.visible .entry neuron(
+    .param .u32 N, .param .u64 V, .param .u64 U, .param .u64 DRIVE,
+    .param .u64 A, .param .u64 D, .param .u64 CUR, .param .u64 SP,
+    .param .u64 TRACE, .param .u32 PLASTIC
+) {
+    .reg .u32 %r<9>;
+    .reg .u64 %q<12>;
+    .reg .f32 %f<14>;
+    .reg .pred %p<4>;
+    ld.param.u32 %r1,[N];
+    mov.u32 %r2,%ctaid.x; mov.u32 %r3,%ntid.x; mov.u32 %r4,%tid.x;
+    mad.lo.u32 %r0,%r2,%r3,%r4;
+    setp.ge.u32 %p0,%r0,%r1; @%p0 ret;
+    mul.wide.u32 %q0,%r0,4;
+    ld.param.u64 %q1,[V]; add.u64 %q1,%q1,%q0; ld.global.f32 %f0,[%q1];
+    ld.param.u64 %q2,[U]; add.u64 %q2,%q2,%q0; ld.global.f32 %f1,[%q2];
+    ld.param.u64 %q3,[DRIVE]; add.u64 %q3,%q3,%q0; ld.global.f32 %f2,[%q3];
+    ld.param.u64 %q4,[CUR]; add.u64 %q4,%q4,%q0; ld.global.f32 %f3,[%q4];
+    st.global.u32 [%q4],0; add.rn.f32 %f2,%f2,%f3;
+    mov.u32 %r5,0;
+N_HALF:
+    mul.rn.f32 %f4,%f0,0f3d23d70a; add.rn.f32 %f4,%f4,0f40a00000;
+    mul.rn.f32 %f4,%f4,%f0; add.rn.f32 %f4,%f4,0f430c0000;
+    sub.rn.f32 %f4,%f4,%f1; add.rn.f32 %f4,%f4,%f2;
+    mul.rn.f32 %f4,%f4,0f3f000000; add.rn.f32 %f0,%f0,%f4;
+    add.u32 %r5,%r5,1; setp.lt.u32 %p1,%r5,2; @%p1 bra N_HALF;
+    ld.param.u64 %q5,[A]; add.u64 %q5,%q5,%q0; ld.global.f32 %f5,[%q5];
+    mul.rn.f32 %f6,%f0,0f3e4ccccd; sub.rn.f32 %f6,%f6,%f1;
+    mul.rn.f32 %f6,%f6,%f5; add.rn.f32 %f1,%f1,%f6;
+    setp.ge.f32 %p2,%f0,0f41f00000;
+    @%p2 mov.f32 %f0,0fc2820000;
+    ld.param.u64 %q6,[D]; add.u64 %q6,%q6,%q0;
+    @%p2 ld.global.f32 %f7,[%q6]; @%p2 add.rn.f32 %f1,%f1,%f7;
+    st.global.f32 [%q1],%f0; st.global.f32 [%q2],%f1;
+    selp.u32 %r6,1,0,%p2; ld.param.u64 %q7,[SP]; add.u64 %q7,%q7,%q0;
+    st.global.u32 [%q7],%r6;
+    ld.param.u32 %r7,[PLASTIC]; setp.eq.u32 %p3,%r7,0; @%p3 ret;
+    ld.param.u64 %q8,[TRACE]; add.u64 %q8,%q8,%q0; ld.global.f32 %f8,[%q8];
+    mul.rn.f32 %f8,%f8,0f3f733333; cvt.rn.f32.u32 %f9,%r6;
+    add.rn.f32 %f8,%f8,%f9; st.global.f32 [%q8],%f8;
+    ret;
+}
+
+.visible .entry scatter(
+    .param .u32 N, .param .u64 SP, .param .u64 PTR, .param .u64 DST,
+    .param .u64 W, .param .u64 CUR
+) {
+    .reg .u32 %r<12>;
+    .reg .u64 %q<12>;
+    .reg .f32 %f<3>;
+    .reg .pred %p<3>;
+    ld.param.u32 %r1,[N]; mov.u32 %r2,%ctaid.x; mov.u32 %r3,%ntid.x;
+    mov.u32 %r4,%tid.x; mad.lo.u32 %r0,%r2,%r3,%r4;
+    setp.ge.u32 %p0,%r0,%r1; @%p0 ret; mul.wide.u32 %q0,%r0,4;
+    ld.param.u64 %q1,[SP]; add.u64 %q1,%q1,%q0; ld.global.u32 %r5,[%q1];
+    setp.eq.u32 %p1,%r5,0; @%p1 ret;
+    ld.param.u64 %q2,[PTR]; add.u64 %q2,%q2,%q0; ld.global.u32 %r6,[%q2];
+    ld.global.u32 %r7,[%q2+4]; ld.param.u64 %q3,[DST];
+    ld.param.u64 %q4,[W]; ld.param.u64 %q5,[CUR];
+S_LOOP:
+    setp.ge.u32 %p2,%r6,%r7; @%p2 ret;
+    mul.wide.u32 %q6,%r6,4; add.u64 %q7,%q3,%q6; ld.global.u32 %r8,[%q7];
+    add.u64 %q8,%q4,%q6; ld.global.f32 %f0,[%q8];
+    mul.wide.u32 %q9,%r8,4; add.u64 %q10,%q5,%q9;
+    red.global.add.f32 [%q10],%f0;
+    add.u32 %r6,%r6,1; bra S_LOOP;
+}
+
+.visible .entry learn(
+    .param .u32 E, .param .u32 DEGREE, .param .u64 DST, .param .u64 W,
+    .param .u64 ELIG, .param .u64 TRACE, .param .u64 SP
+) {
+    .reg .u32 %r<12>;
+    .reg .u64 %q<12>;
+    .reg .f32 %f<12>;
+    .reg .pred %p<3>;
+    ld.param.u32 %r1,[E]; ld.param.u32 %r2,[DEGREE];
+    mov.u32 %r3,%ctaid.x; mov.u32 %r4,%ntid.x; mov.u32 %r5,%tid.x;
+    mad.lo.u32 %r0,%r3,%r4,%r5; setp.ge.u32 %p0,%r0,%r1; @%p0 ret;
+    div.u32 %r6,%r0,%r2; mul.wide.u32 %q0,%r0,4; mul.wide.u32 %q1,%r6,4;
+    ld.param.u64 %q2,[DST]; add.u64 %q2,%q2,%q0; ld.global.u32 %r7,[%q2];
+    mul.wide.u32 %q3,%r7,4; ld.param.u64 %q4,[TRACE]; ld.param.u64 %q5,[SP];
+    add.u64 %q6,%q4,%q1; ld.global.f32 %f0,[%q6];
+    add.u64 %q6,%q4,%q3; ld.global.f32 %f1,[%q6];
+    add.u64 %q6,%q5,%q1; ld.global.u32 %r8,[%q6]; cvt.rn.f32.u32 %f2,%r8;
+    add.u64 %q6,%q5,%q3; ld.global.u32 %r8,[%q6]; cvt.rn.f32.u32 %f3,%r8;
+    mul.rn.f32 %f4,%f0,%f3; mul.rn.f32 %f5,%f1,%f2; sub.rn.f32 %f4,%f4,%f5;
+    ld.param.u64 %q7,[ELIG]; add.u64 %q7,%q7,%q0; ld.global.f32 %f6,[%q7];
+    mul.rn.f32 %f4,%f4,0f3b03126f; mul.rn.f32 %f6,%f6,0f3f7ae148;
+    add.rn.f32 %f6,%f6,%f4; st.global.f32 [%q7],%f6;
+    ld.param.u64 %q8,[W]; add.u64 %q8,%q8,%q0; ld.global.f32 %f7,[%q8];
+    mul.rn.f32 %f6,%f6,0f3ca3d70a; add.rn.f32 %f7,%f7,%f6;
+    rem.u32 %r9,%r6,5; setp.eq.u32 %p1,%r9,4;
+    selp.f32 %f8,0fc1800000,0f3d800000,%p1;
+    selp.f32 %f9,0fbd800000,0f40800000,%p1;
+    max.f32 %f7,%f7,%f8; min.f32 %f7,%f7,%f9; st.global.f32 [%q8],%f7;
+    ret;
+}

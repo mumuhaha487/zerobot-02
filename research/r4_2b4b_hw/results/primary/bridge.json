@@ -1,0 +1,158 @@
+{
+  "2b": {
+    "model": "2b",
+    "path": "research/r4_shared/models/Qwen_Qwen3-1.7B-Q4_K_M.gguf",
+    "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "dim": 2048,
+    "vocab": 151936,
+    "embedding_type": "q4_K",
+    "ids": [
+      785,
+      3974,
+      13876,
+      38835,
+      34208
+    ],
+    "slots": 5,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rms": 0.0,
+    "token_repeat_max_abs": 0.0,
+    "token_argmax": 916,
+    "embd_argmax": 916,
+    "hidden_max_abs": 0.0,
+    "mixed_argmax": 916,
+    "mixed_vs_token_max_abs": 1.1304330825805664,
+    "mixed_matched_split_max_abs": 0.0,
+    "hidden_shape": [
+      2048
+    ],
+    "logits_shape": [
+      151936
+    ],
+    "raw_vs_zero_max_abs": 17.75042724609375,
+    "synthetic_decode": [
+      198,
+      2
+    ],
+    "synthetic_predictor_hidden_norm": 130.44583129882812,
+    "synthetic_ttft_ms": 13.4596,
+    "synthetic_tpot_ms": [
+      14.4083
+    ],
+    "sampled_tokens": [
+      220,
+      16,
+      11,
+      220
+    ],
+    "sampled_text": " 1, ",
+    "target": [
+      916,
+      279,
+      15678
+    ],
+    "score": {
+      "logprobs": [
+        -0.010583515284456379,
+        -0.0001039962477339163,
+        -0.005065040708103957
+      ],
+      "logprob": -0.015752552240294253,
+      "ppl": 1.0052646606241686
+    },
+    "first_logprob_absolute_error": 1.221505015192026e-11,
+    "offloaded_layers": [
+      29,
+      29
+    ],
+    "gate": {
+      "gpu": true,
+      "finite": true,
+      "token_row_equivalence": true,
+      "hidden_equivalence": true,
+      "mixed_same_batch_split": true,
+      "raw_changes_logits": true,
+      "score": true
+    },
+    "pass": true
+  },
+  "4b": {
+    "model": "4b",
+    "path": "research/r4_shared/models/Qwen_Qwen3-4B-Q4_K_M.gguf",
+    "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "dim": 2560,
+    "vocab": 151936,
+    "embedding_type": "q6_K",
+    "ids": [
+      785,
+      3974,
+      13876,
+      38835,
+      34208
+    ],
+    "slots": 5,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rms": 0.0,
+    "token_repeat_max_abs": 0.0,
+    "token_argmax": 916,
+    "embd_argmax": 916,
+    "hidden_max_abs": 0.0,
+    "mixed_argmax": 916,
+    "mixed_vs_token_max_abs": 0.7499122619628906,
+    "mixed_matched_split_max_abs": 0.0,
+    "hidden_shape": [
+      2560
+    ],
+    "logits_shape": [
+      151936
+    ],
+    "raw_vs_zero_max_abs": 14.760673522949219,
+    "synthetic_decode": [
+      271,
+      106287
+    ],
+    "synthetic_predictor_hidden_norm": 118.13346862792969,
+    "synthetic_ttft_ms": 24.4804,
+    "synthetic_tpot_ms": [
+      17.53
+    ],
+    "sampled_tokens": [
+      220,
+      16,
+      11,
+      220
+    ],
+    "sampled_text": " 1, ",
+    "target": [
+      916,
+      279,
+      15678
+    ],
+    "score": {
+      "logprobs": [
+        -6.582946360472038e-05,
+        -0.005943734622491674,
+        -0.0037773976366663477
+      ],
+      "logprob": -0.009786961722762742,
+      "ppl": 1.0032676477334106
+    },
+    "first_logprob_absolute_error": 8.963545089003301e-12,
+    "offloaded_layers": [
+      37,
+      37
+    ],
+    "gate": {
+      "gpu": true,
+      "finite": true,
+      "token_row_equivalence": true,
+      "hidden_equivalence": true,
+      "mixed_same_batch_split": true,
+      "raw_changes_logits": true,
+      "score": true
+    },
+    "pass": true
+  }
+}

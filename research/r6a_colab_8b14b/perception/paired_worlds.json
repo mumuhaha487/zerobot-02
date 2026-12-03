@@ -1,0 +1,1444 @@
+{
+  "method": {
+    "unit": "whole paired world, matched by integer block ID",
+    "endpoints": {
+      "primary_accuracy": "52 unique held-out primary texts per block; includes scene, paid clue, free scene+clue and social; excludes appraisal",
+      "paid_clue_pair_rate": "4 paid clue pairs per block; both labels correct"
+    },
+    "worlds": 24,
+    "draws": 4000,
+    "seed": 73118,
+    "ci": "paired percentile bootstrap of world differences, nearest ranks 100 and 3900",
+    "coverage": "95% pointwise per endpoint; left minus right in proportion units"
+  },
+  "arms": {
+    "1.7b/p0": {
+      "totals": {
+        "primary_correct": 563,
+        "primary_n": 1248,
+        "paid_clue_pairs_correct": 15,
+        "paid_clue_pairs": 96
+      },
+      "blocks": {
+        "0": {
+          "primary_correct": 20,
+          "primary_n": 52,
+          "primary_accuracy": 0.38461538461538464,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "1": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "2": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "3": {
+          "primary_correct": 22,
+          "primary_n": 52,
+          "primary_accuracy": 0.4230769230769231,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "4": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "5": {
+          "primary_correct": 22,
+          "primary_n": 52,
+          "primary_accuracy": 0.4230769230769231,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "6": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "7": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "8": {
+          "primary_correct": 22,
+          "primary_n": 52,
+          "primary_accuracy": 0.4230769230769231,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "9": {
+          "primary_correct": 17,
+          "primary_n": 52,
+          "primary_accuracy": 0.3269230769230769,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "10": {
+          "primary_correct": 16,
+          "primary_n": 52,
+          "primary_accuracy": 0.3076923076923077,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "11": {
+          "primary_correct": 21,
+          "primary_n": 52,
+          "primary_accuracy": 0.40384615384615385,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "12": {
+          "primary_correct": 20,
+          "primary_n": 52,
+          "primary_accuracy": 0.38461538461538464,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "13": {
+          "primary_correct": 36,
+          "primary_n": 52,
+          "primary_accuracy": 0.6923076923076923,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "14": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "15": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "16": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "17": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "18": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "19": {
+          "primary_correct": 25,
+          "primary_n": 52,
+          "primary_accuracy": 0.4807692307692308,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "20": {
+          "primary_correct": 21,
+          "primary_n": 52,
+          "primary_accuracy": 0.40384615384615385,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "21": {
+          "primary_correct": 25,
+          "primary_n": 52,
+          "primary_accuracy": 0.4807692307692308,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "22": {
+          "primary_correct": 19,
+          "primary_n": 52,
+          "primary_accuracy": 0.36538461538461536,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "23": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        }
+      },
+      "identity": {
+        "model": "Qwen/Qwen3-1.7B",
+        "config": "p0",
+        "model_sha256": "72c5c3cb38fa32d5256e2fe30d03e7a64c6c79e668ad84057e3bd66e250b24fb",
+        "source": "r5b_unified_organism/stage2_diagnostic/results/gpu/20261203T083849124335Z/capture.json",
+        "source_sha256": "4039bfb6942244036e631b0451928e70b02df43ea24b057bd00500ec44f63245",
+        "readings": "r5b_unified_organism/stage2_diagnostic/results/gpu/20261203T083849124335Z/2b/readings.jsonl",
+        "readings_sha256": "aeb9e94848b9cd5373af9c0e52d11b7fd76d2c6e0a4fc0c0e5140bc21656e96e"
+      }
+    },
+    "4b/p0": {
+      "totals": {
+        "primary_correct": 666,
+        "primary_n": 1248,
+        "paid_clue_pairs_correct": 20,
+        "paid_clue_pairs": 96
+      },
+      "blocks": {
+        "0": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "1": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "2": {
+          "primary_correct": 32,
+          "primary_n": 52,
+          "primary_accuracy": 0.6153846153846154,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "3": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "4": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "5": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "6": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "7": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "8": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "9": {
+          "primary_correct": 20,
+          "primary_n": 52,
+          "primary_accuracy": 0.38461538461538464,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "10": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "11": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "12": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "13": {
+          "primary_correct": 35,
+          "primary_n": 52,
+          "primary_accuracy": 0.6730769230769231,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "14": {
+          "primary_correct": 32,
+          "primary_n": 52,
+          "primary_accuracy": 0.6153846153846154,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "15": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "16": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "17": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "18": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "19": {
+          "primary_correct": 25,
+          "primary_n": 52,
+          "primary_accuracy": 0.4807692307692308,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "20": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "21": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "22": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "23": {
+          "primary_correct": 34,
+          "primary_n": 52,
+          "primary_accuracy": 0.6538461538461539,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        }
+      },
+      "identity": {
+        "model": "Qwen/Qwen3-4B",
+        "config": "p0",
+        "model_sha256": "fbe1d5edd4ce802ae3ae7c7e4ab7d09789d697fdac1fc7929f8df4ca3c41bae3",
+        "source": "r5b_unified_organism/stage2_diagnostic/results/gpu/20261203T083849124335Z/capture.json",
+        "source_sha256": "4039bfb6942244036e631b0451928e70b02df43ea24b057bd00500ec44f63245",
+        "readings": "r5b_unified_organism/stage2_diagnostic/results/gpu/20261203T083849124335Z/4b/readings.jsonl",
+        "readings_sha256": "78c32bf4c6e8b81331b15cd2875c177a389011a970643df0a52603b4e2301edc"
+      }
+    },
+    "8b/p0": {
+      "totals": {
+        "primary_correct": 633,
+        "primary_n": 1248,
+        "paid_clue_pairs_correct": 8,
+        "paid_clue_pairs": 96
+      },
+      "blocks": {
+        "0": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "1": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "2": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "3": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "4": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "5": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "6": {
+          "primary_correct": 25,
+          "primary_n": 52,
+          "primary_accuracy": 0.4807692307692308,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "7": {
+          "primary_correct": 20,
+          "primary_n": 52,
+          "primary_accuracy": 0.38461538461538464,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "8": {
+          "primary_correct": 19,
+          "primary_n": 52,
+          "primary_accuracy": 0.36538461538461536,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "9": {
+          "primary_correct": 22,
+          "primary_n": 52,
+          "primary_accuracy": 0.4230769230769231,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "10": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "11": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "12": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "13": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "14": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "15": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "16": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "17": {
+          "primary_correct": 22,
+          "primary_n": 52,
+          "primary_accuracy": 0.4230769230769231,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "18": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "19": {
+          "primary_correct": 18,
+          "primary_n": 52,
+          "primary_accuracy": 0.34615384615384615,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "20": {
+          "primary_correct": 21,
+          "primary_n": 52,
+          "primary_accuracy": 0.40384615384615385,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "21": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "22": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "23": {
+          "primary_correct": 33,
+          "primary_n": 52,
+          "primary_accuracy": 0.6346153846153846,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        }
+      },
+      "identity": {
+        "model": "Qwen/Qwen3-8B",
+        "config": "p0",
+        "raw": "r6a_colab_8b14b/raw/8B.jsonl",
+        "raw_sha256": "a84dce8e829aefb5b286b171b6a4b4ae2ced706b1350a97839a163be7d9bfb3d",
+        "summary_sha256": "2648447cf813d787abf2ad296bcf7a1ae0fb74b655fd071b4e6208599e24f322",
+        "readings": "r6a_colab_8b14b/perception/8b/p0/readings.jsonl",
+        "readings_sha256": "e08e55f381965cdbc405da69252b477d5bd21b666d85241d873e72a97d4e6120"
+      }
+    },
+    "8b/p1_cal": {
+      "totals": {
+        "primary_correct": 745,
+        "primary_n": 1248,
+        "paid_clue_pairs_correct": 32,
+        "paid_clue_pairs": 96
+      },
+      "blocks": {
+        "0": {
+          "primary_correct": 35,
+          "primary_n": 52,
+          "primary_accuracy": 0.6730769230769231,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "1": {
+          "primary_correct": 41,
+          "primary_n": 52,
+          "primary_accuracy": 0.7884615384615384,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "2": {
+          "primary_correct": 36,
+          "primary_n": 52,
+          "primary_accuracy": 0.6923076923076923,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "3": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "4": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "5": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "6": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "7": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "8": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "9": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "10": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "11": {
+          "primary_correct": 34,
+          "primary_n": 52,
+          "primary_accuracy": 0.6538461538461539,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "12": {
+          "primary_correct": 34,
+          "primary_n": 52,
+          "primary_accuracy": 0.6538461538461539,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "13": {
+          "primary_correct": 41,
+          "primary_n": 52,
+          "primary_accuracy": 0.7884615384615384,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "14": {
+          "primary_correct": 36,
+          "primary_n": 52,
+          "primary_accuracy": 0.6923076923076923,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "15": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "16": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "17": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "18": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "19": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "20": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "21": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "22": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "23": {
+          "primary_correct": 34,
+          "primary_n": 52,
+          "primary_accuracy": 0.6538461538461539,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        }
+      },
+      "identity": {
+        "model": "Qwen/Qwen3-8B",
+        "config": "p1_cal",
+        "raw": "r6a_colab_8b14b/raw/8B.jsonl",
+        "raw_sha256": "a84dce8e829aefb5b286b171b6a4b4ae2ced706b1350a97839a163be7d9bfb3d",
+        "summary_sha256": "2648447cf813d787abf2ad296bcf7a1ae0fb74b655fd071b4e6208599e24f322",
+        "readings": "r6a_colab_8b14b/perception/8b/p1_cal/readings.jsonl",
+        "readings_sha256": "ebc392c6d4e56e44e98a2f0064843a4113f8e24b048e880f1311a8e633fffd3a"
+      }
+    },
+    "8b/p1_think": {
+      "totals": {
+        "primary_correct": 575,
+        "primary_n": 1248,
+        "paid_clue_pairs_correct": 8,
+        "paid_clue_pairs": 96
+      },
+      "blocks": {
+        "0": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "1": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "2": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "3": {
+          "primary_correct": 22,
+          "primary_n": 52,
+          "primary_accuracy": 0.4230769230769231,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "4": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "5": {
+          "primary_correct": 21,
+          "primary_n": 52,
+          "primary_accuracy": 0.40384615384615385,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "6": {
+          "primary_correct": 19,
+          "primary_n": 52,
+          "primary_accuracy": 0.36538461538461536,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "7": {
+          "primary_correct": 22,
+          "primary_n": 52,
+          "primary_accuracy": 0.4230769230769231,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "8": {
+          "primary_correct": 18,
+          "primary_n": 52,
+          "primary_accuracy": 0.34615384615384615,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "9": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "10": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "11": {
+          "primary_correct": 25,
+          "primary_n": 52,
+          "primary_accuracy": 0.4807692307692308,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "12": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "13": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "14": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "15": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "16": {
+          "primary_correct": 27,
+          "primary_n": 52,
+          "primary_accuracy": 0.5192307692307693,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "17": {
+          "primary_correct": 17,
+          "primary_n": 52,
+          "primary_accuracy": 0.3269230769230769,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "18": {
+          "primary_correct": 21,
+          "primary_n": 52,
+          "primary_accuracy": 0.40384615384615385,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "19": {
+          "primary_correct": 21,
+          "primary_n": 52,
+          "primary_accuracy": 0.40384615384615385,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "20": {
+          "primary_correct": 19,
+          "primary_n": 52,
+          "primary_accuracy": 0.36538461538461536,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "21": {
+          "primary_correct": 23,
+          "primary_n": 52,
+          "primary_accuracy": 0.4423076923076923,
+          "paid_clue_pairs_correct": 0,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.0
+        },
+        "22": {
+          "primary_correct": 24,
+          "primary_n": 52,
+          "primary_accuracy": 0.46153846153846156,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "23": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        }
+      },
+      "identity": {
+        "model": "Qwen/Qwen3-8B",
+        "config": "p1_think",
+        "raw": "r6a_colab_8b14b/raw/8B.jsonl",
+        "raw_sha256": "a84dce8e829aefb5b286b171b6a4b4ae2ced706b1350a97839a163be7d9bfb3d",
+        "summary_sha256": "2648447cf813d787abf2ad296bcf7a1ae0fb74b655fd071b4e6208599e24f322",
+        "readings": "r6a_colab_8b14b/perception/8b/p1_think/readings.jsonl",
+        "readings_sha256": "2892defe9e6e74fcef1f6e5b2e73fcb9c6bb2cfb881783acf81ffd25f7654efb"
+      }
+    },
+    "8b/p1_think_cal": {
+      "totals": {
+        "primary_correct": 788,
+        "primary_n": 1248,
+        "paid_clue_pairs_correct": 58,
+        "paid_clue_pairs": 96
+      },
+      "blocks": {
+        "0": {
+          "primary_correct": 36,
+          "primary_n": 52,
+          "primary_accuracy": 0.6923076923076923,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "1": {
+          "primary_correct": 45,
+          "primary_n": 52,
+          "primary_accuracy": 0.8653846153846154,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "2": {
+          "primary_correct": 40,
+          "primary_n": 52,
+          "primary_accuracy": 0.7692307692307693,
+          "paid_clue_pairs_correct": 4,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 1.0
+        },
+        "3": {
+          "primary_correct": 38,
+          "primary_n": 52,
+          "primary_accuracy": 0.7307692307692307,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "4": {
+          "primary_correct": 33,
+          "primary_n": 52,
+          "primary_accuracy": 0.6346153846153846,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "5": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "6": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "7": {
+          "primary_correct": 26,
+          "primary_n": 52,
+          "primary_accuracy": 0.5,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "8": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "9": {
+          "primary_correct": 25,
+          "primary_n": 52,
+          "primary_accuracy": 0.4807692307692308,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "10": {
+          "primary_correct": 25,
+          "primary_n": 52,
+          "primary_accuracy": 0.4807692307692308,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "11": {
+          "primary_correct": 34,
+          "primary_n": 52,
+          "primary_accuracy": 0.6538461538461539,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "12": {
+          "primary_correct": 36,
+          "primary_n": 52,
+          "primary_accuracy": 0.6923076923076923,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "13": {
+          "primary_correct": 44,
+          "primary_n": 52,
+          "primary_accuracy": 0.8461538461538461,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "14": {
+          "primary_correct": 41,
+          "primary_n": 52,
+          "primary_accuracy": 0.7884615384615384,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "15": {
+          "primary_correct": 37,
+          "primary_n": 52,
+          "primary_accuracy": 0.7115384615384616,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "16": {
+          "primary_correct": 33,
+          "primary_n": 52,
+          "primary_accuracy": 0.6346153846153846,
+          "paid_clue_pairs_correct": 1,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.25
+        },
+        "17": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "18": {
+          "primary_correct": 31,
+          "primary_n": 52,
+          "primary_accuracy": 0.5961538461538461,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "19": {
+          "primary_correct": 28,
+          "primary_n": 52,
+          "primary_accuracy": 0.5384615384615384,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "20": {
+          "primary_correct": 30,
+          "primary_n": 52,
+          "primary_accuracy": 0.5769230769230769,
+          "paid_clue_pairs_correct": 3,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.75
+        },
+        "21": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "22": {
+          "primary_correct": 29,
+          "primary_n": 52,
+          "primary_accuracy": 0.5576923076923077,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        },
+        "23": {
+          "primary_correct": 33,
+          "primary_n": 52,
+          "primary_accuracy": 0.6346153846153846,
+          "paid_clue_pairs_correct": 2,
+          "paid_clue_pairs": 4,
+          "paid_clue_pair_rate": 0.5
+        }
+      },
+      "identity": {
+        "model": "Qwen/Qwen3-8B",
+        "config": "p1_think_cal",
+        "raw": "r6a_colab_8b14b/raw/8B.jsonl",
+        "raw_sha256": "a84dce8e829aefb5b286b171b6a4b4ae2ced706b1350a97839a163be7d9bfb3d",
+        "summary_sha256": "2648447cf813d787abf2ad296bcf7a1ae0fb74b655fd071b4e6208599e24f322",
+        "readings": "r6a_colab_8b14b/perception/8b/p1_think_cal/readings.jsonl",
+        "readings_sha256": "41d302740929e7bca7f01afdc8ac6840ef6ef6ecd5723811d5ee08e7fd222363"
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "left": "4b/p0",
+      "right": "1.7b/p0",
+      "metrics": {
+        "primary_accuracy": {
+          "n": 24,
+          "left_mean": 0.5336538461538461,
+          "right_mean": 0.4511217948717949,
+          "delta": 0.08253205128205128,
+          "ci95": [
+            0.05208333333333334,
+            0.11217948717948718
+          ],
+          "positive": 19,
+          "negative": 3,
+          "ties": 2
+        },
+        "paid_clue_pair_rate": {
+          "n": 24,
+          "left_mean": 0.20833333333333334,
+          "right_mean": 0.15625,
+          "delta": 0.052083333333333336,
+          "ci95": [
+            -0.03125,
+            0.13541666666666666
+          ],
+          "positive": 10,
+          "negative": 6,
+          "ties": 8
+        }
+      }
+    },
+    {
+      "left": "8b/p0",
+      "right": "4b/p0",
+      "metrics": {
+        "primary_accuracy": {
+          "n": 24,
+          "left_mean": 0.5072115384615384,
+          "right_mean": 0.5336538461538461,
+          "delta": -0.026442307692307706,
+          "ci95": [
+            -0.05448717948717949,
+            0.0008012820512820346
+          ],
+          "positive": 8,
+          "negative": 14,
+          "ties": 2
+        },
+        "paid_clue_pair_rate": {
+          "n": 24,
+          "left_mean": 0.08333333333333333,
+          "right_mean": 0.20833333333333334,
+          "delta": -0.125,
+          "ci95": [
+            -0.1875,
+            -0.07291666666666667
+          ],
+          "positive": 0,
+          "negative": 11,
+          "ties": 13
+        }
+      }
+    },
+    {
+      "left": "8b/p1_cal",
+      "right": "8b/p0",
+      "metrics": {
+        "primary_accuracy": {
+          "n": 24,
+          "left_mean": 0.5969551282051282,
+          "right_mean": 0.5072115384615384,
+          "delta": 0.08974358974358974,
+          "ci95": [
+            0.06490384615384616,
+            0.11538461538461538
+          ],
+          "positive": 23,
+          "negative": 1,
+          "ties": 0
+        },
+        "paid_clue_pair_rate": {
+          "n": 24,
+          "left_mean": 0.3333333333333333,
+          "right_mean": 0.08333333333333333,
+          "delta": 0.25,
+          "ci95": [
+            0.1875,
+            0.3125
+          ],
+          "positive": 20,
+          "negative": 0,
+          "ties": 4
+        }
+      }
+    },
+    {
+      "left": "8b/p1_think",
+      "right": "8b/p0",
+      "metrics": {
+        "primary_accuracy": {
+          "n": 24,
+          "left_mean": 0.4607371794871795,
+          "right_mean": 0.5072115384615384,
+          "delta": -0.04647435897435896,
+          "ci95": [
+            -0.06730769230769229,
+            -0.026442307692307685
+          ],
+          "positive": 3,
+          "negative": 19,
+          "ties": 2
+        },
+        "paid_clue_pair_rate": {
+          "n": 24,
+          "left_mean": 0.08333333333333333,
+          "right_mean": 0.08333333333333333,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "ties": 24
+        }
+      }
+    },
+    {
+      "left": "8b/p1_think_cal",
+      "right": "8b/p0",
+      "metrics": {
+        "primary_accuracy": {
+          "n": 24,
+          "left_mean": 0.6314102564102564,
+          "right_mean": 0.5072115384615384,
+          "delta": 0.12419871794871795,
+          "ci95": [
+            0.08974358974358976,
+            0.15625
+          ],
+          "positive": 22,
+          "negative": 1,
+          "ties": 1
+        },
+        "paid_clue_pair_rate": {
+          "n": 24,
+          "left_mean": 0.6041666666666666,
+          "right_mean": 0.08333333333333333,
+          "delta": 0.5208333333333334,
+          "ci95": [
+            0.4583333333333333,
+            0.59375
+          ],
+          "positive": 24,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2625 @@
+{
+  "method": "unmasked full-vocabulary straight-through Gumbel; hash-to-four spiking relay",
+  "vocab": 49152,
+  "anchor_tokens": {
+    " red": 2382,
+    " blue": 4461,
+    " green": 2654,
+    " gold": 4231
+  },
+  "carrier": [
+    12.676019668579102,
+    13.067031860351562,
+    13.600863456726074,
+    13.847227096557617
+  ],
+  "train_sources": 96,
+  "test_sources": 192,
+  "unique_train_sources": 96,
+  "unique_test_sources": 192,
+  "train_logged_interactions": 384,
+  "heldout_worlds": 24,
+  "train_updates": 170,
+  "batch_size": 24,
+  "gradient_samples_per_arm": 4080,
+  "trainable_per_arm": 4622,
+  "packet_bits": 2,
+  "train_token_accuracy": 0.734375,
+  "test_trajectories_per_block": 32,
+  "targets_per_trajectory": 12,
+  "learning": {
+    "token": [
+      {
+        "step": 0,
+        "reward": 0.009219941683113575,
+        "sender_grad": 0.09172270447015762
+      },
+      {
+        "step": 85,
+        "reward": 0.44176730513572693,
+        "sender_grad": 0.2871949076652527
+      },
+      {
+        "step": 169,
+        "reward": 0.4138251841068268,
+        "sender_grad": 0.2073524296283722
+      }
+    ],
+    "query_mass": [
+      {
+        "step": 0,
+        "reward": -0.03687974438071251,
+        "sender_grad": 0.14266200363636017
+      },
+      {
+        "step": 85,
+        "reward": 0.3170843720436096,
+        "sender_grad": 0.3879450559616089
+      },
+      {
+        "step": 169,
+        "reward": 0.43436551094055176,
+        "sender_grad": 0.24244491755962372
+      }
+    ],
+    "query_direct": [
+      {
+        "step": 0,
+        "reward": -0.027659809216856956,
+        "sender_grad": 1.0469448566436768
+      },
+      {
+        "step": 85,
+        "reward": 0.8684455752372742,
+        "sender_grad": 0.08898527920246124
+      },
+      {
+        "step": 169,
+        "reward": 0.9508079886436462,
+        "sender_grad": 0.1181870847940445
+      }
+    ]
+  },
+  "information": {
+    "native": {
+      "raw_id_unique": 2,
+      "channels_used": 1,
+      "raw_id_state_mi_bits": 0.028840488458803184,
+      "channel_state_mi_bits": 0.0,
+      "raw_id_null_mean": 0.0051905684890066785,
+      "channel_null_mean": 0.0,
+      "permutation_p_raw": 0.001953125,
+      "permutation_p_channel": 1.0,
+      "fraction_anchor_ids": 0.0
+    },
+    "before_token": {
+      "raw_id_unique": 5,
+      "channels_used": 4,
+      "raw_id_state_mi_bits": 0.05843578703209399,
+      "channel_state_mi_bits": 0.047113878200589404,
+      "raw_id_null_mean": 0.04214141274631499,
+      "channel_null_mean": 0.029456134978359038,
+      "permutation_p_raw": 0.03515625,
+      "permutation_p_channel": 0.009765625,
+      "fraction_anchor_ids": 0.0
+    },
+    "token": {
+      "raw_id_unique": 5,
+      "channels_used": 3,
+      "raw_id_state_mi_bits": 0.2092558422751923,
+      "channel_state_mi_bits": 0.13447053550223062,
+      "raw_id_null_mean": 0.03864102942601848,
+      "channel_null_mean": 0.023458268829382158,
+      "permutation_p_raw": 0.001953125,
+      "permutation_p_channel": 0.001953125,
+      "fraction_anchor_ids": 0.0
+    }
+  },
+  "summary": {
+    "native": {
+      "accuracy": 0.5,
+      "hvs": 0.37261284722222215,
+      "familiar_accuracy": 0.5,
+      "new_phrase_accuracy": 0.5,
+      "deaths": 645,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4557291666666667,
+          "deaths": 24
+        },
+        {
+          "block": 2,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4088541666666667,
+          "deaths": 26
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 28
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 5,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.390625,
+          "deaths": 28
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3932291666666667,
+          "deaths": 27
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 25
+        },
+        {
+          "block": 8,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.296875,
+          "deaths": 29
+        },
+        {
+          "block": 9,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3255208333333333,
+          "deaths": 28
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3828125,
+          "deaths": 25
+        },
+        {
+          "block": 12,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 13,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3541666666666667,
+          "deaths": 29
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 27
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 26
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3671875,
+          "deaths": 25
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 27
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.40625,
+          "deaths": 26
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 22,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 25
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 26
+        }
+      ]
+    },
+    "before_token": {
+      "accuracy": 0.4635416666666667,
+      "hvs": 0.3492838541666667,
+      "familiar_accuracy": 0.4583333333333333,
+      "new_phrase_accuracy": 0.46875,
+      "deaths": 672,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2421875,
+          "deaths": 30
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3307291666666667,
+          "deaths": 30
+        },
+        {
+          "block": 2,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4869791666666667,
+          "deaths": 23
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3255208333333333,
+          "deaths": 28
+        },
+        {
+          "block": 4,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2890625,
+          "deaths": 30
+        },
+        {
+          "block": 5,
+          "accuracy": 0.3125,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2526041666666667,
+          "deaths": 31
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3307291666666667,
+          "deaths": 29
+        },
+        {
+          "block": 7,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.20572916666666666,
+          "deaths": 30
+        },
+        {
+          "block": 8,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.515625,
+          "deaths": 21
+        },
+        {
+          "block": 9,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4270833333333333,
+          "deaths": 28
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4348958333333333,
+          "deaths": 25
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 27
+        },
+        {
+          "block": 12,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.2604166666666667,
+          "deaths": 31
+        },
+        {
+          "block": 13,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 29
+        },
+        {
+          "block": 14,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 29
+        },
+        {
+          "block": 15,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3046875,
+          "deaths": 29
+        },
+        {
+          "block": 16,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.22395833333333334,
+          "deaths": 29
+        },
+        {
+          "block": 17,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2682291666666667,
+          "deaths": 31
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4088541666666667,
+          "deaths": 26
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3776041666666667,
+          "deaths": 27
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4739583333333333,
+          "deaths": 25
+        },
+        {
+          "block": 21,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3671875,
+          "deaths": 30
+        },
+        {
+          "block": 22,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 29
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4453125,
+          "deaths": 25
+        }
+      ]
+    },
+    "before_query_mass": {
+      "accuracy": 0.4270833333333333,
+      "hvs": 0.3023003472222222,
+      "familiar_accuracy": 0.4114583333333333,
+      "new_phrase_accuracy": 0.4427083333333333,
+      "deaths": 692,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 1,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2265625,
+          "deaths": 31
+        },
+        {
+          "block": 2,
+          "accuracy": 0.5625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.625,
+          "hvs": 0.5052083333333334,
+          "deaths": 21
+        },
+        {
+          "block": 3,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.28125,
+          "deaths": 29
+        },
+        {
+          "block": 4,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2734375,
+          "deaths": 29
+        },
+        {
+          "block": 5,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.390625,
+          "deaths": 28
+        },
+        {
+          "block": 6,
+          "accuracy": 0.25,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.13541666666666666,
+          "deaths": 32
+        },
+        {
+          "block": 7,
+          "accuracy": 0.3125,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.140625,
+          "deaths": 31
+        },
+        {
+          "block": 8,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.19010416666666666,
+          "deaths": 31
+        },
+        {
+          "block": 9,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.3411458333333333,
+          "deaths": 31
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4348958333333333,
+          "deaths": 25
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.2864583333333333,
+          "deaths": 29
+        },
+        {
+          "block": 12,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 13,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2838541666666667,
+          "deaths": 31
+        },
+        {
+          "block": 14,
+          "accuracy": 0.3125,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.25,
+          "deaths": 30
+        },
+        {
+          "block": 15,
+          "accuracy": 0.1875,
+          "familiar_accuracy": 0.125,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.10677083333333333,
+          "deaths": 32
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 28
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 27
+        },
+        {
+          "block": 19,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.23958333333333334,
+          "deaths": 31
+        },
+        {
+          "block": 20,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3359375,
+          "deaths": 30
+        },
+        {
+          "block": 21,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.2734375,
+          "deaths": 31
+        },
+        {
+          "block": 22,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.375,
+          "hvs": 0.2942708333333333,
+          "deaths": 30
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4453125,
+          "deaths": 25
+        }
+      ]
+    },
+    "before_query_direct": {
+      "accuracy": 0.5,
+      "hvs": 0.37055121527777773,
+      "familiar_accuracy": 0.5,
+      "new_phrase_accuracy": 0.5,
+      "deaths": 642,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3776041666666667,
+          "deaths": 26
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.28125,
+          "deaths": 27
+        },
+        {
+          "block": 2,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4479166666666667,
+          "deaths": 22
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4270833333333333,
+          "deaths": 23
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.34375,
+          "deaths": 28
+        },
+        {
+          "block": 5,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3307291666666667,
+          "deaths": 28
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4270833333333333,
+          "deaths": 25
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3932291666666667,
+          "deaths": 26
+        },
+        {
+          "block": 8,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3671875,
+          "deaths": 25
+        },
+        {
+          "block": 9,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3046875,
+          "deaths": 29
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4583333333333333,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3645833333333333,
+          "deaths": 28
+        },
+        {
+          "block": 12,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4296875,
+          "deaths": 25
+        },
+        {
+          "block": 13,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 28
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.24479166666666666,
+          "deaths": 30
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 28
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.296875,
+          "deaths": 30
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4010416666666667,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4739583333333333,
+          "deaths": 24
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3567708333333333,
+          "deaths": 28
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3307291666666667,
+          "deaths": 27
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4583333333333333,
+          "deaths": 25
+        },
+        {
+          "block": 22,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 27
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.2630208333333333,
+          "deaths": 31
+        }
+      ]
+    },
+    "token": {
+      "accuracy": 0.5598958333333334,
+      "hvs": 0.4638671875,
+      "familiar_accuracy": 0.5572916666666666,
+      "new_phrase_accuracy": 0.5625,
+      "deaths": 560,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.75,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.7578125,
+          "deaths": 13
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4557291666666667,
+          "deaths": 24
+        },
+        {
+          "block": 2,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.5546875,
+          "deaths": 18
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 28
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 5,
+          "accuracy": 0.75,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.7734375,
+          "deaths": 10
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3932291666666667,
+          "deaths": 27
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 25
+        },
+        {
+          "block": 8,
+          "accuracy": 0.75,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.6848958333333334,
+          "deaths": 15
+        },
+        {
+          "block": 9,
+          "accuracy": 0.5625,
+          "familiar_accuracy": 0.625,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4791666666666667,
+          "deaths": 22
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3828125,
+          "deaths": 25
+        },
+        {
+          "block": 12,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.5208333333333334,
+          "deaths": 20
+        },
+        {
+          "block": 13,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.5104166666666666,
+          "deaths": 22
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 27
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 26
+        },
+        {
+          "block": 16,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.5703125,
+          "deaths": 20
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 27
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.40625,
+          "deaths": 26
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 22,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.6119791666666666,
+          "deaths": 19
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 26
+        }
+      ]
+    },
+    "query_mass": {
+      "accuracy": 0.5130208333333334,
+      "hvs": 0.3876953125,
+      "familiar_accuracy": 0.5208333333333334,
+      "new_phrase_accuracy": 0.5052083333333334,
+      "deaths": 632,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4557291666666667,
+          "deaths": 24
+        },
+        {
+          "block": 2,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4088541666666667,
+          "deaths": 26
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 28
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 5,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.390625,
+          "deaths": 28
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5625,
+          "familiar_accuracy": 0.625,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4713541666666667,
+          "deaths": 23
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 25
+        },
+        {
+          "block": 8,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4296875,
+          "deaths": 27
+        },
+        {
+          "block": 9,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3255208333333333,
+          "deaths": 28
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3828125,
+          "deaths": 25
+        },
+        {
+          "block": 12,
+          "accuracy": 0.5625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.625,
+          "hvs": 0.4505208333333333,
+          "deaths": 22
+        },
+        {
+          "block": 13,
+          "accuracy": 0.5625,
+          "familiar_accuracy": 0.625,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4244791666666667,
+          "deaths": 26
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 27
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 26
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3671875,
+          "deaths": 25
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 27
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.40625,
+          "deaths": 26
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 22,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 25
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 26
+        }
+      ]
+    },
+    "query_direct": {
+      "accuracy": 0.7265625,
+      "hvs": 0.6998697916666666,
+      "familiar_accuracy": 0.765625,
+      "new_phrase_accuracy": 0.6875,
+      "deaths": 316,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3359375,
+          "deaths": 28
+        },
+        {
+          "block": 1,
+          "accuracy": 0.6875,
+          "familiar_accuracy": 0.625,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.6848958333333334,
+          "deaths": 15
+        },
+        {
+          "block": 2,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.5963541666666666,
+          "deaths": 18
+        },
+        {
+          "block": 3,
+          "accuracy": 0.6875,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.625,
+          "hvs": 0.5598958333333334,
+          "deaths": 19
+        },
+        {
+          "block": 4,
+          "accuracy": 0.8125,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.8541666666666666,
+          "deaths": 6
+        },
+        {
+          "block": 5,
+          "accuracy": 0.6875,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.6197916666666666,
+          "deaths": 15
+        },
+        {
+          "block": 6,
+          "accuracy": 0.75,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.7265625,
+          "deaths": 14
+        },
+        {
+          "block": 7,
+          "accuracy": 0.75,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.6953125,
+          "deaths": 15
+        },
+        {
+          "block": 8,
+          "accuracy": 0.75,
+          "familiar_accuracy": 1.0,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.7708333333333334,
+          "deaths": 10
+        },
+        {
+          "block": 9,
+          "accuracy": 0.75,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.625,
+          "hvs": 0.8046875,
+          "deaths": 7
+        },
+        {
+          "block": 10,
+          "accuracy": 0.6875,
+          "familiar_accuracy": 0.625,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.6432291666666666,
+          "deaths": 18
+        },
+        {
+          "block": 11,
+          "accuracy": 0.8125,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.8151041666666666,
+          "deaths": 8
+        },
+        {
+          "block": 12,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.5416666666666666,
+          "deaths": 20
+        },
+        {
+          "block": 13,
+          "accuracy": 0.875,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.875,
+          "hvs": 0.9557291666666666,
+          "deaths": 2
+        },
+        {
+          "block": 14,
+          "accuracy": 0.875,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.875,
+          "hvs": 0.9010416666666666,
+          "deaths": 4
+        },
+        {
+          "block": 15,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.5755208333333334,
+          "deaths": 19
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5625,
+          "familiar_accuracy": 0.625,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4635416666666667,
+          "deaths": 21
+        },
+        {
+          "block": 17,
+          "accuracy": 0.875,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.875,
+          "hvs": 0.875,
+          "deaths": 5
+        },
+        {
+          "block": 18,
+          "accuracy": 0.6875,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.875,
+          "hvs": 0.6484375,
+          "deaths": 15
+        },
+        {
+          "block": 19,
+          "accuracy": 0.8125,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.875,
+          "hvs": 0.7890625,
+          "deaths": 8
+        },
+        {
+          "block": 20,
+          "accuracy": 0.875,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.875,
+          "hvs": 0.9348958333333334,
+          "deaths": 2
+        },
+        {
+          "block": 21,
+          "accuracy": 0.75,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.7161458333333334,
+          "deaths": 16
+        },
+        {
+          "block": 22,
+          "accuracy": 0.6875,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.6666666666666666,
+          "deaths": 16
+        },
+        {
+          "block": 23,
+          "accuracy": 0.6875,
+          "familiar_accuracy": 0.875,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.6223958333333334,
+          "deaths": 15
+        }
+      ]
+    },
+    "token_swap": {
+      "accuracy": 0.4973958333333333,
+      "hvs": 0.3702256944444445,
+      "familiar_accuracy": 0.4947916666666667,
+      "new_phrase_accuracy": 0.5,
+      "deaths": 640,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.22916666666666666,
+          "deaths": 30
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4557291666666667,
+          "deaths": 24
+        },
+        {
+          "block": 2,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.75,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.5546875,
+          "deaths": 18
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 28
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 5,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.21614583333333334,
+          "deaths": 32
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3932291666666667,
+          "deaths": 27
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 25
+        },
+        {
+          "block": 8,
+          "accuracy": 0.625,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.75,
+          "hvs": 0.4973958333333333,
+          "deaths": 22
+        },
+        {
+          "block": 9,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.24739583333333334,
+          "deaths": 30
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3828125,
+          "deaths": 25
+        },
+        {
+          "block": 12,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3567708333333333,
+          "deaths": 27
+        },
+        {
+          "block": 13,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3776041666666667,
+          "deaths": 28
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 27
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 26
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 26
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 27
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.40625,
+          "deaths": 26
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 22,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3984375,
+          "deaths": 26
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 26
+        }
+      ]
+    },
+    "token_opposite": {
+      "accuracy": 0.4401041666666667,
+      "hvs": 0.3166232638888889,
+      "familiar_accuracy": 0.4427083333333333,
+      "new_phrase_accuracy": 0.4375,
+      "deaths": 678,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.25,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.1796875,
+          "deaths": 31
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4557291666666667,
+          "deaths": 24
+        },
+        {
+          "block": 2,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.296875,
+          "deaths": 30
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 28
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 5,
+          "accuracy": 0.25,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.15364583333333334,
+          "deaths": 32
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3932291666666667,
+          "deaths": 27
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 25
+        },
+        {
+          "block": 8,
+          "accuracy": 0.25,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.1171875,
+          "deaths": 31
+        },
+        {
+          "block": 9,
+          "accuracy": 0.4375,
+          "familiar_accuracy": 0.375,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.2421875,
+          "deaths": 30
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3828125,
+          "deaths": 25
+        },
+        {
+          "block": 12,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.2708333333333333,
+          "deaths": 31
+        },
+        {
+          "block": 13,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.25,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.23697916666666666,
+          "deaths": 31
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 27
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 26
+        },
+        {
+          "block": 16,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.18229166666666666,
+          "deaths": 30
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 27
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.40625,
+          "deaths": 26
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 22,
+          "accuracy": 0.375,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.25,
+          "hvs": 0.25,
+          "deaths": 31
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 26
+        }
+      ]
+    },
+    "native_trained_reader": {
+      "accuracy": 0.5,
+      "hvs": 0.37261284722222215,
+      "familiar_accuracy": 0.5,
+      "new_phrase_accuracy": 0.5,
+      "deaths": 645,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4557291666666667,
+          "deaths": 24
+        },
+        {
+          "block": 2,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4088541666666667,
+          "deaths": 26
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 28
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.328125,
+          "deaths": 28
+        },
+        {
+          "block": 5,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.390625,
+          "deaths": 28
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3932291666666667,
+          "deaths": 27
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 25
+        },
+        {
+          "block": 8,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.296875,
+          "deaths": 29
+        },
+        {
+          "block": 9,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3255208333333333,
+          "deaths": 28
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3828125,
+          "deaths": 25
+        },
+        {
+          "block": 12,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 26
+        },
+        {
+          "block": 13,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3541666666666667,
+          "deaths": 29
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 27
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 26
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3671875,
+          "deaths": 25
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3489583333333333,
+          "deaths": 27
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.40625,
+          "deaths": 26
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3463541666666667,
+          "deaths": 30
+        },
+        {
+          "block": 22,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 25
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3385416666666667,
+          "deaths": 26
+        }
+      ]
+    },
+    "token_zero": {
+      "accuracy": 0.5,
+      "hvs": 0.3815104166666667,
+      "familiar_accuracy": 0.5,
+      "new_phrase_accuracy": 0.5,
+      "deaths": 640,
+      "blocks": [
+        {
+          "block": 0,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4817708333333333,
+          "deaths": 23
+        },
+        {
+          "block": 1,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.2994791666666667,
+          "deaths": 30
+        },
+        {
+          "block": 2,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4401041666666667,
+          "deaths": 24
+        },
+        {
+          "block": 3,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3229166666666667,
+          "deaths": 26
+        },
+        {
+          "block": 4,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4479166666666667,
+          "deaths": 22
+        },
+        {
+          "block": 5,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3880208333333333,
+          "deaths": 28
+        },
+        {
+          "block": 6,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.2864583333333333,
+          "deaths": 31
+        },
+        {
+          "block": 7,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 25
+        },
+        {
+          "block": 8,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3567708333333333,
+          "deaths": 29
+        },
+        {
+          "block": 9,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3255208333333333,
+          "deaths": 28
+        },
+        {
+          "block": 10,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4817708333333333,
+          "deaths": 26
+        },
+        {
+          "block": 11,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3411458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 12,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4036458333333333,
+          "deaths": 26
+        },
+        {
+          "block": 13,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 27
+        },
+        {
+          "block": 14,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.296875,
+          "deaths": 30
+        },
+        {
+          "block": 15,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.2994791666666667,
+          "deaths": 28
+        },
+        {
+          "block": 16,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.359375,
+          "deaths": 27
+        },
+        {
+          "block": 17,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3697916666666667,
+          "deaths": 28
+        },
+        {
+          "block": 18,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4739583333333333,
+          "deaths": 26
+        },
+        {
+          "block": 19,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.375,
+          "deaths": 27
+        },
+        {
+          "block": 20,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4322916666666667,
+          "deaths": 25
+        },
+        {
+          "block": 21,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4557291666666667,
+          "deaths": 26
+        },
+        {
+          "block": 22,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.3567708333333333,
+          "deaths": 26
+        },
+        {
+          "block": 23,
+          "accuracy": 0.5,
+          "familiar_accuracy": 0.5,
+          "new_phrase_accuracy": 0.5,
+          "hvs": 0.4166666666666667,
+          "deaths": 26
+        }
+      ]
+    }
+  },
+  "paired": {
+    "token_minus_query_mass": {
+      "delta": 0.076171875,
+      "ci95": [
+        0.028645833333333332,
+        0.1303168402777778
+      ],
+      "blocks_ge_005": 9,
+      "passes_point_threshold": true,
+      "passes_lower_bound": false,
+      "block_deltas": [
+        0.4296875,
+        0.0,
+        0.14583333333333331,
+        0.0,
+        0.0,
+        0.3828125,
+        -0.078125,
+        0.0,
+        0.25520833333333337,
+        0.15364583333333337,
+        0.0,
+        0.0,
+        0.07031250000000006,
+        0.08593749999999994,
+        0.0,
+        0.0,
+        0.203125,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.17968749999999994,
+        0.0
+      ]
+    },
+    "token_minus_query_direct": {
+      "delta": -0.23600260416666666,
+      "ci95": [
+        -0.32638888888888884,
+        -0.136933051215278
+      ],
+      "blocks_ge_005": 3,
+      "passes_point_threshold": false,
+      "passes_lower_bound": false,
+      "block_deltas": [
+        0.421875,
+        -0.22916666666666669,
+        -0.04166666666666663,
+        -0.21093750000000006,
+        -0.5260416666666666,
+        0.15364583333333337,
+        -0.3333333333333333,
+        -0.3203125,
+        -0.0859375,
+        -0.3255208333333333,
+        -0.21093749999999994,
+        -0.43229166666666663,
+        -0.02083333333333326,
+        -0.4453125,
+        -0.5130208333333333,
+        -0.20052083333333337,
+        0.10677083333333331,
+        -0.4713541666666667,
+        -0.2994791666666667,
+        -0.3828125,
+        -0.5885416666666667,
+        -0.3697916666666667,
+        -0.0546875,
+        -0.2838541666666667
+      ]
+    },
+    "token_minus_token_swap": {
+      "delta": 0.09364149305555554,
+      "ci95": [
+        0.03559027777777777,
+        0.16265462239583311
+      ],
+      "blocks_ge_005": 8,
+      "passes_point_threshold": true,
+      "passes_lower_bound": false,
+      "block_deltas": [
+        0.5286458333333334,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5572916666666666,
+        0.0,
+        0.0,
+        0.18750000000000006,
+        0.23177083333333334,
+        0.0,
+        0.0,
+        0.16406250000000006,
+        0.13281249999999994,
+        0.0,
+        0.0,
+        0.23177083333333331,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.21354166666666663,
+        0.0
+      ]
+    },
+    "token_minus_token_zero": {
+      "delta": 0.08235677083333333,
+      "ci95": [
+        0.028428819444444458,
+        0.13845486111111113
+      ],
+      "blocks_ge_005": 13,
+      "passes_point_threshold": true,
+      "passes_lower_bound": false,
+      "block_deltas": [
+        0.2760416666666667,
+        0.15625,
+        0.11458333333333331,
+        0.02604166666666663,
+        -0.11979166666666669,
+        0.3854166666666667,
+        0.10677083333333337,
+        0.005208333333333315,
+        0.32812500000000006,
+        0.15364583333333337,
+        -0.04947916666666663,
+        0.041666666666666685,
+        0.11718750000000006,
+        0.13541666666666663,
+        0.09114583333333331,
+        0.07552083333333331,
+        0.2109375,
+        0.03385416666666663,
+        -0.125,
+        0.03125,
+        -0.0859375,
+        -0.109375,
+        0.2552083333333333,
+        -0.078125
+      ]
+    },
+    "token_minus_token_opposite": {
+      "delta": 0.14724392361111113,
+      "ci95": [
+        0.06781412760416666,
+        0.23492024739583311
+      ],
+      "blocks_ge_005": 9,
+      "passes_point_threshold": true,
+      "passes_lower_bound": true,
+      "block_deltas": [
+        0.578125,
+        0.0,
+        0.2578125,
+        0.0,
+        0.0,
+        0.6197916666666666,
+        0.0,
+        0.0,
+        0.5677083333333334,
+        0.23697916666666669,
+        0.0,
+        0.0,
+        0.25000000000000006,
+        0.2734375,
+        0.0,
+        0.0,
+        0.38802083333333337,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.36197916666666663,
+        0.0
+      ]
+    },
+    "token_minus_before_token": {
+      "delta": 0.11458333333333333,
+      "ci95": [
+        0.053819444444444454,
+        0.18326822916666666
+      ],
+      "blocks_ge_005": 14,
+      "passes_point_threshold": true,
+      "passes_lower_bound": true,
+      "block_deltas": [
+        0.515625,
+        0.125,
+        0.06770833333333331,
+        0.0234375,
+        0.0390625,
+        0.5208333333333333,
+        0.0625,
+        0.16927083333333334,
+        0.16927083333333337,
+        0.05208333333333337,
+        -0.0026041666666666297,
+        0.044270833333333315,
+        0.2604166666666667,
+        0.16406249999999994,
+        0.04947916666666663,
+        0.0703125,
+        0.34635416666666663,
+        0.13541666666666663,
+        -0.05989583333333337,
+        0.028645833333333315,
+        -0.12760416666666663,
+        -0.020833333333333315,
+        0.22395833333333331,
+        -0.10677083333333331
+      ]
+    }
+  },
+  "token_counts_by_state": {
+    "native": {
+      "0": {
+        "330": 9,
+        "198": 39
+      },
+      "1": {
+        "198": 46,
+        "330": 2
+      },
+      "2": {
+        "330": 10,
+        "198": 38
+      },
+      "3": {
+        "198": 40,
+        "330": 8
+      }
+    },
+    "before_token": {
+      "0": {
+        "13581": 43,
+        "10062": 5
+      },
+      "1": {
+        "10062": 7,
+        "13581": 41
+      },
+      "2": {
+        "10062": 8,
+        "13581": 36,
+        "6920": 2,
+        "27491": 1,
+        "3950": 1
+      },
+      "3": {
+        "10062": 10,
+        "13581": 36,
+        "3950": 2
+      }
+    },
+    "token": {
+      "0": {
+        "3950": 12,
+        "4910": 30,
+        "10062": 6
+      },
+      "1": {
+        "10062": 11,
+        "4910": 34,
+        "3950": 3
+      },
+      "2": {
+        "10062": 7,
+        "4910": 32,
+        "3950": 9
+      },
+      "3": {
+        "6920": 11,
+        "3950": 9,
+        "4910": 27,
+        "13581": 1
+      }
+    }
+  },
+  "observed_token_text": {
+    "27491": " Pink",
+    "198": "\n",
+    "6920": " Gold",
+    "330": " A",
+    "13581": " Yellow",
+    "10062": " Blue",
+    "3950": " Red",
+    "4910": " Green"
+  },
+  "sources_sha256": "147ec5c774ceb009f340d80dd8143336f3d38393949be7461157d1bf7b39e8e1"
+}

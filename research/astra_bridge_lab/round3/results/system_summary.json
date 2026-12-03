@@ -1,0 +1,1285 @@
+{
+  "groups": {
+    "5": {
+      "gpu": {
+        "trials": [
+          "r1_5_gpu",
+          "r2_5_gpu"
+        ],
+        "periods": {
+          "all": {
+            "n": 20000,
+            "host_service_ms": {
+              "n": 20000,
+              "p50": 0.131,
+              "p95": 0.4376049999999999,
+              "p99": 0.8805189999999969,
+              "max": 5.4575,
+              "over_1ms": 139,
+              "over_1ms_fraction": 0.00695
+            },
+            "event_ms": {
+              "n": 20000,
+              "p50": 0.06758400052785873,
+              "p95": 0.28672000765800476,
+              "p99": 0.5128329384326882,
+              "max": 5.3534722328186035,
+              "over_1ms": 68,
+              "over_1ms_fraction": 0.0034
+            },
+            "spike_count_max": 25688,
+            "measured_hz": 7.7764735,
+            "mean_sync_fraction": 0.0077764735,
+            "peak_sync_fraction": 0.25688,
+            "start_phase_ms": {
+              "n": 20000,
+              "p50": 0.1948,
+              "p95": 0.4816049999999999,
+              "p99": 2.9396699999999725,
+              "max": 13.4749,
+              "over_1ms": 259,
+              "over_1ms_fraction": 0.01295
+            },
+            "finish_minus_deadline_ms": {
+              "n": 20000,
+              "p50": -0.5948,
+              "p95": -0.1834,
+              "p99": 2.9391699999999727,
+              "max": 13.4736,
+              "over_1ms": 255,
+              "over_1ms_fraction": 0.01275
+            },
+            "deadline_misses": 562,
+            "deadline_miss_fraction": 0.0281
+          },
+          "burst": {
+            "n": 200,
+            "host_service_ms": {
+              "n": 200,
+              "p50": 0.53355,
+              "p95": 4.442130000000001,
+              "p99": 5.389861,
+              "max": 5.4575,
+              "over_1ms": 67,
+              "over_1ms_fraction": 0.335
+            },
+            "event_ms": {
+              "n": 200,
+              "p50": 0.4724159985780716,
+              "p95": 4.357375812530517,
+              "p99": 5.279242143630981,
+              "max": 5.3534722328186035,
+              "over_1ms": 61,
+              "over_1ms_fraction": 0.305
+            },
+            "spike_count_max": 25688,
+            "measured_hz": 252.70465,
+            "mean_sync_fraction": 0.25270465,
+            "peak_sync_fraction": 0.25688,
+            "start_phase_ms": {
+              "n": 200,
+              "p50": 0.32855,
+              "p95": 9.795994999999998,
+              "p99": 10.813863999999997,
+              "max": 11.3822,
+              "over_1ms": 48,
+              "over_1ms_fraction": 0.24
+            },
+            "finish_minus_deadline_ms": {
+              "n": 200,
+              "p50": -0.05655,
+              "p95": 11.865159999999998,
+              "p99": 12.885280999999997,
+              "max": 13.4736,
+              "over_1ms": 60,
+              "over_1ms_fraction": 0.3
+            },
+            "deadline_misses": 86,
+            "deadline_miss_fraction": 0.43
+          },
+          "nonburst": {
+            "n": 19800,
+            "host_service_ms": {
+              "n": 19800,
+              "p50": 0.12985,
+              "p95": 0.3822,
+              "p99": 0.7607089999999986,
+              "max": 2.8465,
+              "over_1ms": 72,
+              "over_1ms_fraction": 0.0036363636363636364
+            },
+            "event_ms": {
+              "n": 19800,
+              "p50": 0.06745599955320358,
+              "p95": 0.2826240062713623,
+              "p99": 0.4423680007457733,
+              "max": 2.762752056121826,
+              "over_1ms": 7,
+              "over_1ms_fraction": 0.00035353535353535354
+            },
+            "spike_count_max": 18118,
+            "measured_hz": 5.302451515151515,
+            "mean_sync_fraction": 0.005302451515151515,
+            "peak_sync_fraction": 0.18118,
+            "start_phase_ms": {
+              "n": 19800,
+              "p50": 0.1938,
+              "p95": 0.4773049999999999,
+              "p99": 1.472229999999931,
+              "max": 13.4749,
+              "over_1ms": 211,
+              "over_1ms_fraction": 0.010656565656565656
+            },
+            "finish_minus_deadline_ms": {
+              "n": 19800,
+              "p50": -0.5965,
+              "p95": -0.20689000000000016,
+              "p99": 0.8840429999999772,
+              "max": 12.7783,
+              "over_1ms": 195,
+              "over_1ms_fraction": 0.009848484848484848
+            },
+            "deadline_misses": 476,
+            "deadline_miss_fraction": 0.02404040404040404
+          }
+        },
+        "lm": {
+          "requests": 0,
+          "completed": 0,
+          "accepted": 0,
+          "expired": 0,
+          "missed": 0,
+          "status_counts": {},
+          "stale_commits": 0,
+          "ttft_ms": {
+            "n": 0
+          },
+          "tpot_ms": {
+            "n": 0
+          },
+          "lm_service_ms": {
+            "n": 0
+          },
+          "dispatched_to_completion_ms": {
+            "n": 0
+          },
+          "snapshot_to_commit_ms": {
+            "n": 0
+          },
+          "completed_internal_tokens": 0
+        },
+        "memory": {
+          "mem_samples": 653,
+          "mem_max_sample_gap_ms": 32.2002,
+          "host_sampled_peak_MiB": 463.9375,
+          "host_parent_sampled_peak_MiB": 463.9375,
+          "lm_child_sampled_peak_MiB": 0.0,
+          "device_sampled_peak_MiB": 3104.671875,
+          "device_total_MiB": 8192.0,
+          "driver_explicit_body_MiB": [
+            248.03163146972656,
+            248.03163146972656
+          ],
+          "driver_free_change_after_alloc_MiB": [
+            256.0,
+            256.0
+          ]
+        },
+        "audit": {
+          "audit_ticks": 0,
+          "effective_receivers_across_writes": 0,
+          "max_gpu_cpu_abs": 0,
+          "max_gap_to_zero_current_twin": 0,
+          "unchanged_rejection_fixtures": 0
+        },
+        "overlap": {
+          "gpu_ticks_fully_inside_cpu_inference": 0,
+          "gpu_event_ms_inside_cpu": 0.0,
+          "generated_tokens_before_loop_end": 0,
+          "cpu_completions_before_loop_end": 0,
+          "sent_timestamp_after_deadline": 0,
+          "accepted_consuming_launch_started_after_deadline": 0,
+          "accepted_consuming_kernel_sync_after_deadline": 0
+        },
+        "run_seconds": [
+          9.9995167,
+          9.9994484
+        ]
+      },
+      "cpu": {
+        "trials": [
+          "r1_5_cpu",
+          "r2_5_cpu"
+        ],
+        "periods": {
+          "all": {
+            "n": 20000,
+            "host_service_ms": {
+              "n": 20000,
+              "p50": 0.0372,
+              "p95": 0.0714,
+              "p99": 0.11940199999999969,
+              "max": 0.3075,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "start_phase_ms": {
+              "n": 20000,
+              "p50": 0.2438,
+              "p95": 0.49380499999999994,
+              "p99": 0.6066009999999998,
+              "max": 7.1324,
+              "over_1ms": 28,
+              "over_1ms_fraction": 0.0014
+            },
+            "finish_minus_deadline_ms": {
+              "n": 20000,
+              "p50": -0.7216,
+              "p95": -0.4664950000000001,
+              "p99": -0.33719800000000033,
+              "max": 6.2462,
+              "over_1ms": 13,
+              "over_1ms_fraction": 0.00065
+            },
+            "deadline_misses": 31,
+            "deadline_miss_fraction": 0.00155
+          },
+          "burst": {
+            "n": 200,
+            "host_service_ms": {
+              "n": 200,
+              "p50": 0.0374,
+              "p95": 0.12117499999999998,
+              "p99": 0.1372129999999998,
+              "max": 0.1787,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "start_phase_ms": {
+              "n": 200,
+              "p50": 0.25065000000000004,
+              "p95": 0.4913349999999999,
+              "p99": 0.5255399999999999,
+              "max": 0.6115,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "finish_minus_deadline_ms": {
+              "n": 200,
+              "p50": -0.7121999999999999,
+              "p95": -0.46961500000000017,
+              "p99": -0.37266900000000014,
+              "max": -0.2302,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "deadline_misses": 0,
+            "deadline_miss_fraction": 0.0
+          },
+          "nonburst": {
+            "n": 19800,
+            "host_service_ms": {
+              "n": 19800,
+              "p50": 0.0372,
+              "p95": 0.071,
+              "p99": 0.11800099999999983,
+              "max": 0.3075,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "start_phase_ms": {
+              "n": 19800,
+              "p50": 0.2437,
+              "p95": 0.49380499999999994,
+              "p99": 0.6067029999999995,
+              "max": 7.1324,
+              "over_1ms": 28,
+              "over_1ms_fraction": 0.0014141414141414141
+            },
+            "finish_minus_deadline_ms": {
+              "n": 19800,
+              "p50": -0.72185,
+              "p95": -0.4664950000000001,
+              "p99": -0.33698900000000176,
+              "max": 6.2462,
+              "over_1ms": 13,
+              "over_1ms_fraction": 0.0006565656565656566
+            },
+            "deadline_misses": 31,
+            "deadline_miss_fraction": 0.0015656565656565658
+          }
+        },
+        "lm": {
+          "requests": 100,
+          "completed": 100,
+          "accepted": 100,
+          "expired": 0,
+          "missed": 0,
+          "status_counts": {
+            "accepted": 100
+          },
+          "stale_commits": 0,
+          "ttft_ms": {
+            "n": 100,
+            "p50": 58.2243,
+            "p95": 65.45898,
+            "p99": 71.47028800000001,
+            "max": 72.9343,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "tpot_ms": {
+            "n": 100,
+            "p50": 40.9377,
+            "p95": 46.474,
+            "p99": 50.06307800000008,
+            "max": 65.693,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "lm_service_ms": {
+            "n": 100,
+            "p50": 138.90535,
+            "p95": 158.001445,
+            "p99": 172.2202110000001,
+            "max": 191.8926,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "dispatched_to_completion_ms": {
+            "n": 100,
+            "p50": 139.04565000000002,
+            "p95": 158.161135,
+            "p99": 172.3892910000001,
+            "max": 192.1092,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "snapshot_to_commit_ms": {
+            "n": 100,
+            "p50": 139.939,
+            "p95": 158.719325,
+            "p99": 173.5385660000001,
+            "max": 193.2065,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "completed_internal_tokens": 200
+        },
+        "memory": {
+          "mem_samples": 651,
+          "mem_max_sample_gap_ms": 32.3005,
+          "host_sampled_peak_MiB": 1243.1640625,
+          "host_parent_sampled_peak_MiB": 381.22265625,
+          "lm_child_sampled_peak_MiB": 861.94140625,
+          "device_sampled_peak_MiB": 2722.91015625,
+          "device_total_MiB": 8192.0
+        },
+        "audit": {
+          "audit_ticks": 0,
+          "effective_receivers_across_writes": 0,
+          "max_gpu_cpu_abs": 0,
+          "max_gap_to_zero_current_twin": 0,
+          "unchanged_rejection_fixtures": 0
+        },
+        "overlap": {
+          "gpu_ticks_fully_inside_cpu_inference": 0,
+          "gpu_event_ms_inside_cpu": 0.0,
+          "generated_tokens_before_loop_end": 200,
+          "cpu_completions_before_loop_end": 100,
+          "sent_timestamp_after_deadline": 0,
+          "accepted_consuming_launch_started_after_deadline": 0,
+          "accepted_consuming_kernel_sync_after_deadline": 0
+        },
+        "run_seconds": [
+          9.9992789,
+          9.9990217
+        ]
+      },
+      "joint": {
+        "trials": [
+          "r1_5_joint",
+          "r2_5_joint"
+        ],
+        "periods": {
+          "all": {
+            "n": 20000,
+            "host_service_ms": {
+              "n": 20000,
+              "p50": 0.1879,
+              "p95": 0.5175249999999996,
+              "p99": 0.9436379999999939,
+              "max": 5.9296,
+              "over_1ms": 157,
+              "over_1ms_fraction": 0.00785
+            },
+            "event_ms": {
+              "n": 20000,
+              "p50": 0.08191999793052673,
+              "p95": 0.28672000765800476,
+              "p99": 0.5089382410049422,
+              "max": 5.786719799041748,
+              "over_1ms": 69,
+              "over_1ms_fraction": 0.00345
+            },
+            "spike_count_max": 25667,
+            "measured_hz": 7.7764285,
+            "mean_sync_fraction": 0.0077764285,
+            "peak_sync_fraction": 0.25667,
+            "start_phase_ms": {
+              "n": 20000,
+              "p50": 0.1898,
+              "p95": 0.48840999999999984,
+              "p99": 4.8821739999999405,
+              "max": 16.0387,
+              "over_1ms": 346,
+              "over_1ms_fraction": 0.0173
+            },
+            "finish_minus_deadline_ms": {
+              "n": 20000,
+              "p50": -0.5752,
+              "p95": -0.09658500000000023,
+              "p99": 4.789423999999852,
+              "max": 16.0368,
+              "over_1ms": 331,
+              "over_1ms_fraction": 0.01655
+            },
+            "deadline_misses": 759,
+            "deadline_miss_fraction": 0.03795
+          },
+          "burst": {
+            "n": 200,
+            "host_service_ms": {
+              "n": 200,
+              "p50": 0.6093500000000001,
+              "p95": 5.2539349999999985,
+              "p99": 5.551192999999999,
+              "max": 5.9296,
+              "over_1ms": 73,
+              "over_1ms_fraction": 0.365
+            },
+            "event_ms": {
+              "n": 200,
+              "p50": 0.4771520048379898,
+              "p95": 5.163263964653015,
+              "p99": 5.3914091920852645,
+              "max": 5.786719799041748,
+              "over_1ms": 65,
+              "over_1ms_fraction": 0.325
+            },
+            "spike_count_max": 25667,
+            "measured_hz": 252.7028,
+            "mean_sync_fraction": 0.2527028,
+            "peak_sync_fraction": 0.25667,
+            "start_phase_ms": {
+              "n": 200,
+              "p50": 0.35650000000000004,
+              "p95": 8.994004999999992,
+              "p99": 11.259891999999997,
+              "max": 11.9316,
+              "over_1ms": 52,
+              "over_1ms_fraction": 0.26
+            },
+            "finish_minus_deadline_ms": {
+              "n": 200,
+              "p50": 0.0066500000000000005,
+              "p95": 12.473789999999992,
+              "p99": 13.911255999999987,
+              "max": 16.0368,
+              "over_1ms": 65,
+              "over_1ms_fraction": 0.325
+            },
+            "deadline_misses": 101,
+            "deadline_miss_fraction": 0.505
+          },
+          "nonburst": {
+            "n": 19800,
+            "host_service_ms": {
+              "n": 19800,
+              "p50": 0.1862,
+              "p95": 0.4640149999999998,
+              "p99": 0.8366229999999963,
+              "max": 4.9854,
+              "over_1ms": 84,
+              "over_1ms_fraction": 0.004242424242424243
+            },
+            "event_ms": {
+              "n": 19800,
+              "p50": 0.08089599758386612,
+              "p95": 0.2815999984741211,
+              "p99": 0.4280422505736335,
+              "max": 4.863999843597412,
+              "over_1ms": 4,
+              "over_1ms_fraction": 0.00020202020202020202
+            },
+            "spike_count_max": 18118,
+            "measured_hz": 5.302424747474748,
+            "mean_sync_fraction": 0.005302424747474747,
+            "peak_sync_fraction": 0.18118,
+            "start_phase_ms": {
+              "n": 19800,
+              "p50": 0.1893,
+              "p95": 0.4845049999999999,
+              "p99": 3.8279759999999396,
+              "max": 16.0387,
+              "over_1ms": 294,
+              "over_1ms_fraction": 0.014848484848484849
+            },
+            "finish_minus_deadline_ms": {
+              "n": 19800,
+              "p50": -0.5772,
+              "p95": -0.1258950000000001,
+              "p99": 3.1373559999998473,
+              "max": 15.408,
+              "over_1ms": 266,
+              "over_1ms_fraction": 0.013434343434343434
+            },
+            "deadline_misses": 658,
+            "deadline_miss_fraction": 0.03323232323232323
+          }
+        },
+        "lm": {
+          "requests": 100,
+          "completed": 100,
+          "accepted": 100,
+          "expired": 0,
+          "missed": 0,
+          "status_counts": {
+            "accepted": 100
+          },
+          "stale_commits": 0,
+          "ttft_ms": {
+            "n": 100,
+            "p50": 57.184799999999996,
+            "p95": 63.56007,
+            "p99": 63.970657,
+            "max": 64.2832,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "tpot_ms": {
+            "n": 100,
+            "p50": 39.80970000000001,
+            "p95": 45.19853,
+            "p99": 47.117865,
+            "max": 47.3817,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "lm_service_ms": {
+            "n": 100,
+            "p50": 136.60335,
+            "p95": 151.236455,
+            "p99": 154.60968700000012,
+            "max": 177.319,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "dispatched_to_completion_ms": {
+            "n": 100,
+            "p50": 136.72584999999998,
+            "p95": 151.38024,
+            "p99": 154.81955100000013,
+            "max": 177.456,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "snapshot_to_commit_ms": {
+            "n": 100,
+            "p50": 137.7514,
+            "p95": 152.161745,
+            "p99": 155.76977500000012,
+            "max": 178.963,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "completed_internal_tokens": 200
+        },
+        "memory": {
+          "mem_samples": 654,
+          "mem_max_sample_gap_ms": 37.6184,
+          "host_sampled_peak_MiB": 1325.32421875,
+          "host_parent_sampled_peak_MiB": 464.51171875,
+          "lm_child_sampled_peak_MiB": 861.4765625,
+          "device_sampled_peak_MiB": 3104.796875,
+          "device_total_MiB": 8192.0,
+          "driver_explicit_body_MiB": [
+            248.03163146972656,
+            248.03163146972656
+          ],
+          "driver_free_change_after_alloc_MiB": [
+            256.0,
+            256.0
+          ]
+        },
+        "audit": {
+          "audit_ticks": 100,
+          "effective_receivers_across_writes": 6382,
+          "max_gpu_cpu_abs": 0.0,
+          "max_gap_to_zero_current_twin": 1.6606254577636719,
+          "unchanged_rejection_fixtures": 2
+        },
+        "overlap": {
+          "gpu_ticks_fully_inside_cpu_inference": 13779,
+          "gpu_event_ms_inside_cpu": 2018.6911003738642,
+          "generated_tokens_before_loop_end": 200,
+          "cpu_completions_before_loop_end": 100,
+          "sent_timestamp_after_deadline": 0,
+          "accepted_consuming_launch_started_after_deadline": 0,
+          "accepted_consuming_kernel_sync_after_deadline": 0
+        },
+        "run_seconds": [
+          9.9997796,
+          9.9994149
+        ]
+      }
+    },
+    "24": {
+      "gpu": {
+        "trials": [
+          "r1_24_gpu",
+          "r2_24_gpu"
+        ],
+        "periods": {
+          "all": {
+            "n": 20000,
+            "host_service_ms": {
+              "n": 20000,
+              "p50": 0.1618,
+              "p95": 0.35820999999999986,
+              "p99": 0.6858019999999997,
+              "max": 2.5303,
+              "over_1ms": 86,
+              "over_1ms_fraction": 0.0043
+            },
+            "event_ms": {
+              "n": 20000,
+              "p50": 0.09728000313043594,
+              "p95": 0.21299199759960175,
+              "p99": 0.45875200629234314,
+              "max": 2.4483840465545654,
+              "over_1ms": 56,
+              "over_1ms_fraction": 0.0028
+            },
+            "spike_count_max": 27158,
+            "measured_hz": 26.600595,
+            "mean_sync_fraction": 0.026600594999999998,
+            "peak_sync_fraction": 0.27158,
+            "start_phase_ms": {
+              "n": 20000,
+              "p50": 0.19495,
+              "p95": 0.4544,
+              "p99": 0.5650009999999998,
+              "max": 4.1378,
+              "over_1ms": 66,
+              "over_1ms_fraction": 0.0033
+            },
+            "finish_minus_deadline_ms": {
+              "n": 20000,
+              "p50": -0.6111,
+              "p95": -0.2805900000000002,
+              "p99": 0.046531999999994876,
+              "max": 3.9054,
+              "over_1ms": 61,
+              "over_1ms_fraction": 0.00305
+            },
+            "deadline_misses": 226,
+            "deadline_miss_fraction": 0.0113
+          },
+          "burst": {
+            "n": 200,
+            "host_service_ms": {
+              "n": 200,
+              "p50": 0.58345,
+              "p95": 1.614005,
+              "p99": 2.314822,
+              "max": 2.5303,
+              "over_1ms": 74,
+              "over_1ms_fraction": 0.37
+            },
+            "event_ms": {
+              "n": 200,
+              "p50": 0.5125119984149933,
+              "p95": 1.4830591678619385,
+              "p99": 2.2418840622901914,
+              "max": 2.4483840465545654,
+              "over_1ms": 56,
+              "over_1ms_fraction": 0.28
+            },
+            "spike_count_max": 27158,
+            "measured_hz": 262.10095,
+            "mean_sync_fraction": 0.26210095,
+            "peak_sync_fraction": 0.27158,
+            "start_phase_ms": {
+              "n": 200,
+              "p50": 0.3401,
+              "p95": 1.7900549999999953,
+              "p99": 3.029279999999997,
+              "max": 3.4646,
+              "over_1ms": 25,
+              "over_1ms_fraction": 0.125
+            },
+            "finish_minus_deadline_ms": {
+              "n": 200,
+              "p50": -0.0002999999999999999,
+              "p95": 2.5123649999999986,
+              "p99": 3.4662739999999967,
+              "max": 3.9054,
+              "over_1ms": 38,
+              "over_1ms_fraction": 0.19
+            },
+            "deadline_misses": 100,
+            "deadline_miss_fraction": 0.5
+          },
+          "nonburst": {
+            "n": 19800,
+            "host_service_ms": {
+              "n": 19800,
+              "p50": 0.1607,
+              "p95": 0.3102,
+              "p99": 0.597,
+              "max": 1.3269,
+              "over_1ms": 12,
+              "over_1ms_fraction": 0.0006060606060606061
+            },
+            "event_ms": {
+              "n": 19800,
+              "p50": 0.09728000313043594,
+              "p95": 0.2099200040102005,
+              "p99": 0.2396160066127777,
+              "max": 0.997376024723053,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "spike_count_max": 25892,
+            "measured_hz": 24.221803535353533,
+            "mean_sync_fraction": 0.024221803535353532,
+            "peak_sync_fraction": 0.25892,
+            "start_phase_ms": {
+              "n": 19800,
+              "p50": 0.19425,
+              "p95": 0.4493049999999999,
+              "p99": 0.5442009999999998,
+              "max": 4.1378,
+              "over_1ms": 41,
+              "over_1ms_fraction": 0.0020707070707070706
+            },
+            "finish_minus_deadline_ms": {
+              "n": 19800,
+              "p50": -0.6131,
+              "p95": -0.3051,
+              "p99": -0.07999200000000128,
+              "max": 3.4541,
+              "over_1ms": 23,
+              "over_1ms_fraction": 0.0011616161616161617
+            },
+            "deadline_misses": 126,
+            "deadline_miss_fraction": 0.006363636363636364
+          }
+        },
+        "lm": {
+          "requests": 0,
+          "completed": 0,
+          "accepted": 0,
+          "expired": 0,
+          "missed": 0,
+          "status_counts": {},
+          "stale_commits": 0,
+          "ttft_ms": {
+            "n": 0
+          },
+          "tpot_ms": {
+            "n": 0
+          },
+          "lm_service_ms": {
+            "n": 0
+          },
+          "dispatched_to_completion_ms": {
+            "n": 0
+          },
+          "snapshot_to_commit_ms": {
+            "n": 0
+          },
+          "completed_internal_tokens": 0
+        },
+        "memory": {
+          "mem_samples": 654,
+          "mem_max_sample_gap_ms": 32.2424,
+          "host_sampled_peak_MiB": 464.8046875,
+          "host_parent_sampled_peak_MiB": 464.8046875,
+          "lm_child_sampled_peak_MiB": 0.0,
+          "device_sampled_peak_MiB": 3100.4609375,
+          "device_total_MiB": 8192.0,
+          "driver_explicit_body_MiB": [
+            248.03163146972656,
+            248.03163146972656
+          ],
+          "driver_free_change_after_alloc_MiB": [
+            256.0,
+            256.0
+          ]
+        },
+        "audit": {
+          "audit_ticks": 0,
+          "effective_receivers_across_writes": 0,
+          "max_gpu_cpu_abs": 0,
+          "max_gap_to_zero_current_twin": 0,
+          "unchanged_rejection_fixtures": 0
+        },
+        "overlap": {
+          "gpu_ticks_fully_inside_cpu_inference": 0,
+          "gpu_event_ms_inside_cpu": 0.0,
+          "generated_tokens_before_loop_end": 0,
+          "cpu_completions_before_loop_end": 0,
+          "sent_timestamp_after_deadline": 0,
+          "accepted_consuming_launch_started_after_deadline": 0,
+          "accepted_consuming_kernel_sync_after_deadline": 0
+        },
+        "run_seconds": [
+          9.9993373,
+          9.9994621
+        ]
+      },
+      "cpu": {
+        "trials": [
+          "r1_24_cpu",
+          "r2_24_cpu"
+        ],
+        "periods": {
+          "all": {
+            "n": 20000,
+            "host_service_ms": {
+              "n": 20000,
+              "p50": 0.0354,
+              "p95": 0.07130499999999992,
+              "p99": 0.12050099999999983,
+              "max": 0.6358,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "start_phase_ms": {
+              "n": 20000,
+              "p50": 0.24565,
+              "p95": 0.49630999999999986,
+              "p99": 0.6077139999999978,
+              "max": 9.4284,
+              "over_1ms": 31,
+              "over_1ms_fraction": 0.00155
+            },
+            "finish_minus_deadline_ms": {
+              "n": 20000,
+              "p50": -0.7221,
+              "p95": -0.464,
+              "p99": -0.33979900000000013,
+              "max": 8.5259,
+              "over_1ms": 20,
+              "over_1ms_fraction": 0.001
+            },
+            "deadline_misses": 34,
+            "deadline_miss_fraction": 0.0017
+          },
+          "burst": {
+            "n": 200,
+            "host_service_ms": {
+              "n": 200,
+              "p50": 0.03425,
+              "p95": 0.11839499999999997,
+              "p99": 0.17721399999999998,
+              "max": 0.2201,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "start_phase_ms": {
+              "n": 200,
+              "p50": 0.2454,
+              "p95": 0.47325,
+              "p99": 0.5494639999999995,
+              "max": 0.6393,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "finish_minus_deadline_ms": {
+              "n": 200,
+              "p50": -0.7166,
+              "p95": -0.4534,
+              "p99": -0.35059100000000054,
+              "max": -0.1821,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "deadline_misses": 0,
+            "deadline_miss_fraction": 0.0
+          },
+          "nonburst": {
+            "n": 19800,
+            "host_service_ms": {
+              "n": 19800,
+              "p50": 0.0354,
+              "p95": 0.07080499999999992,
+              "p99": 0.11950099999999983,
+              "max": 0.6358,
+              "over_1ms": 0,
+              "over_1ms_fraction": 0.0
+            },
+            "start_phase_ms": {
+              "n": 19800,
+              "p50": 0.24565,
+              "p95": 0.4967049999999999,
+              "p99": 0.6091029999999995,
+              "max": 9.4284,
+              "over_1ms": 31,
+              "over_1ms_fraction": 0.0015656565656565658
+            },
+            "finish_minus_deadline_ms": {
+              "n": 19800,
+              "p50": -0.7221,
+              "p95": -0.46429500000000007,
+              "p99": -0.33979900000000013,
+              "max": 8.5259,
+              "over_1ms": 20,
+              "over_1ms_fraction": 0.00101010101010101
+            },
+            "deadline_misses": 34,
+            "deadline_miss_fraction": 0.0017171717171717172
+          }
+        },
+        "lm": {
+          "requests": 100,
+          "completed": 100,
+          "accepted": 100,
+          "expired": 0,
+          "missed": 0,
+          "status_counts": {
+            "accepted": 100
+          },
+          "stale_commits": 0,
+          "ttft_ms": {
+            "n": 100,
+            "p50": 55.10505,
+            "p95": 62.18503,
+            "p99": 66.33987400000001,
+            "max": 68.5351,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "tpot_ms": {
+            "n": 100,
+            "p50": 39.2061,
+            "p95": 44.6808,
+            "p99": 60.28001500000009,
+            "max": 78.3391,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "lm_service_ms": {
+            "n": 100,
+            "p50": 133.46994999999998,
+            "p95": 145.10517,
+            "p99": 173.09377400000005,
+            "max": 182.7338,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "dispatched_to_completion_ms": {
+            "n": 100,
+            "p50": 133.63005,
+            "p95": 145.22301,
+            "p99": 173.22339700000006,
+            "max": 182.8459,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "snapshot_to_commit_ms": {
+            "n": 100,
+            "p50": 134.30734999999999,
+            "p95": 146.071385,
+            "p99": 173.96745200000007,
+            "max": 184.13,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "completed_internal_tokens": 200
+        },
+        "memory": {
+          "mem_samples": 651,
+          "mem_max_sample_gap_ms": 36.4506,
+          "host_sampled_peak_MiB": 1242.45703125,
+          "host_parent_sampled_peak_MiB": 381.33203125,
+          "lm_child_sampled_peak_MiB": 861.2265625,
+          "device_sampled_peak_MiB": 2721.51171875,
+          "device_total_MiB": 8192.0
+        },
+        "audit": {
+          "audit_ticks": 0,
+          "effective_receivers_across_writes": 0,
+          "max_gpu_cpu_abs": 0,
+          "max_gap_to_zero_current_twin": 0,
+          "unchanged_rejection_fixtures": 0
+        },
+        "overlap": {
+          "gpu_ticks_fully_inside_cpu_inference": 0,
+          "gpu_event_ms_inside_cpu": 0.0,
+          "generated_tokens_before_loop_end": 200,
+          "cpu_completions_before_loop_end": 100,
+          "sent_timestamp_after_deadline": 0,
+          "accepted_consuming_launch_started_after_deadline": 0,
+          "accepted_consuming_kernel_sync_after_deadline": 0
+        },
+        "run_seconds": [
+          9.9992643,
+          9.9992814
+        ]
+      },
+      "joint": {
+        "trials": [
+          "r1_24_joint",
+          "r2_24_joint"
+        ],
+        "periods": {
+          "all": {
+            "n": 20000,
+            "host_service_ms": {
+              "n": 20000,
+              "p50": 0.2167,
+              "p95": 0.46280999999999983,
+              "p99": 0.7864179999999971,
+              "max": 4.0212,
+              "over_1ms": 103,
+              "over_1ms_fraction": 0.00515
+            },
+            "event_ms": {
+              "n": 20000,
+              "p50": 0.10734399780631065,
+              "p95": 0.22937600314617157,
+              "p99": 0.45977601408958435,
+              "max": 3.772416114807129,
+              "over_1ms": 69,
+              "over_1ms_fraction": 0.00345
+            },
+            "spike_count_max": 27233,
+            "measured_hz": 26.600621999999998,
+            "mean_sync_fraction": 0.026600621999999997,
+            "peak_sync_fraction": 0.27233,
+            "start_phase_ms": {
+              "n": 20000,
+              "p50": 0.1835,
+              "p95": 0.46850499999999995,
+              "p99": 0.6399059999999991,
+              "max": 6.5079,
+              "over_1ms": 86,
+              "over_1ms_fraction": 0.0043
+            },
+            "finish_minus_deadline_ms": {
+              "n": 20000,
+              "p50": -0.5787,
+              "p95": -0.21369500000000008,
+              "p99": 0.1913049999999992,
+              "max": 6.2154,
+              "over_1ms": 81,
+              "over_1ms_fraction": 0.00405
+            },
+            "deadline_misses": 346,
+            "deadline_miss_fraction": 0.0173
+          },
+          "burst": {
+            "n": 200,
+            "host_service_ms": {
+              "n": 200,
+              "p50": 0.6208,
+              "p95": 1.689095,
+              "p99": 1.7476809999999998,
+              "max": 2.0117,
+              "over_1ms": 73,
+              "over_1ms_fraction": 0.365
+            },
+            "event_ms": {
+              "n": 200,
+              "p50": 0.5027360022068024,
+              "p95": 1.563391977548599,
+              "p99": 1.6190976488590239,
+              "max": 1.6373759508132935,
+              "over_1ms": 65,
+              "over_1ms_fraction": 0.325
+            },
+            "spike_count_max": 27233,
+            "measured_hz": 262.1325,
+            "mean_sync_fraction": 0.2621325,
+            "peak_sync_fraction": 0.27233,
+            "start_phase_ms": {
+              "n": 200,
+              "p50": 0.34240000000000004,
+              "p95": 1.929894999999998,
+              "p99": 2.922076999999998,
+              "max": 3.1546,
+              "over_1ms": 30,
+              "over_1ms_fraction": 0.15
+            },
+            "finish_minus_deadline_ms": {
+              "n": 200,
+              "p50": 0.00245,
+              "p95": 2.51001,
+              "p99": 3.6103929999999984,
+              "max": 3.8111,
+              "over_1ms": 42,
+              "over_1ms_fraction": 0.21
+            },
+            "deadline_misses": 101,
+            "deadline_miss_fraction": 0.505
+          },
+          "nonburst": {
+            "n": 19800,
+            "host_service_ms": {
+              "n": 19800,
+              "p50": 0.2153,
+              "p95": 0.4249199999999997,
+              "p99": 0.6762,
+              "max": 4.0212,
+              "over_1ms": 30,
+              "over_1ms_fraction": 0.0015151515151515152
+            },
+            "event_ms": {
+              "n": 19800,
+              "p50": 0.10547199845314026,
+              "p95": 0.2242559939622879,
+              "p99": 0.26316800713539124,
+              "max": 3.772416114807129,
+              "over_1ms": 4,
+              "over_1ms_fraction": 0.00020202020202020202
+            },
+            "spike_count_max": 25892,
+            "measured_hz": 24.221512121212125,
+            "mean_sync_fraction": 0.02422151212121212,
+            "peak_sync_fraction": 0.25892,
+            "start_phase_ms": {
+              "n": 19800,
+              "p50": 0.18265,
+              "p95": 0.46570999999999985,
+              "p99": 0.5979149999999975,
+              "max": 6.5079,
+              "over_1ms": 56,
+              "over_1ms_fraction": 0.0028282828282828283
+            },
+            "finish_minus_deadline_ms": {
+              "n": 19800,
+              "p50": -0.5807,
+              "p95": -0.2324950000000001,
+              "p99": 0.04433399999999456,
+              "max": 6.2154,
+              "over_1ms": 39,
+              "over_1ms_fraction": 0.00196969696969697
+            },
+            "deadline_misses": 245,
+            "deadline_miss_fraction": 0.012373737373737374
+          }
+        },
+        "lm": {
+          "requests": 100,
+          "completed": 100,
+          "accepted": 100,
+          "expired": 0,
+          "missed": 0,
+          "status_counts": {
+            "accepted": 100
+          },
+          "stale_commits": 0,
+          "ttft_ms": {
+            "n": 100,
+            "p50": 57.087599999999995,
+            "p95": 65.27282999999998,
+            "p99": 73.58430100000004,
+            "max": 81.7618,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "tpot_ms": {
+            "n": 100,
+            "p50": 40.8192,
+            "p95": 45.90206,
+            "p99": 47.613139000000004,
+            "max": 48.6268,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "lm_service_ms": {
+            "n": 100,
+            "p50": 139.4247,
+            "p95": 153.76294000000001,
+            "p99": 166.70777200000003,
+            "max": 169.1008,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "dispatched_to_completion_ms": {
+            "n": 100,
+            "p50": 139.56234999999998,
+            "p95": 153.876075,
+            "p99": 166.84977600000002,
+            "max": 169.2531,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "snapshot_to_commit_ms": {
+            "n": 100,
+            "p50": 140.55270000000002,
+            "p95": 154.839985,
+            "p99": 168.15211900000003,
+            "max": 170.5498,
+            "over_1ms": 100,
+            "over_1ms_fraction": 1.0
+          },
+          "completed_internal_tokens": 200
+        },
+        "memory": {
+          "mem_samples": 653,
+          "mem_max_sample_gap_ms": 58.1667,
+          "host_sampled_peak_MiB": 1324.40625,
+          "host_parent_sampled_peak_MiB": 464.171875,
+          "lm_child_sampled_peak_MiB": 860.63671875,
+          "device_sampled_peak_MiB": 3100.4609375,
+          "device_total_MiB": 8192.0,
+          "driver_explicit_body_MiB": [
+            248.03163146972656,
+            248.03163146972656
+          ],
+          "driver_free_change_after_alloc_MiB": [
+            256.0,
+            256.0
+          ]
+        },
+        "audit": {
+          "audit_ticks": 100,
+          "effective_receivers_across_writes": 6400,
+          "max_gpu_cpu_abs": 0.0,
+          "max_gap_to_zero_current_twin": 1.4825019836425781,
+          "unchanged_rejection_fixtures": 2
+        },
+        "overlap": {
+          "gpu_ticks_fully_inside_cpu_inference": 13992,
+          "gpu_event_ms_inside_cpu": 1920.3462470341474,
+          "generated_tokens_before_loop_end": 200,
+          "cpu_completions_before_loop_end": 100,
+          "sent_timestamp_after_deadline": 0,
+          "accepted_consuming_launch_started_after_deadline": 0,
+          "accepted_consuming_kernel_sync_after_deadline": 0
+        },
+        "run_seconds": [
+          9.999507,
+          9.9996954
+        ]
+      }
+    }
+  },
+  "steps_per_run": 10000,
+  "neuron_count": 100000,
+  "edges": 8000000,
+  "window_ticks": 200,
+  "trial_count": 14,
+  "verified_unique_cpu_inputs": 295,
+  "aggregation": "Quantiles over pooled raw observations from both paced trials. Anchors only verify CPU-only input.",
+  "memory_scope": "During timed loop: 20 ms requested monitor interval plus start and end, timestamps stored. RSS = simultaneous parent+LM working sets (may count shared pages twice); GPU = device-wide NVML used/total, includes desktop. Driver allocation and context deltas separate. No claim about unsampled or initialization peaks.",
+  "timing_scope": "Event ms is GPU stream interval around actual kernels; host service includes gate/copies/event synchronization but excludes absolute-clock sleep. LM TTFT=M1+five slots+argmax; TPOT=tok1->tok2; service also consumes tok2, final entropy and four-channel M4. Snapshot-to-commit includes IPC, gate and device update.",
+  "rate_scope": "Mean spikes per neuron per simulated second; trial conditions are labeled by nominal drive 5 / 24.",
+  "deadline_scope": "Host finish > epoch + tick*1ms (paced only); distinct from active host service >1ms.",
+  "oracle_scope": "For every joint commit: replay tagged CPU current into 64 receiver cells, reconstruct next v/u with and without the current and compare with GPU observations.",
+  "reproducibility_scope": "Timing, congestion, admission, overlap, and later feedback-conditioned spike streams may change between runs. Fixed source hashes, schedules, and CPU fixtures are invariant."
+}

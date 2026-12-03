@@ -1,0 +1,776 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T1",
+  "cv_seed": 101,
+  "fold_seed": 440731,
+  "validation_worlds": [
+    [
+      "T1.train.Illvera",
+      "T1.train.Jenissa",
+      "T1.train.Kevossa",
+      "T1.train.Pirrato",
+      "T1.train.Pralutta",
+      "T1.train.Savetto",
+      "T1.train.Velmora",
+      "T1.train.Zennavo"
+    ],
+    [
+      "T1.train.Cavioni",
+      "T1.train.Denazzo",
+      "T1.train.Lurvallo",
+      "T1.train.Morvessa",
+      "T1.train.Nerallo",
+      "T1.train.Orlanni",
+      "T1.train.Tossona",
+      "T1.train.Ussalto"
+    ]
+  ],
+  "rule": "Minimum macro mean validation CE across five arms and both folds; earliest tie (1e-5).",
+  "selected_epoch": 4,
+  "history": [
+    {
+      "epoch": 1,
+      "macro_mean_valid_ce": 0.7023742258548736,
+      "fits": [
+        {
+          "arm": "m1",
+          "fold": 0,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7267452776432037,
+            "seconds": 1.8196724370000084,
+            "peak_allocated_bytes": 3761832448,
+            "peak_reserved_bytes": 3875536896
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.70290607213974,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "m1",
+          "fold": 1,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7254921197891235,
+            "seconds": 1.2724300909999329,
+            "peak_allocated_bytes": 3757934080,
+            "peak_reserved_bytes": 3879731200
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.7270163893699646,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 0,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7246306538581848,
+            "seconds": 1.0020530939999617,
+            "peak_allocated_bytes": 3706956288,
+            "peak_reserved_bytes": 3881828352
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6968004107475281,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 1,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7260009050369263,
+            "seconds": 1.003349567999976,
+            "peak_allocated_bytes": 3703159296,
+            "peak_reserved_bytes": 3883925504
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6990947723388672,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 0,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.741436243057251,
+            "seconds": 1.2935805179999988,
+            "peak_allocated_bytes": 3772537344,
+            "peak_reserved_bytes": 3886022656
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.7004155516624451,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 1,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7395828366279602,
+            "seconds": 1.3039835890000404,
+            "peak_allocated_bytes": 3766539264,
+            "peak_reserved_bytes": 3886022656
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.7017797231674194,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 0,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7355501651763916,
+            "seconds": 0.007241080000085276,
+            "peak_allocated_bytes": 3478199808,
+            "peak_reserved_bytes": 3886022656
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.7005007863044739,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 1,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7362043261528015,
+            "seconds": 0.004998025999952915,
+            "peak_allocated_bytes": 3478990848,
+            "peak_reserved_bytes": 3886022656
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6976708173751831,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 0,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.739271491765976,
+            "seconds": 0.005406947000096807,
+            "peak_allocated_bytes": 3479781888,
+            "peak_reserved_bytes": 3888119808
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6983705759048462,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 1,
+          "train": {
+            "epoch": 1,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7375979721546173,
+            "seconds": 0.00491225400003259,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3888119808
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.699187159538269,
+            "accuracy": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "macro_mean_valid_ce": 0.6771973192691803,
+      "fits": [
+        {
+          "arm": "m1",
+          "fold": 0,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7003574967384338,
+            "seconds": 1.3243270059999759,
+            "peak_allocated_bytes": 3776664064,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6826008558273315,
+            "accuracy": 0.609375
+          }
+        },
+        {
+          "arm": "m1",
+          "fold": 1,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7182423174381256,
+            "seconds": 1.3206113520000144,
+            "peak_allocated_bytes": 3769183744,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6881871819496155,
+            "accuracy": 0.5
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 0,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6926350891590118,
+            "seconds": 1.0464094140000952,
+            "peak_allocated_bytes": 3717154816,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6698922514915466,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 1,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6969016194343567,
+            "seconds": 1.0424272689999725,
+            "peak_allocated_bytes": 3708102144,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6713348031044006,
+            "accuracy": 0.703125
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 0,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7049154341220856,
+            "seconds": 1.3409820330000457,
+            "peak_allocated_bytes": 3777183744,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6788168549537659,
+            "accuracy": 0.6875
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 1,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.704718142747879,
+            "seconds": 1.329992801000003,
+            "peak_allocated_bytes": 3769703424,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6799790859222412,
+            "accuracy": 0.625
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 0,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7002870440483093,
+            "seconds": 0.004821314999958304,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6726986765861511,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 1,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7007136642932892,
+            "seconds": 0.004058467999925597,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.674030601978302,
+            "accuracy": 0.6875
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 0,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.7030428946018219,
+            "seconds": 0.004204741999956241,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6763065457344055,
+            "accuracy": 0.71875
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 1,
+          "train": {
+            "epoch": 2,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.699591338634491,
+            "seconds": 0.004290973000024678,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3890216960
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.678126335144043,
+            "accuracy": 0.703125
+          }
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "macro_mean_valid_ce": 0.6630348980426788,
+      "fits": [
+        {
+          "arm": "m1",
+          "fold": 0,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6829644739627838,
+            "seconds": 1.3405279649999784,
+            "peak_allocated_bytes": 3776664064,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6726226806640625,
+            "accuracy": 0.765625
+          }
+        },
+        {
+          "arm": "m1",
+          "fold": 1,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6824650764465332,
+            "seconds": 1.340415925000002,
+            "peak_allocated_bytes": 3769183744,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6775808930397034,
+            "accuracy": 0.703125
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 0,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6650282144546509,
+            "seconds": 1.0825112950000175,
+            "peak_allocated_bytes": 3717154816,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6506335735321045,
+            "accuracy": 0.765625
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 1,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6676083207130432,
+            "seconds": 1.0592189139999846,
+            "peak_allocated_bytes": 3708102144,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6499713063240051,
+            "accuracy": 0.734375
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 0,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6768461763858795,
+            "seconds": 1.3963505220000343,
+            "peak_allocated_bytes": 3777183744,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.668295681476593,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 1,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6753960251808167,
+            "seconds": 1.3769796659998974,
+            "peak_allocated_bytes": 3769703424,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6670480370521545,
+            "accuracy": 0.71875
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 0,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6655957400798798,
+            "seconds": 0.005455309000012676,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6565001606941223,
+            "accuracy": 0.65625
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 1,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6680558323860168,
+            "seconds": 0.0041784799999504685,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6568426489830017,
+            "accuracy": 0.59375
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 0,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6747722625732422,
+            "seconds": 0.004040803000066262,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6647628545761108,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 1,
+          "train": {
+            "epoch": 3,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6718997061252594,
+            "seconds": 0.0040904100000034305,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6660911440849304,
+            "accuracy": 0.671875
+          }
+        }
+      ]
+    },
+    {
+      "epoch": 4,
+      "macro_mean_valid_ce": 0.6382417500019073,
+      "fits": [
+        {
+          "arm": "m1",
+          "fold": 0,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6692453026771545,
+            "seconds": 1.402873424000063,
+            "peak_allocated_bytes": 3776664064,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6532431840896606,
+            "accuracy": 0.765625
+          }
+        },
+        {
+          "arm": "m1",
+          "fold": 1,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6714103519916534,
+            "seconds": 1.4012817369999766,
+            "peak_allocated_bytes": 3769183744,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6617842316627502,
+            "accuracy": 0.78125
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 0,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6412925124168396,
+            "seconds": 1.1340368389999185,
+            "peak_allocated_bytes": 3717154816,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.621218204498291,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "m2",
+          "fold": 1,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6376775503158569,
+            "seconds": 1.1177431160000424,
+            "peak_allocated_bytes": 3708102144,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6177739500999451,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 0,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6661482453346252,
+            "seconds": 1.4626738629999636,
+            "peak_allocated_bytes": 3777183744,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6481575965881348,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "fixed",
+          "fold": 1,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6569387912750244,
+            "seconds": 1.4460540869999932,
+            "peak_allocated_bytes": 3769703424,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6456820368766785,
+            "accuracy": 0.6875
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 0,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6458831429481506,
+            "seconds": 0.004877437999994072,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6240209937095642,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "none",
+          "fold": 1,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6475211381912231,
+            "seconds": 0.004177423000101044,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6273475289344788,
+            "accuracy": 0.75
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 0,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6625727415084839,
+            "seconds": 0.004411395000033735,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6413185596466064,
+            "accuracy": 0.71875
+          }
+        },
+        {
+          "arm": "text",
+          "fold": 1,
+          "train": {
+            "epoch": 4,
+            "steps": 2,
+            "n": 64,
+            "loss": 0.6549100875854492,
+            "seconds": 0.004333934999976918,
+            "peak_allocated_bytes": 3480572928,
+            "peak_reserved_bytes": 3892314112
+          },
+          "valid": {
+            "n": 64,
+            "loss": 0.6418712139129639,
+            "accuracy": 0.75
+          }
+        }
+      ]
+    }
+  ]
+}

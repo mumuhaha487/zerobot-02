@@ -1,0 +1,49 @@
+{
+  "session": "round6a-run",
+  "released": true,
+  "verified_utc": "2026-12-03T10:43:08.810431+00:00",
+  "fallback_reason": "首轮申请 L4：分配服务在 CLI 内置重试后返回 HTTP 503 Service Unavailable；colab sessions 随后未列出活动会话。按约定退到 T4，仅运行 8B NF4。",
+  "events": [
+    {
+      "event": "initial_inventory",
+      "detail": "colab sessions: No active sessions found on server."
+    },
+    {
+      "event": "l4_allocation",
+      "detail": "colab new -s round6a-run --gpu L4: exit 1; POST assign: Service Unavailable."
+    },
+    {
+      "event": "after_failed_l4",
+      "detail": "colab sessions: No active sessions found on server."
+    },
+    {
+      "event": "t4_allocated",
+      "utc": "2026-12-03T09:07:53Z",
+      "detail": "round6a-run READY; nvidia-smi: Tesla T4, 15360 MiB. UTC from the named CLI session_created event."
+    },
+    {
+      "event": "t4_checkpoint",
+      "detail": "4351 zero-budget rows preserved. All 192 decoded ledger answers contained none of the three historical FIM EOG markers. All positive-budget cognitive calls use the complete five-token EOG set."
+    },
+    {
+      "event": "t4_local_verified",
+      "utc": "2026-12-03T10:39:10.589175+00:00",
+      "detail": "7794 unique requests; remote/local SHA-256: a84dce8e829aefb5b286b171b6a4b4ae2ced706b1350a97839a163be7d9bfb3d"
+    },
+    {
+      "event": "t4_release_confirmed",
+      "utc": "2026-12-03T10:39:19.306375+00:00",
+      "detail": "colab stop -s round6a-run; colab sessions confirmed both name and original endpoint absent."
+    },
+    {
+      "event": "l4_retry_for_14b",
+      "utc": "2026-12-03T10:39:58.824504+00:00",
+      "detail": "After verified T4 release, requested L4 only for the missing 14B arm. No T4 fallback."
+    },
+    {
+      "event": "l4_retry_ended",
+      "utc": "2026-12-03T10:43:08.810431+00:00",
+      "detail": "14B-only L4 allocation returned Service Unavailable after CLI retries; no VM allocated. Final colab sessions: round6a-run absent."
+    }
+  ]
+}

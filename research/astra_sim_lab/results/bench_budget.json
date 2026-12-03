@@ -1,0 +1,122 @@
+{
+  "observed_free_mib_with_snn_and_cuda_context": 5064.0,
+  "snn_driver_delta_mib": 100.0,
+  "illustrative_kv": {
+    "layers": 36,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "elem_bytes": 2,
+    "bytes_per_token": 147456
+  },
+  "assumptions": "9 billion parameters; effective bits per weight includes quantization bookkeeping. KV plus flat 256 MiB workspace are examples, not measurements of a loaded model.",
+  "scenarios": [
+    {
+      "bpw": 4.0,
+      "params": 9000000000,
+      "ctx": 512,
+      "weight_mib": 4291.534423828125,
+      "kv_mib": 72.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": 444.465576171875
+    },
+    {
+      "bpw": 4.0,
+      "params": 9000000000,
+      "ctx": 1024,
+      "weight_mib": 4291.534423828125,
+      "kv_mib": 144.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": 372.465576171875
+    },
+    {
+      "bpw": 4.0,
+      "params": 9000000000,
+      "ctx": 2048,
+      "weight_mib": 4291.534423828125,
+      "kv_mib": 288.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": 228.465576171875
+    },
+    {
+      "bpw": 4.0,
+      "params": 9000000000,
+      "ctx": 4096,
+      "weight_mib": 4291.534423828125,
+      "kv_mib": 576.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -59.534423828125
+    },
+    {
+      "bpw": 4.5,
+      "params": 9000000000,
+      "ctx": 512,
+      "weight_mib": 4827.976226806641,
+      "kv_mib": 72.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -91.97622680664062
+    },
+    {
+      "bpw": 4.5,
+      "params": 9000000000,
+      "ctx": 1024,
+      "weight_mib": 4827.976226806641,
+      "kv_mib": 144.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -163.97622680664062
+    },
+    {
+      "bpw": 4.5,
+      "params": 9000000000,
+      "ctx": 2048,
+      "weight_mib": 4827.976226806641,
+      "kv_mib": 288.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -307.9762268066406
+    },
+    {
+      "bpw": 4.5,
+      "params": 9000000000,
+      "ctx": 4096,
+      "weight_mib": 4827.976226806641,
+      "kv_mib": 576.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -595.9762268066406
+    },
+    {
+      "bpw": 4.8,
+      "params": 9000000000,
+      "ctx": 512,
+      "weight_mib": 5149.84130859375,
+      "kv_mib": 72.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -413.84130859375
+    },
+    {
+      "bpw": 4.8,
+      "params": 9000000000,
+      "ctx": 1024,
+      "weight_mib": 5149.84130859375,
+      "kv_mib": 144.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -485.84130859375
+    },
+    {
+      "bpw": 4.8,
+      "params": 9000000000,
+      "ctx": 2048,
+      "weight_mib": 5149.84130859375,
+      "kv_mib": 288.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -629.84130859375
+    },
+    {
+      "bpw": 4.8,
+      "params": 9000000000,
+      "ctx": 4096,
+      "weight_mib": 5149.84130859375,
+      "kv_mib": 576.0,
+      "workspace_mib": 256,
+      "margin_after_snn_mib": -917.84130859375
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "train_id": "cbe9038ce8274c02a68c6adafcaacca0ad313cb6f3be7f89c9742dab518f1a23",
+  "task": "T1",
+  "arm": "m2",
+  "seed": 303,
+  "epochs": 4,
+  "cache": null,
+  "trainable_parameters": 262322,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.7311994284391403,
+      "seconds": 2.4397878710000214,
+      "peak_allocated_bytes": 3699789824,
+      "peak_reserved_bytes": 3892314112,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 3.3807897567749023,
+          "readout.1.bias": 0.07553767412900925,
+          "readout.4.weight": 0.877434253692627,
+          "readout.4.bias": 0.38430115580558777,
+          "bridge.gate.0.weight": 0.000136910704895854,
+          "bridge.gate.3.weight": 0.0006202765507623553,
+          "bridge.layers.7.down.weight": 0.0030635620933026075,
+          "bridge.layers.7.up.weight": 0.00026928569423034787,
+          "bridge.layers.14.down.weight": 0.0007078016642481089,
+          "bridge.layers.14.up.weight": 9.246785339200869e-05,
+          "bridge.layers.21.down.weight": 0.00016186045832000673,
+          "bridge.layers.21.up.weight": 1.3896894415665884e-05
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6818444728851318,
+      "seconds": 2.4364636760000167,
+      "peak_allocated_bytes": 3699789824,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 3,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6486528962850571,
+      "seconds": 2.4522045770000886,
+      "peak_allocated_bytes": 3699789824,
+      "peak_reserved_bytes": 3892314112
+    },
+    {
+      "epoch": 4,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.5820760428905487,
+      "seconds": 2.463356222000016,
+      "peak_allocated_bytes": 3699789824,
+      "peak_reserved_bytes": 3892314112
+    }
+  ],
+  "worlds": [
+    "T1.train.Cavioni",
+    "T1.train.Denazzo",
+    "T1.train.Illvera",
+    "T1.train.Jenissa",
+    "T1.train.Kevossa",
+    "T1.train.Lurvallo",
+    "T1.train.Morvessa",
+    "T1.train.Nerallo",
+    "T1.train.Orlanni",
+    "T1.train.Pirrato",
+    "T1.train.Pralutta",
+    "T1.train.Savetto",
+    "T1.train.Tossona",
+    "T1.train.Ussalto",
+    "T1.train.Velmora",
+    "T1.train.Zennavo"
+  ],
+  "mid_layers": [
+    7,
+    14,
+    21
+  ],
+  "prefix_slots": 0,
+  "weights_sha256": "1923f25f1fb76fd67d3478ca35162dfb42cdba8e46835ddc254db1cfb48b6358"
+}

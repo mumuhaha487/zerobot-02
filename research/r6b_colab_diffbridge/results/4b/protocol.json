@@ -1,0 +1,38 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "device": "cuda",
+  "epochs": 4,
+  "patience": 1,
+  "batch": 32,
+  "dropout": 0.1,
+  "weight_decay": 0.05,
+  "lr": 0.001,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "arms": [
+    "m1",
+    "m2",
+    "fixed",
+    "none",
+    "text"
+  ],
+  "folds": 2,
+  "fold_seed": 440731,
+  "inputs": "raw observation; no chat/system template; no added special tokens",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "gpu": "Tesla T4",
+  "script_sha256": {
+    "train.py": "882d3c2f235095034417f0aa3ae8959277d379da46368c533fa41f4d7aa6b9e0",
+    "bridge.py": "0970844be034875760a179395e6279e553d5056be646dac733981cc32d578e26"
+  },
+  "train_sha256": {
+    "T1": "224eeb25cd75ff59b257c31960c655330d51d62217911e2dc253ca6ce60fcd49",
+    "T3": "bfdcb74cc86ab17fc8152a0ebd6342f9a525c8e1f83e288497fd12fe109d86ae"
+  },
+  "train_id": "3583cadf275a85278c1309dc8bc79fc7069abd962ac9834ffe23690bd3ac6866"
+}

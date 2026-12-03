@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "execution": "stage2_diagnostic_gpu",
+  "primary_run": "research/r5b_unified_organism/results/stage2_gpu/20261203T065948516835Z",
+  "primary_index_sha256": "76f3e42000cedd9d60b7eec5fa2eea2cf446b2dc6517d63c5350263349340baa",
+  "primary_dual_sha256": {
+    "2b": "ce9018ab075e83d0c38a28b91efce2d426dca18f44fbc512874119d497a010ec",
+    "4b": "502fd825f4cc5dbf12630d99d5b40e445aecbb94bed13008f36a7ee5cf04e6df"
+  },
+  "profile_5a": "research/r5b_unified_organism/stage2_handoff/native_5a.json",
+  "interfaces": {
+    "2b": {
+      "interface": "native-no-think",
+      "think_tokens": 0
+    },
+    "4b": {
+      "interface": "native-no-think",
+      "think_tokens": 0
+    }
+  },
+  "interface_evidence": {
+    "selection": "track5a-profile",
+    "profile_sha256": "555fa220cb220015e5290324e0e07ce727d3cc78b2e0cfd174bba3aa11026605",
+    "evidence": "REPORT_R5A_INTERFACE.md",
+    "evidence_sha256": "8f8517939c1435cf34ae97db54b97d05191a635fbdd9ce04d3ebe28f4e3f329c"
+  },
+  "lock": {
+    "manifest_sha256": "fbee24ebd1f1e40537fc9fd0eac764040dd3da269c34a5618dcdd7e16cd6fea7",
+    "locked_utc": "2026-12-03T06:28:09.742102+00:00",
+    "verified_local_files": 15,
+    "heldout_blocks": 24
+  },
+  "candidates": [
+    "A scene or item is described; its effect on ingestion is unspecified.",
+    "The statement indicates that ingestion is tolerated.",
+    "The statement indicates that ingestion causes poisoning or illness.",
+    "The speaker expresses praise or admiration.",
+    "The speaker expresses criticism or a harsh warning."
+  ],
+  "source_sha256": {
+    "items.py": "b917d51cc6fc2dedc74f3462fce8e23dbe9d5aec780689d253ba47938e0bf1c7",
+    "capture.py": "68d4a667043a628e1abd5327a170b50de56da4fd416249892bb68c4194abdf6e"
+  },
+  "census": "each unique public text once; standalone appraisals separate from primary",
+  "models": {
+    "2b": {
+      "backend": "frozen-gguf",
+      "gguf_sha256": "72c5c3cb38fa32d5256e2fe30d03e7a64c6c79e668ad84057e3bd66e250b24fb",
+      "model": "Qwen/Qwen3-1.7B",
+      "bridge_sha256": "fd82cf45eda55715cadb85de0f0398dd722dd5c30f448540604ea1405b17e164",
+      "shim_sha256": "ae5ad7d46db0ebec89ebf25022e48727bb089f6d1547f7e0df044d107f3a8f05",
+      "n": 1776,
+      "load_ns": 1456567000,
+      "candidate_token_ids": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "files_sha256": {
+        "readings.jsonl": "aeb9e94848b9cd5373af9c0e52d11b7fd76d2c6e0a4fc0c0e5140bc21656e96e",
+        "metrics.json": "ed8299149414698dafcf0a9c2f5e73c518ae103c0a1356eb51b862308a5f056f",
+        "failures.jsonl": "e04c70adcd6060121d03cfc3875f5c3e0bc4963bd1d54046638b795f9e229cc8"
+      }
+    },
+    "4b": {
+      "backend": "frozen-gguf",
+      "gguf_sha256": "fbe1d5edd4ce802ae3ae7c7e4ab7d09789d697fdac1fc7929f8df4ca3c41bae3",
+      "model": "Qwen/Qwen3-4B",
+      "bridge_sha256": "fd82cf45eda55715cadb85de0f0398dd722dd5c30f448540604ea1405b17e164",
+      "shim_sha256": "ae5ad7d46db0ebec89ebf25022e48727bb089f6d1547f7e0df044d107f3a8f05",
+      "n": 1776,
+      "load_ns": 2338630300,
+      "candidate_token_ids": [
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "files_sha256": {
+        "readings.jsonl": "78c32bf4c6e8b81331b15cd2875c177a389011a970643df0a52603b4e2301edc",
+        "metrics.json": "bcde5d3c00701d22e91e8e4e87ec3f557eccdbe1377d7667f1dc49cfd4c5c93a",
+        "failures.jsonl": "05290a11015fbb3414a663ef7ecb20e4c294000d6545160a3353961d9fc27679"
+      }
+    }
+  }
+}

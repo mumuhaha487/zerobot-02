@@ -1,0 +1,1802 @@
+{
+  "model_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "threads": 4,
+  "seed_fixed_random_M1": 96211,
+  "M1_hash_before_after": "219badb37f2ee950f914e8fea0610c0a1cbc68d56f3e347f9f9ac9ab103c3b87",
+  "loads_supervised_B2_checkpoint": false,
+  "LM_and_M1_frozen": true,
+  "input_text_tokens": 0,
+  "train_seed": 97101,
+  "random_actions_seed": 97108,
+  "world": "Matched B2: 200ms cue, 200ms compute, fresh target, external shock; 12 decisions per episode. HVS counts scheduled endpoints with E>=2.",
+  "M4_training": "Ridge reconstructs observed cue population counts (4 unique snapshots), no target bit or reward. U is separately fitted for both arms.",
+  "Wa_training": "Both use identical randomized actions and actual delta energy from world.balances. Absorbed rows excluded. Each action fits conditional mean delta against target h only, no z bypass/bit/correct flag. Greedy evaluation.",
+  "shuffled_control": "Same training samples, permute observed delta among equal prior energy and actual action. No target-conditioned reward information.",
+  "train_scheduled_steps": 6144,
+  "train_alive_executed": 3258,
+  "train_random_act_counts": [
+    1605,
+    1653
+  ],
+  "reward_histogram": {
+    "-3": 85,
+    "-2": 310,
+    "-1": 1448,
+    "0": 416,
+    "1": 999
+  },
+  "heldout_world_seeds": [
+    98300,
+    98301,
+    98302,
+    98303,
+    98304,
+    98305,
+    98306,
+    98307,
+    98308,
+    98309,
+    98310,
+    98311,
+    98312,
+    98313,
+    98314,
+    98315,
+    98316,
+    98317,
+    98318,
+    98319,
+    98320,
+    98321,
+    98322,
+    98323
+  ],
+  "episodes_per_block": 32,
+  "shift_split": "train offsets mod 4 = 0; holdout mod 4 = 2 or 3",
+  "shared_policy_and_finite_support": true,
+  "fit_forward_shapes_batch_slots": [
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      16,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      16,
+      5
+    ]
+  ],
+  "independent_live_forward_shapes_batch_slots": [
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "live": {
+    "full": {
+      "prompt_tokens": 0,
+      "internal_tokens": [
+        30,
+        198
+      ],
+      "target_snapshot": [
+        5,
+        0,
+        0,
+        5,
+        0
+      ],
+      "action": 0,
+      "cached_action_matches": true
+    },
+    "query": {
+      "prompt_tokens": 0,
+      "internal_tokens": [],
+      "target_snapshot": [
+        5,
+        0,
+        0,
+        5,
+        0
+      ],
+      "action": 0,
+      "cached_action_matches": true
+    }
+  },
+  "diagnostics": {
+    "full": {
+      "unique_cues": 4,
+      "unique_target_snapshots": 16,
+      "visit_counts_by_action": [
+        [
+          89,
+          97,
+          117,
+          103,
+          109,
+          110,
+          92,
+          91,
+          103,
+          111,
+          98,
+          95,
+          90,
+          93,
+          107,
+          100
+        ],
+        [
+          108,
+          106,
+          106,
+          109,
+          76,
+          98,
+          105,
+          127,
+          111,
+          100,
+          90,
+          104,
+          118,
+          95,
+          119,
+          81
+        ]
+      ],
+      "recon_max_abs": 1.1920928955078125e-06,
+      "internal_tokens": [
+        [
+          30,
+          198
+        ],
+        [
+          30,
+          198
+        ],
+        [
+          30,
+          198
+        ],
+        [
+          100,
+          30
+        ]
+      ],
+      "cue_spike_snapshots": [
+        [
+          0,
+          5,
+          0,
+          5,
+          -1
+        ],
+        [
+          0,
+          5,
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          0,
+          5,
+          -1
+        ],
+        [
+          5,
+          0,
+          5,
+          0,
+          -1
+        ]
+      ],
+      "token_text": [
+        ".\n",
+        ".\n",
+        ".\n",
+        "t."
+      ],
+      "target_value_fits": [
+        {
+          "z": [
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "q_observed": [
+            -1.2471908330917358,
+            0.6388887166976929
+          ],
+          "q_shuffled": [
+            -0.3820224404335022,
+            -0.45370379090309143
+          ]
+        },
+        {
+          "z": [
+            0,
+            4,
+            0,
+            4,
+            1
+          ],
+          "q_observed": [
+            -1.2268037796020508,
+            0.575471818447113
+          ],
+          "q_shuffled": [
+            -0.35051560401916504,
+            -0.33962249755859375
+          ]
+        },
+        {
+          "z": [
+            0,
+            4,
+            4,
+            0,
+            0
+          ],
+          "q_observed": [
+            -1.3418803215026855,
+            0.5849056243896484
+          ],
+          "q_shuffled": [
+            -0.4700855612754822,
+            -0.49056610465049744
+          ]
+        },
+        {
+          "z": [
+            0,
+            4,
+            4,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.601941704750061,
+            -1.256880760192871
+          ],
+          "q_shuffled": [
+            -0.3106796145439148,
+            -0.4862384498119354
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            0,
+            5,
+            0
+          ],
+          "q_observed": [
+            -1.1926604509353638,
+            0.3552631139755249
+          ],
+          "q_shuffled": [
+            -0.57798171043396,
+            -0.21052637696266174
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            0,
+            5,
+            1
+          ],
+          "q_observed": [
+            -1.3272725343704224,
+            0.5510203838348389
+          ],
+          "q_shuffled": [
+            -0.3545452952384949,
+            -0.37755119800567627
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            5,
+            0,
+            0
+          ],
+          "q_observed": [
+            -1.3260869979858398,
+            0.48571428656578064
+          ],
+          "q_shuffled": [
+            -0.4891304075717926,
+            -0.22857148945331573
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            5,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.6043956875801086,
+            -1.275590181350708
+          ],
+          "q_shuffled": [
+            -0.3186812400817871,
+            -0.5590551495552063
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            0,
+            4,
+            0
+          ],
+          "q_observed": [
+            0.5825241804122925,
+            -1.333333134651184
+          ],
+          "q_shuffled": [
+            -0.495145708322525,
+            -0.38738763332366943
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            0,
+            4,
+            1
+          ],
+          "q_observed": [
+            -1.2522519826889038,
+            0.5399999618530273
+          ],
+          "q_shuffled": [
+            -0.2882883548736572,
+            -0.5100000500679016
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            4,
+            0,
+            0
+          ],
+          "q_observed": [
+            0.41836708784103394,
+            -1.3111107349395752
+          ],
+          "q_shuffled": [
+            -0.5204079747200012,
+            -0.3111110031604767
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            4,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.44210514426231384,
+            -1.2403849363327026
+          ],
+          "q_shuffled": [
+            -0.38947373628616333,
+            -0.4230770468711853
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            0,
+            5,
+            0
+          ],
+          "q_observed": [
+            0.5777777433395386,
+            -1.237288475036621
+          ],
+          "q_shuffled": [
+            -0.3222222626209259,
+            -0.3389831781387329
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            0,
+            5,
+            1
+          ],
+          "q_observed": [
+            -1.344085454940796,
+            0.5263161063194275
+          ],
+          "q_shuffled": [
+            -0.5161287784576416,
+            -0.49473685026168823
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            5,
+            0,
+            0
+          ],
+          "q_observed": [
+            0.4112142324447632,
+            -1.4033620357513428
+          ],
+          "q_shuffled": [
+            -0.26168203353881836,
+            -0.4789915382862091
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            5,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.49000003933906555,
+            -1.2469130754470825
+          ],
+          "q_shuffled": [
+            -0.3699999451637268,
+            -0.3950618505477905
+          ]
+        }
+      ]
+    },
+    "query": {
+      "unique_cues": 4,
+      "unique_target_snapshots": 16,
+      "visit_counts_by_action": [
+        [
+          89,
+          97,
+          117,
+          103,
+          109,
+          110,
+          92,
+          91,
+          103,
+          111,
+          98,
+          95,
+          90,
+          93,
+          107,
+          100
+        ],
+        [
+          108,
+          106,
+          106,
+          109,
+          76,
+          98,
+          105,
+          127,
+          111,
+          100,
+          90,
+          104,
+          118,
+          95,
+          119,
+          81
+        ]
+      ],
+      "recon_max_abs": 3.5762786865234375e-07,
+      "internal_tokens": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "cue_spike_snapshots": [
+        [
+          0,
+          5,
+          0,
+          5,
+          -1
+        ],
+        [
+          0,
+          5,
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          0,
+          5,
+          -1
+        ],
+        [
+          5,
+          0,
+          5,
+          0,
+          -1
+        ]
+      ],
+      "token_text": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "target_value_fits": [
+        {
+          "z": [
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "q_observed": [
+            -1.2471908330917358,
+            0.6388887166976929
+          ],
+          "q_shuffled": [
+            -0.3820224404335022,
+            -0.45370379090309143
+          ]
+        },
+        {
+          "z": [
+            0,
+            4,
+            0,
+            4,
+            1
+          ],
+          "q_observed": [
+            -1.2268037796020508,
+            0.575471818447113
+          ],
+          "q_shuffled": [
+            -0.35051560401916504,
+            -0.33962249755859375
+          ]
+        },
+        {
+          "z": [
+            0,
+            4,
+            4,
+            0,
+            0
+          ],
+          "q_observed": [
+            -1.3418803215026855,
+            0.5849056243896484
+          ],
+          "q_shuffled": [
+            -0.4700855612754822,
+            -0.49056610465049744
+          ]
+        },
+        {
+          "z": [
+            0,
+            4,
+            4,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.601941704750061,
+            -1.256880760192871
+          ],
+          "q_shuffled": [
+            -0.3106796145439148,
+            -0.4862384498119354
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            0,
+            5,
+            0
+          ],
+          "q_observed": [
+            -1.1926604509353638,
+            0.3552631139755249
+          ],
+          "q_shuffled": [
+            -0.57798171043396,
+            -0.21052637696266174
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            0,
+            5,
+            1
+          ],
+          "q_observed": [
+            -1.3272725343704224,
+            0.5510203838348389
+          ],
+          "q_shuffled": [
+            -0.3545452952384949,
+            -0.37755119800567627
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            5,
+            0,
+            0
+          ],
+          "q_observed": [
+            -1.3260869979858398,
+            0.48571428656578064
+          ],
+          "q_shuffled": [
+            -0.4891304075717926,
+            -0.22857148945331573
+          ]
+        },
+        {
+          "z": [
+            0,
+            5,
+            5,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.6043956875801086,
+            -1.275590181350708
+          ],
+          "q_shuffled": [
+            -0.3186812400817871,
+            -0.5590551495552063
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            0,
+            4,
+            0
+          ],
+          "q_observed": [
+            0.5825241804122925,
+            -1.333333134651184
+          ],
+          "q_shuffled": [
+            -0.495145708322525,
+            -0.38738763332366943
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            0,
+            4,
+            1
+          ],
+          "q_observed": [
+            -1.2522519826889038,
+            0.5399999618530273
+          ],
+          "q_shuffled": [
+            -0.2882883548736572,
+            -0.5100000500679016
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            4,
+            0,
+            0
+          ],
+          "q_observed": [
+            0.41836708784103394,
+            -1.3111107349395752
+          ],
+          "q_shuffled": [
+            -0.5204079747200012,
+            -0.3111110031604767
+          ]
+        },
+        {
+          "z": [
+            4,
+            0,
+            4,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.44210514426231384,
+            -1.2403849363327026
+          ],
+          "q_shuffled": [
+            -0.38947373628616333,
+            -0.4230770468711853
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            0,
+            5,
+            0
+          ],
+          "q_observed": [
+            0.5777777433395386,
+            -1.237288475036621
+          ],
+          "q_shuffled": [
+            -0.3222222626209259,
+            -0.3389831781387329
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            0,
+            5,
+            1
+          ],
+          "q_observed": [
+            -1.344085454940796,
+            0.5263161063194275
+          ],
+          "q_shuffled": [
+            -0.5161287784576416,
+            -0.49473685026168823
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            5,
+            0,
+            0
+          ],
+          "q_observed": [
+            0.4112142324447632,
+            -1.4033620357513428
+          ],
+          "q_shuffled": [
+            -0.26168203353881836,
+            -0.4789915382862091
+          ]
+        },
+        {
+          "z": [
+            5,
+            0,
+            5,
+            0,
+            1
+          ],
+          "q_observed": [
+            0.49000003933906555,
+            -1.2469130754470825
+          ],
+          "q_shuffled": [
+            -0.3699999451637268,
+            -0.3950618505477905
+          ]
+        }
+      ]
+    }
+  },
+  "stats": {
+    "full_observed": {
+      "accuracy": {
+        "mean": 1.0,
+        "block_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "HVS": {
+        "mean": 0.9934895833333334,
+        "block_bootstrap95": [
+          0.9894721137152778,
+          0.9969618055555557
+        ]
+      }
+    },
+    "full_shuffled": {
+      "accuracy": {
+        "mean": 0.6279296875,
+        "block_bootstrap95": [
+          0.617404513888889,
+          0.6384548611111112
+        ]
+      },
+      "HVS": {
+        "mean": 0.553493923611111,
+        "block_bootstrap95": [
+          0.5267985026041667,
+          0.5823567708333334
+        ]
+      }
+    },
+    "query_observed": {
+      "accuracy": {
+        "mean": 1.0,
+        "block_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "HVS": {
+        "mean": 0.9934895833333334,
+        "block_bootstrap95": [
+          0.9894721137152778,
+          0.9969618055555557
+        ]
+      }
+    },
+    "query_shuffled": {
+      "accuracy": {
+        "mean": 0.6279296875,
+        "block_bootstrap95": [
+          0.617404513888889,
+          0.6384548611111112
+        ]
+      },
+      "HVS": {
+        "mean": 0.553493923611111,
+        "block_bootstrap95": [
+          0.5267985026041667,
+          0.5823567708333334
+        ]
+      }
+    }
+  },
+  "HVS_differences": {
+    "full_observed-query_observed": {
+      "mean": 0.0,
+      "block_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "threshold": 0.05,
+      "blocks_ge_threshold": 0,
+      "one_sided_sign_p": 1.0
+    },
+    "full_observed-full_shuffled": {
+      "mean": 0.43999565972222215,
+      "block_bootstrap95": [
+        0.4108072916666667,
+        0.4671223958333333
+      ],
+      "threshold": 0.0,
+      "blocks_ge_threshold": 24,
+      "one_sided_sign_p": 5.960464477539063e-08
+    }
+  },
+  "blocks": [
+    {
+      "seed": 98300,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9895833333333334,
+        "healthy": 380,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 245,
+        "accuracy": 0.6380208333333334,
+        "HVS": 0.4921875,
+        "healthy": 189,
+        "dead_episodes": 20
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9895833333333334,
+        "healthy": 380,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 245,
+        "accuracy": 0.6380208333333334,
+        "HVS": 0.4921875,
+        "healthy": 189,
+        "dead_episodes": 20
+      }
+    },
+    {
+      "seed": 98301,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 261,
+        "accuracy": 0.6796875,
+        "HVS": 0.6588541666666666,
+        "healthy": 253,
+        "dead_episodes": 14
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 261,
+        "accuracy": 0.6796875,
+        "HVS": 0.6588541666666666,
+        "healthy": 253,
+        "dead_episodes": 14
+      }
+    },
+    {
+      "seed": 98302,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9713541666666666,
+        "healthy": 373,
+        "dead_episodes": 1
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 241,
+        "accuracy": 0.6276041666666666,
+        "HVS": 0.6484375,
+        "healthy": 249,
+        "dead_episodes": 16
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9713541666666666,
+        "healthy": 373,
+        "dead_episodes": 1
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 241,
+        "accuracy": 0.6276041666666666,
+        "HVS": 0.6484375,
+        "healthy": 249,
+        "dead_episodes": 16
+      }
+    },
+    {
+      "seed": 98303,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 235,
+        "accuracy": 0.6119791666666666,
+        "HVS": 0.4947916666666667,
+        "healthy": 190,
+        "dead_episodes": 23
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 235,
+        "accuracy": 0.6119791666666666,
+        "HVS": 0.4947916666666667,
+        "healthy": 190,
+        "dead_episodes": 23
+      }
+    },
+    {
+      "seed": 98304,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 257,
+        "accuracy": 0.6692708333333334,
+        "HVS": 0.7447916666666666,
+        "healthy": 286,
+        "dead_episodes": 13
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 257,
+        "accuracy": 0.6692708333333334,
+        "HVS": 0.7447916666666666,
+        "healthy": 286,
+        "dead_episodes": 13
+      }
+    },
+    {
+      "seed": 98305,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 233,
+        "accuracy": 0.6067708333333334,
+        "HVS": 0.5390625,
+        "healthy": 207,
+        "dead_episodes": 22
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 233,
+        "accuracy": 0.6067708333333334,
+        "HVS": 0.5390625,
+        "healthy": 207,
+        "dead_episodes": 22
+      }
+    },
+    {
+      "seed": 98306,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9947916666666666,
+        "healthy": 382,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 248,
+        "accuracy": 0.6458333333333334,
+        "HVS": 0.5130208333333334,
+        "healthy": 197,
+        "dead_episodes": 18
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9947916666666666,
+        "healthy": 382,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 248,
+        "accuracy": 0.6458333333333334,
+        "HVS": 0.5130208333333334,
+        "healthy": 197,
+        "dead_episodes": 18
+      }
+    },
+    {
+      "seed": 98307,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 227,
+        "accuracy": 0.5911458333333334,
+        "HVS": 0.5572916666666666,
+        "healthy": 214,
+        "dead_episodes": 18
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 227,
+        "accuracy": 0.5911458333333334,
+        "HVS": 0.5572916666666666,
+        "healthy": 214,
+        "dead_episodes": 18
+      }
+    },
+    {
+      "seed": 98308,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 229,
+        "accuracy": 0.5963541666666666,
+        "HVS": 0.4739583333333333,
+        "healthy": 182,
+        "dead_episodes": 24
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 229,
+        "accuracy": 0.5963541666666666,
+        "HVS": 0.4739583333333333,
+        "healthy": 182,
+        "dead_episodes": 24
+      }
+    },
+    {
+      "seed": 98309,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9895833333333334,
+        "healthy": 380,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 225,
+        "accuracy": 0.5859375,
+        "HVS": 0.4375,
+        "healthy": 168,
+        "dead_episodes": 23
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9895833333333334,
+        "healthy": 380,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 225,
+        "accuracy": 0.5859375,
+        "HVS": 0.4375,
+        "healthy": 168,
+        "dead_episodes": 23
+      }
+    },
+    {
+      "seed": 98310,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 237,
+        "accuracy": 0.6171875,
+        "HVS": 0.5494791666666666,
+        "healthy": 211,
+        "dead_episodes": 19
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 237,
+        "accuracy": 0.6171875,
+        "HVS": 0.5494791666666666,
+        "healthy": 211,
+        "dead_episodes": 19
+      }
+    },
+    {
+      "seed": 98311,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9921875,
+        "healthy": 381,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 248,
+        "accuracy": 0.6458333333333334,
+        "HVS": 0.5416666666666666,
+        "healthy": 208,
+        "dead_episodes": 18
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9921875,
+        "healthy": 381,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 248,
+        "accuracy": 0.6458333333333334,
+        "HVS": 0.5416666666666666,
+        "healthy": 208,
+        "dead_episodes": 18
+      }
+    },
+    {
+      "seed": 98312,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 234,
+        "accuracy": 0.609375,
+        "HVS": 0.5364583333333334,
+        "healthy": 206,
+        "dead_episodes": 20
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 234,
+        "accuracy": 0.609375,
+        "HVS": 0.5364583333333334,
+        "healthy": 206,
+        "dead_episodes": 20
+      }
+    },
+    {
+      "seed": 98313,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 254,
+        "accuracy": 0.6614583333333334,
+        "HVS": 0.5546875,
+        "healthy": 213,
+        "dead_episodes": 19
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 254,
+        "accuracy": 0.6614583333333334,
+        "HVS": 0.5546875,
+        "healthy": 213,
+        "dead_episodes": 19
+      }
+    },
+    {
+      "seed": 98314,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 246,
+        "accuracy": 0.640625,
+        "HVS": 0.5546875,
+        "healthy": 213,
+        "dead_episodes": 20
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 246,
+        "accuracy": 0.640625,
+        "HVS": 0.5546875,
+        "healthy": 213,
+        "dead_episodes": 20
+      }
+    },
+    {
+      "seed": 98315,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9921875,
+        "healthy": 381,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 239,
+        "accuracy": 0.6223958333333334,
+        "HVS": 0.5885416666666666,
+        "healthy": 226,
+        "dead_episodes": 18
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9921875,
+        "healthy": 381,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 239,
+        "accuracy": 0.6223958333333334,
+        "HVS": 0.5885416666666666,
+        "healthy": 226,
+        "dead_episodes": 18
+      }
+    },
+    {
+      "seed": 98316,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 225,
+        "accuracy": 0.5859375,
+        "HVS": 0.5677083333333334,
+        "healthy": 218,
+        "dead_episodes": 19
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 225,
+        "accuracy": 0.5859375,
+        "HVS": 0.5677083333333334,
+        "healthy": 218,
+        "dead_episodes": 19
+      }
+    },
+    {
+      "seed": 98317,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 228,
+        "accuracy": 0.59375,
+        "HVS": 0.4296875,
+        "healthy": 165,
+        "dead_episodes": 24
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 228,
+        "accuracy": 0.59375,
+        "HVS": 0.4296875,
+        "healthy": 165,
+        "dead_episodes": 24
+      }
+    },
+    {
+      "seed": 98318,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9713541666666666,
+        "healthy": 373,
+        "dead_episodes": 1
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 249,
+        "accuracy": 0.6484375,
+        "HVS": 0.5598958333333334,
+        "healthy": 215,
+        "dead_episodes": 19
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9713541666666666,
+        "healthy": 373,
+        "dead_episodes": 1
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 249,
+        "accuracy": 0.6484375,
+        "HVS": 0.5598958333333334,
+        "healthy": 215,
+        "dead_episodes": 19
+      }
+    },
+    {
+      "seed": 98319,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 247,
+        "accuracy": 0.6432291666666666,
+        "HVS": 0.6276041666666666,
+        "healthy": 241,
+        "dead_episodes": 17
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 247,
+        "accuracy": 0.6432291666666666,
+        "HVS": 0.6276041666666666,
+        "healthy": 241,
+        "dead_episodes": 17
+      }
+    },
+    {
+      "seed": 98320,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9739583333333334,
+        "healthy": 374,
+        "dead_episodes": 1
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 248,
+        "accuracy": 0.6458333333333334,
+        "HVS": 0.4895833333333333,
+        "healthy": 188,
+        "dead_episodes": 23
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9739583333333334,
+        "healthy": 374,
+        "dead_episodes": 1
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 248,
+        "accuracy": 0.6458333333333334,
+        "HVS": 0.4895833333333333,
+        "healthy": 188,
+        "dead_episodes": 23
+      }
+    },
+    {
+      "seed": 98321,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9791666666666666,
+        "healthy": 376,
+        "dead_episodes": 1
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 251,
+        "accuracy": 0.6536458333333334,
+        "HVS": 0.5859375,
+        "healthy": 225,
+        "dead_episodes": 17
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9791666666666666,
+        "healthy": 376,
+        "dead_episodes": 1
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 251,
+        "accuracy": 0.6536458333333334,
+        "HVS": 0.5859375,
+        "healthy": 225,
+        "dead_episodes": 17
+      }
+    },
+    {
+      "seed": 98322,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 242,
+        "accuracy": 0.6302083333333334,
+        "HVS": 0.5546875,
+        "healthy": 213,
+        "dead_episodes": 18
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 0.9973958333333334,
+        "healthy": 383,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 242,
+        "accuracy": 0.6302083333333334,
+        "HVS": 0.5546875,
+        "healthy": 213,
+        "dead_episodes": 18
+      }
+    },
+    {
+      "seed": 98323,
+      "full_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "full_shuffled": {
+        "n": 384,
+        "correct": 238,
+        "accuracy": 0.6197916666666666,
+        "HVS": 0.5833333333333334,
+        "healthy": 224,
+        "dead_episodes": 19
+      },
+      "query_observed": {
+        "n": 384,
+        "correct": 384,
+        "accuracy": 1.0,
+        "HVS": 1.0,
+        "healthy": 384,
+        "dead_episodes": 0
+      },
+      "query_shuffled": {
+        "n": 384,
+        "correct": 238,
+        "accuracy": 0.6197916666666666,
+        "HVS": 0.5833333333333334,
+        "healthy": 224,
+        "dead_episodes": 19
+      }
+    }
+  ]
+}

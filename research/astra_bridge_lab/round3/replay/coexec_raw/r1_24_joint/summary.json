@@ -1,0 +1,328 @@
+{
+ "id": "r1_24_joint",
+ "mode": "joint",
+ "rate_target": 24,
+ "rate_baseline_hz": 24.2,
+ "steps": 10000,
+ "paced": true,
+ "epoch_ns": 2469714153782500,
+ "loop_end_ns": 2469724153182300,
+ "loop_s": 9.9993998,
+ "ticks_per_wall_s": 1000.0600236026165,
+ "metrics": {
+  "all": {
+   "event_ms": {
+    "n": 10000,
+    "p50": 0.09728000313043594,
+    "p95": 0.20684799551963806,
+    "p99": 0.4556886526942255,
+    "max": 1.4540799856185913,
+    "over_1ms": 24,
+    "over_1ms_fraction": 0.0024
+   },
+   "spike_count_max": 27160,
+   "measured_hz": 26.599805,
+   "peak_sync_fraction": 0.2716,
+   "mean_sync_fraction": 0.026599805,
+   "host_service_ms": {
+    "n": 10000,
+    "p50": 0.20535,
+    "p95": 0.4380299999999996,
+    "p99": 0.7133060000000002,
+    "max": 1.7727,
+    "over_1ms": 46,
+    "over_1ms_fraction": 0.0046
+   },
+   "start_phase_ms": {
+    "n": 10000,
+    "p50": 0.1862,
+    "p95": 0.4725,
+    "p99": 0.6583180000000004,
+    "max": 5.5256,
+    "over_1ms": 48,
+    "over_1ms_fraction": 0.0048
+   },
+   "finish_minus_deadline_ms": {
+    "n": 10000,
+    "p50": -0.5871500000000001,
+    "p95": -0.22109500000000007,
+    "p99": 0.16520200000000004,
+    "max": 5.1217,
+    "over_1ms": 33,
+    "over_1ms_fraction": 0.0033
+   },
+   "deadline_misses": 175,
+   "deadline_miss_fraction": 0.0175
+  },
+  "burst": {
+   "event_ms": {
+    "n": 100,
+    "p50": 0.4971520006656647,
+    "p95": 1.3870079517364502,
+    "p99": 1.4236671900749207,
+    "max": 1.4540799856185913,
+    "over_1ms": 24,
+    "over_1ms_fraction": 0.24
+   },
+   "spike_count_max": 27160,
+   "measured_hz": 262.1622,
+   "peak_sync_fraction": 0.2716,
+   "mean_sync_fraction": 0.2621622,
+   "host_service_ms": {
+    "n": 100,
+    "p50": 0.6049,
+    "p95": 1.4656099999999999,
+    "p99": 1.5590580000000012,
+    "max": 1.7727,
+    "over_1ms": 29,
+    "over_1ms_fraction": 0.29
+   },
+   "start_phase_ms": {
+    "n": 100,
+    "p50": 0.32030000000000003,
+    "p95": 1.6368299999999998,
+    "p99": 2.130128000000002,
+    "max": 2.4695,
+    "over_1ms": 11,
+    "over_1ms_fraction": 0.11
+   },
+   "finish_minus_deadline_ms": {
+    "n": 100,
+    "p50": -0.03295,
+    "p95": 2.0034349999999996,
+    "p99": 2.5912390000000016,
+    "max": 2.8921,
+    "over_1ms": 14,
+    "over_1ms_fraction": 0.14
+   },
+   "deadline_misses": 47,
+   "deadline_miss_fraction": 0.47
+  },
+  "nonburst": {
+   "event_ms": {
+    "n": 9900,
+    "p50": 0.09728000313043594,
+    "p95": 0.20479999482631683,
+    "p99": 0.2385919988155365,
+    "max": 0.7772160172462463,
+    "over_1ms": 0,
+    "over_1ms_fraction": 0.0
+   },
+   "spike_count_max": 25892,
+   "measured_hz": 24.220386868686866,
+   "peak_sync_fraction": 0.25892,
+   "mean_sync_fraction": 0.02422038686868687,
+   "host_service_ms": {
+    "n": 9900,
+    "p50": 0.204,
+    "p95": 0.38861499999999977,
+    "p99": 0.6277050000000002,
+    "max": 1.6978,
+    "over_1ms": 17,
+    "over_1ms_fraction": 0.0017171717171717172
+   },
+   "start_phase_ms": {
+    "n": 9900,
+    "p50": 0.1856,
+    "p95": 0.46800999999999987,
+    "p99": 0.6202140000000003,
+    "max": 5.5256,
+    "over_1ms": 37,
+    "over_1ms_fraction": 0.0037373737373737376
+   },
+   "finish_minus_deadline_ms": {
+    "n": 9900,
+    "p50": -0.5893,
+    "p95": -0.24135500000000065,
+    "p99": 0.0606090000000002,
+    "max": 5.1217,
+    "over_1ms": 19,
+    "over_1ms_fraction": 0.0019191919191919192
+   },
+   "deadline_misses": 128,
+   "deadline_miss_fraction": 0.01292929292929293
+  }
+ },
+ "requests": 50,
+ "completed": 50,
+ "accepted": 49,
+ "expired": 1,
+ "missed": 0,
+ "stale_commits": 0,
+ "ttft_ms": {
+  "n": 50,
+  "p50": 56.742599999999996,
+  "p95": 70.55140499999999,
+  "p99": 79.04197599999999,
+  "max": 80.9273,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "tpot_ms": {
+  "n": 50,
+  "p50": 40.7821,
+  "p95": 53.20092,
+  "p99": 71.95843899999994,
+  "max": 85.3251,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "lm_service_ms": {
+  "n": 50,
+  "p50": 138.47465,
+  "p95": 171.82353999999995,
+  "p99": 196.86426299999994,
+  "max": 213.1084,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "dispatched_to_completion_ms": {
+  "n": 50,
+  "p50": 138.599,
+  "p95": 171.92196499999997,
+  "p99": 197.00192399999995,
+  "max": 213.2417,
+  "over_1ms": 50,
+  "over_1ms_fraction": 1.0
+ },
+ "snapshot_to_commit_ms": {
+  "n": 49,
+  "p50": 139.0998,
+  "p95": 160.81715999999994,
+  "p99": 188.37221599999995,
+  "max": 194.6618,
+  "over_1ms": 49,
+  "over_1ms_fraction": 1.0
+ },
+ "accepted_per_wall_s": 4.900294115652821,
+ "completed_internal_tokens": 100,
+ "generated_tokens_before_loop_end": 100,
+ "generated_tokens_per_wall_s": 10.000600236026166,
+ "cpu_completions_before_loop_end": 50,
+ "gpu_ticks_fully_inside_cpu_inference": 7103,
+ "gpu_event_ms_inside_cpu": 899.4141144994646,
+ "audit_ticks": 49,
+ "audit_effective_receivers": 3136,
+ "gate_rejection_fixture": {
+  "reasons": [
+   "stale_version",
+   "wall_deadline"
+  ],
+  "before_sha": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+  "after_sha": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1"
+ },
+ "oracle_all_pass": true,
+ "oracle_max_abs": 0.0,
+ "mem_samples": 327,
+ "mem_max_sample_gap_ms": 32.1748,
+ "host_sampled_peak_MiB": 1316.55859375,
+ "device_sampled_peak_MiB": 3088.3125,
+ "device_total_MiB": 8192.0,
+ "raw": "coexec_raw/r1_24_joint/",
+ "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+ "body_bytes": 260080016,
+ "mem_before_alloc": {
+  "free": 7474249728,
+  "total": 8589410304
+ },
+ "mem_after_alloc": {
+  "free": 7205814272,
+  "total": 8589410304
+ },
+ "spikes_total": 26599805,
+ "spikes_sha": "e2dd7e37a5ca9f4e9a77d128ec00f6e855d24e283915b6f77a0d897f811d0d9f",
+ "incoming_sha": "6512b58acb8edf6865fb7777721654b2258829ff63d0b5082a0d4fe441233a2e",
+ "first_16_spike_counts": [
+  0,
+  19590,
+  25289,
+  25892,
+  20257,
+  8746,
+  226,
+  0,
+  82,
+  867,
+  713,
+  679,
+  667,
+  707,
+  987,
+  1261
+ ],
+ "cpu_fixture": {
+  "torch": "2.15.0+cpu",
+  "threads": 4,
+  "fixture_counts": [
+   [
+    43,
+    78,
+    204,
+    511
+   ],
+   [
+    511,
+    204,
+    78,
+    43
+   ],
+   [
+    43,
+    78,
+    204,
+    511
+   ]
+  ],
+  "fixture": [
+   {
+    "prefix_sha": "7449ffbc209fad8715f6504703978ab4a1fce5ce8824dd11f517ab52d5509e20",
+    "h_sha": "2ea44d1b1c95d25490f06b81b2030dd95ac7adc0c0ce61e63bdd4740fb28726b",
+    "entropy": 0.523378312587738,
+    "tokens": [
+     99,
+     198
+    ],
+    "kv_slots": 7,
+    "current": [
+     0.6586768627166748,
+     -0.5755417943000793,
+     0.6432384848594666,
+     -0.6413156986236572
+    ]
+   },
+   {
+    "prefix_sha": "2149f98a8a448edd2bf2821e31b7c491a2dad4a9fe558e86503c41e890201ff3",
+    "h_sha": "7e9e70f2cd9941dddcedc9eb3149d74ae315d8ff73634fa9811068ed211c30f6",
+    "entropy": 0.6448511481285095,
+    "tokens": [
+     198,
+     198
+    ],
+    "kv_slots": 7,
+    "current": [
+     0.5318415760993958,
+     -0.8317280411720276,
+     0.6401933431625366,
+     -0.8501327633857727
+    ]
+   },
+   {
+    "prefix_sha": "7449ffbc209fad8715f6504703978ab4a1fce5ce8824dd11f517ab52d5509e20",
+    "h_sha": "2ea44d1b1c95d25490f06b81b2030dd95ac7adc0c0ce61e63bdd4740fb28726b",
+    "entropy": 0.523378312587738,
+    "tokens": [
+     99,
+     198
+    ],
+    "kv_slots": 7,
+    "current": [
+     0.6586768627166748,
+     -0.5755417943000793,
+     0.6432384848594666,
+     -0.6413156986236572
+    ]
+   }
+  ],
+  "weight_hash": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+ }
+}

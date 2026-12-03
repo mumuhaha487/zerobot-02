@@ -1,0 +1,52 @@
+{
+  "seed": 20261203,
+  "windows": 180,
+  "two_twins_with_hash_seconds": 0.1382004003971815,
+  "exact_replay": true,
+  "exact_fast_reset_after_transfer": true,
+  "first_window_no_reward_leak": true,
+  "probe_weights_locked": true,
+  "terminal_credit_once": true,
+  "selective_transfer": true,
+  "decoupled_versions_match": true,
+  "regional_rate_hz": [
+    29.54861111111111,
+    24.739583333333332,
+    30.913194444444443,
+    30.600694444444443,
+    25.46527777777778,
+    27.61111111111111
+  ],
+  "two_arrow_probe": {
+    "network_seeds": [
+      7704,
+      7727
+    ],
+    "n_networks": 24,
+    "immediate_film_probability_tv_mean": 0.04101573703842699,
+    "next_window_reverse_current_rate_mae_hz_mean": 2.595486111111111,
+    "n_reverse_rate_changes": 24
+  },
+  "arms": {
+    "full": {
+      "body_weights_changed": true,
+      "wake_fraction": 0.5666666666666667,
+      "ms_per_window": 0.29470222329513895
+    },
+    "frozen": {
+      "body_weights_changed": false,
+      "wake_fraction": 0.5666666666666667,
+      "ms_per_window": 0.2981011109012697
+    },
+    "scalar": {
+      "body_weights_changed": false,
+      "wake_fraction": 0.55,
+      "ms_per_window": 0.08493388951238659
+    },
+    "noise": {
+      "body_weights_changed": true,
+      "wake_fraction": 0.5666666666666667,
+      "ms_per_window": 0.32781777748217183
+    }
+  }
+}

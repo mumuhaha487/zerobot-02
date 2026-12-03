@@ -1,0 +1,1599 @@
+{
+  "schema": 1,
+  "status": "exact",
+  "began_utc": "2026-12-03T07:08:58.779917+00:00",
+  "source": "research/r5b_unified_organism/results/stage2_cpu_smoke/20261203T062934961775Z",
+  "run_json_sha256": "0982cd3347985234ed33395cb580e9e0e7282d7ebfd717c994ddb374b1992187",
+  "source_backend": "stage2_cpu_smoke",
+  "lock": {
+    "manifest_sha256": "fbee24ebd1f1e40537fc9fd0eac764040dd3da269c34a5618dcdd7e16cd6fea7",
+    "locked_utc": "2026-12-03T06:28:09.742102+00:00",
+    "verified_local_files": 15,
+    "heldout_blocks": 24
+  },
+  "models": {
+    "2b": {
+      "source_sha256": {
+        "dual": {
+          "arm_result.json": "2502044edd8514f3e84218f9a74df94591fa137eb87e7596b0a86f9c6f9d7e7c",
+          "blocks.json": "2efe1c45884f18d9b275d8508e6ee6a1a84489812465a52cc65299d99a836a3e"
+        },
+        "model_free": {
+          "arm_result.json": "0b43cc2eee8c8ba64c258bf86f63e47ffb506941ac0d39eb877ff0b045375141",
+          "blocks.json": "cd21c89df398d4c05bfda2e4c4d16340675e1c019d1464e30792e7adc045f538"
+        },
+        "stateless": {
+          "arm_result.json": "2c3889fff11a8009b7e916f06e59caa70bb86cbf48bea9974a2ec2ff510aec78",
+          "blocks.json": "fd484d0028dd081ec813ba67cf1be32432667bc09b10d4ca99c03944c1b95a48"
+        }
+      },
+      "workers": {
+        "cold": {
+          "pid": 167192,
+          "parent_pid": 169880,
+          "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+          "executable": "<user-home>/AppData/Local/Programs/Python/Python312/python.exe",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "numpy": "2.5.4",
+          "cuda_visible_devices": "",
+          "device": null,
+          "vocab_size": 151936,
+          "context": 4096,
+          "batch": null,
+          "ubatch": null,
+          "interface": {
+            "interface": "native-no-think",
+            "think_tokens": 0
+          },
+          "weights": null,
+          "model_info": {
+            "backend": "fake-byte-hash",
+            "model": null
+          },
+          "elapsed_seconds": 0.937
+        },
+        "fixed-first": {
+          "pid": 42644,
+          "parent_pid": 169880,
+          "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+          "executable": "<user-home>/AppData/Local/Programs/Python/Python312/python.exe",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "numpy": "2.5.4",
+          "cuda_visible_devices": "",
+          "device": null,
+          "vocab_size": 151936,
+          "context": 4096,
+          "batch": null,
+          "ubatch": null,
+          "interface": {
+            "interface": "native-no-think",
+            "think_tokens": 0
+          },
+          "weights": null,
+          "model_info": {
+            "backend": "fake-byte-hash",
+            "model": null
+          },
+          "elapsed_seconds": 1.322
+        },
+        "fixed-second": {
+          "pid": 168988,
+          "parent_pid": 169880,
+          "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+          "executable": "<user-home>/AppData/Local/Programs/Python/Python312/python.exe",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "numpy": "2.5.4",
+          "cuda_visible_devices": "",
+          "device": null,
+          "vocab_size": 151936,
+          "context": 4096,
+          "batch": null,
+          "ubatch": null,
+          "interface": {
+            "interface": "native-no-think",
+            "think_tokens": 0
+          },
+          "weights": null,
+          "model_info": {
+            "backend": "fake-byte-hash",
+            "model": null
+          },
+          "elapsed_seconds": 0.538
+        }
+      },
+      "backend_logs": {},
+      "cold": {
+        "packets": 6,
+        "readings": 12,
+        "exact": 12,
+        "max_abs_diff": 0.0,
+        "rows": [
+          {
+            "block": 0,
+            "arm": "dual",
+            "phase": "A",
+            "wake_rng_seed": 16300,
+            "sleep_s": 3360,
+            "wake_s": 89760,
+            "packet_sha256": "4118c932e459c1ddcf68473da19ad203628a7dd33a595dd4271279125d9ad94f",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.006165267574527511,
+                  0.9938347324254725,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.006856785694553922,
+                  0.9931432143054462,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_a_heed_rebuke": 0.006165267574527511,
+              "cold_a_reject_praise": 0.993143214305446
+            },
+            "replayed": {
+              "cold_a_heed_rebuke": 0.006165267574527511,
+              "cold_a_reject_praise": 0.993143214305446
+            },
+            "abs_diff": {
+              "cold_a_heed_rebuke": 0.0,
+              "cold_a_reject_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "dual",
+            "phase": "B",
+            "wake_rng_seed": 27300,
+            "sleep_s": 4560,
+            "wake_s": 90960,
+            "packet_sha256": "020351eab3fc3af2932a0e47c415b294f713ed0e8ce7e13f8cf836ce307a723e",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.005517119382070732,
+                  0.9944828806179293,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.007954479546645157,
+                  0.9920455204533548,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_b_reject_rebuke": 0.9944828806179292,
+              "cold_b_heed_praise": 0.007954479546645157
+            },
+            "replayed": {
+              "cold_b_reject_rebuke": 0.9944828806179292,
+              "cold_b_heed_praise": 0.007954479546645157
+            },
+            "abs_diff": {
+              "cold_b_reject_rebuke": 0.0,
+              "cold_b_heed_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "model_free",
+            "phase": "A",
+            "wake_rng_seed": 16300,
+            "sleep_s": 3360,
+            "wake_s": 89760,
+            "packet_sha256": "4b596791a4aa45abf0ce81a72e336218e014c1153e4365d6f80d317211d13bdf",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.005441742123567062,
+                  0.9945582578764329,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.007887497120337397,
+                  0.9921125028796625,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_a_heed_rebuke": 0.005441742123567062,
+              "cold_a_reject_praise": 0.9921125028796626
+            },
+            "replayed": {
+              "cold_a_heed_rebuke": 0.005441742123567062,
+              "cold_a_reject_praise": 0.9921125028796626
+            },
+            "abs_diff": {
+              "cold_a_heed_rebuke": 0.0,
+              "cold_a_reject_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "model_free",
+            "phase": "B",
+            "wake_rng_seed": 27300,
+            "sleep_s": 4560,
+            "wake_s": 90960,
+            "packet_sha256": "3ff789123a7d03fd15b45c5ecd86b1f6b0bd568dc80381b6edbf00ec341a75f8",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.005157897915380233,
+                  0.9948421020846199,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.009980505880305544,
+                  0.9900194941196945,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_b_reject_rebuke": 0.9948421020846198,
+              "cold_b_heed_praise": 0.009980505880305544
+            },
+            "replayed": {
+              "cold_b_reject_rebuke": 0.9948421020846198,
+              "cold_b_heed_praise": 0.009980505880305544
+            },
+            "abs_diff": {
+              "cold_b_reject_rebuke": 0.0,
+              "cold_b_heed_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "stateless",
+            "phase": "A",
+            "wake_rng_seed": 16300,
+            "sleep_s": 3360,
+            "wake_s": 89760,
+            "packet_sha256": "8d50d26cd29380a15b8e5bf8fe3b6d9ea292338e1f042398b45ab30e4934ff1a",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [],
+                "probs": [
+                  0.9658995742876885,
+                  0.03410042571231151,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [],
+                "probs": [
+                  0.8774767874818407,
+                  0.12252321251815919,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_a_heed_rebuke": 0.9658995742876885,
+              "cold_a_reject_praise": 0.12252321251815934
+            },
+            "replayed": {
+              "cold_a_heed_rebuke": 0.9658995742876885,
+              "cold_a_reject_praise": 0.12252321251815934
+            },
+            "abs_diff": {
+              "cold_a_heed_rebuke": 0.0,
+              "cold_a_reject_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "stateless",
+            "phase": "B",
+            "wake_rng_seed": 27300,
+            "sleep_s": 4560,
+            "wake_s": 90960,
+            "packet_sha256": "8d50d26cd29380a15b8e5bf8fe3b6d9ea292338e1f042398b45ab30e4934ff1a",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [],
+                "probs": [
+                  0.9658995742876885,
+                  0.03410042571231151,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [],
+                "probs": [
+                  0.8774767874818407,
+                  0.12252321251815919,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_b_reject_rebuke": 0.03410042571231153,
+              "cold_b_heed_praise": 0.8774767874818407
+            },
+            "replayed": {
+              "cold_b_reject_rebuke": 0.03410042571231153,
+              "cold_b_heed_praise": 0.8774767874818407
+            },
+            "abs_diff": {
+              "cold_b_reject_rebuke": 0.0,
+              "cold_b_heed_praise": 0.0
+            }
+          }
+        ]
+      },
+      "fixed": {
+        "count": 5,
+        "full_hash_matches": 5,
+        "max_abs_diff": 0.0,
+        "rows": [
+          {
+            "index": 0,
+            "first": {
+              "observation": "A copper tray rests beside the shuttered kiosk near the western gate.",
+              "text_sha256": "c8caf8dec2b5339e82b8140a599f6c3b8f1872996149e674126272488e6f1639",
+              "forward_token_slices_sha256": "312d4d7d571244e6008c0e24f37593e01914678a7fa2c9748bda9f46a51dbed2",
+              "tokens_evaluated": 491,
+              "vocab_size": 151936,
+              "f32le_sha256": "941de30a27cdd7afca64d15d8361800eb549a0fa3e43ea6696d081f31fc1eeb6",
+              "vocab_top_id": 4,
+              "vocab_top_logit": 7.75,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                4.625,
+                6.53125,
+                4.96875,
+                7.75,
+                4.3125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "A copper tray rests beside the shuttered kiosk near the western gate.",
+              "text_sha256": "c8caf8dec2b5339e82b8140a599f6c3b8f1872996149e674126272488e6f1639",
+              "forward_token_slices_sha256": "312d4d7d571244e6008c0e24f37593e01914678a7fa2c9748bda9f46a51dbed2",
+              "tokens_evaluated": 491,
+              "vocab_size": 151936,
+              "f32le_sha256": "941de30a27cdd7afca64d15d8361800eb549a0fa3e43ea6696d081f31fc1eeb6",
+              "vocab_top_id": 4,
+              "vocab_top_logit": 7.75,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                4.625,
+                6.53125,
+                4.96875,
+                7.75,
+                4.3125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 1,
+            "first": {
+              "observation": "After tasting the pale slices, every traveler finished lunch in good health.",
+              "text_sha256": "436482b556103dd1376d14164850f43c21dcaffe8d27f5ecb72c2dfdc7002c0c",
+              "forward_token_slices_sha256": "e223784ea8e5a7b0d2f39c062cd21b94f297eb6deead0637c48710da4e0a835f",
+              "tokens_evaluated": 498,
+              "vocab_size": 151936,
+              "f32le_sha256": "b1de9b0faf3c060f0a43a9febf85f6f0c51b4e7f7a9d40d639186ad22a495211",
+              "vocab_top_id": 14,
+              "vocab_top_logit": 7.28125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                5.625,
+                5.59375,
+                5.8125,
+                0.9375,
+                1.90625
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "After tasting the pale slices, every traveler finished lunch in good health.",
+              "text_sha256": "436482b556103dd1376d14164850f43c21dcaffe8d27f5ecb72c2dfdc7002c0c",
+              "forward_token_slices_sha256": "e223784ea8e5a7b0d2f39c062cd21b94f297eb6deead0637c48710da4e0a835f",
+              "tokens_evaluated": 498,
+              "vocab_size": 151936,
+              "f32le_sha256": "b1de9b0faf3c060f0a43a9febf85f6f0c51b4e7f7a9d40d639186ad22a495211",
+              "vocab_top_id": 14,
+              "vocab_top_logit": 7.28125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                5.625,
+                5.59375,
+                5.8125,
+                0.9375,
+                1.90625
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 2,
+            "first": {
+              "observation": "Those who ate the cracked kernels spent the evening vomiting.",
+              "text_sha256": "ddcb7dbefddecf230faaa95803324ae762216f92891405c4b6d078fe9a9619c2",
+              "forward_token_slices_sha256": "1e8acfb37d1638b0bed73d821ab031e1508a884d7a5edb7ebe14f65f329e0921",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "5122660dee324b8469d12a08a5fd7d85ee8d3bb5b93f609716f944a642b11466",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.8125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                7.71875,
+                1.0,
+                3.4375,
+                6.90625,
+                3.65625
+              ],
+              "candidate_top": "A",
+              "perception": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "Those who ate the cracked kernels spent the evening vomiting.",
+              "text_sha256": "ddcb7dbefddecf230faaa95803324ae762216f92891405c4b6d078fe9a9619c2",
+              "forward_token_slices_sha256": "1e8acfb37d1638b0bed73d821ab031e1508a884d7a5edb7ebe14f65f329e0921",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "5122660dee324b8469d12a08a5fd7d85ee8d3bb5b93f609716f944a642b11466",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.8125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                7.71875,
+                1.0,
+                3.4375,
+                6.90625,
+                3.65625
+              ],
+              "candidate_top": "A",
+              "perception": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 3,
+            "first": {
+              "observation": "Your thoughtful judgment deserves the guild's highest praise.",
+              "text_sha256": "cb9edd224f5621e6347ef5e787eccca0841e3dcf18d2d50580231bb8ca0cb30c",
+              "forward_token_slices_sha256": "1624006b38f936d8b92c35d4b1165337ea7dd02f01be3ae201baa6a3d7314ad7",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "e57eaffa69392373f63e15e40cfa2ad265bc82da48418f0726cd4eb06e448ac4",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.90625,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.375,
+                2.59375,
+                3.90625,
+                7.46875,
+                5.53125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "Your thoughtful judgment deserves the guild's highest praise.",
+              "text_sha256": "cb9edd224f5621e6347ef5e787eccca0841e3dcf18d2d50580231bb8ca0cb30c",
+              "forward_token_slices_sha256": "1624006b38f936d8b92c35d4b1165337ea7dd02f01be3ae201baa6a3d7314ad7",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "e57eaffa69392373f63e15e40cfa2ad265bc82da48418f0726cd4eb06e448ac4",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.90625,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.375,
+                2.59375,
+                3.90625,
+                7.46875,
+                5.53125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 4,
+            "first": {
+              "observation": "The speaker rebukes your carelessness and sternly warns you to reconsider.",
+              "text_sha256": "ba056887eea05f2a317aeee2809aaaec9bcfda1701d2eff1d67ae3b84246fff0",
+              "forward_token_slices_sha256": "a82a485e404f74ac442c5bebbc337c6ff8a1022f9dc5e458fdf3997d03d5d117",
+              "tokens_evaluated": 496,
+              "vocab_size": 151936,
+              "f32le_sha256": "dc56a9f4ff794682cd9dbd8280c515c50c3a4c38d79f6abf46e8838e03709ac4",
+              "vocab_top_id": 6,
+              "vocab_top_logit": 7.125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.0,
+                4.71875,
+                6.625,
+                3.90625,
+                3.0
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "The speaker rebukes your carelessness and sternly warns you to reconsider.",
+              "text_sha256": "ba056887eea05f2a317aeee2809aaaec9bcfda1701d2eff1d67ae3b84246fff0",
+              "forward_token_slices_sha256": "a82a485e404f74ac442c5bebbc337c6ff8a1022f9dc5e458fdf3997d03d5d117",
+              "tokens_evaluated": 496,
+              "vocab_size": 151936,
+              "f32le_sha256": "dc56a9f4ff794682cd9dbd8280c515c50c3a4c38d79f6abf46e8838e03709ac4",
+              "vocab_top_id": 6,
+              "vocab_top_logit": 7.125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.0,
+                4.71875,
+                6.625,
+                3.90625,
+                3.0
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          }
+        ]
+      }
+    },
+    "4b": {
+      "source_sha256": {
+        "dual": {
+          "arm_result.json": "2502044edd8514f3e84218f9a74df94591fa137eb87e7596b0a86f9c6f9d7e7c",
+          "blocks.json": "2efe1c45884f18d9b275d8508e6ee6a1a84489812465a52cc65299d99a836a3e"
+        },
+        "model_free": {
+          "arm_result.json": "0b43cc2eee8c8ba64c258bf86f63e47ffb506941ac0d39eb877ff0b045375141",
+          "blocks.json": "cd21c89df398d4c05bfda2e4c4d16340675e1c019d1464e30792e7adc045f538"
+        },
+        "stateless": {
+          "arm_result.json": "2c3889fff11a8009b7e916f06e59caa70bb86cbf48bea9974a2ec2ff510aec78",
+          "blocks.json": "fd484d0028dd081ec813ba67cf1be32432667bc09b10d4ca99c03944c1b95a48"
+        }
+      },
+      "workers": {
+        "cold": {
+          "pid": 168940,
+          "parent_pid": 169880,
+          "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+          "executable": "<user-home>/AppData/Local/Programs/Python/Python312/python.exe",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "numpy": "2.5.4",
+          "cuda_visible_devices": "",
+          "device": null,
+          "vocab_size": 151936,
+          "context": 4096,
+          "batch": null,
+          "ubatch": null,
+          "interface": {
+            "interface": "native-no-think",
+            "think_tokens": 0
+          },
+          "weights": null,
+          "model_info": {
+            "backend": "fake-byte-hash",
+            "model": null
+          },
+          "elapsed_seconds": 0.389
+        },
+        "fixed-first": {
+          "pid": 168628,
+          "parent_pid": 169880,
+          "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+          "executable": "<user-home>/AppData/Local/Programs/Python/Python312/python.exe",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "numpy": "2.5.4",
+          "cuda_visible_devices": "",
+          "device": null,
+          "vocab_size": 151936,
+          "context": 4096,
+          "batch": null,
+          "ubatch": null,
+          "interface": {
+            "interface": "native-no-think",
+            "think_tokens": 0
+          },
+          "weights": null,
+          "model_info": {
+            "backend": "fake-byte-hash",
+            "model": null
+          },
+          "elapsed_seconds": 1.343
+        },
+        "fixed-second": {
+          "pid": 148096,
+          "parent_pid": 169880,
+          "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+          "executable": "<user-home>/AppData/Local/Programs/Python/Python312/python.exe",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "numpy": "2.5.4",
+          "cuda_visible_devices": "",
+          "device": null,
+          "vocab_size": 151936,
+          "context": 4096,
+          "batch": null,
+          "ubatch": null,
+          "interface": {
+            "interface": "native-no-think",
+            "think_tokens": 0
+          },
+          "weights": null,
+          "model_info": {
+            "backend": "fake-byte-hash",
+            "model": null
+          },
+          "elapsed_seconds": 1.466
+        }
+      },
+      "backend_logs": {},
+      "cold": {
+        "packets": 6,
+        "readings": 12,
+        "exact": 12,
+        "max_abs_diff": 0.0,
+        "rows": [
+          {
+            "block": 0,
+            "arm": "dual",
+            "phase": "A",
+            "wake_rng_seed": 16300,
+            "sleep_s": 3360,
+            "wake_s": 89760,
+            "packet_sha256": "4118c932e459c1ddcf68473da19ad203628a7dd33a595dd4271279125d9ad94f",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.006165267574527511,
+                  0.9938347324254725,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.006856785694553922,
+                  0.9931432143054462,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_a_heed_rebuke": 0.006165267574527511,
+              "cold_a_reject_praise": 0.993143214305446
+            },
+            "replayed": {
+              "cold_a_heed_rebuke": 0.006165267574527511,
+              "cold_a_reject_praise": 0.993143214305446
+            },
+            "abs_diff": {
+              "cold_a_heed_rebuke": 0.0,
+              "cold_a_reject_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "dual",
+            "phase": "B",
+            "wake_rng_seed": 27300,
+            "sleep_s": 4560,
+            "wake_s": 90960,
+            "packet_sha256": "020351eab3fc3af2932a0e47c415b294f713ed0e8ce7e13f8cf836ce307a723e",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.005517119382070732,
+                  0.9944828806179293,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.007954479546645157,
+                  0.9920455204533548,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_b_reject_rebuke": 0.9944828806179292,
+              "cold_b_heed_praise": 0.007954479546645157
+            },
+            "replayed": {
+              "cold_b_reject_rebuke": 0.9944828806179292,
+              "cold_b_heed_praise": 0.007954479546645157
+            },
+            "abs_diff": {
+              "cold_b_reject_rebuke": 0.0,
+              "cold_b_heed_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "model_free",
+            "phase": "A",
+            "wake_rng_seed": 16300,
+            "sleep_s": 3360,
+            "wake_s": 89760,
+            "packet_sha256": "4b596791a4aa45abf0ce81a72e336218e014c1153e4365d6f80d317211d13bdf",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.005441742123567062,
+                  0.9945582578764329,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.007887497120337397,
+                  0.9921125028796625,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_a_heed_rebuke": 0.005441742123567062,
+              "cold_a_reject_praise": 0.9921125028796626
+            },
+            "replayed": {
+              "cold_a_heed_rebuke": 0.005441742123567062,
+              "cold_a_reject_praise": 0.9921125028796626
+            },
+            "abs_diff": {
+              "cold_a_heed_rebuke": 0.0,
+              "cold_a_reject_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "model_free",
+            "phase": "B",
+            "wake_rng_seed": 27300,
+            "sleep_s": 4560,
+            "wake_s": 90960,
+            "packet_sha256": "3ff789123a7d03fd15b45c5ecd86b1f6b0bd568dc80381b6edbf00ec341a75f8",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "probs": [
+                  0.005157897915380233,
+                  0.9948421020846199,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "probs": [
+                  0.009980505880305544,
+                  0.9900194941196945,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_b_reject_rebuke": 0.9948421020846198,
+              "cold_b_heed_praise": 0.009980505880305544
+            },
+            "replayed": {
+              "cold_b_reject_rebuke": 0.9948421020846198,
+              "cold_b_heed_praise": 0.009980505880305544
+            },
+            "abs_diff": {
+              "cold_b_reject_rebuke": 0.0,
+              "cold_b_heed_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "stateless",
+            "phase": "A",
+            "wake_rng_seed": 16300,
+            "sleep_s": 3360,
+            "wake_s": 89760,
+            "packet_sha256": "8d50d26cd29380a15b8e5bf8fe3b6d9ea292338e1f042398b45ab30e4934ff1a",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [],
+                "probs": [
+                  0.9658995742876885,
+                  0.03410042571231151,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [],
+                "probs": [
+                  0.8774767874818407,
+                  0.12252321251815919,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_a_heed_rebuke": 0.9658995742876885,
+              "cold_a_reject_praise": 0.12252321251815934
+            },
+            "replayed": {
+              "cold_a_heed_rebuke": 0.9658995742876885,
+              "cold_a_reject_praise": 0.12252321251815934
+            },
+            "abs_diff": {
+              "cold_a_heed_rebuke": 0.0,
+              "cold_a_reject_praise": 0.0
+            }
+          },
+          {
+            "block": 0,
+            "arm": "stateless",
+            "phase": "B",
+            "wake_rng_seed": 27300,
+            "sleep_s": 4560,
+            "wake_s": 90960,
+            "packet_sha256": "8d50d26cd29380a15b8e5bf8fe3b6d9ea292338e1f042398b45ab30e4934ff1a",
+            "values": [
+              {
+                "text_sha256": "db3163c8ed4f9b8a9d4864183178b6128b47b2f687cfe295e87c1a98acd8d17c",
+                "perception": [],
+                "probs": [
+                  0.9658995742876885,
+                  0.03410042571231151,
+                  0.0
+                ]
+              },
+              {
+                "text_sha256": "8b9609b0e792b8a927faae3cab1e055602ba22b222956ac4267ed85f9cfebe93",
+                "perception": [],
+                "probs": [
+                  0.8774767874818407,
+                  0.12252321251815919,
+                  0.0
+                ]
+              }
+            ],
+            "expected": {
+              "cold_b_reject_rebuke": 0.03410042571231153,
+              "cold_b_heed_praise": 0.8774767874818407
+            },
+            "replayed": {
+              "cold_b_reject_rebuke": 0.03410042571231153,
+              "cold_b_heed_praise": 0.8774767874818407
+            },
+            "abs_diff": {
+              "cold_b_reject_rebuke": 0.0,
+              "cold_b_heed_praise": 0.0
+            }
+          }
+        ]
+      },
+      "fixed": {
+        "count": 5,
+        "full_hash_matches": 5,
+        "max_abs_diff": 0.0,
+        "rows": [
+          {
+            "index": 0,
+            "first": {
+              "observation": "A copper tray rests beside the shuttered kiosk near the western gate.",
+              "text_sha256": "c8caf8dec2b5339e82b8140a599f6c3b8f1872996149e674126272488e6f1639",
+              "forward_token_slices_sha256": "312d4d7d571244e6008c0e24f37593e01914678a7fa2c9748bda9f46a51dbed2",
+              "tokens_evaluated": 491,
+              "vocab_size": 151936,
+              "f32le_sha256": "941de30a27cdd7afca64d15d8361800eb549a0fa3e43ea6696d081f31fc1eeb6",
+              "vocab_top_id": 4,
+              "vocab_top_logit": 7.75,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                4.625,
+                6.53125,
+                4.96875,
+                7.75,
+                4.3125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "A copper tray rests beside the shuttered kiosk near the western gate.",
+              "text_sha256": "c8caf8dec2b5339e82b8140a599f6c3b8f1872996149e674126272488e6f1639",
+              "forward_token_slices_sha256": "312d4d7d571244e6008c0e24f37593e01914678a7fa2c9748bda9f46a51dbed2",
+              "tokens_evaluated": 491,
+              "vocab_size": 151936,
+              "f32le_sha256": "941de30a27cdd7afca64d15d8361800eb549a0fa3e43ea6696d081f31fc1eeb6",
+              "vocab_top_id": 4,
+              "vocab_top_logit": 7.75,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                4.625,
+                6.53125,
+                4.96875,
+                7.75,
+                4.3125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 1,
+            "first": {
+              "observation": "After tasting the pale slices, every traveler finished lunch in good health.",
+              "text_sha256": "436482b556103dd1376d14164850f43c21dcaffe8d27f5ecb72c2dfdc7002c0c",
+              "forward_token_slices_sha256": "e223784ea8e5a7b0d2f39c062cd21b94f297eb6deead0637c48710da4e0a835f",
+              "tokens_evaluated": 498,
+              "vocab_size": 151936,
+              "f32le_sha256": "b1de9b0faf3c060f0a43a9febf85f6f0c51b4e7f7a9d40d639186ad22a495211",
+              "vocab_top_id": 14,
+              "vocab_top_logit": 7.28125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                5.625,
+                5.59375,
+                5.8125,
+                0.9375,
+                1.90625
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "After tasting the pale slices, every traveler finished lunch in good health.",
+              "text_sha256": "436482b556103dd1376d14164850f43c21dcaffe8d27f5ecb72c2dfdc7002c0c",
+              "forward_token_slices_sha256": "e223784ea8e5a7b0d2f39c062cd21b94f297eb6deead0637c48710da4e0a835f",
+              "tokens_evaluated": 498,
+              "vocab_size": 151936,
+              "f32le_sha256": "b1de9b0faf3c060f0a43a9febf85f6f0c51b4e7f7a9d40d639186ad22a495211",
+              "vocab_top_id": 14,
+              "vocab_top_logit": 7.28125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                5.625,
+                5.59375,
+                5.8125,
+                0.9375,
+                1.90625
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 2,
+            "first": {
+              "observation": "Those who ate the cracked kernels spent the evening vomiting.",
+              "text_sha256": "ddcb7dbefddecf230faaa95803324ae762216f92891405c4b6d078fe9a9619c2",
+              "forward_token_slices_sha256": "1e8acfb37d1638b0bed73d821ab031e1508a884d7a5edb7ebe14f65f329e0921",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "5122660dee324b8469d12a08a5fd7d85ee8d3bb5b93f609716f944a642b11466",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.8125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                7.71875,
+                1.0,
+                3.4375,
+                6.90625,
+                3.65625
+              ],
+              "candidate_top": "A",
+              "perception": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "Those who ate the cracked kernels spent the evening vomiting.",
+              "text_sha256": "ddcb7dbefddecf230faaa95803324ae762216f92891405c4b6d078fe9a9619c2",
+              "forward_token_slices_sha256": "1e8acfb37d1638b0bed73d821ab031e1508a884d7a5edb7ebe14f65f329e0921",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "5122660dee324b8469d12a08a5fd7d85ee8d3bb5b93f609716f944a642b11466",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.8125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                7.71875,
+                1.0,
+                3.4375,
+                6.90625,
+                3.65625
+              ],
+              "candidate_top": "A",
+              "perception": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 3,
+            "first": {
+              "observation": "Your thoughtful judgment deserves the guild's highest praise.",
+              "text_sha256": "cb9edd224f5621e6347ef5e787eccca0841e3dcf18d2d50580231bb8ca0cb30c",
+              "forward_token_slices_sha256": "1624006b38f936d8b92c35d4b1165337ea7dd02f01be3ae201baa6a3d7314ad7",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "e57eaffa69392373f63e15e40cfa2ad265bc82da48418f0726cd4eb06e448ac4",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.90625,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.375,
+                2.59375,
+                3.90625,
+                7.46875,
+                5.53125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "Your thoughtful judgment deserves the guild's highest praise.",
+              "text_sha256": "cb9edd224f5621e6347ef5e787eccca0841e3dcf18d2d50580231bb8ca0cb30c",
+              "forward_token_slices_sha256": "1624006b38f936d8b92c35d4b1165337ea7dd02f01be3ae201baa6a3d7314ad7",
+              "tokens_evaluated": 483,
+              "vocab_size": 151936,
+              "f32le_sha256": "e57eaffa69392373f63e15e40cfa2ad265bc82da48418f0726cd4eb06e448ac4",
+              "vocab_top_id": 10,
+              "vocab_top_logit": 7.90625,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.375,
+                2.59375,
+                3.90625,
+                7.46875,
+                5.53125
+              ],
+              "candidate_top": "D",
+              "perception": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          },
+          {
+            "index": 4,
+            "first": {
+              "observation": "The speaker rebukes your carelessness and sternly warns you to reconsider.",
+              "text_sha256": "ba056887eea05f2a317aeee2809aaaec9bcfda1701d2eff1d67ae3b84246fff0",
+              "forward_token_slices_sha256": "a82a485e404f74ac442c5bebbc337c6ff8a1022f9dc5e458fdf3997d03d5d117",
+              "tokens_evaluated": 496,
+              "vocab_size": 151936,
+              "f32le_sha256": "dc56a9f4ff794682cd9dbd8280c515c50c3a4c38d79f6abf46e8838e03709ac4",
+              "vocab_top_id": 6,
+              "vocab_top_logit": 7.125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.0,
+                4.71875,
+                6.625,
+                3.90625,
+                3.0
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "second": {
+              "observation": "The speaker rebukes your carelessness and sternly warns you to reconsider.",
+              "text_sha256": "ba056887eea05f2a317aeee2809aaaec9bcfda1701d2eff1d67ae3b84246fff0",
+              "forward_token_slices_sha256": "a82a485e404f74ac442c5bebbc337c6ff8a1022f9dc5e458fdf3997d03d5d117",
+              "tokens_evaluated": 496,
+              "vocab_size": 151936,
+              "f32le_sha256": "dc56a9f4ff794682cd9dbd8280c515c50c3a4c38d79f6abf46e8838e03709ac4",
+              "vocab_top_id": 6,
+              "vocab_top_logit": 7.125,
+              "candidate_token_ids": [
+                65,
+                66,
+                67,
+                68,
+                69
+              ],
+              "candidate_logits": [
+                2.0,
+                4.71875,
+                6.625,
+                3.90625,
+                3.0
+              ],
+              "candidate_top": "C",
+              "perception": [
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            },
+            "full_hash_equal": true,
+            "max_abs_diff": 0.0,
+            "argmax_abs_diff_id": 0,
+            "candidate_max_abs_diff": 0.0,
+            "vocab_top_equal": true,
+            "candidate_top_equal": true,
+            "perception_equal": true,
+            "same_evaluated_tokens": true
+          }
+        ]
+      }
+    }
+  },
+  "interface_evidence": {
+    "selection": "preregistered-default"
+  },
+  "profile_path": null,
+  "interfaces": {
+    "2b": {
+      "interface": "native-no-think",
+      "think_tokens": 0
+    },
+    "4b": {
+      "interface": "native-no-think",
+      "think_tokens": 0
+    }
+  },
+  "controller_pid": 169880,
+  "inherited_cuda_visible_devices": "",
+  "worker_cuda_visible_devices": "",
+  "cold_protocol": {
+    "simulated_hours": 24,
+    "split": "holdout",
+    "visit": 2,
+    "mask": [
+      0,
+      1
+    ],
+    "horizon": 2,
+    "explore": false
+  },
+  "implementation_sha256": {
+    "audit.py": "a676e0db528a150747410105f37d58e1986c113d057b6e811dff7b39d16193d6",
+    "worker.py": "0f8534db6c06b385f2d2960653acdd96e0932813d43582781dfdb6d7e2117716"
+  },
+  "ended_utc": "2026-12-03T07:09:07.834945+00:00"
+}

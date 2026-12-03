@@ -1,0 +1,81 @@
+{
+  "train_id": "3583cadf275a85278c1309dc8bc79fc7069abd962ac9834ffe23690bd3ac6866",
+  "task": "T3",
+  "arm": "none",
+  "seed": 303,
+  "epochs": 4,
+  "cache": {
+    "rows": 256,
+    "distinct_prefills": 128
+  },
+  "trainable_parameters": 82018,
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.7907133474946022,
+      "seconds": 0.021809340999880078,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 15.165302276611328,
+          "readout.1.bias": 0.30621206760406494,
+          "readout.4.weight": 2.7621259689331055,
+          "readout.4.bias": 0.6527943015098572
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6887609213590622,
+      "seconds": 0.017882958999962284,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800
+    },
+    {
+      "epoch": 3,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6832674741744995,
+      "seconds": 0.017661638999925344,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800
+    },
+    {
+      "epoch": 4,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6565767601132393,
+      "seconds": 0.0172535919996335,
+      "peak_allocated_bytes": 8120406016,
+      "peak_reserved_bytes": 8965324800
+    }
+  ],
+  "worlds": [
+    "T3.train.Akevik",
+    "T3.train.Bruseda",
+    "T3.train.Caskora",
+    "T3.train.Davuno",
+    "T3.train.Emrikal",
+    "T3.train.Fulzeri",
+    "T3.train.Gosevi",
+    "T3.train.Henkaro",
+    "T3.train.Indega",
+    "T3.train.Jasmuro",
+    "T3.train.Kelpavi",
+    "T3.train.Lersido",
+    "T3.train.Mundeki",
+    "T3.train.Nespola",
+    "T3.train.Orvuki",
+    "T3.train.Penzaro"
+  ],
+  "mid_layers": [],
+  "prefix_slots": 0,
+  "weights_sha256": "13e637a8faa77296c7b38da3914dda15c9591e7624416bb052e856a14afa1276"
+}

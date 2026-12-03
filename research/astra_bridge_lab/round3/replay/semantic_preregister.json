@@ -1,0 +1,10 @@
+{
+  "criterion": "Coupled BA >= .70; versus BOTH direct and no_body: paired delta BA >= .10, HVS >= .05, lower 95% CI > 0 for each; directional swaps on oracle-sensitive pairs >= .65.",
+  "info_text": "Separate positive control; advantage requires paired lower CI >0 for both BA and HVS.",
+  "metrics": "Accuracy, macro recall (BA), survival, terminal reserve, HVS=fraction of 8 scheduled steps with reserve >= .4. World-paired percentile bootstrap, 10000 draws, seed 93401. No multiplicity adjustment.",
+  "design": "0 continue local foraging; 1 visit described site. Fixed legal readout indices. Independent reset per endpoint. Oracle maximizes HVS, breaking ties on terminal utility .5*(alive+energy).",
+  "fit": "Training-only labels: measured endpoint and oracle action at both paired endpoints. All use the same gated 576x64 MLP; gate sees only actual inference features. Fit 160 AdamW steps; select from 40/80/120/160 on dev BA, HVS, then CE. Continuous bridge additionally has 12 calibration updates with task and endpoint supervision. Frozen LM.",
+  "test_units": "24 independently seeded world blocks with distinct sites; 8 sentence pairs/world (4 mechanisms x 2 forms), two endpoint trials/pair. CI conditional on a fixed held-out frame bank.",
+  "causal": "Swap = one forward per measured endpoint with identical sentence. Temperature=.5 vs 2 on same exhausted-endpoint logits. Direction requires both endpoints correct; invariant pairs separate.",
+  "negation_minimal": "Additional untrained directional probe: 24 held-out sites, two identical-word-multiset clauses with opposite local remedy effects, each at both endpoints. Exclude from primary metrics and dev selection."
+}

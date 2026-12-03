@@ -1,0 +1,216 @@
+{
+ "id": "r1_5_gpu",
+ "mode": "gpu",
+ "rate_target": 5,
+ "rate_baseline_hz": 5.3,
+ "steps": 10000,
+ "paced": true,
+ "epoch_ns": 2469642906528900,
+ "loop_end_ns": 2469652906454500,
+ "loop_s": 9.9999256,
+ "ticks_per_wall_s": 1000.0074400553541,
+ "metrics": {
+  "all": {
+   "event_ms": {
+    "n": 10000,
+    "p50": 0.07782399654388428,
+    "p95": 0.2887679934501648,
+    "p99": 0.542730259895325,
+    "max": 7.368703842163086,
+    "over_1ms": 41,
+    "over_1ms_fraction": 0.0041
+   },
+   "spike_count_max": 25687,
+   "measured_hz": 7.776323999999999,
+   "peak_sync_fraction": 0.25687,
+   "mean_sync_fraction": 0.007776323999999999,
+   "host_service_ms": {
+    "n": 10000,
+    "p50": 0.15200000000000002,
+    "p95": 0.4952299999999967,
+    "p99": 0.9442200000000005,
+    "max": 7.4789,
+    "over_1ms": 84,
+    "over_1ms_fraction": 0.0084
+   },
+   "start_phase_ms": {
+    "n": 10000,
+    "p50": 0.1916,
+    "p95": 0.49480499999999994,
+    "p99": 7.5940300000000045,
+    "max": 17.6716,
+    "over_1ms": 187,
+    "over_1ms_fraction": 0.0187
+   },
+   "finish_minus_deadline_ms": {
+    "n": 10000,
+    "p50": -0.583,
+    "p95": -0.12098000000000028,
+    "p99": 7.5933250000000045,
+    "max": 17.6697,
+    "over_1ms": 183,
+    "over_1ms_fraction": 0.0183
+   },
+   "deadline_misses": 378,
+   "deadline_miss_fraction": 0.0378
+  },
+  "burst": {
+   "event_ms": {
+    "n": 100,
+    "p50": 0.5222399830818176,
+    "p95": 5.332172632217407,
+    "p99": 6.006210412979133,
+    "max": 7.368703842163086,
+    "over_1ms": 38,
+    "over_1ms_fraction": 0.38
+   },
+   "spike_count_max": 25687,
+   "measured_hz": 252.7108,
+   "peak_sync_fraction": 0.25687,
+   "mean_sync_fraction": 0.2527108,
+   "host_service_ms": {
+    "n": 100,
+    "p50": 0.8123,
+    "p95": 5.4265550000000005,
+    "p99": 6.082208000000008,
+    "max": 7.4789,
+    "over_1ms": 42,
+    "over_1ms_fraction": 0.42
+   },
+   "start_phase_ms": {
+    "n": 100,
+    "p50": 0.36925,
+    "p95": 10.918635,
+    "p99": 12.843933000000002,
+    "max": 13.2828,
+    "over_1ms": 29,
+    "over_1ms_fraction": 0.29
+   },
+   "finish_minus_deadline_ms": {
+    "n": 100,
+    "p50": 0.0733,
+    "p95": 13.406559999999999,
+    "p99": 17.269938,
+    "max": 17.6697,
+    "over_1ms": 37,
+    "over_1ms_fraction": 0.37
+   },
+   "deadline_misses": 57,
+   "deadline_miss_fraction": 0.57
+  },
+  "nonburst": {
+   "event_ms": {
+    "n": 9900,
+    "p50": 0.07772800326347351,
+    "p95": 0.28467199206352234,
+    "p99": 0.4372684717178349,
+    "max": 2.7637760639190674,
+    "over_1ms": 3,
+    "over_1ms_fraction": 0.00030303030303030303
+   },
+   "spike_count_max": 18118,
+   "measured_hz": 5.302238383838384,
+   "peak_sync_fraction": 0.18118,
+   "mean_sync_fraction": 0.005302238383838384,
+   "host_service_ms": {
+    "n": 9900,
+    "p50": 0.14915,
+    "p95": 0.40237999999999885,
+    "p99": 0.8363170000000004,
+    "max": 2.8603,
+    "over_1ms": 42,
+    "over_1ms_fraction": 0.004242424242424243
+   },
+   "start_phase_ms": {
+    "n": 9900,
+    "p50": 0.1908,
+    "p95": 0.4917,
+    "p99": 5.857094000000018,
+    "max": 17.6716,
+    "over_1ms": 158,
+    "over_1ms_fraction": 0.01595959595959596
+   },
+   "finish_minus_deadline_ms": {
+    "n": 9900,
+    "p50": -0.5847,
+    "p95": -0.1605850000000002,
+    "p99": 5.099988000000017,
+    "max": 16.9868,
+    "over_1ms": 146,
+    "over_1ms_fraction": 0.014747474747474747
+   },
+   "deadline_misses": 321,
+   "deadline_miss_fraction": 0.032424242424242425
+  }
+ },
+ "requests": 0,
+ "completed": 0,
+ "accepted": 0,
+ "expired": 0,
+ "missed": 0,
+ "stale_commits": 0,
+ "ttft_ms": {
+  "n": 0
+ },
+ "tpot_ms": {
+  "n": 0
+ },
+ "lm_service_ms": {
+  "n": 0
+ },
+ "dispatched_to_completion_ms": {
+  "n": 0
+ },
+ "snapshot_to_commit_ms": {
+  "n": 0
+ },
+ "accepted_per_wall_s": 0.0,
+ "completed_internal_tokens": 0,
+ "generated_tokens_before_loop_end": 0,
+ "generated_tokens_per_wall_s": 0.0,
+ "cpu_completions_before_loop_end": 0,
+ "gpu_ticks_fully_inside_cpu_inference": 0,
+ "gpu_event_ms_inside_cpu": 0.0,
+ "audit_ticks": 0,
+ "audit_effective_receivers": 0,
+ "gate_rejection_fixture": null,
+ "oracle_all_pass": true,
+ "oracle_max_abs": 0,
+ "mem_samples": 327,
+ "mem_max_sample_gap_ms": 34.5676,
+ "host_sampled_peak_MiB": 292.265625,
+ "device_sampled_peak_MiB": 3098.4375,
+ "device_total_MiB": 8192.0,
+ "raw": "coexec_raw/r1_5_gpu/",
+ "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+ "body_bytes": 260080016,
+ "mem_before_alloc": {
+  "free": 7474249728,
+  "total": 8589410304
+ },
+ "mem_after_alloc": {
+  "free": 7205814272,
+  "total": 8589410304
+ },
+ "spikes_total": 7776324,
+ "spikes_sha": "9aa4e7259a07285f76a05ad56b9d443fc054f343f61f0ca838b24126a729d4d2",
+ "incoming_sha": "7cd3c612915215261d326a34e147f44680572ac5a3e36e02c862688d36bd385b",
+ "first_16_spike_counts": [
+  0,
+  8923,
+  18118,
+  9041,
+  5591,
+  3715,
+  2881,
+  4768,
+  7112,
+  5235,
+  3718,
+  2918,
+  2105,
+  1635,
+  1378,
+  1085
+ ]
+}

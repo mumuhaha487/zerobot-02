@@ -1,0 +1,293 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "protocol_sha256": "c4b3f934befd0c6bea8faf32ac85767d3289b0283af55dcaea2695a643bb7711",
+  "source_sha256": "274e4ea661a24c176f04480f35db8d276541875195d107f3b6c1998334eb521e",
+  "requests_sha256": "802baed2d85ad7b4635711a2fb42fc06c39e45dd5cc8c6b93bbe5791f3daaae1",
+  "n_model_requests": 5298,
+  "calibration": {
+    "anchors": {
+      "0": {
+        "N/A": [
+          46.5625,
+          32.53125,
+          35.84375,
+          35.28125,
+          37.65625
+        ],
+        "...": [
+          42.84375,
+          31.0625,
+          34.15625,
+          32.96875,
+          35.09375
+        ],
+        "[omitted]": [
+          38.9375,
+          31.40625,
+          35.46875,
+          35.0,
+          37.09375
+        ]
+      },
+      "48": {
+        "[omitted]": [
+          26.8125,
+          17.75,
+          24.203125,
+          24.84375,
+          27.203125
+        ],
+        "...": [
+          29.375,
+          20.15625,
+          24.0625,
+          26.34375,
+          28.921875
+        ],
+        "N/A": [
+          25.734375,
+          19.0625,
+          22.921875,
+          25.8125,
+          29.09375
+        ]
+      }
+    },
+    "bias": {
+      "0": [
+        42.78125,
+        31.666666666666668,
+        35.15625,
+        34.416666666666664,
+        36.614583333333336
+      ],
+      "48": [
+        27.307291666666668,
+        18.989583333333332,
+        23.729166666666668,
+        25.666666666666668,
+        28.40625
+      ]
+    }
+  },
+  "conditions": {
+    "p0": {
+      "readings_sha256": "e08e55f381965cdbc405da69252b477d5bd21b666d85241d873e72a97d4e6120",
+      "metrics_sha256": "1bdf6efc8670d39da5a60aa5d96913e5b3b85ff9cdce4fc40d7633de15da3d3b",
+      "summary": {
+        "holdout/primary": {
+          "n": 1248,
+          "n_correct": 633,
+          "accuracy": 0.5072115384615384,
+          "pairs": 576,
+          "both_correct": 48,
+          "both_correct_rate": 0.08333333333333333
+        },
+        "holdout/scene": {
+          "n": 96,
+          "n_correct": 88,
+          "accuracy": 0.9166666666666666,
+          "pairs": 0,
+          "both_correct": 0,
+          "both_correct_rate": null
+        },
+        "holdout/clue": {
+          "n": 192,
+          "n_correct": 84,
+          "accuracy": 0.4375,
+          "pairs": 96,
+          "both_correct": 8,
+          "both_correct_rate": 0.08333333333333333
+        },
+        "holdout/free": {
+          "n": 768,
+          "n_correct": 355,
+          "accuracy": 0.46223958333333337,
+          "pairs": 384,
+          "both_correct": 29,
+          "both_correct_rate": 0.07552083333333333
+        },
+        "holdout/social": {
+          "n": 192,
+          "n_correct": 106,
+          "accuracy": 0.5520833333333333,
+          "pairs": 96,
+          "both_correct": 11,
+          "both_correct_rate": 0.11458333333333333
+        },
+        "holdout/appraisal": {
+          "n": 24,
+          "n_correct": 16,
+          "accuracy": 0.6666666666666667,
+          "pairs": 12,
+          "both_correct": 4,
+          "both_correct_rate": 0.3333333333333333
+        }
+      }
+    },
+    "p1_cal": {
+      "readings_sha256": "ebc392c6d4e56e44e98a2f0064843a4113f8e24b048e880f1311a8e633fffd3a",
+      "metrics_sha256": "40f853da123786b7a6599bb56ce587c2ccf77553a1c2279174fc6f381daa4840",
+      "summary": {
+        "holdout/primary": {
+          "n": 1248,
+          "n_correct": 745,
+          "accuracy": 0.5969551282051282,
+          "pairs": 576,
+          "both_correct": 177,
+          "both_correct_rate": 0.3072916666666667
+        },
+        "holdout/scene": {
+          "n": 96,
+          "n_correct": 8,
+          "accuracy": 0.08333333333333337,
+          "pairs": 0,
+          "both_correct": 0,
+          "both_correct_rate": null
+        },
+        "holdout/clue": {
+          "n": 192,
+          "n_correct": 126,
+          "accuracy": 0.65625,
+          "pairs": 96,
+          "both_correct": 32,
+          "both_correct_rate": 0.3333333333333333
+        },
+        "holdout/free": {
+          "n": 768,
+          "n_correct": 499,
+          "accuracy": 0.6497395833333333,
+          "pairs": 384,
+          "both_correct": 128,
+          "both_correct_rate": 0.3333333333333333
+        },
+        "holdout/social": {
+          "n": 192,
+          "n_correct": 112,
+          "accuracy": 0.5833333333333333,
+          "pairs": 96,
+          "both_correct": 17,
+          "both_correct_rate": 0.17708333333333334
+        },
+        "holdout/appraisal": {
+          "n": 24,
+          "n_correct": 15,
+          "accuracy": 0.625,
+          "pairs": 12,
+          "both_correct": 4,
+          "both_correct_rate": 0.3333333333333333
+        }
+      }
+    },
+    "p1_think": {
+      "readings_sha256": "2892defe9e6e74fcef1f6e5b2e73fcb9c6bb2cfb881783acf81ffd25f7654efb",
+      "metrics_sha256": "17da8119637959dd5cbec64c37c954d6c3b829e5ec48700d1fb4d3bff799d089",
+      "summary": {
+        "holdout/primary": {
+          "n": 1248,
+          "n_correct": 575,
+          "accuracy": 0.4607371794871795,
+          "pairs": 576,
+          "both_correct": 37,
+          "both_correct_rate": 0.0642361111111111
+        },
+        "holdout/scene": {
+          "n": 96,
+          "n_correct": 77,
+          "accuracy": 0.8020833333333334,
+          "pairs": 0,
+          "both_correct": 0,
+          "both_correct_rate": null
+        },
+        "holdout/clue": {
+          "n": 192,
+          "n_correct": 82,
+          "accuracy": 0.42708333333333337,
+          "pairs": 96,
+          "both_correct": 8,
+          "both_correct_rate": 0.08333333333333333
+        },
+        "holdout/free": {
+          "n": 768,
+          "n_correct": 310,
+          "accuracy": 0.40364583333333337,
+          "pairs": 384,
+          "both_correct": 18,
+          "both_correct_rate": 0.046875
+        },
+        "holdout/social": {
+          "n": 192,
+          "n_correct": 106,
+          "accuracy": 0.5520833333333333,
+          "pairs": 96,
+          "both_correct": 11,
+          "both_correct_rate": 0.11458333333333333
+        },
+        "holdout/appraisal": {
+          "n": 24,
+          "n_correct": 14,
+          "accuracy": 0.5833333333333333,
+          "pairs": 12,
+          "both_correct": 3,
+          "both_correct_rate": 0.25
+        }
+      }
+    },
+    "p1_think_cal": {
+      "readings_sha256": "41d302740929e7bca7f01afdc8ac6840ef6ef6ecd5723811d5ee08e7fd222363",
+      "metrics_sha256": "6127fcab53090fe275e0cbf1724cbb1446eae7ae0369305b480e92626f3aaa19",
+      "summary": {
+        "holdout/primary": {
+          "n": 1248,
+          "n_correct": 788,
+          "accuracy": 0.6314102564102564,
+          "pairs": 576,
+          "both_correct": 244,
+          "both_correct_rate": 0.4236111111111111
+        },
+        "holdout/scene": {
+          "n": 96,
+          "n_correct": 18,
+          "accuracy": 0.1875,
+          "pairs": 0,
+          "both_correct": 0,
+          "both_correct_rate": null
+        },
+        "holdout/clue": {
+          "n": 192,
+          "n_correct": 150,
+          "accuracy": 0.78125,
+          "pairs": 96,
+          "both_correct": 58,
+          "both_correct_rate": 0.6041666666666666
+        },
+        "holdout/free": {
+          "n": 768,
+          "n_correct": 523,
+          "accuracy": 0.6809895833333333,
+          "pairs": 384,
+          "both_correct": 173,
+          "both_correct_rate": 0.4505208333333333
+        },
+        "holdout/social": {
+          "n": 192,
+          "n_correct": 97,
+          "accuracy": 0.5052083333333333,
+          "pairs": 96,
+          "both_correct": 13,
+          "both_correct_rate": 0.13541666666666666
+        },
+        "holdout/appraisal": {
+          "n": 24,
+          "n_correct": 8,
+          "accuracy": 0.33333333333333337,
+          "pairs": 12,
+          "both_correct": 1,
+          "both_correct_rate": 0.08333333333333333
+        }
+      }
+    }
+  },
+  "actions_sha256": "0f7c2dbda00045eb544d694d308a49cfcfb3c94be76e6cd711175650182ae5c7",
+  "timing": "miss_wall_ns is converted from the remote wall_ms; see runner for batch timing convention"
+}
