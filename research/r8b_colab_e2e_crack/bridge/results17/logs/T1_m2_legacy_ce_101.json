@@ -1,0 +1,84 @@
+{
+  "task": "T1",
+  "arm": "m2_legacy_ce",
+  "seed": 101,
+  "protocol_id": "ac1c4c4ce4949b0db843b462bdaa7fa8f7e91bcdc3c652c906e0ce6689fdbf51",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "model": "Qwen/Qwen3-1.7B",
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.7224429696798325,
+      "seconds": 2.0792648679999957,
+      "peak_allocated_bytes": 3705688064,
+      "peak_reserved_bytes": 3791650816,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 1.9592702388763428,
+          "readout.1.bias": 0.043271470814943314,
+          "readout.4.weight": 0.4932083487510681,
+          "readout.4.bias": 0.23853468894958496,
+          "bridge.gate.0.weight": 0.00016219053941313177,
+          "bridge.gate.3.weight": 0.0006569484830833972,
+          "bridge.layers.7.down.weight": 0.0032282222528010607,
+          "bridge.layers.7.up.weight": 0.00022732974321115762,
+          "bridge.layers.14.down.weight": 0.001253024092875421,
+          "bridge.layers.14.up.weight": 0.00011388080019969493,
+          "bridge.layers.21.down.weight": 0.00018011927022598684,
+          "bridge.layers.21.up.weight": 3.3974887628573924e-05
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6901250630617142,
+      "seconds": 2.061653244000013,
+      "peak_allocated_bytes": 3705688064,
+      "peak_reserved_bytes": 3791650816
+    },
+    {
+      "epoch": 3,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.6543609946966171,
+      "seconds": 2.0643960489999813,
+      "peak_allocated_bytes": 3705688064,
+      "peak_reserved_bytes": 3791650816
+    },
+    {
+      "epoch": 4,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.604910671710968,
+      "seconds": 2.0643263599999955,
+      "peak_allocated_bytes": 3705688064,
+      "peak_reserved_bytes": 3791650816
+    }
+  ],
+  "sha256": "d00012c2f5e1b2e7f1161f21fcc8a0b43ce63d8b9d044183e7189b8454f43128",
+  "trainable_parameters": 262322,
+  "worlds": [
+    "T1.train.Cavioni",
+    "T1.train.Denazzo",
+    "T1.train.Illvera",
+    "T1.train.Jenissa",
+    "T1.train.Kevossa",
+    "T1.train.Lurvallo",
+    "T1.train.Morvessa",
+    "T1.train.Nerallo",
+    "T1.train.Orlanni",
+    "T1.train.Pirrato",
+    "T1.train.Pralutta",
+    "T1.train.Savetto",
+    "T1.train.Tossona",
+    "T1.train.Ussalto",
+    "T1.train.Velmora",
+    "T1.train.Zennavo"
+  ]
+}

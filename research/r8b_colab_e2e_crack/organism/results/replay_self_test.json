@@ -1,0 +1,62 @@
+{
+  "primary_and_supplement": {
+    "4b_native/dual": {
+      "primary_exact_blocks": 24,
+      "supplement_exact_blocks": 24
+    },
+    "4b_native/model_free": {
+      "primary_exact_blocks": 24
+    },
+    "8b_native/stateless": {
+      "primary_exact_blocks": 24,
+      "n_action_readings": 1740
+    }
+  },
+  "negative_inputs": {
+    "missing": "rejected",
+    "duplicate": "rejected",
+    "nan_logit": "rejected",
+    "changed_text": "rejected",
+    "wrong_class": "rejected"
+  },
+  "historical_4b_readings_sha256": "78c32bf4c6e8b81331b15cd2875c177a389011a970643df0a52603b4e2301edc",
+  "historical_8b_actions_sha256": "0f7c2dbda00045eb544d694d308a49cfcfb3c94be76e6cd711175650182ae5c7",
+  "n_readings_after_filter": 1752,
+  "r5b_locks": {
+    "primary": {
+      "manifest_sha256": "fbee24ebd1f1e40537fc9fd0eac764040dd3da269c34a5618dcdd7e16cd6fea7",
+      "locked_utc": "2026-12-03T06:28:09.742102+00:00",
+      "verified_local_files": 15,
+      "heldout_blocks": 24
+    },
+    "supplement_sha256": "34d49c5f6c097d00dcf94dcb38440d129b58aeeebdbdf8ab8e819e61b34dec73",
+    "stage1_results_sha256": "8267eebb29dd05e517fcbe45209e5eae808ab740ab6b16d69e44721ded0d5fbf",
+    "checked_stage2": [
+      "stage2_analysis/stats.py",
+      "stage2_analysis/20261203T065948516835Z/primary.json",
+      "stage2_diagnostic/items.py",
+      "stage2_diagnostic/replay.py",
+      "results/stage2_gpu/20261203T065948516835Z/2b/dual/arm_result.json",
+      "results/stage2_gpu/20261203T065948516835Z/2b/dual/blocks.json",
+      "results/stage2_gpu/20261203T065948516835Z/2b/model_free/arm_result.json",
+      "results/stage2_gpu/20261203T065948516835Z/2b/model_free/blocks.json",
+      "results/stage2_gpu/20261203T065948516835Z/2b/stateless/arm_result.json",
+      "results/stage2_gpu/20261203T065948516835Z/2b/stateless/blocks.json",
+      "results/stage2_gpu/20261203T065948516835Z/4b/dual/arm_result.json",
+      "results/stage2_gpu/20261203T065948516835Z/4b/dual/blocks.json",
+      "results/stage2_gpu/20261203T065948516835Z/4b/model_free/arm_result.json",
+      "results/stage2_gpu/20261203T065948516835Z/4b/model_free/blocks.json",
+      "results/stage2_gpu/20261203T065948516835Z/4b/stateless/arm_result.json",
+      "results/stage2_gpu/20261203T065948516835Z/4b/stateless/blocks.json",
+      "results/stage2_gpu/20261203T065948516835Z/run.json",
+      "stage2_diagnostic/results/gpu/20261203T083849124335Z/2b/failures.jsonl",
+      "stage2_diagnostic/results/gpu/20261203T083849124335Z/2b/metrics.json",
+      "stage2_diagnostic/results/gpu/20261203T083849124335Z/2b/readings.jsonl",
+      "stage2_diagnostic/results/gpu/20261203T083849124335Z/4b/failures.jsonl",
+      "stage2_diagnostic/results/gpu/20261203T083849124335Z/4b/metrics.json",
+      "stage2_diagnostic/results/gpu/20261203T083849124335Z/4b/readings.jsonl",
+      "stage2_diagnostic/results/gpu/20261203T083849124335Z/capture.json",
+      "supplement/results/gpu/20261203T082043615001Z/result.json"
+    ]
+  }
+}

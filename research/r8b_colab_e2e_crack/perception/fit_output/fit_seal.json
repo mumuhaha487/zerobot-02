@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "dtype": "float16",
+  "base_params": 4022468096,
+  "base_trainable": 0,
+  "adapter_params": 983040,
+  "frozen_fraction": 0.9997556724397112,
+  "rank": 8,
+  "lora_alpha": 16,
+  "target": "last 12 decoder layers: q_proj,v_proj",
+  "seed": 8081,
+  "fit_rows": 360,
+  "fold_rows": 120,
+  "epochs_max": 5,
+  "lr": 0.00018,
+  "batch": 12,
+  "epoch_selection": "maximum held-out TRAIN-frame correct count; break ties by lowest CE",
+  "best_epoch": 2,
+  "baseline": {
+    "correct": 89,
+    "n": 120,
+    "ce": 2.1825430393218994
+  },
+  "selected": {
+    "correct": 112,
+    "n": 120,
+    "ce": 0.20446620881557465
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_ce": 1.3348486803083992,
+      "valid": {
+        "correct": 111,
+        "n": 120,
+        "ce": 0.27032989263534546
+      },
+      "skipped_steps": 0,
+      "elapsed_s": 44.91557867200004
+    },
+    {
+      "epoch": 2,
+      "train_ce": 0.4179576175908248,
+      "valid": {
+        "correct": 112,
+        "n": 120,
+        "ce": 0.20446620881557465
+      },
+      "skipped_steps": 0,
+      "elapsed_s": 80.23967576600012
+    },
+    {
+      "epoch": 3,
+      "train_ce": 0.34464903542151054,
+      "valid": {
+        "correct": 108,
+        "n": 120,
+        "ce": 0.24356555938720703
+      },
+      "skipped_steps": 0,
+      "elapsed_s": 114.78135022600009
+    }
+  ],
+  "stop_reason": "no_fold_improvement",
+  "fit_payload_sha256": {
+    "senses.json": "f78966c63e7cbcedbe84e4535b8f2a38201f4c5b456f7885b6cb0df94ad28130",
+    "split.json": "ad5a1c2e7ac0b4832b959b875b4db6f67ec765ed09969c4d070312f51d73b5cb",
+    "train.jsonl": "6e85343dbb0e962ffa14b8e694e90b2d95f229f7170a3aba3120383ca97da4ce"
+  },
+  "frozen_adapter_sha256": "5c4e74a3b055366e119a381455f4f5b97c7bc60eb95731a47c3544112208448c",
+  "adapter_bytes": 3936032,
+  "choices": [
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "train_gpu_peak_alloc_bytes": 10634398720,
+  "train_gpu_peak_reserved_bytes": 11018436608,
+  "seconds_excluding_model_loading": 121.52212223700008,
+  "gpu": "Tesla T4",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "safetensors": "0.8.0",
+    "accelerate": "1.16.0"
+  },
+  "runner_sha256": {
+    "train.py": "bbc28ea9a0f2b2e805d2a3f8bc90b9a8186c4867c01c94f114824cedb8b9633c",
+    "runtime.py": "7174151920c461b9658539389b566acf5a2722525d7ed2cfa653fea376a803d0",
+    "train_lock.json": "114b1836e5db7a9dfbace9c20f88225ef14f4354c8cd06945940bf479c288283"
+  }
+}

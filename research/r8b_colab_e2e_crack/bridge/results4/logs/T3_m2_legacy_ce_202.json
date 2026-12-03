@@ -1,0 +1,84 @@
+{
+  "task": "T3",
+  "arm": "m2_legacy_ce",
+  "seed": 202,
+  "protocol_id": "f32a32716df3ddb47cd834bfaac22ab12dabf7ff87bb8f4bbd93d954df38ace8",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "model": "Qwen/Qwen3-4B",
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.8032827451825142,
+      "seconds": 10.566759143000127,
+      "peak_allocated_bytes": 8520925696,
+      "peak_reserved_bytes": 8793358336,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 13.8794584274292,
+          "readout.1.bias": 0.2806311845779419,
+          "readout.4.weight": 2.703740358352661,
+          "readout.4.bias": 0.6315667629241943,
+          "bridge.gate.0.weight": 0.0006993902497924864,
+          "bridge.gate.3.weight": 0.0012349567841738462,
+          "bridge.layers.9.down.weight": 0.005290932022035122,
+          "bridge.layers.9.up.weight": 0.00047432671999558806,
+          "bridge.layers.18.down.weight": 0.0036872136406600475,
+          "bridge.layers.18.up.weight": 0.00031414590193890035,
+          "bridge.layers.27.down.weight": 0.0007960592629387975,
+          "bridge.layers.27.up.weight": 0.00013451722043100744
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6876343935728073,
+      "seconds": 10.478064239000105,
+      "peak_allocated_bytes": 8520925696,
+      "peak_reserved_bytes": 8793358336
+    },
+    {
+      "epoch": 3,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6586022526025772,
+      "seconds": 10.471438277000289,
+      "peak_allocated_bytes": 8520925696,
+      "peak_reserved_bytes": 8793358336
+    },
+    {
+      "epoch": 4,
+      "steps": 8,
+      "n": 256,
+      "loss": 0.6687861606478691,
+      "seconds": 10.493175861000054,
+      "peak_allocated_bytes": 8520925696,
+      "peak_reserved_bytes": 8793358336
+    }
+  ],
+  "sha256": "e15915bc721c63c69e6efbc65690a8419a2c8f294bb277ed23f6cad24bedf137",
+  "trainable_parameters": 327906,
+  "worlds": [
+    "T3.train.Akevik",
+    "T3.train.Bruseda",
+    "T3.train.Caskora",
+    "T3.train.Davuno",
+    "T3.train.Emrikal",
+    "T3.train.Fulzeri",
+    "T3.train.Gosevi",
+    "T3.train.Henkaro",
+    "T3.train.Indega",
+    "T3.train.Jasmuro",
+    "T3.train.Kelpavi",
+    "T3.train.Lersido",
+    "T3.train.Mundeki",
+    "T3.train.Nespola",
+    "T3.train.Orvuki",
+    "T3.train.Penzaro"
+  ]
+}

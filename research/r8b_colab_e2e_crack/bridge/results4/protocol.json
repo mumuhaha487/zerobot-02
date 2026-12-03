@@ -1,0 +1,40 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "legacy_epochs": {
+    "T1": 1,
+    "T3": 4
+  },
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "dtype": "torch.float16",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "arch": "R6B M2 native decoder, no body bypass",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "arms": [
+    "m2_pair",
+    "m2_matched_ce",
+    "m2_legacy_ce",
+    "fixed",
+    "none",
+    "text"
+  ],
+  "batch": 32,
+  "margin": 1.0,
+  "side_lambda": 0.5,
+  "invariance_lambda": 1.0,
+  "alpha": 1.0,
+  "lr": 0.001,
+  "bridge_lr": 0.002,
+  "max_epochs": 10,
+  "patience": 3,
+  "folds": 2,
+  "fold_seed": 440731,
+  "input_lock_sha256": "b28f737b8a24f487590080f1bd729cf681ecd4f0d80cad5fa6f40b579e034930",
+  "protocol_id": "f32a32716df3ddb47cd834bfaac22ab12dabf7ff87bb8f4bbd93d954df38ace8"
+}

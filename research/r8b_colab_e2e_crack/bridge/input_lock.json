@@ -1,0 +1,78 @@
+{
+  "model": {
+    "Qwen/Qwen3-1.7B": {
+      "legacy_epochs": {
+        "T1": 4,
+        "T3": 4
+      },
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+    },
+    "Qwen/Qwen3-4B": {
+      "legacy_epochs": {
+        "T1": 1,
+        "T3": 4
+      },
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+    }
+  },
+  "sha256": {
+    "audit_language.py": "1d2c0e1bc3b54b0dac9ec8a59483c7958a64a258fb1a9ec12e144be4e3c93e58",
+    "bridge.py": "0970844be034875760a179395e6279e553d5056be646dac733981cc32d578e26",
+    "corpora/r2b_neutral.json": "91c8a39853b8164be18b245a10e52e9c5a1981c7320a9d775057904bd22212de",
+    "corpora/r3b_neutral.json": "6a4b31b56bb0095680557cdee3651f6970525aba9efc14d1bfee78e6a161fb62",
+    "data/T1_public.jsonl": "c97143db4ba4794dd4e5a7f0b8018c666ca9e85535b8ae2a78840c7533091796",
+    "data/T1_train.jsonl": "224eeb25cd75ff59b257c31960c655330d51d62217911e2dc253ca6ce60fcd49",
+    "data/T3_public.jsonl": "a34a4d993784734f95d881256870020f67656e7922e45cc6f449ad295249f9ba",
+    "data/T3_train.jsonl": "bfdcb74cc86ab17fc8152a0ebd6342f9a525c8e1f83e288497fd12fe109d86ae",
+    "run_bridge.py": "9ad06c63de1a51b72bd3a6add8cb9e458e5a87f227a1c5b962fc14ddbf1fc20e",
+    "train.py": "882d3c2f235095034417f0aa3ae8959277d379da46368c533fa41f4d7aa6b9e0"
+  },
+  "sources": {
+    "T1_public.jsonl": {
+      "fields": [
+        "id",
+        "block",
+        "text",
+        "body"
+      ],
+      "n": 192,
+      "source_sha": "cbefab57ef5580fcadadd25700ee7a45c29790accb2f5d73f2d2b6220f2cbe1c",
+      "worlds": 24
+    },
+    "T1_train.jsonl": {
+      "fields": [
+        "id",
+        "block",
+        "text",
+        "body",
+        "label"
+      ],
+      "n": 128,
+      "source_sha": "f0c3abe04b160f5fbe26c3e824839a83741bd41da5b1c0d7cd9765b3d8c764f7",
+      "worlds": 16
+    },
+    "T3_public.jsonl": {
+      "fields": [
+        "id",
+        "block",
+        "text",
+        "body"
+      ],
+      "n": 384,
+      "source_sha": "69eb0ad3770d8e9ac4adc394e3dd30af5cd25f3492477e830bb0895e34f426e0",
+      "worlds": 24
+    },
+    "T3_train.jsonl": {
+      "fields": [
+        "id",
+        "block",
+        "text",
+        "body",
+        "label"
+      ],
+      "n": 256,
+      "source_sha": "56ff689c038c73e33cd638ea4e73184b50029aeb652676e10da30d2b9fac69bd",
+      "worlds": 16
+    }
+  }
+}

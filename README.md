@@ -1,8 +1,8 @@
 # ZeroBot：SNN × LLM 混合数字生命实验
 
-同一句夸赞，经历不同的两个身体会做出相反的选择吗？在冻结的 Qwen3-4B 实验里，让两个身体交换各自从经历中学到的 **15 个数**，24 对中有 **17 对**互换了接受与拒绝的倾向；把数换回去，选择概率也回到原值。这是本项目研究“自己的看法”的方式：固定说话内容和语言模型，观察经历究竟改变了哪一步行动。
+同一句夸赞，经历不同的两个身体会做出相反的选择吗？固定语言模型，让两个身体交换各自从经历中学到的 **15 个数**：在冻结 Qwen3-4B 的早期实验中，24 个测试世界有 **17 个**出现双向偏好翻转；第八轮改善语言感知后，纯夸赞达到 **24/24**，带提议的完整句达到 **22/24**。把数换回去，选择概率也回到原值。这是本项目研究“自己的看法”的方式：固定外界输入，观察经历究竟改变了哪一步行动。
 
-[七轮总报告](research/FINAL_BREAKTHROUGH_REPORT.md) · [三页系统契约](research/astra_bridge_lab/MINIMAL_SPEC.md) · [4B 移植实验与对照](research/r5b_unified_organism/REPORT_R5B_UNIFIED_GPU.md)
+[八轮总报告](research/FINAL_BREAKTHROUGH_REPORT.md) · [三页系统契约](research/astra_bridge_lab/MINIMAL_SPEC.md) · [第八轮合成行为](research/r8a_higher_emergence/REPORT_R8A_HIGHER_EMERGENCE.md) · [第八轮真实模型](research/r8b_colab_e2e_crack/REPORT_R8B_COLAB_CRACK.md)
 
 ## 五个研究问题
 
@@ -18,9 +18,32 @@
 | 经历能否留下自己的偏好？ | 固定输入、清空短期记忆，只换慢权；检查偏好是否随供体迁移，换回后是否恢复。 |
 | 模型越大越好吗，8 GB 显卡够吗？ | 分开测显存、按时返回、任务得分；相同任务和词元预算下比较不同尺度。 |
 
-## 六项实测
+**怎么看分数：** HVS 是所有计划观察时段里，个体既活着、能量又达到该任务稳态标准的比例。死亡后的时段仍计入分母。“块”是独立测试世界或配对单位；同一世界的重复动作不增加独立样本数。
 
-**怎么看分数：** HVS 是所有计划观察时段里，个体既活着、能量又达到该任务稳态标准的比例。死亡后的时段仍计入分母。下文的“块”是独立测试世界或配对单位；同一世界里再多动作也只算一块。
+## 第八轮新证据
+
+### R8A：合成身体从经历中学到了什么？
+
+用四个独立设计的小身体，各测试 32 个留出世界块。下表的名字指可测动作。四项完整预测中，睡眠重放达标，其余三项各通过部分预定判据。[事前协议](research/r8a_higher_emergence/PROTOCOL.md) · [逐项裁决](research/r8a_higher_emergence/results/verdicts.json)
+
+| 实验 | 观察到的行为与对照 |
+| --- | --- |
+| **M1 条件性“战术撒谎”** | 双方先在合作中学会方向符号。进入混合生态后，侦察者遇小食物有 **59.9%** 的回合发反向信号，遇大食物仅 12.0%。与同回合改发诚实信号相比，每百回合多让同伴走错约 33 次，自己也获得更多能量。纯稀缺环境未见同样的获益，也没有形成周期性欺骗与反制。 |
+| **M2 “睡眠顿悟”** | 睡前尚不能区分四个出口。把白天分段经历正确连接并倒序重放一次后，醒来不用搜索，第一步走对 **512/512（100%）**：32 块，每块 16 张图；只装回慢权并冷启动仍全对。与不重放相比，首步正确率高 74.2 个百分点。 |
+| **M3 代际社会学习** | 幼体不继承长辈权重，除了自己试错，还能观察长辈的公开动作。与独学组相比，青年期健康时间多 **17.63 个百分点**（95% 区间 14.67 至 20.63）；比打乱长辈动作的对照多 27.22 个百分点。没有观察到收益持续累积十代。 |
+| **M4 自我、世界与他者的边界** | 每块打乱三路接线。实验者只看身体动作对匿名反馈的影响强弱，就能在 **32/32** 块正确区分自体、他者与世界来源；切断动作反馈后仅 7/32。身体还能重学反馈延迟，但两种扰动没有都引发足够的应急探查。这里测的是反馈来源的功能区分。 |
+
+![睡前、不同重放方式及冷重启后的首步选择对照](research/r8a_higher_emergence/figures/m2_sleep.svg)
+
+### R8B：读懂一句话，能改善哪些行动？
+
+在 Colab T4 上冻结 Qwen3-4B，只训练 **3.94 MB 的纯感知 LoRA**（让模型把句子读成五类信号的附加参数），不把奖励、动作或追问规则交给它。与同卡关闭 LoRA 相比，留出主榜从 **569/1,248（45.6%）升至 878/1,248（70.4%）**。
+
+- **偏好移植。** 只交换 15 个身体慢权，纯夸赞 **24/24** 个世界块双向翻转，完整句 **22/24**；假手术与换回误差均为零。带慢权但没有后果推演的身体也达到这两个数。另一个测试让原来可靠的对象中途背叛：**14/24** 块出现连续确认的双向反转，预定门槛是 18/24。[逐臂结果](research/r8b_colab_e2e_crack/organism/results/results.json)
+- **主动追问。** 词语相同、意思相反的付费线索，只有 **34/96 对**两侧都读对；隐藏线索时首问率为 10.88%，HVS 为 40.81%。读句子更准改善了移植，还没有让身体稳定学会花钱买线索。[感知与闭环报告](research/r8b_colab_e2e_crack/REPORT_R8B_COLAB_CRACK.md)
+- **中层桥接。** 在另一组实验中，M2 指把身体数值接入冻结语言模型中间层，与 R8A 的睡眠实验同名。1.7B、4B 的中性身体都新增 **0 个缓存槽**，40 段中英文共 669 个预测位置上，全词表分数逐值相同：**KL = 0、困惑度变化 = 0**。54 对连续难题上，两种模型的单次正确率均为 50.62%，区间跨过 50%。[桥接计分表](research/r8b_colab_e2e_crack/bridge/tables.md) · [4B 逐词审计](research/r8b_colab_e2e_crack/bridge/results4/neutral.json)
+
+## 前七轮六项实测
 
 | 发现 | 支持它的实验 |
 | --- | --- |
@@ -29,7 +52,7 @@
 | **3. 只给生存后果，也能测到四种自主行为。** | 四个各自训练的合成任务，每项 32 个留出块，主实验用连续率身体。**分化**：17/32 个相同环境出现两派；**改口**：拒绝延迟有害的甜信号 90.3%，听从有用警报 83.0%；**试探**：线索隐藏时 94.8% 首选付费，答案首次免费时降到 3.1%；**通信**：保留双方学出的符号约定，比打乱消息高 50.8 个 HVS 百分点。[四项报告](research/r4c_emergent_agency/REPORT_R4C_EMERGENCE.md) · [配对统计](research/r4c_emergent_agency/results/statistics.json) |
 | **4. 连续身体信号可以直接接进冻结模型。** | Colab T4 上，M2 将信号送入 Qwen3-1.7B / 4B 的中间层，新增 **0 个 KV 缓存槽**。中性身体下，40 段中英文、669 个预测位置的全词表分数逐值相同（KL 和困惑度变化均为 0）。1.7B 在 T1 达 **0.6300 HVS**，比固定前缀高 0.0228；4B 没有重复这项 T1 收益。[桥接报告](research/r6b_colab_diffbridge/REPORT_R6B_DIFF_BRIDGE.md) · [1.7B 各组分数](research/r6b_colab_diffbridge/results/tables.md) |
 | **5. 15 个身体慢权可以搬运一项语言偏好。** | 在同一条纯夸赞文本和同一冻结感知模型下，只交换慢权。本地 4B **17/24** 对双向翻转，假手术与换回误差为 0。用 T4 采集的 8B 读数做 EPFC Hybrid 校准和本地重放，纯夸赞 **22/24**，完整句 **14/24**，没有达到两种文本均至少 20/24 的联合标准。[4B 实验](research/r5b_unified_organism/REPORT_R5B_UNIFIED_GPU.md) · [8B 校准重放](research/r6a_colab_8b14b/epfc_fix/REPORT_R7_EPFC.md) |
-| **6. 扩大语言模型解决不了每一种决策。** | 135M 的两位记忆任务，小读出头与完整模型都得 **0.997 HVS**。8B 在三个思考预算下，四栏物理账本最好仅 **7/192** 全对。EPFC Hybrid 把 8B 的“未说明”场景识别恢复到 **88/96**，但在收到“未说明”的 223 个隐藏首节点里只付费 **6 次**。工程上把能量账本与后果推演交给可核对的模块，下一步优先测轻量感知适配器。[135M 对照](research/astra_bridge_lab/MINIMAL_SPEC.md) · [8B 账本](research/r6a_colab_8b14b/cognitive/8b_summary.json) · [EPFC 评估](research/r6a_colab_8b14b/epfc_fix/REPORT_R7_EPFC.md) |
+| **6. 扩大语言模型解决不了每一种决策。** | 135M 的两位记忆任务，小读出头与完整模型都得 **0.997 HVS**。8B 在三个思考预算下，四栏物理账本最好仅 **7/192** 全对。EPFC Hybrid 把 8B 的“未说明”场景识别恢复到 **88/96**，但在收到“未说明”的 223 个隐藏首节点里只付费 **6 次**。这促成了第八轮的纯感知适配实验；能量账本与后果推演仍由可核对的模块负责。[135M 对照](research/astra_bridge_lab/MINIMAL_SPEC.md) · [8B 账本](research/r6a_colab_8b14b/cognitive/8b_summary.json) · [EPFC 评估](research/r6a_colab_8b14b/epfc_fix/REPORT_R7_EPFC.md) |
 
 ![在合成任务中，对比信息隐藏、免费和无用时是否花能量试探](research/r4c_emergent_agency/figures/e3.svg)
 
@@ -50,7 +73,7 @@
 
 若身体每一步**必须**在墙钟 1 ms 内完成，就把它移出共享 GPU 的截止路径，并重新测当地硬件上的尾延迟。用 200 ms 的语言窗只接收最新快照；语言反馈赶上窗口，不等于每个身体步都按时。[缓存窗口记录](research/r4_2b4b_hw/results/cache_window.json) · [显存与错期报告](research/r4_2b4b_hw/REPORT_R4A_HW.md)
 
-## 七轮导航
+## 八轮导航
 
 | 轮次 | 要查的问题 | 报告 |
 | --- | --- | --- |
@@ -61,10 +84,15 @@
 | R5 | 瓶颈在语言接口还是身体？真实输入能否搬运偏好？ | [R5A 接口诊断](research/r5a_interface_diag/REPORT_R5A_INTERFACE.md) · [R5B 端到端](research/r5b_unified_organism/REPORT_R5B_UNIFIED_GPU.md) |
 | R6 | 8B 的表现如何？中间层接线能否保留原语言分布？ | [R6A 8B 缩放](research/r6a_colab_8b14b/REPORT_R6A_L4_BREAKTHROUGH.md) · [R6B 可微桥](research/r6b_colab_diffbridge/REPORT_R6B_DIFF_BRIDGE.md) |
 | R7 | 修复“未说明”类别后，身体愿意付费问吗？ | [EPFC 机制消融](research/r6a_colab_8b14b/epfc_fix/REPORT_R7_EPFC.md) · [重放步骤](research/r6a_colab_8b14b/epfc_fix/REPRODUCE.md) |
+| R8 | 合成身体能否误导同伴、睡后选路、向长辈学习和辨别反馈？真实 4B 改善感知后，哪些行动跟着改变？ | [R8A 合成行为](research/r8a_higher_emergence/REPORT_R8A_HIGHER_EMERGENCE.md) · [R8B 真实模型](research/r8b_colab_e2e_crack/REPORT_R8B_COLAB_CRACK.md) |
 
 ## 复现与校验
 
 以下 PowerShell 命令均从仓库根目录开始。只看结论或核验已有文件不需要下载模型。
+
+**第八轮离线核验：** `python -B verify_archive.py` 会对照 [R8A 双跑回执](research/r8a_higher_emergence/REPRODUCED.json)校验 18 份源码或协议、11 份产物。运行 `python -I -B research/r8b_colab_e2e_crack/ops/verify_public.py` 可检查 R8B 的公开哈希、4 份下载回执和 20,736 条盲测预测；两条命令均不需要 GPU、模型权重或云账号。
+
+要从头复跑 R8A，在独立工作副本执行 `python -B research/r8a_higher_emergence/run_r8a.py`，它会用两个独立的单线程 CPU 进程依次生成结果。[R8B 从头训练与原始包核验](research/r8b_colab_e2e_crack/REPRODUCE.md)需要已登录的 Colab CLI、GPU 配额及公开模型下载网络；原实验的[离线核验回执](research/r8b_colab_e2e_crack/receipts/offline_verification.json)可直接查阅。
 
 **最快核验（Python 3.11+）：** 运行 `python -B verify_archive.py`。它检查 86 份[脱敏文件的 SHA-256](PUBLIC_ARCHIVE.json)、R4C 的 19 项原始文件，以及 R6A 的全部 81 项交付物（74 项原样，7 项去除了机器或云会话标识）。历史清单保留实验当时的哈希；R7 的 `audit_inputs.py before` 要求整套原始字节，不适用于公开副本。权重、运行库和传输包见[大文件排除清单](EXCLUDED_FILES.md)。
 

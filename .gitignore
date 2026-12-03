@@ -1,6 +1,10 @@
-# Round 8 is outside the Round 1-7 release.
+# Only these Round 8 directories and directives are published.
 /research/r8*
+!/research/r8a_higher_emergence/
+!/research/r8b_colab_e2e_crack/
 /research/directives/round8*
+!/research/directives/round8a_higher_emergence.md
+!/research/directives/round8b_colab_e2e_crack.md
 
 # Local accounts, cloud credentials and private keys.
 env.txt
@@ -123,3 +127,10 @@ Thumbs.db
 /research/r6a_colab_8b14b/raw/checkpoint-perception-8b/actions.jsonl
 /research/r6a_colab_8b14b/raw/checkpoint-perception-8b/*/readings.jsonl
 /research/r6a_colab_8b14b/raw/checkpoint-perception-8b/*/metrics.json
+
+# Round 8: keep verification receipts; omit CLI transcripts and host-specific copies.
+/research/r8b_colab_e2e_crack/receipts/*+00-00_*.json
+/research/r8b_colab_e2e_crack/receipts/*.started
+/research/r8b_colab_e2e_crack/organism/results/original_path_metadata/
+/research/r8b_colab_e2e_crack/bridge/results17/weights/
+/research/r8b_colab_e2e_crack/bridge/results4/weights/

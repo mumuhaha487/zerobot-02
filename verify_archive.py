@@ -1,4 +1,4 @@
-"""Check public redactions and the R4C/R6A evidence manifests, offline."""
+"""Check public redactions and the R4C, R6A and R8A evidence manifests offline."""
 
 from hashlib import file_digest
 import json
@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 R4 = ROOT / "research/r4c_emergent_agency"
 R6 = ROOT / "research/r6a_colab_8b14b"
+R8A = ROOT / "research/r8a_higher_emergence"
 
 
 def load(path):
@@ -60,6 +61,16 @@ def main():
         else:
             check(path, item["sha256"])
     print(f"R6A: {len(files) - changed} original files and {changed} documented public copies.")
+
+    replay = load(R8A / "REPRODUCED.json")
+    for name, expected in replay["source_sha256"].items():
+        check(member(R8A, name), expected)
+    for name, runs in replay["artifacts"].items():
+        path = member(R8A, name)
+        if runs["run_1"] != runs["run_2"] or path.stat().st_size != runs["bytes"]:
+            raise ValueError(f"R8A replay mismatch: {name}")
+        check(path, runs["run_1"])
+    print(f"R8A: {len(replay['source_sha256'])} source files and {len(replay['artifacts'])} repeat-run artifacts.")
 
 
 if __name__ == "__main__":

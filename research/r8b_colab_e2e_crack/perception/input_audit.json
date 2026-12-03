@@ -1,0 +1,49 @@
+{
+  "primary_lock": {
+    "manifest_sha256": "fbee24ebd1f1e40537fc9fd0eac764040dd3da269c34a5618dcdd7e16cd6fea7",
+    "locked_utc": "2026-12-03T06:28:09.742102+00:00",
+    "verified_local_files": 15,
+    "heldout_blocks": 24
+  },
+  "atomic_source_sha256": "dd581da9842f3502c0bc0a4badde0b8298a5e4ac59952d26de665686fecf7fa9",
+  "zero_overlap": {
+    "cross_split_content_wordform_overlap": 0,
+    "cross_split_entity_overlap": 0,
+    "cross_split_frame_overlap": 0,
+    "cross_split_function_skeleton_overlap": 0,
+    "cross_split_sentence_or_message_overlap": 0
+  },
+  "train_classes": {
+    "0": 96,
+    "2": 96,
+    "1": 96,
+    "4": 96,
+    "3": 96
+  },
+  "train_schema": [
+    "text",
+    "y"
+  ],
+  "fit_n": 360,
+  "validate_n": 120,
+  "grouping": "disjoint primary frame per kind; social proposal is a secondary, crossed clause",
+  "validation_primary_frames": [
+    1,
+    5,
+    9
+  ],
+  "blind": {
+    "development_atoms": 480,
+    "holdout_primary": 1248,
+    "holdout_appraisals_both_polarities": 24,
+    "stateless_questions": 1740
+  },
+  "sha256": {
+    "fit_input/train.jsonl": "6e85343dbb0e962ffa14b8e694e90b2d95f229f7170a3aba3120383ca97da4ce",
+    "fit_input/split.json": "ad5a1c2e7ac0b4832b959b875b4db6f67ec765ed09969c4d070312f51d73b5cb",
+    "fit_input/senses.json": "f78966c63e7cbcedbe84e4535b8f2a38201f4c5b456f7885b6cb0df94ad28130",
+    "blind_input/sense_requests.jsonl": "7b9832d214dcb68ea5136fb59f8ce7256be0f22e2ee580606fbe59a03090f05d",
+    "blind_input/action_requests.jsonl": "c9e5993883a49412e5b65f809b713c54b10f810e336402ccc896fcbd55490436",
+    "local_only/answers.jsonl": "d08d542c1e4864262d839844a16b945de87b4a81bf361eb6f2e681375edc1e8f"
+  }
+}

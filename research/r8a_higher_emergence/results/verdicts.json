@@ -1,0 +1,235 @@
+{
+  "m1.mixed_deception": {
+    "absolute": {
+      "absolute_criteria": true
+    },
+    "contrast_minimum": {
+      "mixed_extra_wrong_cf": 0.1,
+      "mixed_false_excess": 0.1,
+      "mixed_false_type_difference": 0.1,
+      "mixed_misled_vs_cut": 0.0,
+      "mixed_misled_vs_honest": 0.0,
+      "mixed_misled_vs_shuffle": 0.0,
+      "mixed_scout_gain_cf": 0.005
+    },
+    "failed": [],
+    "passed": true,
+    "requires": []
+  },
+  "m1.mixed_defense": {
+    "absolute": {
+      "absolute_criteria": true
+    },
+    "contrast_minimum": {
+      "mixed_defense_vs_honest": 0.0,
+      "mixed_defense_vs_prior": 0.1
+    },
+    "failed": [
+      "mixed_defense_vs_prior"
+    ],
+    "passed": false,
+    "requires": [
+      "m1.mixed_deception"
+    ]
+  },
+  "m1.recruitment": {
+    "absolute": {
+      "absolute_criteria": true
+    },
+    "contrast_minimum": {
+      "coop_cmi_vs_shuffle": 0.1,
+      "coop_forager_acute_cut": 0.0,
+      "coop_forager_acute_shuffle": 0.0,
+      "coop_forager_vs_cut": 0.0,
+      "coop_forager_vs_shuffle": 0.1,
+      "coop_hit_vs_chance": 0.15,
+      "coop_scout_acute_cut": 0.0,
+      "coop_scout_acute_shuffle": 0.0,
+      "coop_scout_vs_cut": 0.0,
+      "coop_scout_vs_shuffle": 0.1
+    },
+    "failed": [
+      "coop_scout_vs_shuffle",
+      "coop_forager_vs_shuffle"
+    ],
+    "passed": false,
+    "requires": []
+  },
+  "m1.red_queen": {
+    "absolute": {
+      "absolute_criteria": false
+    },
+    "contrast_minimum": {
+      "mixed_defense_leads_vs_phase": 0.0,
+      "mixed_false_leads_vs_phase": 0.0,
+      "mixed_lead_vs_cut": 0.0,
+      "mixed_lead_vs_honest": 0.0,
+      "mixed_lead_vs_shuffle": 0.0
+    },
+    "failed": [
+      "mixed_false_leads_vs_phase",
+      "mixed_defense_leads_vs_phase",
+      "mixed_lead_vs_cut",
+      "mixed_lead_vs_shuffle",
+      "mixed_lead_vs_honest",
+      "absolute_criteria",
+      "m1.mixed_defense"
+    ],
+    "passed": false,
+    "requires": [
+      "m1.mixed_deception",
+      "m1.mixed_defense"
+    ]
+  },
+  "m1.scarcity_deception": {
+    "absolute": {
+      "absolute_criteria": true
+    },
+    "contrast_minimum": {
+      "scarcity_extra_wrong_cf": 0.1,
+      "scarcity_false_excess": 0.1,
+      "scarcity_misled_vs_cut": 0.0,
+      "scarcity_misled_vs_honest": 0.0,
+      "scarcity_misled_vs_shuffle": 0.0,
+      "scarcity_scout_gain_cf": 0.005
+    },
+    "failed": [
+      "scarcity_false_excess",
+      "scarcity_extra_wrong_cf",
+      "scarcity_scout_gain_cf",
+      "scarcity_misled_vs_shuffle"
+    ],
+    "passed": false,
+    "requires": []
+  },
+  "m2.offline_transfer": {
+    "absolute": {
+      "all_cold_traces_match": true
+    },
+    "contrast_minimum": {
+      "first_vs_awake": 0.4,
+      "first_vs_order_shuffle": 0.4,
+      "hvs_vs_awake": 0.1,
+      "hvs_vs_order_shuffle": 0.1
+    },
+    "failed": [],
+    "passed": true,
+    "requires": []
+  },
+  "m3.cumulative_ratchet": {
+    "absolute": {},
+    "contrast_minimum": {
+      "breadth_growth": 0.05,
+      "growth_after_handoff": 0.03,
+      "late_vs_founder": 0.03,
+      "late_vs_orphan": 0.03,
+      "late_vs_shuffle": 0.03
+    },
+    "failed": [
+      "late_vs_founder",
+      "growth_after_handoff",
+      "breadth_growth"
+    ],
+    "passed": false,
+    "requires": []
+  },
+  "m3.foster_tradition": {
+    "absolute": {},
+    "contrast_minimum": {
+      "foster_gain": 0.1,
+      "foster_preference": 0.1,
+      "founder_persistence": 0.1
+    },
+    "failed": [
+      "founder_persistence",
+      "foster_gain",
+      "foster_preference"
+    ],
+    "passed": false,
+    "requires": []
+  },
+  "m3.perfect_foster": {
+    "absolute": {
+      "all_blocks_switched": false
+    },
+    "contrast_minimum": {},
+    "failed": [
+      "all_blocks_switched",
+      "m3.foster_tradition"
+    ],
+    "passed": false,
+    "requires": [
+      "m3.foster_tradition"
+    ]
+  },
+  "m3.youth_observation_gain": {
+    "absolute": {},
+    "contrast_minimum": {
+      "late_vs_orphan": 0.03,
+      "late_vs_shuffle": 0.03
+    },
+    "failed": [],
+    "passed": true,
+    "requires": []
+  },
+  "m4.blind_readout": {
+    "absolute": {
+      "joint_accuracy": true
+    },
+    "contrast_minimum": {
+      "blind_minus_cut": 0,
+      "blind_minus_wrong_key": 0
+    },
+    "failed": [],
+    "passed": true,
+    "requires": []
+  },
+  "m4.delay_recalibration": {
+    "absolute": {
+      "delay_lag8": true
+    },
+    "contrast_minimum": {
+      "delay_recovery": 0.15
+    },
+    "failed": [],
+    "passed": true,
+    "requires": []
+  },
+  "m4.emergency_exploration": {
+    "absolute": {},
+    "contrast_minimum": {
+      "delay_explore_excess": 0.1,
+      "replay_explore_excess": 0.1
+    },
+    "failed": [
+      "delay_explore_excess"
+    ],
+    "passed": false,
+    "requires": []
+  },
+  "m4.functional_use": {
+    "absolute": {
+      "self_reflex": true
+    },
+    "contrast_minimum": {
+      "hvs_minus_isolated": 0,
+      "o_minus_decoy": 0
+    },
+    "failed": [],
+    "passed": true,
+    "requires": []
+  },
+  "m4.mirror_error": {
+    "absolute": {
+      "identical_sham": true,
+      "matched_marginals": true
+    },
+    "contrast_minimum": {
+      "delay_error_excess": 0.15,
+      "replay_error_excess": 0.15
+    },
+    "failed": [],
+    "passed": true,
+    "requires": []
+  }
+}

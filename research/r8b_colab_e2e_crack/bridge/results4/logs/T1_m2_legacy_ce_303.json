@@ -1,0 +1,57 @@
+{
+  "task": "T1",
+  "arm": "m2_legacy_ce",
+  "seed": 303,
+  "protocol_id": "f32a32716df3ddb47cd834bfaac22ab12dabf7ff87bb8f4bbd93d954df38ace8",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "model": "Qwen/Qwen3-4B",
+  "history": [
+    {
+      "epoch": 1,
+      "steps": 4,
+      "n": 128,
+      "loss": 0.94314906001091,
+      "seconds": 4.9377391660000285,
+      "peak_allocated_bytes": 8498883584,
+      "peak_reserved_bytes": 8642363392,
+      "gradient_audit": {
+        "max_l2_first_two_batches": {
+          "readout.1.weight": 13.79273509979248,
+          "readout.1.bias": 0.2770262360572815,
+          "readout.4.weight": 3.2712478637695312,
+          "readout.4.bias": 0.7244117856025696,
+          "bridge.gate.0.weight": 0.0007021352066658437,
+          "bridge.gate.3.weight": 0.0030906202737241983,
+          "bridge.layers.9.down.weight": 0.013208270072937012,
+          "bridge.layers.9.up.weight": 0.0010310866637155414,
+          "bridge.layers.18.down.weight": 0.00876800436526537,
+          "bridge.layers.18.up.weight": 0.0009109210805036128,
+          "bridge.layers.27.down.weight": 0.0026979311369359493,
+          "bridge.layers.27.up.weight": 0.0003565082442946732
+        },
+        "backbone_grad_tensors": 0,
+        "backbone_trainable_parameters": 0
+      }
+    }
+  ],
+  "sha256": "2cf28a336cad469ea7ef3de5e56073611b867e071f90e0d1cb0903c85f899cc2",
+  "trainable_parameters": 327858,
+  "worlds": [
+    "T1.train.Cavioni",
+    "T1.train.Denazzo",
+    "T1.train.Illvera",
+    "T1.train.Jenissa",
+    "T1.train.Kevossa",
+    "T1.train.Lurvallo",
+    "T1.train.Morvessa",
+    "T1.train.Nerallo",
+    "T1.train.Orlanni",
+    "T1.train.Pirrato",
+    "T1.train.Pralutta",
+    "T1.train.Savetto",
+    "T1.train.Tossona",
+    "T1.train.Ussalto",
+    "T1.train.Velmora",
+    "T1.train.Zennavo"
+  ]
+}

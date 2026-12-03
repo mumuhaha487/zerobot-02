@@ -1,0 +1,443 @@
+{
+  "design": "Post-hoc, no refitting; before slash=developmental split, after=holdout.",
+  "sources": {
+    "on": "3df1b18b9f5e77103df8e50a81ffbd8a7d2beab6588bdd82472451918ac06ac0",
+    "off": "3b79fe470807f941d0d58e66e069fa5a445385c59e3d7c51c07009ccc66b13b2"
+  },
+  "primary_diagonals_sha256": {
+    "on/on": "da2c833b51b8225c542943fdb220f66635b5ece049ed59751dd3d928f63c6e04",
+    "off/off": "072d97abcc007c7617f3b48f20e3085cb522bd7f1ddd909cdbdd92ee616b4801"
+  },
+  "cells": {
+    "on/on": {
+      "hidden_probe": 0.10876836119825904,
+      "free_probe": 0.03520664524638395,
+      "probe_drop": 0.07356171595187509,
+      "hidden_hvs": 0.40813802083333334,
+      "free_hvs": 0.7772786458333333
+    },
+    "off/off": {
+      "hidden_probe": 0.11302006771213678,
+      "free_probe": 0.097889138255221,
+      "probe_drop": 0.015130929456915784,
+      "hidden_hvs": 0.3912109375,
+      "free_hvs": 0.7837890625
+    },
+    "on/off": {
+      "hidden_probe": 0.11020435647948829,
+      "free_probe": 0.15788977051214412,
+      "probe_drop": -0.04768541403265583,
+      "hidden_hvs": 0.3567708333333333,
+      "free_hvs": 0.39446614583333334
+    },
+    "off/on": {
+      "hidden_probe": 0.11117943747086015,
+      "free_probe": 0.08213418057684546,
+      "probe_drop": 0.029045256894014687,
+      "hidden_hvs": 0.4119791666666667,
+      "free_hvs": 0.85546875
+    }
+  },
+  "paired_contrasts": [
+    {
+      "left": "on/on",
+      "right": "off/on",
+      "left_metric": "hidden_probe",
+      "right_metric": "hidden_probe",
+      "n": 24,
+      "left_mean": 0.10876836119825904,
+      "right_mean": 0.11117943747086015,
+      "delta": -0.0024110762726010974,
+      "ci95": [
+        -0.027542641503014054,
+        0.02622947842592958
+      ],
+      "positive": 5,
+      "negative": 19,
+      "ties": 0,
+      "p_sign": 0.006610751152038574,
+      "p_holm": 0.07932901382446289,
+      "significant_05": false
+    },
+    {
+      "left": "on/on",
+      "right": "off/on",
+      "left_metric": "free_probe",
+      "right_metric": "free_probe",
+      "n": 24,
+      "left_mean": 0.03520664524638395,
+      "right_mean": 0.08213418057684546,
+      "delta": -0.04692753533046151,
+      "ci95": [
+        -0.10255515860591673,
+        -0.013222336899503176
+      ],
+      "positive": 4,
+      "negative": 20,
+      "ties": 0,
+      "p_sign": 0.001543879508972168,
+      "p_holm": 0.02315819263458252,
+      "significant_05": true
+    },
+    {
+      "left": "on/on",
+      "right": "off/on",
+      "left_metric": "probe_drop",
+      "right_metric": "probe_drop",
+      "n": 24,
+      "left_mean": 0.0735617159518751,
+      "right_mean": 0.029045256894014687,
+      "delta": 0.04451645905786042,
+      "ci95": [
+        -0.0020204119518929527,
+        0.10584400205676343
+      ],
+      "positive": 12,
+      "negative": 12,
+      "ties": 0,
+      "p_sign": 1.0,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "on/on",
+      "right": "off/on",
+      "left_metric": "hidden_hvs",
+      "right_metric": "hidden_hvs",
+      "n": 24,
+      "left_mean": 0.40813802083333334,
+      "right_mean": 0.4119791666666667,
+      "delta": -0.00384114583333333,
+      "ci95": [
+        -0.015755208333333333,
+        0.007877604166666665
+      ],
+      "positive": 9,
+      "negative": 13,
+      "ties": 2,
+      "p_sign": 0.5234670639038086,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "on/on",
+      "right": "off/on",
+      "left_metric": "free_hvs",
+      "right_metric": "free_hvs",
+      "n": 24,
+      "left_mean": 0.7772786458333333,
+      "right_mean": 0.85546875,
+      "delta": -0.07819010416666666,
+      "ci95": [
+        -0.153125,
+        -0.017057291666666658
+      ],
+      "positive": 8,
+      "negative": 11,
+      "ties": 5,
+      "p_sign": 0.6476058959960938,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "on/off",
+      "right": "off/off",
+      "left_metric": "hidden_probe",
+      "right_metric": "hidden_probe",
+      "n": 24,
+      "left_mean": 0.11020435647948829,
+      "right_mean": 0.11302006771213678,
+      "delta": -0.002815711232648508,
+      "ci95": [
+        -0.027808226989658902,
+        0.02580375891577316
+      ],
+      "positive": 5,
+      "negative": 19,
+      "ties": 0,
+      "p_sign": 0.006610751152038574,
+      "p_holm": 0.07932901382446289,
+      "significant_05": false
+    },
+    {
+      "left": "on/off",
+      "right": "off/off",
+      "left_metric": "free_probe",
+      "right_metric": "free_probe",
+      "n": 24,
+      "left_mean": 0.15788977051214412,
+      "right_mean": 0.097889138255221,
+      "delta": 0.06000063225692313,
+      "ci95": [
+        0.011241218553087825,
+        0.10203490733965266
+      ],
+      "positive": 20,
+      "negative": 4,
+      "ties": 0,
+      "p_sign": 0.001543879508972168,
+      "p_holm": 0.02315819263458252,
+      "significant_05": true
+    },
+    {
+      "left": "on/off",
+      "right": "off/off",
+      "left_metric": "probe_drop",
+      "right_metric": "probe_drop",
+      "n": 24,
+      "left_mean": -0.047685414032655846,
+      "right_mean": 0.015130929456915793,
+      "delta": -0.06281634348957163,
+      "ci95": [
+        -0.11404880456163181,
+        -0.007790729201104751
+      ],
+      "positive": 6,
+      "negative": 18,
+      "ties": 0,
+      "p_sign": 0.022655844688415527,
+      "p_holm": 0.22655844688415527,
+      "significant_05": false
+    },
+    {
+      "left": "on/off",
+      "right": "off/off",
+      "left_metric": "hidden_hvs",
+      "right_metric": "hidden_hvs",
+      "n": 24,
+      "left_mean": 0.3567708333333333,
+      "right_mean": 0.3912109375,
+      "delta": -0.034440104166666666,
+      "ci95": [
+        -0.05930989583333334,
+        -0.012434895833333333
+      ],
+      "positive": 8,
+      "negative": 16,
+      "ties": 0,
+      "p_sign": 0.15158963203430176,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "on/off",
+      "right": "off/off",
+      "left_metric": "free_hvs",
+      "right_metric": "free_hvs",
+      "n": 24,
+      "left_mean": 0.39446614583333334,
+      "right_mean": 0.7837890625,
+      "delta": -0.3893229166666667,
+      "ci95": [
+        -0.4606119791666667,
+        -0.31692708333333336
+      ],
+      "positive": 0,
+      "negative": 24,
+      "ties": 0,
+      "p_sign": 1.1920928955078125e-07,
+      "p_holm": 2.384185791015625e-06,
+      "significant_05": true
+    },
+    {
+      "left": "on/on",
+      "right": "on/off",
+      "left_metric": "hidden_probe",
+      "right_metric": "hidden_probe",
+      "n": 24,
+      "left_mean": 0.10876836119825904,
+      "right_mean": 0.11020435647948829,
+      "delta": -0.0014359952812292333,
+      "ci95": [
+        -0.0043079858436877,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 1,
+      "ties": 23,
+      "p_sign": 1.0,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "on/on",
+      "right": "on/off",
+      "left_metric": "free_probe",
+      "right_metric": "free_probe",
+      "n": 24,
+      "left_mean": 0.03520664524638395,
+      "right_mean": 0.15788977051214412,
+      "delta": -0.12268312526576018,
+      "ci95": [
+        -0.14960531604831817,
+        -0.09649688322607547
+      ],
+      "positive": 0,
+      "negative": 24,
+      "ties": 0,
+      "p_sign": 1.1920928955078125e-07,
+      "p_holm": 2.384185791015625e-06,
+      "significant_05": true
+    },
+    {
+      "left": "on/on",
+      "right": "on/off",
+      "left_metric": "probe_drop",
+      "right_metric": "probe_drop",
+      "n": 24,
+      "left_mean": 0.0735617159518751,
+      "right_mean": -0.047685414032655846,
+      "delta": 0.12124712998453094,
+      "ci95": [
+        0.09577984294716552,
+        0.14783010646593556
+      ],
+      "positive": 24,
+      "negative": 0,
+      "ties": 0,
+      "p_sign": 1.1920928955078125e-07,
+      "p_holm": 2.384185791015625e-06,
+      "significant_05": true
+    },
+    {
+      "left": "on/on",
+      "right": "on/off",
+      "left_metric": "hidden_hvs",
+      "right_metric": "hidden_hvs",
+      "n": 24,
+      "left_mean": 0.40813802083333334,
+      "right_mean": 0.3567708333333333,
+      "delta": 0.05136718750000001,
+      "ci95": [
+        0.026171875000000008,
+        0.08066406250000001
+      ],
+      "positive": 19,
+      "negative": 0,
+      "ties": 5,
+      "p_sign": 3.814697265625e-06,
+      "p_holm": 6.103515625e-05,
+      "significant_05": true
+    },
+    {
+      "left": "on/on",
+      "right": "on/off",
+      "left_metric": "free_hvs",
+      "right_metric": "free_hvs",
+      "n": 24,
+      "left_mean": 0.7772786458333333,
+      "right_mean": 0.39446614583333334,
+      "delta": 0.3828125,
+      "ci95": [
+        0.3087239583333333,
+        0.4508463541666667
+      ],
+      "positive": 24,
+      "negative": 0,
+      "ties": 0,
+      "p_sign": 1.1920928955078125e-07,
+      "p_holm": 2.384185791015625e-06,
+      "significant_05": true
+    },
+    {
+      "left": "off/on",
+      "right": "off/off",
+      "left_metric": "hidden_probe",
+      "right_metric": "hidden_probe",
+      "n": 24,
+      "left_mean": 0.11117943747086015,
+      "right_mean": 0.11302006771213678,
+      "delta": -0.0018406302412766438,
+      "ci95": [
+        -0.0055218907238299315,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 1,
+      "ties": 23,
+      "p_sign": 1.0,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "off/on",
+      "right": "off/off",
+      "left_metric": "free_probe",
+      "right_metric": "free_probe",
+      "n": 24,
+      "left_mean": 0.08213418057684546,
+      "right_mean": 0.097889138255221,
+      "delta": -0.015754957678375533,
+      "ci95": [
+        -0.05113543110144233,
+        0.017871791587308675
+      ],
+      "positive": 13,
+      "negative": 11,
+      "ties": 0,
+      "p_sign": 0.8388197422027588,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "off/on",
+      "right": "off/off",
+      "left_metric": "probe_drop",
+      "right_metric": "probe_drop",
+      "n": 24,
+      "left_mean": 0.029045256894014687,
+      "right_mean": 0.015130929456915793,
+      "delta": 0.013914327437098894,
+      "ci95": [
+        -0.018703848508908615,
+        0.04845049593404504
+      ],
+      "positive": 11,
+      "negative": 13,
+      "ties": 0,
+      "p_sign": 0.8388197422027588,
+      "p_holm": 1.0,
+      "significant_05": false
+    },
+    {
+      "left": "off/on",
+      "right": "off/off",
+      "left_metric": "hidden_hvs",
+      "right_metric": "hidden_hvs",
+      "n": 24,
+      "left_mean": 0.4119791666666667,
+      "right_mean": 0.3912109375,
+      "delta": 0.020768229166666666,
+      "ci95": [
+        0.007226562499999999,
+        0.03600260416666665
+      ],
+      "positive": 14,
+      "negative": 2,
+      "ties": 8,
+      "p_sign": 0.004180908203125,
+      "p_holm": 0.054351806640625,
+      "significant_05": false
+    },
+    {
+      "left": "off/on",
+      "right": "off/off",
+      "left_metric": "free_hvs",
+      "right_metric": "free_hvs",
+      "n": 24,
+      "left_mean": 0.85546875,
+      "right_mean": 0.7837890625,
+      "delta": 0.0716796875,
+      "ci95": [
+        0.012890625000000008,
+        0.13691406250000002
+      ],
+      "positive": 15,
+      "negative": 5,
+      "ties": 4,
+      "p_sign": 0.04138946533203125,
+      "p_holm": 0.37250518798828125,
+      "significant_05": false
+    }
+  ]
+}
