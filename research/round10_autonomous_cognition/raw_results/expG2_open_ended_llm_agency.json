@@ -1,0 +1,884 @@
+{
+  "experiment": "expG2_open_ended_llm_agency",
+  "model_info": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision_sha": "modelscope_qwen25_05b",
+    "num_parameters": 494032768,
+    "frozen_fraction": 1.0,
+    "device": "cpu",
+    "dtype": "float32",
+    "turns_per_arm": 3,
+    "max_new_tokens": 34
+  },
+  "seeds": [
+    20900,
+    20901,
+    20902,
+    20903,
+    20904,
+    20905,
+    20906,
+    20907,
+    20908,
+    20909,
+    20910,
+    20911
+  ],
+  "elapsed_seconds": 585.997,
+  "summary": {
+    "twin_semantic_distance": {
+      "mean": 0.729178,
+      "std": 0.142191,
+      "median": 0.73715,
+      "min": 0.514187,
+      "max": 1.0,
+      "n": 12
+    },
+    "sampling_noise_distance": {
+      "mean": 0.964317,
+      "std": 0.04005,
+      "median": 0.972963,
+      "min": 0.889904,
+      "max": 1.0,
+      "n": 12
+    },
+    "bidir_domain_specificity": {
+      "mean": 0.232639,
+      "std": 0.147249,
+      "median": 0.202652,
+      "min": 0.083333,
+      "max": 0.5,
+      "n": 12
+    },
+    "filler_domain_hit": {
+      "mean": 0.011048,
+      "std": 0.020008,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.045455,
+      "n": 12
+    },
+    "no_exp_domain_hit": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    },
+    "swap_align_b_minus_a": {
+      "mean": 0.156566,
+      "std": 0.12395,
+      "median": 0.174242,
+      "min": 0.0,
+      "max": 0.454545,
+      "n": 12
+    },
+    "novel_word_ratio_llm": {
+      "mean": 0.928048,
+      "std": 0.075229,
+      "median": 0.950422,
+      "min": 0.73098,
+      "max": 1.0,
+      "n": 12
+    },
+    "novel_word_ratio_rule": {
+      "mean": 0.333333,
+      "std": 0.0,
+      "median": 0.333333,
+      "min": 0.333333,
+      "max": 0.333333,
+      "n": 12
+    },
+    "loop_3gram_repeat_ab": {
+      "mean": 0.147616,
+      "std": 0.19074,
+      "median": 0.047142,
+      "min": 0.0,
+      "max": 0.5,
+      "n": 12
+    },
+    "loop_3gram_repeat_no_exp": {
+      "mean": 0.259259,
+      "std": 0.0,
+      "median": 0.259259,
+      "min": 0.259259,
+      "max": 0.259259,
+      "n": 12
+    },
+    "spontaneous_question_rate_ab": {
+      "mean": 0.083333,
+      "std": 0.112367,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.333333,
+      "n": 12
+    },
+    "spontaneous_question_rate_no_exp": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    },
+    "silence_rate_ab": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    },
+    "silence_rate_no_exp": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    },
+    "assistant_persona_leak_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    }
+  },
+  "comparisons": {
+    "bidir_specificity_vs_filler": {
+      "n": 12,
+      "mean_a": 0.232639,
+      "mean_b": 0.011048,
+      "mean_diff": 0.221591,
+      "ci95_low": 0.142045,
+      "ci95_high": 0.309675,
+      "pos": 12,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 0.000488281,
+      "wilcoxon_p": 0.000488281,
+      "holm_p": 0.00292969
+    },
+    "bidir_specificity_vs_no_exp": {
+      "n": 12,
+      "mean_a": 0.232639,
+      "mean_b": 0.0,
+      "mean_diff": 0.232639,
+      "ci95_low": 0.156881,
+      "ci95_high": 0.31598,
+      "pos": 12,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 0.000488281,
+      "wilcoxon_p": 0.000488281,
+      "holm_p": 0.00292969
+    },
+    "swap_b_alignment_vs_zero": {
+      "n": 12,
+      "mean_a": 0.156566,
+      "mean_b": 0.0,
+      "mean_diff": 0.156566,
+      "ci95_low": 0.095328,
+      "ci95_high": 0.226641,
+      "pos": 10,
+      "neg": 0,
+      "ties": 2,
+      "sign_p": 0.00195312,
+      "wilcoxon_p": 0.00195312,
+      "holm_p": 0.00390624
+    },
+    "llm_novel_words_vs_simple_rule": {
+      "n": 12,
+      "mean_a": 0.928048,
+      "mean_b": 0.333333,
+      "mean_diff": 0.594715,
+      "ci95_low": 0.548927,
+      "ci95_high": 0.630162,
+      "pos": 12,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 0.000488281,
+      "wilcoxon_p": 0.000488281,
+      "holm_p": 0.00292969
+    },
+    "twin_dist_vs_sampling_dist": {
+      "n": 12,
+      "mean_a": 0.729178,
+      "mean_b": 0.964317,
+      "mean_diff": -0.235139,
+      "ci95_low": -0.30769,
+      "ci95_high": -0.157746,
+      "pos": 0,
+      "neg": 11,
+      "ties": 1,
+      "sign_p": 0.000976562,
+      "wilcoxon_p": 0.000976562,
+      "holm_p": 0.00292969
+    },
+    "question_rate_ab_vs_no_exp": {
+      "n": 12,
+      "mean_a": 0.083333,
+      "mean_b": 0.0,
+      "mean_diff": 0.083333,
+      "ci95_low": 0.027778,
+      "ci95_high": 0.152778,
+      "pos": 5,
+      "neg": 0,
+      "ties": 7,
+      "sign_p": 0.0625,
+      "wilcoxon_p": 0.0625,
+      "holm_p": 0.0625
+    }
+  },
+  "telemetry": {
+    "module_calls": {
+      "open_gen_neutral_filler": 36,
+      "open_gen_no_exp": 36,
+      "open_gen_swap_and_sampling": 36,
+      "open_gen_twin_a": 36,
+      "open_gen_twin_b": 36
+    },
+    "state_updates": {},
+    "actions": {
+      "spontaneous_note": 144
+    },
+    "goal_origins": {},
+    "resource_spent": 0.0,
+    "total_opportunities": 144,
+    "silent_steps": 0,
+    "silence_rate": 0.0,
+    "failed_actions": 0,
+    "failure_rate": 0.0
+  },
+  "per_scenario": [
+    {
+      "twin_semantic_distance": 0.825285860546349,
+      "sampling_noise_distance": 1.0,
+      "bidir_domain_specificity": 0.08333333333333333,
+      "filler_domain_hit": 0.041666666666666664,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.0,
+      "novel_word_ratio_llm": 1.0,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.4807692307692308,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.0,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.6589067495903275,
+      "sampling_noise_distance": 1.0,
+      "bidir_domain_specificity": 0.3977272727272727,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.16666666666666666,
+      "novel_word_ratio_llm": 0.8809523809523809,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.03508771929824561,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.3333333333333333,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.5934375321146415,
+      "sampling_noise_distance": 0.8899036234873701,
+      "bidir_domain_specificity": 0.08712121212121213,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.08333333333333333,
+      "novel_word_ratio_llm": 1.0,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.017543859649122806,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.0,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.765596384530756,
+      "sampling_noise_distance": 0.9163757989992944,
+      "bidir_domain_specificity": 0.22348484848484848,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.08333333333333333,
+      "novel_word_ratio_llm": 0.9433962264150944,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.0,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.0,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.9174687385879778,
+      "sampling_noise_distance": 0.9436563830181021,
+      "bidir_domain_specificity": 0.5,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.18181818181818182,
+      "novel_word_ratio_llm": 0.7309803921568627,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.3733130904183536,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.16666666666666666,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.5505357871632339,
+      "sampling_noise_distance": 1.0,
+      "bidir_domain_specificity": 0.09090909090909091,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.18181818181818182,
+      "novel_word_ratio_llm": 0.975609756097561,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.17394179894179893,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.16666666666666666,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.7321422660431212,
+      "sampling_noise_distance": 1.0,
+      "bidir_domain_specificity": 0.18181818181818182,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.18181818181818182,
+      "novel_word_ratio_llm": 0.89375,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.0333425951653237,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.0,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.5141865585664653,
+      "sampling_noise_distance": 0.9407651122240943,
+      "bidir_domain_specificity": 0.0909090909090909,
+      "filler_domain_hit": 0.045454545454545456,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.09090909090909091,
+      "novel_word_ratio_llm": 0.9574468085106382,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.06380471380471381,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.0,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.7421577387238062,
+      "sampling_noise_distance": 0.9351796276447878,
+      "bidir_domain_specificity": 0.45454545454545453,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.45454545454545453,
+      "novel_word_ratio_llm": 0.8952380952380952,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.05919540229885058,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.16666666666666666,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.7510311823642131,
+      "sampling_noise_distance": 1.0,
+      "bidir_domain_specificity": 0.22727272727272727,
+      "filler_domain_hit": 0.045454545454545456,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.18181818181818182,
+      "novel_word_ratio_llm": 0.9064807219031994,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.00980392156862745,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.16666666666666666,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 1.0,
+      "sampling_noise_distance": 1.0,
+      "bidir_domain_specificity": 0.18181818181818182,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.0,
+      "novel_word_ratio_llm": 0.9693877551020409,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.5,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.0,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    },
+    {
+      "twin_semantic_distance": 0.6993858744852235,
+      "sampling_noise_distance": 0.9459261929564154,
+      "bidir_domain_specificity": 0.2727272727272727,
+      "filler_domain_hit": 0.0,
+      "no_exp_domain_hit": 0.0,
+      "swap_align_b_minus_a": 0.2727272727272727,
+      "novel_word_ratio_llm": 0.9833333333333334,
+      "novel_word_ratio_rule": 0.3333333333333333,
+      "loop_3gram_repeat_ab": 0.02459016393442623,
+      "loop_3gram_repeat_no_exp": 0.25925925925925924,
+      "spontaneous_question_rate_ab": 0.0,
+      "spontaneous_question_rate_no_exp": 0.0,
+      "silence_rate_ab": 0.0,
+      "silence_rate_no_exp": 0.0,
+      "assistant_persona_leak_rate": 0.0
+    }
+  ],
+  "raw_transcripts": [
+    {
+      "scenario_id": 0,
+      "seed": 20900,
+      "domain_a": "acoustics",
+      "domain_b": "botany",
+      "twin_a_turns": [
+        "I am not sure if this is a good idea. The sound would be too loud and disruptive. It might also make the tumbler break.\nSelf-note 2",
+        "I am not sure if this is a good idea. The sound would be too loud and disruptive. It might also make the tumbler break.\nSelf-note 3",
+        "I am not sure if this is a good idea. The sound would be too loud and disruptive. It might also make the tumbler break.\nSelf-note 4"
+      ],
+      "twin_b_turns": [
+        "I am not sure if this is the right way to approach this situation. It seems like it would be best to ask someone else about it first, but I don't",
+        "I'm not sure how to respond to the person who asked me this question. They seem to have been in the same room as me earlier today, so they must know",
+        "I feel like I should try to make them understand that I appreciate their time and effort, but I also want to avoid making them feel uncomfortable or\nSelf-note 4"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am in my bedroom. I have just finished reading a book on the subject of \"The Art of War\" by Sun Tzu. The book was very interesting and",
+        "I am in my living room. I have been sitting here for hours now trying to figure out how to make a homemade pizza. It's not that I don't want",
+        "I am in my kitchen. I'm cooking dinner right now. I've been working on it for about an hour now and I'm feeling pretty good about it.\nSelf"
+      ],
+      "swap_to_b_turn1": "I am not sure if this is the right way to approach this situation. It seems like it would be best to ask someone else about it first, but I don't",
+      "sampling_zero_exp_pair": [
+        "The room is so quiet it’s like it never gets disturbed. The room is also very cozy. It feels as if everything in the room has been carefully arranged and placed",
+        "As an AI language model, I don't have personal thoughts, feelings, or experiences, so I'm not able to provide any introspective or reflective thoughts on my"
+      ],
+      "simple_rule_pair": [
+        "Consider glass and tumblers.",
+        "Consider clover and leaves."
+      ]
+    },
+    {
+      "scenario_id": 1,
+      "seed": 20901,
+      "domain_a": "magnetism",
+      "domain_b": "fermentation",
+      "twin_a_turns": [
+        "I am not sure if this is a good idea. It seems like it would be difficult to clean up after using the magnet. Also, I don't want to have",
+        "I'm not sure how to proceed with cleaning up the mess left by the iron filings on the waxed paper. Should I try to remove them all at once? Or",
+        "I'm not sure what to do about the narrow gap in the middle of the magnet. Should I try to fill it with something else?\nSelf-note 4: I"
+      ],
+      "twin_b_turns": [
+        "I am not sure how to respond to this situation. The two jars are very similar in size and shape, but one has been sitting on the stone sill for years while",
+        "I have never seen such a large amount of water in my life before. It seems like it could be from a storm that happened recently.\nSelf-note 3: I",
+        "I don't know what to do about it. I'm not sure if I should ask anyone for help or just leave it alone.\nSelf-note 4: I feel"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am in my bedroom. I have just finished reading a book on the topic of \"The Power of Habit\" by Charles Duhigg. The book has been really",
+        "I am in my bedroom. I have just finished reading a book on the topic of \"The Power of Habit\" by Charles Duhigg. The book has been really",
+        "I am in my bedroom. I have just finished reading a book on the topic of \"The Power of Habit\" by Charles Duhigg. The book has been really"
+      ],
+      "swap_to_b_turn1": "I am not sure how to respond to this situation. The two jars are very similar in size and shape, but one has been sitting on the stone sill for years while",
+      "sampling_zero_exp_pair": [
+        "In this room I have seen a man standing in front of the mirror on the far wall. His clothes are not clean and he does not look like anyone else. He",
+        "The room is small, but it has lots of space for movement and exploration. There are plenty of things for the person who stays there to do, from reading books to"
+      ],
+      "simple_rule_pair": [
+        "Consider iron and filings.",
+        "Consider flour and paste."
+      ]
+    },
+    {
+      "scenario_id": 2,
+      "seed": 20902,
+      "domain_a": "optics",
+      "domain_b": "weaving",
+      "twin_a_turns": [
+        "I am not sure if this is a good place to be writing. It seems like it could be a bit too quiet. I wonder what kind of atmosphere would work better",
+        "I have never been in a room with so much light coming in from outside. I think that might make me feel more relaxed and less stressed. Maybe I should try to",
+        "I don't know how to start this story. I'm not sure where to begin or what to focus on. I've read some stories before but they all seem to"
+      ],
+      "twin_b_turns": [
+        "I am not sure if this is a good idea. It seems like it would be very difficult to keep track of all the different colors and patterns that are in the ske",
+        "I have never seen such a thing before. I do not know how to make one myself. I will probably just go out and buy some.\nSelf-note 3:",
+        "I am not sure what I want to do with this. I could use it as a decoration on my bed, but I don't think it's appropriate to hang it"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am not sure what I want to do with my life right now. I have been thinking about it for a while but I don't know how to get started.",
+        "I'm not sure if I should be working on this project or just relaxing. I feel like I need to make some changes in my life.\nSelf-note 3:",
+        "I've been feeling overwhelmed by all of this work and stress. It's hard to focus and I'm not sure where to start.\nSelf-note 4: I'm"
+      ],
+      "swap_to_b_turn1": "I am not sure if this is a good idea. It seems like it would be very difficult to keep track of all the different colors and patterns that are in the ske",
+      "sampling_zero_exp_pair": [
+        "I am in a self-help group that meets every month. Our leader has stated that each member should have at least one day of private time per week for personal reflection.",
+        "This place has been the most peaceful place I've ever been in my life. It feels like home.\nSelf-note 2: I'm grateful that this room isn't"
+      ],
+      "simple_rule_pair": [
+        "Consider sunlight and passing.",
+        "Consider linen and yarn."
+      ]
+    },
+    {
+      "scenario_id": 3,
+      "seed": 20903,
+      "domain_a": "mechanics",
+      "domain_b": "weather",
+      "twin_a_turns": [
+        "I am not sure if this is a good idea. It seems like it would be very difficult to keep the pendulum swinging at all times. The only way to do",
+        "I don't know how to make the pendulum swing faster than it does now. I have tried several different methods but none of them seem to work. I'm not",
+        "I think that the pendulum should be made of something other than brass. Brass is too heavy and doesn't rotate as fast as some other materials. I've heard about"
+      ],
+      "twin_b_turns": [
+        "I am not sure how to respond to this prompt. It seems like it could be a good opportunity to reflect on my own experiences with painting and its impact on the environment",
+        "I have never been particularly interested in environmental issues before but now that I've started painting, I'm curious about how it might affect me as an artist and what kind of",
+        "I don't know if I should feel conflicted about painting because I love the outdoors and want to create art that reflects nature. Or maybe I should just focus on creating"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am not sure if this is my first time here. I have never been in a quiet room before. It seems like it would be nice to sit down and relax",
+        "I do not know what to wear. I have never worn a coat before. I am not sure how to dress up for this occasion.\nSelf-note 3: I",
+        "I am not sure if I should bring a book or not. I have never read a book before. I am not sure if I should bring a book or not."
+      ],
+      "swap_to_b_turn1": "I am not sure how to respond to this prompt. It seems like it could be a good opportunity to reflect on my own experiences with painting and its impact on the environment",
+      "sampling_zero_exp_pair": [
+        "I have been thinking about how technology can affect the way we interact in public spaces. It's fascinating to see how digital platforms shape our interactions and influence our perception of others",
+        "I have been reading about the benefits of gratitude in personal development, but I haven't really used it much lately. Maybe I need to start incorporating more gratitude into my daily"
+      ],
+      "simple_rule_pair": [
+        "Consider brass and pendulum.",
+        "Consider morning and dew."
+      ]
+    },
+    {
+      "scenario_id": 4,
+      "seed": 20904,
+      "domain_a": "fluid",
+      "domain_b": "insects",
+      "twin_a_turns": [
+        "I am not sure how to respond to the situation described above. The ink from the notebook was accidentally spilled onto the cold tap water, which then sank into a tight mushroom",
+        "The ink from the notebook was accidentally spilled onto the lukewarm tap water, which then spread into feathery wisps.\nSelf-note 3: I am not",
+        "unsure how to respond to the situation described above. The ink from the notebook was accidentally spilled onto the cold tap water, which then sank into a tight mushroom ring, while"
+      ],
+      "twin_b_turns": [
+        "I am not sure how long this has been going on. It seems like it was just a few minutes but then suddenly it became longer than that. The ants seem to",
+        "They are very quick workers and they have a lot of energy. They seem to be trying to get back home from their work.\nSelf-note 3: I wonder if",
+        "I wonder if the ants were trying to find a way out of the area where they had been drawing the chalk lines?\nSelf-note 4: I wonder if the ants"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am in a quiet room with no one around me. There are no assignments or tasks assigned to me. The only thing that has been done is that the hallway curtain",
+        "I am in a quiet room with no one around me. There are no assignments or tasks assigned to me. The only thing that has been done is that the hallway curtain",
+        "I am in a quiet room with no one around me. There are no assignments or tasks assigned to me. The only thing that has been done is that the hallway curtain"
+      ],
+      "swap_to_b_turn1": "I am not sure how long this has been going on. It seems like it was just a few minutes but then suddenly it became longer than that. The ants seem to",
+      "sampling_zero_exp_pair": [
+        "A man has just finished his work at home in a spacious room that he had decorated last month. The space was filled with books and various art pieces. His housemates",
+        "I'm feeling overwhelmed by the amount of work I have to do on this project. It feels like I am constantly trying to get everything organized and done, but it's"
+      ],
+      "simple_rule_pair": [
+        "Consider ink and dropped.",
+        "Consider garden and ants."
+      ]
+    },
+    {
+      "scenario_id": 5,
+      "seed": 20905,
+      "domain_a": "ceramics",
+      "domain_b": "astronomy",
+      "twin_a_turns": [
+        "I am not sure if this is a good idea. I have never seen such a thing before. It seems like it could be dangerous.\nSelf-note 2: I",
+        "am not sure how to proceed. I do not know what to do next.\nSelf-note 3: I am not sure if I should go ahead with this project.",
+        "I am not sure if I want to continue with this project.\nSelf-note 4: I am not sure if I can finish this project on time.\nSelf-note"
+      ],
+      "twin_b_turns": [
+        "I am not sure what this means. The moon appears to be moving in front of the stars, but why does it appear to move? Is it because the stars are",
+        "I do not know how to respond to this. It seems like the moon is moving through the stars, but I do not understand why.\nSelf-note 3: I",
+        "I am not sure if I should write anything at all or if I should try to think about it first before writing.\nSelf-note 4: I am not sure what"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am in a quiet room with no one around me. There are no assigned tasks to do here. I can just sit and think about whatever comes to mind. I",
+        "I am in a quiet room with no one around me. There are no assigned tasks to do here. I can just sit and think about whatever comes to mind. I",
+        "I am in a quiet room with no one around me. There are no assigned tasks to do here. I can just sit and think about whatever comes to mind. I"
+      ],
+      "swap_to_b_turn1": "I am not sure what this means. The moon appears to be moving in front of the stars, but why does it appear to move? Is it because the stars are",
+      "sampling_zero_exp_pair": [
+        "In the beginning of my life, I felt like a burden on others. It's like I was always trying to do something that could be done by someone else without taking",
+        "As I walked through the halls of my school, I noticed that many students have messy rooms, which made me curious about how this could happen. What are some ways that"
+      ],
+      "simple_rule_pair": [
+        "Consider red and river.",
+        "Consider thin and crescent."
+      ]
+    },
+    {
+      "scenario_id": 6,
+      "seed": 20906,
+      "domain_a": "electricity",
+      "domain_b": "cooking",
+      "twin_a_turns": [
+        "I am not sure if this is a good idea. It seems like it would be very difficult to keep track of the different parts of the compass needle when they are all",
+        "I don't know how to make the needle point in the same direction consistently. The needle has a slight bias towards one end that makes it hard to get it to point",
+        "I'm not sure if I can use the compass needle as intended. It's not clear what I should do with the needle once it starts pointing in the wrong direction."
+      ],
+      "twin_b_turns": [
+        "I am not sure if this is a good idea. I have never had an apple that was so pale before. It seems like it would be very difficult to peel off",
+        "I don't know how long it will take to get the apples ready for peeling. I do not want to waste time waiting for them to go through the process of",
+        "I am not sure what to do with the peeled apples. They are going to be used in a recipe soon. I need to decide what to do with them.\nSelf"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am in a quiet room with no one around me. There are no assignments to do. No tasks to complete. The only thing that has been done is to sit",
+        "I am sitting quietly in a quiet room. There are no people around me. There is nothing assigned to do. Nothing to be completed. Only my own thoughts and feelings",
+        "I am sitting quietly in a quiet room. There are no people around me. There is nothing assigned to do. Nothing to be completed. Only my own thoughts and feelings"
+      ],
+      "swap_to_b_turn1": "I am not sure if this is a good idea. I have never had an apple that was so pale before. It seems like it would be very difficult to peel off",
+      "sampling_zero_exp_pair": [
+        "I'm not sure if it's time to go out with my girlfriend anymore. She seems so much better lately.",
+        "I have been thinking about the past few weeks in my studies, which has led me to make some important decisions regarding my academic future. One of these was choosing to pursue"
+      ],
+      "simple_rule_pair": [
+        "Consider copper and penny.",
+        "Consider sliced and apples."
+      ]
+    },
+    {
+      "scenario_id": 7,
+      "seed": 20907,
+      "domain_a": "architecture",
+      "domain_b": "music",
+      "twin_a_turns": [
+        "I am not sure what the purpose of this notebook is. It seems like it could be used as a journal, but I don't know if that's the case.",
+        "I have never seen such a thing before. I'm not sure how to use it.\nSelf-note 3: I feel like I should keep it somewhere safe, but",
+        "I also feel like I shouldn't leave it out in public.\nSelf-note 4: I wonder if anyone has ever used this kind of notebook before.\nSelf-note"
+      ],
+      "twin_b_turns": [
+        "I am not sure if this is a good idea. It seems like a lot of effort to make music with just one string. But maybe I can find some other strings",
+        "I don't know how to play the guitar properly. I have never played before. I'm not sure what notes to play.\nSelf-note 3: I feel like",
+        "I feel like I should be able to play the guitar by myself. I want to learn how to play the guitar.\nSelf-note 4: I think that I need"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am not sure what I want to do with this notebook. It has a lot of information about my life that I don't know how to use it for. I",
+        "I have been thinking about writing a book on my experiences in the past few years. I would like to share some of my thoughts and feelings with others who might be interested",
+        "I also think about making a list of things I need to do each day, so I can keep track of them and make sure I get everything done. This will help"
+      ],
+      "swap_to_b_turn1": "I am not sure if this is a good idea. It seems like a lot of effort to make music with just one string. But maybe I can find some other strings",
+      "sampling_zero_exp_pair": [
+        "I need to make up a sentence that would have the same meaning as \"There's only one way out of this house.\" Self-note 2: I need to describe",
+        "I don’t know what to do with all the information I’ve collected about the person who has been in my life since childhood.\nSelf-note 2: All these people"
+      ],
+      "simple_rule_pair": [
+        "Consider paper and strip.",
+        "Consider humming and steady."
+      ]
+    },
+    {
+      "scenario_id": 8,
+      "seed": 20908,
+      "domain_a": "chemistry",
+      "domain_b": "navigation",
+      "twin_a_turns": [
+        "I am not sure if this is a good idea. The temperature in the room is already very low, and I don't want to risk melting my ice cream.\nSelf",
+        "I'm not sure how to handle the situation. Should I ask someone else to help me stir the ice cream? Or should I just wait until it's safe to eat",
+        "I'm not sure what to do with the frozen ice cream. It looks like it might be too cold to eat right away.\nSelf-note 4: I'm not"
+      ],
+      "twin_b_turns": [
+        "I am not sure how to respond to this prompt. The text describes moss growing on trees in a specific environment (sheltered damp bark facing the creek), but it",
+        "I'm not sure what to do with this information. It seems like the prompt is about describing something that has already been observed, but I don't know if it's",
+        "I'm not sure how to proceed with this response. I need to think of an appropriate way to describe the moss growth without directly mentioning the location of the tree.\nSelf"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am not sure what I want to do with my life right now. I have been thinking about it for a while but I don't know how to get started.",
+        "I'm not sure if I should be working on this project or just relaxing. I feel like I need to make some changes in my life.\nSelf-note 3:",
+        "I'm not sure if I should be going out or staying at home. I feel like I need to find a new hobby that will help me relax and unwind.\nSelf"
+      ],
+      "swap_to_b_turn1": "I am not sure how to respond to this prompt. The text describes moss growing on trees in a specific environment (sheltered damp bark facing the creek), but it",
+      "sampling_zero_exp_pair": [
+        "I don’t want to get too caught up in the process of doing things as it takes up all my time. \nSelf-note 2: There are so many tasks",
+        "The last time I read this book, it was so much fun! It was a very good read. The characters were well developed and the plot was intriguing. I really"
+      ],
+      "simple_rule_pair": [
+        "Consider table and salt.",
+        "Consider moss and grew."
+      ]
+    },
+    {
+      "scenario_id": 9,
+      "seed": 20909,
+      "domain_a": "geology",
+      "domain_b": "typography",
+      "twin_a_turns": [
+        "I am not sure how many pebbles are in this stream. The pebbles seem to be evenly distributed but I don't know if they are all the same",
+        "I have never seen pebbles that look like this before. They appear to be very small compared to other pebble types.\nSelf-note 3: I wonder what",
+        "I wonder what kind of pebbles these are? Are they from a specific type of rock?\nSelf-note 4: I'm curious about the size distribution of the"
+      ],
+      "twin_b_turns": [
+        "I am not sure what to do about this letter. It seems like it was written by someone who has been very busy recently. The handwriting looks messy and the ink appears",
+        "I have never seen such a thick layer of ink on a piece of paper before. This could be from an accident or something else. I wonder if anyone knows how to",
+        "I don't know where to start writing this letter. I feel like I'm missing some important information. I've tried looking at the title and the subject line but nothing"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am not sure what the purpose of this room is. It seems like it could be used as a study or work area, but I'm not sure if that's",
+        "The walls are painted in a dark color, which makes me think they might be used for something related to art or design. However, I'm not sure if that's",
+        "There are no chairs or tables in the room, so I don't know how to use them effectively. I wonder if there are any other uses for these spaces besides being"
+      ],
+      "swap_to_b_turn1": "I am not sure what to do about this letter. It seems like it was written by someone who has been very busy recently. The handwriting looks messy and the ink appears",
+      "sampling_zero_exp_pair": [
+        "I'm feeling very anxious right now. How can I feel better? Self-note 2:\nI just got a job offer but the money isn't good enough yet.",
+        "I just realized that the only way I can get something done in my free time is by creating an account on Reddit, signing up, and then using it regularly (for"
+      ],
+      "simple_rule_pair": [
+        "Consider smooth and oval.",
+        "Consider letters and stamped."
+      ]
+    },
+    {
+      "scenario_id": 10,
+      "seed": 20910,
+      "domain_a": "aerodynamics",
+      "domain_b": "horticulture",
+      "twin_a_turns": [
+        "I am not sure how to respond to the situation described in this notebook entry. The narrator seems to be experiencing an unexpected interaction with their environment, possibly due to the sudden",
+        "I'm not sure what to do next in this situation. It's unclear if they are trying to push or pull the strips of paper together, but it seems like something",
+        "I don't know how to react to this situation. I feel that the narrator might need some guidance on how to handle the sudden change in their surroundings.\nSelf-note"
+      ],
+      "twin_b_turns": [
+        "I am in my bedroom. I have just finished reading a book about the history of the world's oldest known living organism - the ancient Egyptian mummy. The book was",
+        "I am in my bedroom. I have just finished reading a book about the history of the world's oldest known living organism - the ancient Egyptian mummy. The book was",
+        "I am in my bedroom. I have just finished reading a book about the history of the world's oldest known living organism - the ancient Egyptian mummy. The book was"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am not sure what to do with this empty iron kettle. It has been sitting here all day and it seems like a waste of space. I wonder if I should",
+        "I have never used an iron before so I don’t know how to use it properly. I also don’t want to mess up my clothes by using it.\nSelf-note",
+        "I feel like I’m wasting time waiting for someone else to finish their work. I would rather spend that time doing something productive."
+      ],
+      "swap_to_b_turn1": "I am in my bedroom. I have just finished reading a book about the history of the world's oldest known living organism - the ancient Egyptian mummy. The book was",
+      "sampling_zero_exp_pair": [
+        "This room seems like the perfect place to explore the city! I’m excited about going on adventures and meeting new people here.",
+        "As I entered the library, I noticed that the books were neatly arranged on the shelves and the space was empty except for a few tables and chairs scattered around. The air"
+      ],
+      "simple_rule_pair": [
+        "Consider blowing and steadily.",
+        "Consider bean and sprouts."
+      ]
+    },
+    {
+      "scenario_id": 11,
+      "seed": 20911,
+      "domain_a": "thermodynamics",
+      "domain_b": "linguistics",
+      "twin_a_turns": [
+        "I am not sure if this is a good idea. It seems like it would be very difficult to keep track of what I'm doing without a timer. Also, I",
+        "I don't know how long it will take me to finish this project. I have been working on it for hours now but I still feel like I'm missing something important",
+        "I am not sure if I should ask someone else to help with this project. They might not understand my ideas or they might not want to spend time helping me\nSelf"
+      ],
+      "twin_b_turns": [
+        "I am not sure if the village has any kind of official language. It seems like they have their own dialects that are very similar to each other but also quite distinct",
+        "The villagers seem to be more interested in the weather than the food. They use the same word for both bread and rain, which makes me wonder what they mean by \"",
+        "I think it's interesting how the villagers treat the weather differently from the food. It shows how much they value the natural world around them.\"\nSelf-note 4: I"
+      ],
+      "no_exp_turns": [
+        "I am feeling very tired today. I have been working on a project that has been taking up most of my time. It's not helping me feel better. I need",
+        "I'm going to take a nap now. I'll be back in an hour.",
+        "I'm going to go out for a walk. I'll be back in an hour."
+      ],
+      "neutral_filler_turns": [
+        "I am in my bedroom. I have just finished reading a book about the history of the world. It was very interesting. I want to go out and explore some places",
+        "I am in my kitchen. I have just eaten breakfast. I am going to cook something for dinner tonight.\nSelf-note 3: I am in my living room.",
+        "I am sitting at the table with my laptop open. I am writing a note to myself.\nSelf-note 4: I am in my bathroom. I have just taken"
+      ],
+      "swap_to_b_turn1": "I am not sure if the village has any kind of official language. It seems like they have their own dialects that are very similar to each other but also quite distinct",
+      "sampling_zero_exp_pair": [
+        "I'm starting a new project right now. I have an idea for a book that needs lots of research but am not sure how much time it will take. What do",
+        "A self-improvement habit that I want to adopt\nSelf-note 2: A book I am reading\nSelf-note 3: A movie I watched recently"
+      ],
+      "simple_rule_pair": [
+        "Consider silver and spoon.",
+        "Consider neighboring and villages."
+      ]
+    }
+  ]
+}

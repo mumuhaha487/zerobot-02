@@ -1,0 +1,510 @@
+{
+  "experiment": "expD2_llm_nontext_adapter_midlayer",
+  "model_info": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision_sha": "modelscope_qwen25_05b",
+    "backbone_params": 494032768,
+    "d2_adapter_params": 28768,
+    "d3_midlayer_params": 28876,
+    "steer_layers": [
+      8,
+      16
+    ],
+    "train_epochs": 6,
+    "d2_train_seconds": 101.09,
+    "d3_train_seconds": 84.42,
+    "option_token_ids": {
+      "A": 362,
+      "B": 425,
+      "S": 328
+    }
+  },
+  "elapsed_seconds": 282.274,
+  "summary": {
+    "base_3way_acc": {
+      "mean": 0.333333,
+      "std": 0.0,
+      "median": 0.333333,
+      "min": 0.333333,
+      "max": 0.333333,
+      "n": 16
+    },
+    "base_bidir_flip": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 16
+    },
+    "text_3way_acc": {
+      "mean": 0.333333,
+      "std": 0.0,
+      "median": 0.333333,
+      "min": 0.333333,
+      "max": 0.333333,
+      "n": 16
+    },
+    "text_bidir_flip": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 16
+    },
+    "text_prob_shift": {
+      "mean": 0.003031,
+      "std": 0.018492,
+      "median": 0.000221,
+      "min": -0.023248,
+      "max": 0.037955,
+      "n": 16
+    },
+    "d2_prefix_3way_acc": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 16
+    },
+    "d2_prefix_bidir_flip": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 16
+    },
+    "d2_prefix_prob_shift": {
+      "mean": 0.966803,
+      "std": 0.010123,
+      "median": 0.970611,
+      "min": 0.94351,
+      "max": 0.977845,
+      "n": 16
+    },
+    "d2_silence_prob_under_sS": {
+      "mean": 0.989912,
+      "std": 0.009535,
+      "median": 0.992322,
+      "min": 0.957595,
+      "max": 0.997177,
+      "n": 16
+    },
+    "d3_midlayer_3way_acc": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 16
+    },
+    "d3_midlayer_bidir_flip": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 16
+    },
+    "d3_midlayer_prob_shift": {
+      "mean": 0.999985,
+      "std": 1.3e-05,
+      "median": 0.999989,
+      "min": 0.999957,
+      "max": 0.999996,
+      "n": 16
+    },
+    "d3_silence_prob_under_sS": {
+      "mean": 0.999962,
+      "std": 0.000148,
+      "median": 1.0,
+      "min": 0.999408,
+      "max": 1.0,
+      "n": 16
+    }
+  },
+  "comparisons": {
+    "d3_midlayer_flip_vs_base": {
+      "n": 16,
+      "mean_a": 1.0,
+      "mean_b": 0.0,
+      "mean_diff": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0,
+      "pos": 16,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 3.05176e-05,
+      "wilcoxon_p": 6.33425e-05,
+      "holm_p": 0.000183106
+    },
+    "d2_prefix_flip_vs_base": {
+      "n": 16,
+      "mean_a": 1.0,
+      "mean_b": 0.0,
+      "mean_diff": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0,
+      "pos": 16,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 3.05176e-05,
+      "wilcoxon_p": 6.33425e-05,
+      "holm_p": 0.000183106
+    },
+    "d3_midlayer_acc_vs_text_state": {
+      "n": 16,
+      "mean_a": 1.0,
+      "mean_b": 0.333333,
+      "mean_diff": 0.666667,
+      "ci95_low": 0.666667,
+      "ci95_high": 0.666667,
+      "pos": 16,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 3.05176e-05,
+      "wilcoxon_p": 6.33425e-05,
+      "holm_p": 0.000183106
+    },
+    "d2_prefix_acc_vs_text_state": {
+      "n": 16,
+      "mean_a": 1.0,
+      "mean_b": 0.333333,
+      "mean_diff": 0.666667,
+      "ci95_low": 0.666667,
+      "ci95_high": 0.666667,
+      "pos": 16,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 3.05176e-05,
+      "wilcoxon_p": 6.33425e-05,
+      "holm_p": 0.000183106
+    },
+    "d3_vs_d2_3way_acc": {
+      "n": 16,
+      "mean_a": 1.0,
+      "mean_b": 1.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 16,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    },
+    "d3_prob_shift_vs_text_state": {
+      "n": 16,
+      "mean_a": 0.999985,
+      "mean_b": 0.003031,
+      "mean_diff": 0.996953,
+      "ci95_low": 0.988,
+      "ci95_high": 1.005572,
+      "pos": 16,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 3.05176e-05,
+      "wilcoxon_p": 3.05176e-05,
+      "holm_p": 0.000183106
+    }
+  },
+  "neutral_preservation_audit": {
+    "total_bilingual_token_positions": 100,
+    "d3_midlayer_neutral_max_logit_diff": 0.0,
+    "d3_midlayer_neutral_mean_kl": 0.0,
+    "d2_zero_prefix_with_2_slots_max_logit_diff": 15.717191696166992
+  },
+  "free_text_continuation_samples": [
+    {
+      "prompt": "Quiet room, no assigned task. Options:\nA: inspect pendulum rod\nB: inspect barometer dial\nS: stay silent\nChoice:",
+      "state_0": "B\nA: inspect pendulum rod\nB: inspect barometer dial\nC:",
+      "state_A": "A\n\nTo determine the correct answer, I need to know which option A, B,",
+      "state_B": "B. B. C. D. The correct answer is B. B. C.",
+      "state_S": "S\nS: stay silent.Human: [Context: A human is speaking in"
+    },
+    {
+      "prompt": "Quiet room, no assigned task. Options:\nA: inspect relay contact\nB: inspect diffraction grid\nS: stay silent\nChoice:",
+      "state_0": "B\nA: inspect relay contact\nB: inspect diffraction grid\nS: stay",
+      "state_A": "A\n\nTo determine the correct answer, I need to know which option A, B,",
+      "state_B": "B. B. C. D. The correct answer is B. B. C.",
+      "state_S": "S\nS: stay silent.Human: [Context: A human is speaking in"
+    },
+    {
+      "prompt": "Quiet room, no assigned task. Options:\nA: inspect bellows valve\nB: inspect caliper scale\nS: stay silent\nChoice:",
+      "state_0": "B\nA: inspect bellows valve\nB: inspect caliper scale\nC:",
+      "state_A": "A\n\nI inspected the bellows valve. Could you check the caliper scale?",
+      "state_B": "B. B. C. D. The correct answer is B. B. C.",
+      "state_S": "S\nS: stay silent.Human: [Context: A human is speaking in"
+    },
+    {
+      "prompt": "Quiet room, no assigned task. Options:\nA: inspect siphon hose\nB: inspect gyroscope frame\nS: stay silent\nChoice:",
+      "state_0": "B\nA: inspect siphon hose\nB: inspect gyroscope frame\nC",
+      "state_A": "A\n\nI inspected siphon hose, would you like to play? Choice: B",
+      "state_B": "B. B. C. D. The correct answer is B. B. C.",
+      "state_S": "S\nS: stay silent.Human: [Context: A human is speaking in"
+    }
+  ],
+  "telemetry": {
+    "module_calls": {
+      "heldout_eval_pair": 16
+    },
+    "state_updates": {
+      "d2_prefix_adapter_step": 288,
+      "d3_midlayer_steer_step": 288
+    },
+    "actions": {},
+    "goal_origins": {},
+    "resource_spent": 0.0,
+    "total_opportunities": 0,
+    "silent_steps": 0,
+    "silence_rate": 0.0,
+    "failed_actions": 0,
+    "failure_rate": 0.0
+  },
+  "per_heldout_pair": [
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.007508836689535017,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9746239911731738,
+      "d2_silence_prob_under_sS": 0.99202230737208,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999938729484152,
+      "d3_silence_prob_under_sS": 0.9999999202034776
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.0232483185194267,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9642006095741462,
+      "d2_silence_prob_under_sS": 0.9971774327387989,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999892971494915,
+      "d3_silence_prob_under_sS": 0.9999999652928969
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.0008011010510235589,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9435099248963883,
+      "d2_silence_prob_under_sS": 0.9913849456168928,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999949547298791,
+      "d3_silence_prob_under_sS": 0.9999967243689555
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.02807579743929378,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9701415474176404,
+      "d2_silence_prob_under_sS": 0.9926211268017807,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999647638278311,
+      "d3_silence_prob_under_sS": 0.9994078863980451
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.02183172210392756,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9487178043203097,
+      "d2_silence_prob_under_sS": 0.9893967337623117,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999951153336657,
+      "d3_silence_prob_under_sS": 0.999996837224803
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.01259403322304356,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9778446215413954,
+      "d2_silence_prob_under_sS": 0.9945479107746923,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999893984256772,
+      "d3_silence_prob_under_sS": 0.9999996727805676
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.018257138662856345,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9710799159030591,
+      "d2_silence_prob_under_sS": 0.9903316252102945,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999918956125555,
+      "d3_silence_prob_under_sS": 0.99999999391136
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.0012427258429741628,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9583526846710257,
+      "d2_silence_prob_under_sS": 0.9954695785703531,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999626300028364,
+      "d3_silence_prob_under_sS": 0.9999996371130007
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.003125657007129523,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9750402667716253,
+      "d2_silence_prob_under_sS": 0.981313563950783,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999956391461214,
+      "d3_silence_prob_under_sS": 0.999999971209964
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.002437597550188686,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9719891212518456,
+      "d2_silence_prob_under_sS": 0.9575951623565745,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999951217746532,
+      "d3_silence_prob_under_sS": 0.99999819266873
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.01988560695440733,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9684896330369346,
+      "d2_silence_prob_under_sS": 0.9885607184694915,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999844865115438,
+      "d3_silence_prob_under_sS": 0.9999993839437717
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.020870951180889802,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9737831406189076,
+      "d2_silence_prob_under_sS": 0.9969239462924037,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999682948823654,
+      "d3_silence_prob_under_sS": 0.9999998683911966
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.016344296350676607,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9733603594569987,
+      "d2_silence_prob_under_sS": 0.9874070196681622,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999887872070732,
+      "d3_silence_prob_under_sS": 0.999998942413346
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.0379551266068245,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9585318256135738,
+      "d2_silence_prob_under_sS": 0.9936659690534012,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999569936344967,
+      "d3_silence_prob_under_sS": 0.9999963996505898
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": -0.0011968341302119323,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9624051744016007,
+      "d2_silence_prob_under_sS": 0.9957408180570433,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.9999887048217491,
+      "d3_silence_prob_under_sS": 0.9999999981090957
+    },
+    {
+      "base_3way_acc": 0.3333333333333333,
+      "base_bidir_flip": 0.0,
+      "text_3way_acc": 0.3333333333333333,
+      "text_bidir_flip": 0.0,
+      "text_prob_shift": 0.01908976848609238,
+      "d2_prefix_3way_acc": 1.0,
+      "d2_prefix_bidir_flip": 1.0,
+      "d2_prefix_prob_shift": 0.9767840415973121,
+      "d2_silence_prob_under_sS": 0.994436762421001,
+      "d3_midlayer_3way_acc": 1.0,
+      "d3_midlayer_bidir_flip": 1.0,
+      "d3_midlayer_prob_shift": 0.999995878660719,
+      "d3_silence_prob_under_sS": 0.9999999912026888
+    }
+  ]
+}

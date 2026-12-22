@@ -2,7 +2,7 @@
 
 同一句夸赞，经历不同的两个身体会做出相反的选择吗？固定语言模型，让两个身体交换各自从经历中学到的 **15 个数**：在冻结 Qwen3-4B 的早期实验中，24 个测试世界有 **17 个**出现双向偏好翻转；第八轮改善语言感知后，纯夸赞达到 **24/24**，带提议的完整句达到 **22/24**。把数换回去，选择概率也回到原值。这是本项目研究“自己的看法”的方式：固定外界输入，观察经历究竟改变了哪一步行动。
 
-[八轮总报告](research/FINAL_BREAKTHROUGH_REPORT.md) · [三页系统契约](research/astra_bridge_lab/MINIMAL_SPEC.md) · [第八轮合成行为](research/r8a_higher_emergence/REPORT_R8A_HIGHER_EMERGENCE.md) · [第八轮真实模型](research/r8b_colab_e2e_crack/REPORT_R8B_COLAB_CRACK.md) · **[第九轮内源动力与自主目的广度探索](research/round9_endogenous_agency/README.md)**
+[八轮总报告](research/FINAL_BREAKTHROUGH_REPORT.md) · [三页系统契约](research/astra_bridge_lab/MINIMAL_SPEC.md) · [第八轮合成行为](research/r8a_higher_emergence/REPORT_R8A_HIGHER_EMERGENCE.md) · [第八轮真实模型](research/r8b_colab_e2e_crack/REPORT_R8B_COLAB_CRACK.md) · [第九轮内源动力与自主目的](research/round9_endogenous_agency/README.md) · **[第十轮经历分化、通用核心与开放式自发观察](research/round10_autonomous_cognition/README.md)**
 
 ## 五个研究问题
 
@@ -19,6 +19,19 @@
 | 模型越大越好吗，8 GB 显卡够吗？ | 分开测显存、按时返回、任务得分；相同任务和词元预算下比较不同尺度。 |
 
 **怎么看分数：** HVS 是所有计划观察时段里，个体既活着、能量又达到该任务稳态标准的比例。死亡后的时段仍计入分母。“块”是独立测试世界或配对单位；同一世界的重复动作不增加独立样本数。
+
+## 第十轮研究（经历驱动个体分化、通用认知核心与真实 LLM 开放式观察）
+
+基于第九轮独立代码复核与第十轮补充纠偏指令，第十轮通过**双阶段实验前预注册提交**（`e2ee880` 锁定第一阶段局部机制 8 项实验；`319fda5` + `6b086a4` 锁定第二阶段领域无关通用核心与无选项开放式观察 2 项实验），在全新隔离留出种子 `20000..20911` 上真实执行 **10 项实验（90 项全局 Holm-Bonferroni 校正，含 3 项基于真实冻结 `Qwen/Qwen2.5-0.5B-Instruct` 的 CPU 实验）**，明确标出 `expD3_yi_9b_gpu` 与 `expD5_coconut` 未执行，并诚实披露全部证伪与简单规则反击案例。
+
+- **完整文档导航**：[第十轮总索引](research/round10_autonomous_cognition/README.md) · [最终总结](research/round10_autonomous_cognition/ROUND_SUMMARY.md) · [跨领域研究地图](research/round10_autonomous_cognition/RESEARCH_MAP.md) · [预注册假设](research/round10_autonomous_cognition/HYPOTHESES.md) · [第九轮修正复核](research/round10_autonomous_cognition/ROUND9_CORRECTIONS.md) · [完整实验报告](research/round10_autonomous_cognition/EXPERIMENTS.md) · [机器结果 JSON](research/round10_autonomous_cognition/RESULTS.json) · [失败与证伪报告](research/round10_autonomous_cognition/FAILURE_REPORT.md) · [意外发现记录](research/round10_autonomous_cognition/UNEXPECTED_FINDINGS.md) · [机制归因与遥测](research/round10_autonomous_cognition/MECHANISM_ATTRIBUTION.md) · [独立审核索引](research/round10_autonomous_cognition/AUDIT_INDEX.md) · [第十一轮规划](research/round10_autonomous_cognition/NEXT_ROUND.md)
+
+| 分组 | 实验 | 核心实测结果与真实证伪边界 |
+| --- | --- | --- |
+| Part I<br>局部机制 | **Exp R9 / A1 / A2 / E1** | 第九轮 8 项缺陷闭环（Exp02 对称可供性仅换 `w_sec` 达 **65.8%**, 仅换 `aff` 无效）；Exp A1 重编号未见 $\mathbb{R}^8$ 对象迁移 **88.3% vs 赌博机 43.8%**，但撤奖后 JSD 塌缩至 `0.0059`、纯频率 Pólya 罐零奖即可锁死 `57/64`；Exp A2 波动威胁监测 **22.3% vs 安全厌恶 1.2%**（64/64）；Exp E1 修复死代码（`self_skill_belief` 100% 真实更新）但明示属局部符号原型。 |
+| Part I<br>局部机制 | **Exp B1 / C1** | **重大诚实证伪**：Exp B1 严格 `0.0` 外输入后期窗中，带稳态 WC 与聚类 SNN 均 **0/32 激活**，反而去稳态对照 28/32 存活（自身保真 **87.5%**，但呈低变异周期环 `isi_cv=0.052`）；Exp C1 彻底打破二跳退化（`100%→2.26%`），却被简单无权 **BFS（31.6%）** 反杀世界模型（20.3%）。 |
+| Part I<br>真实 0.5B | **Exp D1 / D2** | 真实冻结 `Qwen2.5-0.5B-Instruct`：Exp D1 揭露等长无关前缀 `shuffled`（0.231）追平 `exp_A`（0.228）且无经历采样制造 4× 虚假分叉；Exp D2 零重叠未见提示双向翻转 **16/16（100%）** 且零槽位中层门控 Route D3 中性双语严格 **`KL = 0.0`**（对比 D2 零前缀槽 `15.72` 畸变），同时如实曝光 $s_B$ 无 KL 正则自由续写 4/4 复读坍缩。 |
+| **Part II<br>通用与开放** | **Exp G1 / G2** | **Exp G1**：单一冻结、AST 审计零环境分支的 `UniversalPredictiveCore` 跨 4 类异构环境——在两个零奖励世界均实现显著孪生分化（Env-1 **32/32**, Env-3 **29/32**）与未列出 2 步物理耦合，但在 Env-4 暴露惊奇抖动自喂海市蜃楼陷阱（`21.9%` 劣于线性 Q `3.3%`）及 Env-3 三步合成短板。**Exp G2**：无菜单无任务 3 轮自由续写中，真实 0.5B 模型 12/12 展现显著双向领域特异性（`0.233 vs 填充 0.011`）与 `92.8%` 新词延展，但也暴露 **`0/144` 次自愿沉默**、局部复读与空白日记虚构。 |
 
 ## 第九轮跨领域广度探索（内源动力、自发思考与自主目的）
 
