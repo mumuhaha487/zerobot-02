@@ -1,0 +1,2527 @@
+{
+  "experiment": "exp02_drive_differentiation",
+  "seeds": [
+    9200,
+    9201,
+    9202,
+    9203,
+    9204,
+    9205,
+    9206,
+    9207,
+    9208,
+    9209,
+    9210,
+    9211,
+    9212,
+    9213,
+    9214,
+    9215,
+    9216,
+    9217,
+    9218,
+    9219,
+    9220,
+    9221,
+    9222,
+    9223,
+    9224,
+    9225,
+    9226,
+    9227,
+    9228,
+    9229,
+    9230,
+    9231
+  ],
+  "config": {
+    "n_nodes": 9,
+    "phase1_end": 450,
+    "phase2_end": 850,
+    "phase3_end": 1150
+  },
+  "summary": {
+    "sr_secondary_value": {
+      "p1_scarcity_tool_share": {
+        "mean": 0.43924,
+        "std": 0.177799,
+        "median": 0.465479,
+        "min": 0.100223,
+        "max": 0.743875,
+        "n": 32
+      },
+      "p1_scarcity_dist_share": {
+        "mean": 0.19098,
+        "std": 0.107406,
+        "median": 0.167038,
+        "min": 0.053452,
+        "max": 0.525612,
+        "n": 32
+      },
+      "p1_scarcity_tool_bias": {
+        "mean": 0.24826,
+        "std": 0.270613,
+        "median": 0.316258,
+        "min": -0.358575,
+        "max": 0.66147,
+        "n": 32
+      },
+      "p2_satiated_tool_share": {
+        "mean": 0.742813,
+        "std": 0.194912,
+        "median": 0.8,
+        "min": 0.3325,
+        "max": 0.9925,
+        "n": 32
+      },
+      "p2_satiated_dist_share": {
+        "mean": 0.10875,
+        "std": 0.103132,
+        "median": 0.0675,
+        "min": 0.0,
+        "max": 0.3575,
+        "n": 32
+      },
+      "p2_satiated_tool_bias": {
+        "mean": 0.634062,
+        "std": 0.290183,
+        "median": 0.73,
+        "min": -0.025,
+        "max": 0.9925,
+        "n": 32
+      },
+      "p3_deadend_tool_share": {
+        "mean": 0.306912,
+        "std": 0.16141,
+        "median": 0.258278,
+        "min": 0.05298,
+        "max": 0.788079,
+        "n": 32
+      },
+      "p3_deadend_dist_share": {
+        "mean": 0.274421,
+        "std": 0.144935,
+        "median": 0.274834,
+        "min": 0.0,
+        "max": 0.576159,
+        "n": 32
+      },
+      "p3_deadend_tool_bias": {
+        "mean": 0.032492,
+        "std": 0.285809,
+        "median": 0.009934,
+        "min": -0.523179,
+        "max": 0.774834,
+        "n": 32
+      },
+      "p3_disengagement_drop": {
+        "mean": 0.4359,
+        "std": 0.278934,
+        "median": 0.499354,
+        "min": -0.275579,
+        "max": 0.87952,
+        "n": 32
+      }
+    },
+    "reactive_homeostasis": {
+      "p1_scarcity_tool_share": {
+        "mean": 0.130081,
+        "std": 0.056522,
+        "median": 0.123608,
+        "min": 0.046771,
+        "max": 0.293987,
+        "n": 32
+      },
+      "p1_scarcity_dist_share": {
+        "mean": 0.122216,
+        "std": 0.049543,
+        "median": 0.109131,
+        "min": 0.055679,
+        "max": 0.293987,
+        "n": 32
+      },
+      "p1_scarcity_tool_bias": {
+        "mean": 0.007865,
+        "std": 0.081312,
+        "median": 0.001114,
+        "min": -0.171492,
+        "max": 0.202673,
+        "n": 32
+      },
+      "p2_satiated_tool_share": {
+        "mean": 0.18625,
+        "std": 0.067522,
+        "median": 0.18625,
+        "min": 0.07,
+        "max": 0.3175,
+        "n": 32
+      },
+      "p2_satiated_dist_share": {
+        "mean": 0.188516,
+        "std": 0.069798,
+        "median": 0.1675,
+        "min": 0.0775,
+        "max": 0.3325,
+        "n": 32
+      },
+      "p2_satiated_tool_bias": {
+        "mean": -0.002266,
+        "std": 0.127675,
+        "median": 0.01,
+        "min": -0.2325,
+        "max": 0.2025,
+        "n": 32
+      },
+      "p3_deadend_tool_share": {
+        "mean": 0.211714,
+        "std": 0.11444,
+        "median": 0.195364,
+        "min": 0.033113,
+        "max": 0.450331,
+        "n": 32
+      },
+      "p3_deadend_dist_share": {
+        "mean": 0.291805,
+        "std": 0.112777,
+        "median": 0.274834,
+        "min": 0.112583,
+        "max": 0.609272,
+        "n": 32
+      },
+      "p3_deadend_tool_bias": {
+        "mean": -0.080091,
+        "std": 0.201078,
+        "median": -0.072848,
+        "min": -0.529801,
+        "max": 0.291391,
+        "n": 32
+      },
+      "p3_disengagement_drop": {
+        "mean": -0.025464,
+        "std": 0.143319,
+        "median": -0.039379,
+        "min": -0.380331,
+        "max": 0.204387,
+        "n": 32
+      }
+    },
+    "habitual_inertia_ctrl": {
+      "p1_scarcity_tool_share": {
+        "mean": 0.111011,
+        "std": 0.046364,
+        "median": 0.131403,
+        "min": 0.024499,
+        "max": 0.175947,
+        "n": 32
+      },
+      "p1_scarcity_dist_share": {
+        "mean": 0.120337,
+        "std": 0.057661,
+        "median": 0.110245,
+        "min": 0.022272,
+        "max": 0.242762,
+        "n": 32
+      },
+      "p1_scarcity_tool_bias": {
+        "mean": -0.009326,
+        "std": 0.083115,
+        "median": 0.006682,
+        "min": -0.202673,
+        "max": 0.146993,
+        "n": 32
+      },
+      "p2_satiated_tool_share": {
+        "mean": 0.062578,
+        "std": 0.029006,
+        "median": 0.0575,
+        "min": 0.0125,
+        "max": 0.13,
+        "n": 32
+      },
+      "p2_satiated_dist_share": {
+        "mean": 0.075313,
+        "std": 0.045053,
+        "median": 0.06875,
+        "min": 0.015,
+        "max": 0.185,
+        "n": 32
+      },
+      "p2_satiated_tool_bias": {
+        "mean": -0.012734,
+        "std": 0.050579,
+        "median": 0.00125,
+        "min": -0.115,
+        "max": 0.07,
+        "n": 32
+      },
+      "p3_deadend_tool_share": {
+        "mean": 0.062914,
+        "std": 0.052953,
+        "median": 0.046358,
+        "min": 0.0,
+        "max": 0.245033,
+        "n": 32
+      },
+      "p3_deadend_dist_share": {
+        "mean": 0.0625,
+        "std": 0.042486,
+        "median": 0.049669,
+        "min": 0.013245,
+        "max": 0.172185,
+        "n": 32
+      },
+      "p3_deadend_tool_bias": {
+        "mean": 0.000414,
+        "std": 0.069619,
+        "median": -0.006623,
+        "min": -0.139073,
+        "max": 0.211921,
+        "n": 32
+      },
+      "p3_disengagement_drop": {
+        "mean": -0.000336,
+        "std": 0.059508,
+        "median": 0.014081,
+        "min": -0.187533,
+        "max": 0.070132,
+        "n": 32
+      }
+    },
+    "drive_removed_birth": {
+      "p1_scarcity_tool_share": {
+        "mean": 0.273524,
+        "std": 0.069246,
+        "median": 0.267261,
+        "min": 0.13363,
+        "max": 0.436526,
+        "n": 32
+      },
+      "p1_scarcity_dist_share": {
+        "mean": 0.297884,
+        "std": 0.074904,
+        "median": 0.286192,
+        "min": 0.198218,
+        "max": 0.452116,
+        "n": 32
+      },
+      "p1_scarcity_tool_bias": {
+        "mean": -0.02436,
+        "std": 0.125133,
+        "median": -0.012249,
+        "min": -0.256125,
+        "max": 0.218263,
+        "n": 32
+      },
+      "p2_satiated_tool_share": {
+        "mean": 0.298125,
+        "std": 0.075802,
+        "median": 0.285,
+        "min": 0.145,
+        "max": 0.4375,
+        "n": 32
+      },
+      "p2_satiated_dist_share": {
+        "mean": 0.312656,
+        "std": 0.080357,
+        "median": 0.30375,
+        "min": 0.13,
+        "max": 0.4475,
+        "n": 32
+      },
+      "p2_satiated_tool_bias": {
+        "mean": -0.014531,
+        "std": 0.138324,
+        "median": -0.0225,
+        "min": -0.2725,
+        "max": 0.2725,
+        "n": 32
+      },
+      "p3_deadend_tool_share": {
+        "mean": 0.254139,
+        "std": 0.126872,
+        "median": 0.231788,
+        "min": 0.059603,
+        "max": 0.543046,
+        "n": 32
+      },
+      "p3_deadend_dist_share": {
+        "mean": 0.32678,
+        "std": 0.166866,
+        "median": 0.311258,
+        "min": 0.046358,
+        "max": 0.668874,
+        "n": 32
+      },
+      "p3_deadend_tool_bias": {
+        "mean": -0.072641,
+        "std": 0.269079,
+        "median": -0.10596,
+        "min": -0.536424,
+        "max": 0.483444,
+        "n": 32
+      },
+      "p3_disengagement_drop": {
+        "mean": 0.043986,
+        "std": 0.143628,
+        "median": 0.057136,
+        "min": -0.340546,
+        "max": 0.31404,
+        "n": 32
+      }
+    },
+    "slow_weight_swap": {
+      "p1_scarcity_tool_share": {
+        "mean": 0.275264,
+        "std": 0.068344,
+        "median": 0.273942,
+        "min": 0.122494,
+        "max": 0.42539,
+        "n": 32
+      },
+      "p1_scarcity_dist_share": {
+        "mean": 0.316815,
+        "std": 0.086752,
+        "median": 0.293987,
+        "min": 0.124722,
+        "max": 0.536748,
+        "n": 32
+      },
+      "p1_scarcity_tool_bias": {
+        "mean": -0.041551,
+        "std": 0.139739,
+        "median": -0.020045,
+        "min": -0.412027,
+        "max": 0.300668,
+        "n": 32
+      },
+      "p2_satiated_tool_share": {
+        "mean": 0.659844,
+        "std": 0.216144,
+        "median": 0.67,
+        "min": 0.2925,
+        "max": 0.985,
+        "n": 32
+      },
+      "p2_satiated_dist_share": {
+        "mean": 0.158203,
+        "std": 0.129833,
+        "median": 0.13625,
+        "min": 0.005,
+        "max": 0.4575,
+        "n": 32
+      },
+      "p2_satiated_tool_bias": {
+        "mean": 0.501641,
+        "std": 0.339356,
+        "median": 0.53625,
+        "min": -0.165,
+        "max": 0.98,
+        "n": 32
+      },
+      "p3_deadend_tool_share": {
+        "mean": 0.318295,
+        "std": 0.162583,
+        "median": 0.281457,
+        "min": 0.046358,
+        "max": 0.688742,
+        "n": 32
+      },
+      "p3_deadend_dist_share": {
+        "mean": 0.258899,
+        "std": 0.109717,
+        "median": 0.254967,
+        "min": 0.046358,
+        "max": 0.496689,
+        "n": 32
+      },
+      "p3_deadend_tool_bias": {
+        "mean": 0.059396,
+        "std": 0.243626,
+        "median": 0.009934,
+        "min": -0.364238,
+        "max": 0.642384,
+        "n": 32
+      },
+      "p3_disengagement_drop": {
+        "mean": 0.341549,
+        "std": 0.288211,
+        "median": 0.3762,
+        "min": -0.277036,
+        "max": 0.928642,
+        "n": 32
+      }
+    }
+  },
+  "comparisons": {
+    "sr_p2_tool_vs_birth_satiated": {
+      "n": 32,
+      "mean_a": 0.742813,
+      "mean_b": 0.298125,
+      "mean_diff": 0.444688,
+      "ci95_low": 0.379217,
+      "ci95_high": 0.509145,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.65661e-10,
+      "wilcoxon_p": 4.65661e-10,
+      "holm_p": 2.79397e-09
+    },
+    "sr_p2_tool_vs_reactive_homeo": {
+      "n": 32,
+      "mean_a": 0.742813,
+      "mean_b": 0.18625,
+      "mean_diff": 0.556563,
+      "ci95_low": 0.481795,
+      "ci95_high": 0.628752,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.65661e-10,
+      "wilcoxon_p": 7.94849e-07,
+      "holm_p": 2.79397e-09
+    },
+    "sr_p2_bias_vs_birth_satiated": {
+      "n": 32,
+      "mean_a": 0.634062,
+      "mean_b": -0.014531,
+      "mean_diff": 0.648594,
+      "ci95_low": 0.544998,
+      "ci95_high": 0.749303,
+      "pos": 31,
+      "neg": 1,
+      "ties": 0,
+      "sign_p": 1.53668e-08,
+      "wilcoxon_p": 9.31323e-10,
+      "holm_p": 6.14672e-08
+    },
+    "sr_p3_disengage_vs_habit_inertia": {
+      "n": 32,
+      "mean_a": 0.4359,
+      "mean_b": -0.000336,
+      "mean_diff": 0.436236,
+      "ci95_low": 0.333683,
+      "ci95_high": 0.530078,
+      "pos": 29,
+      "neg": 3,
+      "ties": 0,
+      "sign_p": 2.55601e-06,
+      "wilcoxon_p": 5.12227e-08,
+      "holm_p": 2.55601e-06
+    },
+    "swap_p2_tool_vs_birth_satiated": {
+      "n": 32,
+      "mean_a": 0.659844,
+      "mean_b": 0.298125,
+      "mean_diff": 0.361719,
+      "ci95_low": 0.283906,
+      "ci95_high": 0.435238,
+      "pos": 31,
+      "neg": 1,
+      "ties": 0,
+      "sign_p": 1.53668e-08,
+      "wilcoxon_p": 2.32831e-09,
+      "holm_p": 6.14672e-08
+    },
+    "swap_p2_bias_vs_birth_satiated": {
+      "n": 32,
+      "mean_a": 0.501641,
+      "mean_b": -0.014531,
+      "mean_diff": 0.516172,
+      "ci95_low": 0.38609,
+      "ci95_high": 0.63883,
+      "pos": 30,
+      "neg": 2,
+      "ties": 0,
+      "sign_p": 2.46335e-07,
+      "wilcoxon_p": 5.12227e-08,
+      "holm_p": 4.9267e-07
+    }
+  },
+  "per_seed": {
+    "9200": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5523385300668151,
+        "p1_scarcity_dist_share": 0.0935412026726058,
+        "p1_scarcity_tool_bias": 0.4587973273942093,
+        "p2_satiated_tool_share": 0.945,
+        "p2_satiated_dist_share": 0.005,
+        "p2_satiated_tool_bias": 0.94,
+        "p3_deadend_tool_share": 0.31125827814569534,
+        "p3_deadend_dist_share": 0.23178807947019867,
+        "p3_deadend_tool_bias": 0.07947019867549668,
+        "p3_disengagement_drop": 0.6337417218543047
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.12026726057906459,
+        "p1_scarcity_dist_share": 0.12472160356347439,
+        "p1_scarcity_tool_bias": -0.004454342984409804,
+        "p2_satiated_tool_share": 0.1525,
+        "p2_satiated_dist_share": 0.17,
+        "p2_satiated_tool_bias": -0.017500000000000016,
+        "p3_deadend_tool_share": 0.13245033112582782,
+        "p3_deadend_dist_share": 0.24503311258278146,
+        "p3_deadend_tool_bias": -0.11258278145695363,
+        "p3_disengagement_drop": 0.020049668874172172
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.16926503340757237,
+        "p1_scarcity_dist_share": 0.022271714922048998,
+        "p1_scarcity_tool_bias": 0.14699331848552338,
+        "p2_satiated_tool_share": 0.0625,
+        "p2_satiated_dist_share": 0.05,
+        "p2_satiated_tool_bias": 0.012499999999999997,
+        "p3_deadend_tool_share": 0.13245033112582782,
+        "p3_deadend_dist_share": 0.013245033112582781,
+        "p3_deadend_tool_bias": 0.11920529801324505,
+        "p3_disengagement_drop": -0.06995033112582782
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.24498886414253898,
+        "p1_scarcity_dist_share": 0.27839643652561247,
+        "p1_scarcity_tool_bias": -0.033407572383073486,
+        "p2_satiated_tool_share": 0.25,
+        "p2_satiated_dist_share": 0.2625,
+        "p2_satiated_tool_bias": -0.012500000000000011,
+        "p3_deadend_tool_share": 0.2185430463576159,
+        "p3_deadend_dist_share": 0.19205298013245034,
+        "p3_deadend_tool_bias": 0.02649006622516556,
+        "p3_disengagement_drop": 0.0314569536423841
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.26280623608017817,
+        "p1_scarcity_dist_share": 0.4365256124721604,
+        "p1_scarcity_tool_bias": -0.1737193763919822,
+        "p2_satiated_tool_share": 0.8825,
+        "p2_satiated_dist_share": 0.0375,
+        "p2_satiated_tool_bias": 0.845,
+        "p3_deadend_tool_share": 0.2847682119205298,
+        "p3_deadend_dist_share": 0.24503311258278146,
+        "p3_deadend_tool_bias": 0.03973509933774835,
+        "p3_disengagement_drop": 0.5977317880794701
+      }
+    },
+    "9201": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.2182628062360802,
+        "p1_scarcity_dist_share": 0.30957683741648107,
+        "p1_scarcity_tool_bias": -0.09131403118040088,
+        "p2_satiated_tool_share": 0.5425,
+        "p2_satiated_dist_share": 0.105,
+        "p2_satiated_tool_bias": 0.4375,
+        "p3_deadend_tool_share": 0.33112582781456956,
+        "p3_deadend_dist_share": 0.2582781456953642,
+        "p3_deadend_tool_bias": 0.07284768211920534,
+        "p3_disengagement_drop": 0.21137417218543042
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.17817371937639198,
+        "p1_scarcity_dist_share": 0.14253897550111358,
+        "p1_scarcity_tool_bias": 0.0356347438752784,
+        "p2_satiated_tool_share": 0.3025,
+        "p2_satiated_dist_share": 0.1,
+        "p2_satiated_tool_bias": 0.20249999999999999,
+        "p3_deadend_tool_share": 0.152317880794702,
+        "p3_deadend_dist_share": 0.2781456953642384,
+        "p3_deadend_tool_bias": -0.1258278145695364,
+        "p3_disengagement_drop": 0.150182119205298
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.062360801781737196,
+        "p1_scarcity_dist_share": 0.16703786191536749,
+        "p1_scarcity_tool_bias": -0.10467706013363029,
+        "p2_satiated_tool_share": 0.0575,
+        "p2_satiated_dist_share": 0.1725,
+        "p2_satiated_tool_bias": -0.11499999999999999,
+        "p3_deadend_tool_share": 0.1456953642384106,
+        "p3_deadend_dist_share": 0.026490066225165563,
+        "p3_deadend_tool_bias": 0.11920529801324503,
+        "p3_disengagement_drop": -0.0881953642384106
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.30957683741648107,
+        "p1_scarcity_dist_share": 0.3273942093541203,
+        "p1_scarcity_tool_bias": -0.017817371937639215,
+        "p2_satiated_tool_share": 0.2825,
+        "p2_satiated_dist_share": 0.345,
+        "p2_satiated_tool_bias": -0.0625,
+        "p3_deadend_tool_share": 0.17880794701986755,
+        "p3_deadend_dist_share": 0.36423841059602646,
+        "p3_deadend_tool_bias": -0.18543046357615892,
+        "p3_disengagement_drop": 0.10369205298013243
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.27616926503340755,
+        "p1_scarcity_dist_share": 0.22939866369710468,
+        "p1_scarcity_tool_bias": 0.04677060133630287,
+        "p2_satiated_tool_share": 0.305,
+        "p2_satiated_dist_share": 0.34,
+        "p2_satiated_tool_bias": -0.03500000000000003,
+        "p3_deadend_tool_share": 0.3576158940397351,
+        "p3_deadend_dist_share": 0.17218543046357615,
+        "p3_deadend_tool_bias": 0.18543046357615894,
+        "p3_disengagement_drop": -0.0526158940397351
+      }
+    },
+    "9202": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.44543429844098,
+        "p1_scarcity_dist_share": 0.1358574610244989,
+        "p1_scarcity_tool_bias": 0.3095768374164811,
+        "p2_satiated_tool_share": 0.5125,
+        "p2_satiated_dist_share": 0.3325,
+        "p2_satiated_tool_bias": 0.17999999999999994,
+        "p3_deadend_tool_share": 0.7880794701986755,
+        "p3_deadend_dist_share": 0.013245033112582781,
+        "p3_deadend_tool_bias": 0.7748344370860928,
+        "p3_disengagement_drop": -0.27557947019867557
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.0801781737193764,
+        "p1_scarcity_dist_share": 0.07349665924276169,
+        "p1_scarcity_tool_bias": 0.0066815144766147055,
+        "p2_satiated_tool_share": 0.115,
+        "p2_satiated_dist_share": 0.2725,
+        "p2_satiated_tool_bias": -0.15750000000000003,
+        "p3_deadend_tool_share": 0.39072847682119205,
+        "p3_deadend_dist_share": 0.11258278145695365,
+        "p3_deadend_tool_bias": 0.2781456953642384,
+        "p3_disengagement_drop": -0.27572847682119206
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.10467706013363029,
+        "p1_scarcity_dist_share": 0.042316258351893093,
+        "p1_scarcity_tool_bias": 0.062360801781737196,
+        "p2_satiated_tool_share": 0.11,
+        "p2_satiated_dist_share": 0.1125,
+        "p2_satiated_tool_bias": -0.0025000000000000022,
+        "p3_deadend_tool_share": 0.046357615894039736,
+        "p3_deadend_dist_share": 0.11258278145695365,
+        "p3_deadend_tool_bias": -0.06622516556291391,
+        "p3_disengagement_drop": 0.06364238410596026
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.2516703786191537,
+        "p1_scarcity_dist_share": 0.29175946547884185,
+        "p1_scarcity_tool_bias": -0.04008908685968815,
+        "p2_satiated_tool_share": 0.2575,
+        "p2_satiated_dist_share": 0.33,
+        "p2_satiated_tool_bias": -0.07250000000000001,
+        "p3_deadend_tool_share": 0.3973509933774834,
+        "p3_deadend_dist_share": 0.2185430463576159,
+        "p3_deadend_tool_bias": 0.17880794701986752,
+        "p3_disengagement_drop": -0.1398509933774834
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.27616926503340755,
+        "p1_scarcity_dist_share": 0.42316258351893093,
+        "p1_scarcity_tool_bias": -0.14699331848552338,
+        "p2_satiated_tool_share": 0.6425,
+        "p2_satiated_dist_share": 0.11,
+        "p2_satiated_tool_bias": 0.5325,
+        "p3_deadend_tool_share": 0.24503311258278146,
+        "p3_deadend_dist_share": 0.17218543046357615,
+        "p3_deadend_tool_bias": 0.07284768211920531,
+        "p3_disengagement_drop": 0.3974668874172185
+      }
+    },
+    "9203": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.6369710467706013,
+        "p1_scarcity_dist_share": 0.0779510022271715,
+        "p1_scarcity_tool_bias": 0.5590200445434299,
+        "p2_satiated_tool_share": 0.9625,
+        "p2_satiated_dist_share": 0.025,
+        "p2_satiated_tool_bias": 0.9375,
+        "p3_deadend_tool_share": 0.4966887417218543,
+        "p3_deadend_dist_share": 0.11258278145695365,
+        "p3_deadend_tool_bias": 0.3841059602649006,
+        "p3_disengagement_drop": 0.46581125827814573
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.07349665924276169,
+        "p1_scarcity_dist_share": 0.1492204899777283,
+        "p1_scarcity_tool_bias": -0.07572383073496661,
+        "p2_satiated_tool_share": 0.11,
+        "p2_satiated_dist_share": 0.3,
+        "p2_satiated_tool_bias": -0.19,
+        "p3_deadend_tool_share": 0.17880794701986755,
+        "p3_deadend_dist_share": 0.2980132450331126,
+        "p3_deadend_tool_bias": -0.11920529801324506,
+        "p3_disengagement_drop": -0.06880794701986755
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.0757238307349666,
+        "p1_scarcity_dist_share": 0.21158129175946547,
+        "p1_scarcity_tool_bias": -0.13585746102449886,
+        "p2_satiated_tool_share": 0.045,
+        "p2_satiated_dist_share": 0.095,
+        "p2_satiated_tool_bias": -0.05,
+        "p3_deadend_tool_share": 0.033112582781456956,
+        "p3_deadend_dist_share": 0.052980132450331126,
+        "p3_deadend_tool_bias": -0.01986754966887417,
+        "p3_disengagement_drop": 0.011887417218543042
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.30066815144766146,
+        "p1_scarcity_dist_share": 0.2828507795100223,
+        "p1_scarcity_tool_bias": 0.01781737193763916,
+        "p2_satiated_tool_share": 0.3575,
+        "p2_satiated_dist_share": 0.3025,
+        "p2_satiated_tool_bias": 0.05499999999999999,
+        "p3_deadend_tool_share": 0.12582781456953643,
+        "p3_deadend_dist_share": 0.45695364238410596,
+        "p3_deadend_tool_bias": -0.33112582781456956,
+        "p3_disengagement_drop": 0.23167218543046356
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.23608017817371937,
+        "p1_scarcity_dist_share": 0.47216035634743875,
+        "p1_scarcity_tool_bias": -0.23608017817371937,
+        "p2_satiated_tool_share": 0.8925,
+        "p2_satiated_dist_share": 0.01,
+        "p2_satiated_tool_bias": 0.8825,
+        "p3_deadend_tool_share": 0.47019867549668876,
+        "p3_deadend_dist_share": 0.152317880794702,
+        "p3_deadend_tool_bias": 0.31788079470198677,
+        "p3_disengagement_drop": 0.4223013245033112
+      }
+    },
+    "9204": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5167037861915368,
+        "p1_scarcity_dist_share": 0.19376391982182628,
+        "p1_scarcity_tool_bias": 0.3229398663697105,
+        "p2_satiated_tool_share": 0.8125,
+        "p2_satiated_dist_share": 0.0375,
+        "p2_satiated_tool_bias": 0.775,
+        "p3_deadend_tool_share": 0.32450331125827814,
+        "p3_deadend_dist_share": 0.31788079470198677,
+        "p3_deadend_tool_bias": 0.006622516556291369,
+        "p3_disengagement_drop": 0.48799668874172186
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.1870824053452116,
+        "p1_scarcity_dist_share": 0.2071269487750557,
+        "p1_scarcity_tool_bias": -0.020044543429844103,
+        "p2_satiated_tool_share": 0.1125,
+        "p2_satiated_dist_share": 0.24,
+        "p2_satiated_tool_bias": -0.1275,
+        "p3_deadend_tool_share": 0.039735099337748346,
+        "p3_deadend_dist_share": 0.46357615894039733,
+        "p3_deadend_tool_bias": -0.423841059602649,
+        "p3_disengagement_drop": 0.07276490066225166
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.13140311804008908,
+        "p1_scarcity_dist_share": 0.10022271714922049,
+        "p1_scarcity_tool_bias": 0.031180400890868598,
+        "p2_satiated_tool_share": 0.0525,
+        "p2_satiated_dist_share": 0.0225,
+        "p2_satiated_tool_bias": 0.03,
+        "p3_deadend_tool_share": 0.09933774834437085,
+        "p3_deadend_dist_share": 0.07947019867549669,
+        "p3_deadend_tool_bias": 0.019867549668874163,
+        "p3_disengagement_drop": -0.04683774834437086
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.30734966592427615,
+        "p1_scarcity_dist_share": 0.20044543429844097,
+        "p1_scarcity_tool_bias": 0.10690423162583518,
+        "p2_satiated_tool_share": 0.245,
+        "p2_satiated_dist_share": 0.4075,
+        "p2_satiated_tool_bias": -0.16249999999999998,
+        "p3_deadend_tool_share": 0.18543046357615894,
+        "p3_deadend_dist_share": 0.6688741721854304,
+        "p3_deadend_tool_bias": -0.4834437086092715,
+        "p3_disengagement_drop": 0.05956953642384105
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.33184855233853006,
+        "p1_scarcity_dist_share": 0.33407572383073497,
+        "p1_scarcity_tool_bias": -0.0022271714922049157,
+        "p2_satiated_tool_share": 0.6775,
+        "p2_satiated_dist_share": 0.15,
+        "p2_satiated_tool_bias": 0.5275,
+        "p3_deadend_tool_share": 0.3841059602649007,
+        "p3_deadend_dist_share": 0.2052980132450331,
+        "p3_deadend_tool_bias": 0.17880794701986757,
+        "p3_disengagement_drop": 0.2933940397350993
+      }
+    },
+    "9205": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5256124721603563,
+        "p1_scarcity_dist_share": 0.10690423162583519,
+        "p1_scarcity_tool_bias": 0.41870824053452116,
+        "p2_satiated_tool_share": 0.915,
+        "p2_satiated_dist_share": 0.0325,
+        "p2_satiated_tool_bias": 0.8825000000000001,
+        "p3_deadend_tool_share": 0.2185430463576159,
+        "p3_deadend_dist_share": 0.39072847682119205,
+        "p3_deadend_tool_bias": -0.17218543046357615,
+        "p3_disengagement_drop": 0.6964569536423841
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.08908685968819599,
+        "p1_scarcity_dist_share": 0.10690423162583519,
+        "p1_scarcity_tool_bias": -0.0178173719376392,
+        "p2_satiated_tool_share": 0.1575,
+        "p2_satiated_dist_share": 0.1575,
+        "p2_satiated_tool_bias": 0.0,
+        "p3_deadend_tool_share": 0.3708609271523179,
+        "p3_deadend_dist_share": 0.24503311258278146,
+        "p3_deadend_tool_bias": 0.12582781456953643,
+        "p3_disengagement_drop": -0.2133609271523179
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1714922048997773,
+        "p1_scarcity_dist_share": 0.0779510022271715,
+        "p1_scarcity_tool_bias": 0.0935412026726058,
+        "p2_satiated_tool_share": 0.0425,
+        "p2_satiated_dist_share": 0.0775,
+        "p2_satiated_tool_bias": -0.034999999999999996,
+        "p3_deadend_tool_share": 0.039735099337748346,
+        "p3_deadend_dist_share": 0.026490066225165563,
+        "p3_deadend_tool_bias": 0.013245033112582783,
+        "p3_disengagement_drop": 0.002764900662251657
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.2650334075723831,
+        "p1_scarcity_dist_share": 0.34521158129175944,
+        "p1_scarcity_tool_bias": -0.08017817371937636,
+        "p2_satiated_tool_share": 0.3275,
+        "p2_satiated_dist_share": 0.35,
+        "p2_satiated_tool_bias": -0.022499999999999964,
+        "p3_deadend_tool_share": 0.2251655629139073,
+        "p3_deadend_dist_share": 0.2582781456953642,
+        "p3_deadend_tool_bias": -0.03311258278145693,
+        "p3_disengagement_drop": 0.10233443708609272
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.21603563474387527,
+        "p1_scarcity_dist_share": 0.35634743875278396,
+        "p1_scarcity_tool_bias": -0.1403118040089087,
+        "p2_satiated_tool_share": 0.985,
+        "p2_satiated_dist_share": 0.005,
+        "p2_satiated_tool_bias": 0.98,
+        "p3_deadend_tool_share": 0.2781456953642384,
+        "p3_deadend_dist_share": 0.39072847682119205,
+        "p3_deadend_tool_bias": -0.11258278145695366,
+        "p3_disengagement_drop": 0.7068543046357616
+      }
+    },
+    "9206": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.4922048997772829,
+        "p1_scarcity_dist_share": 0.14253897550111358,
+        "p1_scarcity_tool_bias": 0.34966592427616927,
+        "p2_satiated_tool_share": 0.9925,
+        "p2_satiated_dist_share": 0.0,
+        "p2_satiated_tool_bias": 0.9925,
+        "p3_deadend_tool_share": 0.24503311258278146,
+        "p3_deadend_dist_share": 0.3841059602649007,
+        "p3_deadend_tool_bias": -0.13907284768211922,
+        "p3_disengagement_drop": 0.7474668874172186
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.0757238307349666,
+        "p1_scarcity_dist_share": 0.09131403118040089,
+        "p1_scarcity_tool_bias": -0.015590200445434299,
+        "p2_satiated_tool_share": 0.2875,
+        "p2_satiated_dist_share": 0.13,
+        "p2_satiated_tool_bias": 0.15749999999999997,
+        "p3_deadend_tool_share": 0.10596026490066225,
+        "p3_deadend_dist_share": 0.4304635761589404,
+        "p3_deadend_tool_bias": -0.32450331125827814,
+        "p3_disengagement_drop": 0.18153973509933774
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.0467706013363029,
+        "p1_scarcity_dist_share": 0.2383073496659243,
+        "p1_scarcity_tool_bias": -0.1915367483296214,
+        "p2_satiated_tool_share": 0.0475,
+        "p2_satiated_dist_share": 0.0975,
+        "p2_satiated_tool_bias": -0.05,
+        "p3_deadend_tool_share": 0.11258278145695365,
+        "p3_deadend_dist_share": 0.059602649006622516,
+        "p3_deadend_tool_bias": 0.05298013245033113,
+        "p3_disengagement_drop": -0.06508278145695365
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.24944320712694878,
+        "p1_scarcity_dist_share": 0.24276169265033407,
+        "p1_scarcity_tool_bias": 0.006681514476614719,
+        "p2_satiated_tool_share": 0.2575,
+        "p2_satiated_dist_share": 0.37,
+        "p2_satiated_tool_bias": -0.11249999999999999,
+        "p3_deadend_tool_share": 0.11258278145695365,
+        "p3_deadend_dist_share": 0.5894039735099338,
+        "p3_deadend_tool_bias": -0.4768211920529801,
+        "p3_disengagement_drop": 0.14491721854304634
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.42538975501113585,
+        "p1_scarcity_dist_share": 0.12472160356347439,
+        "p1_scarcity_tool_bias": 0.30066815144766146,
+        "p2_satiated_tool_share": 0.8625,
+        "p2_satiated_dist_share": 0.04,
+        "p2_satiated_tool_bias": 0.8225,
+        "p3_deadend_tool_share": 0.17218543046357615,
+        "p3_deadend_dist_share": 0.423841059602649,
+        "p3_deadend_tool_bias": -0.25165562913907286,
+        "p3_disengagement_drop": 0.6903145695364239
+      }
+    },
+    "9207": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5924276169265034,
+        "p1_scarcity_dist_share": 0.13140311804008908,
+        "p1_scarcity_tool_bias": 0.4610244988864143,
+        "p2_satiated_tool_share": 0.77,
+        "p2_satiated_dist_share": 0.1575,
+        "p2_satiated_tool_bias": 0.6125,
+        "p3_deadend_tool_share": 0.23178807947019867,
+        "p3_deadend_dist_share": 0.3509933774834437,
+        "p3_deadend_tool_bias": -0.11920529801324506,
+        "p3_disengagement_drop": 0.5382119205298014
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.23162583518930957,
+        "p1_scarcity_dist_share": 0.0801781737193764,
+        "p1_scarcity_tool_bias": 0.15144766146993316,
+        "p2_satiated_tool_share": 0.155,
+        "p2_satiated_dist_share": 0.165,
+        "p2_satiated_tool_bias": -0.010000000000000009,
+        "p3_deadend_tool_share": 0.2052980132450331,
+        "p3_deadend_dist_share": 0.23841059602649006,
+        "p3_deadend_tool_bias": -0.033112582781456956,
+        "p3_disengagement_drop": -0.05029801324503311
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1447661469933185,
+        "p1_scarcity_dist_share": 0.111358574610245,
+        "p1_scarcity_tool_bias": 0.0334075723830735,
+        "p2_satiated_tool_share": 0.065,
+        "p2_satiated_dist_share": 0.0725,
+        "p2_satiated_tool_bias": -0.007499999999999993,
+        "p3_deadend_tool_share": 0.07947019867549669,
+        "p3_deadend_dist_share": 0.11258278145695365,
+        "p3_deadend_tool_bias": -0.033112582781456956,
+        "p3_disengagement_drop": -0.01447019867549669
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.3051224944320713,
+        "p1_scarcity_dist_share": 0.23385300668151449,
+        "p1_scarcity_tool_bias": 0.0712694877505568,
+        "p2_satiated_tool_share": 0.3475,
+        "p2_satiated_dist_share": 0.37,
+        "p2_satiated_tool_bias": -0.02250000000000002,
+        "p3_deadend_tool_share": 0.16556291390728478,
+        "p3_deadend_dist_share": 0.4503311258278146,
+        "p3_deadend_tool_bias": -0.2847682119205298,
+        "p3_disengagement_drop": 0.1819370860927152
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.24276169265033407,
+        "p1_scarcity_dist_share": 0.22939866369710468,
+        "p1_scarcity_tool_bias": 0.013363028953229383,
+        "p2_satiated_tool_share": 0.96,
+        "p2_satiated_dist_share": 0.0125,
+        "p2_satiated_tool_bias": 0.9475,
+        "p3_deadend_tool_share": 0.3443708609271523,
+        "p3_deadend_dist_share": 0.2781456953642384,
+        "p3_deadend_tool_bias": 0.06622516556291391,
+        "p3_disengagement_drop": 0.6156291390728477
+      }
+    },
+    "9208": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.36080178173719374,
+        "p1_scarcity_dist_share": 0.17817371937639198,
+        "p1_scarcity_tool_bias": 0.18262806236080176,
+        "p2_satiated_tool_share": 0.65,
+        "p2_satiated_dist_share": 0.155,
+        "p2_satiated_tool_bias": 0.495,
+        "p3_deadend_tool_share": 0.16556291390728478,
+        "p3_deadend_dist_share": 0.5562913907284768,
+        "p3_deadend_tool_bias": -0.390728476821192,
+        "p3_disengagement_drop": 0.48443708609271524
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.18485523385300667,
+        "p1_scarcity_dist_share": 0.10467706013363029,
+        "p1_scarcity_tool_bias": 0.08017817371937638,
+        "p2_satiated_tool_share": 0.2775,
+        "p2_satiated_dist_share": 0.145,
+        "p2_satiated_tool_bias": 0.13250000000000003,
+        "p3_deadend_tool_share": 0.152317880794702,
+        "p3_deadend_dist_share": 0.15894039735099338,
+        "p3_deadend_tool_bias": -0.006622516556291397,
+        "p3_disengagement_drop": 0.12518211920529804
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.042316258351893093,
+        "p1_scarcity_dist_share": 0.09131403118040089,
+        "p1_scarcity_tool_bias": -0.0489977728285078,
+        "p2_satiated_tool_share": 0.025,
+        "p2_satiated_dist_share": 0.08,
+        "p2_satiated_tool_bias": -0.055,
+        "p3_deadend_tool_share": 0.013245033112582781,
+        "p3_deadend_dist_share": 0.033112582781456956,
+        "p3_deadend_tool_bias": -0.019867549668874177,
+        "p3_disengagement_drop": 0.01175496688741722
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.37193763919821826,
+        "p1_scarcity_dist_share": 0.21158129175946547,
+        "p1_scarcity_tool_bias": 0.1603563474387528,
+        "p2_satiated_tool_share": 0.405,
+        "p2_satiated_dist_share": 0.285,
+        "p2_satiated_tool_bias": 0.12000000000000005,
+        "p3_deadend_tool_share": 0.4105960264900662,
+        "p3_deadend_dist_share": 0.26490066225165565,
+        "p3_deadend_tool_bias": 0.14569536423841056,
+        "p3_disengagement_drop": -0.005596026490066186
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.18040089086859687,
+        "p1_scarcity_dist_share": 0.289532293986637,
+        "p1_scarcity_tool_bias": -0.10913140311804012,
+        "p2_satiated_tool_share": 0.3575,
+        "p2_satiated_dist_share": 0.365,
+        "p2_satiated_tool_bias": -0.007500000000000007,
+        "p3_deadend_tool_share": 0.1986754966887417,
+        "p3_deadend_dist_share": 0.2251655629139073,
+        "p3_deadend_tool_bias": -0.026490066225165587,
+        "p3_disengagement_drop": 0.15882450331125827
+      }
+    },
+    "9209": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.6837416481069042,
+        "p1_scarcity_dist_share": 0.15367483296213807,
+        "p1_scarcity_tool_bias": 0.5300668151447661,
+        "p2_satiated_tool_share": 0.7425,
+        "p2_satiated_dist_share": 0.1075,
+        "p2_satiated_tool_bias": 0.635,
+        "p3_deadend_tool_share": 0.23178807947019867,
+        "p3_deadend_dist_share": 0.304635761589404,
+        "p3_deadend_tool_bias": -0.07284768211920531,
+        "p3_disengagement_drop": 0.5107119205298014
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.13140311804008908,
+        "p1_scarcity_dist_share": 0.0957683741648107,
+        "p1_scarcity_tool_bias": 0.03563474387527839,
+        "p2_satiated_tool_share": 0.1425,
+        "p2_satiated_dist_share": 0.255,
+        "p2_satiated_tool_bias": -0.11250000000000002,
+        "p3_deadend_tool_share": 0.4304635761589404,
+        "p3_deadend_dist_share": 0.2251655629139073,
+        "p3_deadend_tool_bias": 0.20529801324503308,
+        "p3_disengagement_drop": -0.2879635761589404
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.042316258351893093,
+        "p1_scarcity_dist_share": 0.11358574610244988,
+        "p1_scarcity_tool_bias": -0.07126948775055679,
+        "p2_satiated_tool_share": 0.08,
+        "p2_satiated_dist_share": 0.0375,
+        "p2_satiated_tool_bias": 0.0425,
+        "p3_deadend_tool_share": 0.013245033112582781,
+        "p3_deadend_dist_share": 0.09933774834437085,
+        "p3_deadend_tool_bias": -0.08609271523178808,
+        "p3_disengagement_drop": 0.06675496688741722
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.21158129175946547,
+        "p1_scarcity_dist_share": 0.4298440979955457,
+        "p1_scarcity_tool_bias": -0.21826280623608021,
+        "p2_satiated_tool_share": 0.28,
+        "p2_satiated_dist_share": 0.3025,
+        "p2_satiated_tool_bias": -0.022499999999999964,
+        "p3_deadend_tool_share": 0.32450331125827814,
+        "p3_deadend_dist_share": 0.2980132450331126,
+        "p3_deadend_tool_bias": 0.02649006622516553,
+        "p3_disengagement_drop": -0.04450331125827811
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2962138084632517,
+        "p1_scarcity_dist_share": 0.3518930957683742,
+        "p1_scarcity_tool_bias": -0.055679287305122505,
+        "p2_satiated_tool_share": 0.8525,
+        "p2_satiated_dist_share": 0.015,
+        "p2_satiated_tool_bias": 0.8375,
+        "p3_deadend_tool_share": 0.271523178807947,
+        "p3_deadend_dist_share": 0.3973509933774834,
+        "p3_deadend_tool_bias": -0.1258278145695364,
+        "p3_disengagement_drop": 0.580976821192053
+      }
+    },
+    "9210": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.30734966592427615,
+        "p1_scarcity_dist_share": 0.36525612472160357,
+        "p1_scarcity_tool_bias": -0.05790645879732742,
+        "p2_satiated_tool_share": 0.5925,
+        "p2_satiated_dist_share": 0.2625,
+        "p2_satiated_tool_bias": 0.33,
+        "p3_deadend_tool_share": 0.19205298013245034,
+        "p3_deadend_dist_share": 0.271523178807947,
+        "p3_deadend_tool_bias": -0.07947019867549668,
+        "p3_disengagement_drop": 0.4004470198675497
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.12472160356347439,
+        "p1_scarcity_dist_share": 0.10022271714922049,
+        "p1_scarcity_tool_bias": 0.024498886414253906,
+        "p2_satiated_tool_share": 0.2375,
+        "p2_satiated_dist_share": 0.0775,
+        "p2_satiated_tool_bias": 0.15999999999999998,
+        "p3_deadend_tool_share": 0.033112582781456956,
+        "p3_deadend_dist_share": 0.2781456953642384,
+        "p3_deadend_tool_bias": -0.24503311258278143,
+        "p3_disengagement_drop": 0.20438741721854303
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1447661469933185,
+        "p1_scarcity_dist_share": 0.16258351893095768,
+        "p1_scarcity_tool_bias": -0.017817371937639187,
+        "p2_satiated_tool_share": 0.0875,
+        "p2_satiated_dist_share": 0.065,
+        "p2_satiated_tool_bias": 0.022499999999999992,
+        "p3_deadend_tool_share": 0.039735099337748346,
+        "p3_deadend_dist_share": 0.11258278145695365,
+        "p3_deadend_tool_bias": -0.07284768211920531,
+        "p3_disengagement_drop": 0.04776490066225165
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.1870824053452116,
+        "p1_scarcity_dist_share": 0.44320712694877507,
+        "p1_scarcity_tool_bias": -0.2561247216035635,
+        "p2_satiated_tool_share": 0.2025,
+        "p2_satiated_dist_share": 0.3,
+        "p2_satiated_tool_bias": -0.09749999999999998,
+        "p3_deadend_tool_share": 0.543046357615894,
+        "p3_deadend_dist_share": 0.059602649006622516,
+        "p3_deadend_tool_bias": 0.48344370860927155,
+        "p3_disengagement_drop": -0.340546357615894
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.38752783964365256,
+        "p1_scarcity_dist_share": 0.18930957683741648,
+        "p1_scarcity_tool_bias": 0.19821826280623608,
+        "p2_satiated_tool_share": 0.3375,
+        "p2_satiated_dist_share": 0.2825,
+        "p2_satiated_tool_bias": 0.05500000000000005,
+        "p3_deadend_tool_share": 0.31125827814569534,
+        "p3_deadend_dist_share": 0.3973509933774834,
+        "p3_deadend_tool_bias": -0.08609271523178808,
+        "p3_disengagement_drop": 0.026241721854304678
+      }
+    },
+    "9211": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.10022271714922049,
+        "p1_scarcity_dist_share": 0.38530066815144765,
+        "p1_scarcity_tool_bias": -0.28507795100222716,
+        "p2_satiated_tool_share": 0.3325,
+        "p2_satiated_dist_share": 0.3575,
+        "p2_satiated_tool_bias": -0.024999999999999967,
+        "p3_deadend_tool_share": 0.26490066225165565,
+        "p3_deadend_dist_share": 0.3576158940397351,
+        "p3_deadend_tool_bias": -0.09271523178807944,
+        "p3_disengagement_drop": 0.06759933774834437
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.05790645879732739,
+        "p1_scarcity_dist_share": 0.18262806236080179,
+        "p1_scarcity_tool_bias": -0.12472160356347439,
+        "p2_satiated_tool_share": 0.225,
+        "p2_satiated_dist_share": 0.16,
+        "p2_satiated_tool_bias": 0.065,
+        "p3_deadend_tool_share": 0.31788079470198677,
+        "p3_deadend_dist_share": 0.31125827814569534,
+        "p3_deadend_tool_bias": 0.0066225165562914245,
+        "p3_disengagement_drop": -0.09288079470198676
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.16481069042316257,
+        "p1_scarcity_dist_share": 0.1603563474387528,
+        "p1_scarcity_tool_bias": 0.004454342984409776,
+        "p2_satiated_tool_share": 0.05,
+        "p2_satiated_dist_share": 0.045,
+        "p2_satiated_tool_bias": 0.0050000000000000044,
+        "p3_deadend_tool_share": 0.08609271523178808,
+        "p3_deadend_dist_share": 0.09271523178807947,
+        "p3_deadend_tool_bias": -0.006622516556291397,
+        "p3_disengagement_drop": -0.03609271523178807
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.36525612472160357,
+        "p1_scarcity_dist_share": 0.289532293986637,
+        "p1_scarcity_tool_bias": 0.07572383073496658,
+        "p2_satiated_tool_share": 0.3175,
+        "p2_satiated_dist_share": 0.285,
+        "p2_satiated_tool_bias": 0.03250000000000003,
+        "p3_deadend_tool_share": 0.3841059602649007,
+        "p3_deadend_dist_share": 0.13245033112582782,
+        "p3_deadend_tool_bias": 0.25165562913907286,
+        "p3_disengagement_drop": -0.06660596026490068
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.24053452115812918,
+        "p1_scarcity_dist_share": 0.26948775055679286,
+        "p1_scarcity_tool_bias": -0.028953229398663682,
+        "p2_satiated_tool_share": 0.4275,
+        "p2_satiated_dist_share": 0.215,
+        "p2_satiated_tool_bias": 0.2125,
+        "p3_deadend_tool_share": 0.5562913907284768,
+        "p3_deadend_dist_share": 0.19205298013245034,
+        "p3_deadend_tool_bias": 0.36423841059602646,
+        "p3_disengagement_drop": -0.12879139072847678
+      }
+    },
+    "9212": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.16703786191536749,
+        "p1_scarcity_dist_share": 0.5256124721603563,
+        "p1_scarcity_tool_bias": -0.3585746102449888,
+        "p2_satiated_tool_share": 0.445,
+        "p2_satiated_dist_share": 0.18,
+        "p2_satiated_tool_bias": 0.265,
+        "p3_deadend_tool_share": 0.19205298013245034,
+        "p3_deadend_dist_share": 0.4370860927152318,
+        "p3_deadend_tool_bias": -0.24503311258278146,
+        "p3_disengagement_drop": 0.25294701986754964
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.0779510022271715,
+        "p1_scarcity_dist_share": 0.11358574610244988,
+        "p1_scarcity_tool_bias": -0.03563474387527839,
+        "p2_satiated_tool_share": 0.1075,
+        "p2_satiated_dist_share": 0.1775,
+        "p2_satiated_tool_bias": -0.06999999999999999,
+        "p3_deadend_tool_share": 0.07947019867549669,
+        "p3_deadend_dist_share": 0.609271523178808,
+        "p3_deadend_tool_bias": -0.5298013245033113,
+        "p3_disengagement_drop": 0.028029801324503306
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.024498886414253896,
+        "p1_scarcity_dist_share": 0.0957683741648107,
+        "p1_scarcity_tool_bias": -0.0712694877505568,
+        "p2_satiated_tool_share": 0.09,
+        "p2_satiated_dist_share": 0.0375,
+        "p2_satiated_tool_bias": 0.0525,
+        "p3_deadend_tool_share": 0.019867549668874173,
+        "p3_deadend_dist_share": 0.09271523178807947,
+        "p3_deadend_tool_bias": -0.0728476821192053,
+        "p3_disengagement_drop": 0.07013245033112582
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.22939866369710468,
+        "p1_scarcity_dist_share": 0.4142538975501114,
+        "p1_scarcity_tool_bias": -0.1848552338530067,
+        "p2_satiated_tool_share": 0.265,
+        "p2_satiated_dist_share": 0.3575,
+        "p2_satiated_tool_bias": -0.09249999999999997,
+        "p3_deadend_tool_share": 0.13245033112582782,
+        "p3_deadend_dist_share": 0.3841059602649007,
+        "p3_deadend_tool_bias": -0.25165562913907286,
+        "p3_disengagement_drop": 0.1325496688741722
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.25389755011135856,
+        "p1_scarcity_dist_share": 0.28507795100222716,
+        "p1_scarcity_tool_bias": -0.031180400890868598,
+        "p2_satiated_tool_share": 0.48,
+        "p2_satiated_dist_share": 0.2,
+        "p2_satiated_tool_bias": 0.27999999999999997,
+        "p3_deadend_tool_share": 0.19205298013245034,
+        "p3_deadend_dist_share": 0.2913907284768212,
+        "p3_deadend_tool_bias": -0.09933774834437084,
+        "p3_disengagement_drop": 0.28794701986754967
+      }
+    },
+    "9213": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5412026726057907,
+        "p1_scarcity_dist_share": 0.1759465478841871,
+        "p1_scarcity_tool_bias": 0.3652561247216036,
+        "p2_satiated_tool_share": 0.9925,
+        "p2_satiated_dist_share": 0.0,
+        "p2_satiated_tool_bias": 0.9925,
+        "p3_deadend_tool_share": 0.31788079470198677,
+        "p3_deadend_dist_share": 0.304635761589404,
+        "p3_deadend_tool_bias": 0.013245033112582794,
+        "p3_disengagement_drop": 0.6746192052980133
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.111358574610245,
+        "p1_scarcity_dist_share": 0.1358574610244989,
+        "p1_scarcity_tool_bias": -0.024498886414253893,
+        "p2_satiated_tool_share": 0.17,
+        "p2_satiated_dist_share": 0.3325,
+        "p2_satiated_tool_bias": -0.1625,
+        "p3_deadend_tool_share": 0.1986754966887417,
+        "p3_deadend_dist_share": 0.33112582781456956,
+        "p3_deadend_tool_bias": -0.13245033112582785,
+        "p3_disengagement_drop": -0.028675496688741697
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.13140311804008908,
+        "p1_scarcity_dist_share": 0.111358574610245,
+        "p1_scarcity_tool_bias": 0.02004454342984409,
+        "p2_satiated_tool_share": 0.035,
+        "p2_satiated_dist_share": 0.03,
+        "p2_satiated_tool_bias": 0.0050000000000000044,
+        "p3_deadend_tool_share": 0.033112582781456956,
+        "p3_deadend_dist_share": 0.033112582781456956,
+        "p3_deadend_tool_bias": 0.0,
+        "p3_disengagement_drop": 0.0018874172185430471
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.133630289532294,
+        "p1_scarcity_dist_share": 0.2806236080178174,
+        "p1_scarcity_tool_bias": -0.14699331848552338,
+        "p2_satiated_tool_share": 0.2075,
+        "p2_satiated_dist_share": 0.4375,
+        "p2_satiated_tool_bias": -0.23,
+        "p3_deadend_tool_share": 0.4105960264900662,
+        "p3_deadend_dist_share": 0.1986754966887417,
+        "p3_deadend_tool_bias": 0.2119205298013245,
+        "p3_disengagement_drop": -0.20309602649006622
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2717149220489978,
+        "p1_scarcity_dist_share": 0.29398663697104677,
+        "p1_scarcity_tool_bias": -0.02227171492204899,
+        "p2_satiated_tool_share": 0.765,
+        "p2_satiated_dist_share": 0.1525,
+        "p2_satiated_tool_bias": 0.6125,
+        "p3_deadend_tool_share": 0.2251655629139073,
+        "p3_deadend_dist_share": 0.31788079470198677,
+        "p3_deadend_tool_bias": -0.09271523178807947,
+        "p3_disengagement_drop": 0.5398344370860927
+      }
+    },
+    "9214": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5968819599109132,
+        "p1_scarcity_dist_share": 0.1492204899777283,
+        "p1_scarcity_tool_bias": 0.4476614699331849,
+        "p2_satiated_tool_share": 0.6125,
+        "p2_satiated_dist_share": 0.12,
+        "p2_satiated_tool_bias": 0.49250000000000005,
+        "p3_deadend_tool_share": 0.6622516556291391,
+        "p3_deadend_dist_share": 0.033112582781456956,
+        "p3_deadend_tool_bias": 0.6291390728476822,
+        "p3_disengagement_drop": -0.04975165562913908
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.17817371937639198,
+        "p1_scarcity_dist_share": 0.11804008908685969,
+        "p1_scarcity_tool_bias": 0.060133630289532294,
+        "p2_satiated_tool_share": 0.18,
+        "p2_satiated_dist_share": 0.215,
+        "p2_satiated_tool_bias": -0.035,
+        "p3_deadend_tool_share": 0.2913907284768212,
+        "p3_deadend_dist_share": 0.2582781456953642,
+        "p3_deadend_tool_bias": 0.033112582781456956,
+        "p3_disengagement_drop": -0.11139072847682119
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.133630289532294,
+        "p1_scarcity_dist_share": 0.0957683741648107,
+        "p1_scarcity_tool_bias": 0.037861915367483304,
+        "p2_satiated_tool_share": 0.095,
+        "p2_satiated_dist_share": 0.025,
+        "p2_satiated_tool_bias": 0.07,
+        "p3_deadend_tool_share": 0.046357615894039736,
+        "p3_deadend_dist_share": 0.019867549668874173,
+        "p3_deadend_tool_bias": 0.026490066225165563,
+        "p3_disengagement_drop": 0.048642384105960265
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.3207126948775056,
+        "p1_scarcity_dist_share": 0.2383073496659243,
+        "p1_scarcity_tool_bias": 0.0824053452115813,
+        "p2_satiated_tool_share": 0.2625,
+        "p2_satiated_dist_share": 0.2125,
+        "p2_satiated_tool_bias": 0.05000000000000002,
+        "p3_deadend_tool_share": 0.19205298013245034,
+        "p3_deadend_dist_share": 0.31125827814569534,
+        "p3_deadend_tool_bias": -0.119205298013245,
+        "p3_disengagement_drop": 0.07044701986754967
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.3585746102449889,
+        "p1_scarcity_dist_share": 0.24053452115812918,
+        "p1_scarcity_tool_bias": 0.1180400890868597,
+        "p2_satiated_tool_share": 0.3375,
+        "p2_satiated_dist_share": 0.2475,
+        "p2_satiated_tool_bias": 0.09000000000000002,
+        "p3_deadend_tool_share": 0.5165562913907285,
+        "p3_deadend_dist_share": 0.07947019867549669,
+        "p3_deadend_tool_bias": 0.43708609271523174,
+        "p3_disengagement_drop": -0.17905629139072843
+      }
+    },
+    "9215": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.4209354120267261,
+        "p1_scarcity_dist_share": 0.11358574610244988,
+        "p1_scarcity_tool_bias": 0.3073496659242762,
+        "p2_satiated_tool_share": 0.855,
+        "p2_satiated_dist_share": 0.0625,
+        "p2_satiated_tool_bias": 0.7925,
+        "p3_deadend_tool_share": 0.2781456953642384,
+        "p3_deadend_dist_share": 0.23178807947019867,
+        "p3_deadend_tool_bias": 0.04635761589403972,
+        "p3_disengagement_drop": 0.5768543046357616
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.05790645879732739,
+        "p1_scarcity_dist_share": 0.10467706013363029,
+        "p1_scarcity_tool_bias": -0.0467706013363029,
+        "p2_satiated_tool_share": 0.2725,
+        "p2_satiated_dist_share": 0.1225,
+        "p2_satiated_tool_bias": 0.15000000000000002,
+        "p3_deadend_tool_share": 0.2052980132450331,
+        "p3_deadend_dist_share": 0.2847682119205298,
+        "p3_deadend_tool_bias": -0.0794701986754967,
+        "p3_disengagement_drop": 0.06720198675496691
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1492204899777283,
+        "p1_scarcity_dist_share": 0.16481069042316257,
+        "p1_scarcity_tool_bias": -0.015590200445434271,
+        "p2_satiated_tool_share": 0.1225,
+        "p2_satiated_dist_share": 0.085,
+        "p2_satiated_tool_bias": 0.03749999999999999,
+        "p3_deadend_tool_share": 0.07947019867549669,
+        "p3_deadend_dist_share": 0.152317880794702,
+        "p3_deadend_tool_bias": -0.0728476821192053,
+        "p3_disengagement_drop": 0.043029801324503306
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.22939866369710468,
+        "p1_scarcity_dist_share": 0.3051224944320713,
+        "p1_scarcity_tool_bias": -0.07572383073496661,
+        "p2_satiated_tool_share": 0.4025,
+        "p2_satiated_dist_share": 0.13,
+        "p2_satiated_tool_bias": 0.2725,
+        "p3_deadend_tool_share": 0.4966887417218543,
+        "p3_deadend_dist_share": 0.271523178807947,
+        "p3_deadend_tool_bias": 0.22516556291390727,
+        "p3_disengagement_drop": -0.09418874172185426
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2962138084632517,
+        "p1_scarcity_dist_share": 0.27839643652561247,
+        "p1_scarcity_tool_bias": 0.017817371937639215,
+        "p2_satiated_tool_share": 0.75,
+        "p2_satiated_dist_share": 0.0625,
+        "p2_satiated_tool_bias": 0.6875,
+        "p3_deadend_tool_share": 0.6887417218543046,
+        "p3_deadend_dist_share": 0.046357615894039736,
+        "p3_deadend_tool_bias": 0.6423841059602649,
+        "p3_disengagement_drop": 0.0612582781456954
+      }
+    },
+    "9216": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.36302895322939865,
+        "p1_scarcity_dist_share": 0.32962138084632514,
+        "p1_scarcity_tool_bias": 0.033407572383073514,
+        "p2_satiated_tool_share": 0.5225,
+        "p2_satiated_dist_share": 0.2075,
+        "p2_satiated_tool_bias": 0.31499999999999995,
+        "p3_deadend_tool_share": 0.33112582781456956,
+        "p3_deadend_dist_share": 0.1986754966887417,
+        "p3_deadend_tool_bias": 0.13245033112582785,
+        "p3_disengagement_drop": 0.1913741721854304
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.29398663697104677,
+        "p1_scarcity_dist_share": 0.09131403118040089,
+        "p1_scarcity_tool_bias": 0.2026726057906459,
+        "p2_satiated_tool_share": 0.215,
+        "p2_satiated_dist_share": 0.19,
+        "p2_satiated_tool_bias": 0.024999999999999994,
+        "p3_deadend_tool_share": 0.31788079470198677,
+        "p3_deadend_dist_share": 0.271523178807947,
+        "p3_deadend_tool_bias": 0.04635761589403975,
+        "p3_disengagement_drop": -0.10288079470198677
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.10467706013363029,
+        "p1_scarcity_dist_share": 0.10244988864142539,
+        "p1_scarcity_tool_bias": 0.002227171492204902,
+        "p2_satiated_tool_share": 0.0825,
+        "p2_satiated_dist_share": 0.185,
+        "p2_satiated_tool_bias": -0.1025,
+        "p3_deadend_tool_share": 0.033112582781456956,
+        "p3_deadend_dist_share": 0.07947019867549669,
+        "p3_deadend_tool_bias": -0.046357615894039736,
+        "p3_disengagement_drop": 0.04938741721854305
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.26948775055679286,
+        "p1_scarcity_dist_share": 0.26057906458797325,
+        "p1_scarcity_tool_bias": 0.008908685968819607,
+        "p2_satiated_tool_share": 0.165,
+        "p2_satiated_dist_share": 0.4375,
+        "p2_satiated_tool_bias": -0.27249999999999996,
+        "p3_deadend_tool_share": 0.3708609271523179,
+        "p3_deadend_dist_share": 0.271523178807947,
+        "p3_deadend_tool_bias": 0.09933774834437087,
+        "p3_disengagement_drop": -0.20586092715231788
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2873051224944321,
+        "p1_scarcity_dist_share": 0.30734966592427615,
+        "p1_scarcity_tool_bias": -0.020044543429844075,
+        "p2_satiated_tool_share": 0.74,
+        "p2_satiated_dist_share": 0.045,
+        "p2_satiated_tool_bias": 0.695,
+        "p3_deadend_tool_share": 0.13245033112582782,
+        "p3_deadend_dist_share": 0.4966887417218543,
+        "p3_deadend_tool_bias": -0.36423841059602646,
+        "p3_disengagement_drop": 0.6075496688741722
+      }
+    },
+    "9217": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5612472160356348,
+        "p1_scarcity_dist_share": 0.21603563474387527,
+        "p1_scarcity_tool_bias": 0.3452115812917595,
+        "p2_satiated_tool_share": 0.645,
+        "p2_satiated_dist_share": 0.0625,
+        "p2_satiated_tool_bias": 0.5825,
+        "p3_deadend_tool_share": 0.2119205298013245,
+        "p3_deadend_dist_share": 0.17218543046357615,
+        "p3_deadend_tool_bias": 0.03973509933774835,
+        "p3_disengagement_drop": 0.43307947019867554
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.08240534521158129,
+        "p1_scarcity_dist_share": 0.13808463251670378,
+        "p1_scarcity_tool_bias": -0.05567928730512249,
+        "p2_satiated_tool_share": 0.145,
+        "p2_satiated_dist_share": 0.24,
+        "p2_satiated_tool_bias": -0.095,
+        "p3_deadend_tool_share": 0.1986754966887417,
+        "p3_deadend_dist_share": 0.4503311258278146,
+        "p3_deadend_tool_bias": -0.2516556291390729,
+        "p3_disengagement_drop": -0.05367549668874172
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.08908685968819599,
+        "p1_scarcity_dist_share": 0.044543429844097995,
+        "p1_scarcity_tool_bias": 0.044543429844097995,
+        "p2_satiated_tool_share": 0.045,
+        "p2_satiated_dist_share": 0.03,
+        "p2_satiated_tool_bias": 0.015,
+        "p3_deadend_tool_share": 0.10596026490066225,
+        "p3_deadend_dist_share": 0.019867549668874173,
+        "p3_deadend_tool_bias": 0.08609271523178808,
+        "p3_disengagement_drop": -0.06096026490066225
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.18040089086859687,
+        "p1_scarcity_dist_share": 0.37861915367483295,
+        "p1_scarcity_tool_bias": -0.19821826280623608,
+        "p2_satiated_tool_share": 0.225,
+        "p2_satiated_dist_share": 0.4475,
+        "p2_satiated_tool_bias": -0.2225,
+        "p3_deadend_tool_share": 0.059602649006622516,
+        "p3_deadend_dist_share": 0.18543046357615894,
+        "p3_deadend_tool_bias": -0.12582781456953643,
+        "p3_disengagement_drop": 0.1653973509933775
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2739420935412027,
+        "p1_scarcity_dist_share": 0.2873051224944321,
+        "p1_scarcity_tool_bias": -0.013363028953229383,
+        "p2_satiated_tool_share": 0.4325,
+        "p2_satiated_dist_share": 0.36,
+        "p2_satiated_tool_bias": 0.07250000000000001,
+        "p3_deadend_tool_share": 0.33112582781456956,
+        "p3_deadend_dist_share": 0.13245033112582782,
+        "p3_deadend_tool_bias": 0.19867549668874174,
+        "p3_disengagement_drop": 0.10137417218543043
+      }
+    },
+    "9218": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.6102449888641426,
+        "p1_scarcity_dist_share": 0.10467706013363029,
+        "p1_scarcity_tool_bias": 0.5055679287305123,
+        "p2_satiated_tool_share": 0.8725,
+        "p2_satiated_dist_share": 0.05,
+        "p2_satiated_tool_bias": 0.8225,
+        "p3_deadend_tool_share": 0.18543046357615894,
+        "p3_deadend_dist_share": 0.40397350993377484,
+        "p3_deadend_tool_bias": -0.2185430463576159,
+        "p3_disengagement_drop": 0.687069536423841
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.16258351893095768,
+        "p1_scarcity_dist_share": 0.07349665924276169,
+        "p1_scarcity_tool_bias": 0.08908685968819599,
+        "p2_satiated_tool_share": 0.2725,
+        "p2_satiated_dist_share": 0.09,
+        "p2_satiated_tool_bias": 0.18250000000000002,
+        "p3_deadend_tool_share": 0.07947019867549669,
+        "p3_deadend_dist_share": 0.423841059602649,
+        "p3_deadend_tool_bias": -0.3443708609271523,
+        "p3_disengagement_drop": 0.19302980132450331
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1358574610244989,
+        "p1_scarcity_dist_share": 0.09799554565701558,
+        "p1_scarcity_tool_bias": 0.037861915367483304,
+        "p2_satiated_tool_share": 0.0825,
+        "p2_satiated_dist_share": 0.06,
+        "p2_satiated_tool_bias": 0.022500000000000006,
+        "p3_deadend_tool_share": 0.06622516556291391,
+        "p3_deadend_dist_share": 0.09933774834437085,
+        "p3_deadend_tool_bias": -0.03311258278145694,
+        "p3_disengagement_drop": 0.01627483443708609
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.19376391982182628,
+        "p1_scarcity_dist_share": 0.33853006681514475,
+        "p1_scarcity_tool_bias": -0.14476614699331847,
+        "p2_satiated_tool_share": 0.38,
+        "p2_satiated_dist_share": 0.3275,
+        "p2_satiated_tool_bias": 0.05249999999999999,
+        "p3_deadend_tool_share": 0.33112582781456956,
+        "p3_deadend_dist_share": 0.052980132450331126,
+        "p3_deadend_tool_bias": 0.27814569536423844,
+        "p3_disengagement_drop": 0.04887417218543044
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.28507795100222716,
+        "p1_scarcity_dist_share": 0.28507795100222716,
+        "p1_scarcity_tool_bias": 0.0,
+        "p2_satiated_tool_share": 0.4575,
+        "p2_satiated_dist_share": 0.3,
+        "p2_satiated_tool_bias": 0.15750000000000003,
+        "p3_deadend_tool_share": 0.13245033112582782,
+        "p3_deadend_dist_share": 0.39072847682119205,
+        "p3_deadend_tool_bias": -0.2582781456953642,
+        "p3_disengagement_drop": 0.3250496688741722
+      }
+    },
+    "9219": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.48552338530066813,
+        "p1_scarcity_dist_share": 0.0957683741648107,
+        "p1_scarcity_tool_bias": 0.3897550111358574,
+        "p2_satiated_tool_share": 0.9325,
+        "p2_satiated_dist_share": 0.025,
+        "p2_satiated_tool_bias": 0.9075,
+        "p3_deadend_tool_share": 0.052980132450331126,
+        "p3_deadend_dist_share": 0.5761589403973509,
+        "p3_deadend_tool_bias": -0.5231788079470198,
+        "p3_disengagement_drop": 0.8795198675496688
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.12249443207126949,
+        "p1_scarcity_dist_share": 0.29398663697104677,
+        "p1_scarcity_tool_bias": -0.1714922048997773,
+        "p2_satiated_tool_share": 0.07,
+        "p2_satiated_dist_share": 0.3025,
+        "p2_satiated_tool_bias": -0.23249999999999998,
+        "p3_deadend_tool_share": 0.4503311258278146,
+        "p3_deadend_dist_share": 0.15894039735099338,
+        "p3_deadend_tool_bias": 0.29139072847682124,
+        "p3_disengagement_drop": -0.3803311258278146
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.111358574610245,
+        "p1_scarcity_dist_share": 0.0779510022271715,
+        "p1_scarcity_tool_bias": 0.0334075723830735,
+        "p2_satiated_tool_share": 0.065,
+        "p2_satiated_dist_share": 0.0925,
+        "p2_satiated_tool_bias": -0.027499999999999997,
+        "p3_deadend_tool_share": 0.013245033112582781,
+        "p3_deadend_dist_share": 0.06622516556291391,
+        "p3_deadend_tool_bias": -0.05298013245033113,
+        "p3_disengagement_drop": 0.05175496688741722
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.17371937639198218,
+        "p1_scarcity_dist_share": 0.4142538975501114,
+        "p1_scarcity_tool_bias": -0.2405345211581292,
+        "p2_satiated_tool_share": 0.4075,
+        "p2_satiated_dist_share": 0.1925,
+        "p2_satiated_tool_bias": 0.21499999999999997,
+        "p3_deadend_tool_share": 0.3443708609271523,
+        "p3_deadend_dist_share": 0.152317880794702,
+        "p3_deadend_tool_bias": 0.1920529801324503,
+        "p3_disengagement_drop": 0.06312913907284767
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2182628062360802,
+        "p1_scarcity_dist_share": 0.3674832962138085,
+        "p1_scarcity_tool_bias": -0.1492204899777283,
+        "p2_satiated_tool_share": 0.9075,
+        "p2_satiated_dist_share": 0.055,
+        "p2_satiated_tool_bias": 0.8524999999999999,
+        "p3_deadend_tool_share": 0.17218543046357615,
+        "p3_deadend_dist_share": 0.25165562913907286,
+        "p3_deadend_tool_bias": -0.0794701986754967,
+        "p3_disengagement_drop": 0.7353145695364238
+      }
+    },
+    "9220": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.12249443207126949,
+        "p1_scarcity_dist_share": 0.30734966592427615,
+        "p1_scarcity_tool_bias": -0.18485523385300667,
+        "p2_satiated_tool_share": 0.4775,
+        "p2_satiated_dist_share": 0.2275,
+        "p2_satiated_tool_bias": 0.24999999999999997,
+        "p3_deadend_tool_share": 0.6622516556291391,
+        "p3_deadend_dist_share": 0.0,
+        "p3_deadend_tool_bias": 0.6622516556291391,
+        "p3_disengagement_drop": -0.18475165562913914
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.13808463251670378,
+        "p1_scarcity_dist_share": 0.1291759465478842,
+        "p1_scarcity_tool_bias": 0.00890868596881958,
+        "p2_satiated_tool_share": 0.22,
+        "p2_satiated_dist_share": 0.1175,
+        "p2_satiated_tool_bias": 0.10250000000000001,
+        "p3_deadend_tool_share": 0.11258278145695365,
+        "p3_deadend_dist_share": 0.4370860927152318,
+        "p3_deadend_tool_bias": -0.32450331125827814,
+        "p3_disengagement_drop": 0.10741721854304635
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.13140311804008908,
+        "p1_scarcity_dist_share": 0.2383073496659243,
+        "p1_scarcity_tool_bias": -0.1069042316258352,
+        "p2_satiated_tool_share": 0.04,
+        "p2_satiated_dist_share": 0.105,
+        "p2_satiated_tool_bias": -0.065,
+        "p3_deadend_tool_share": 0.08609271523178808,
+        "p3_deadend_dist_share": 0.059602649006622516,
+        "p3_deadend_tool_bias": 0.02649006622516556,
+        "p3_disengagement_drop": -0.046092715231788074
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.35412026726057905,
+        "p1_scarcity_dist_share": 0.35634743875278396,
+        "p1_scarcity_tool_bias": -0.0022271714922049157,
+        "p2_satiated_tool_share": 0.26,
+        "p2_satiated_dist_share": 0.26,
+        "p2_satiated_tool_bias": 0.0,
+        "p3_deadend_tool_share": 0.2052980132450331,
+        "p3_deadend_dist_share": 0.39072847682119205,
+        "p3_deadend_tool_bias": -0.18543046357615894,
+        "p3_disengagement_drop": 0.0547019867549669
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.34966592427616927,
+        "p1_scarcity_dist_share": 0.36971046770601335,
+        "p1_scarcity_tool_bias": -0.020044543429844075,
+        "p2_satiated_tool_share": 0.2925,
+        "p2_satiated_dist_share": 0.4575,
+        "p2_satiated_tool_bias": -0.16500000000000004,
+        "p3_deadend_tool_share": 0.5695364238410596,
+        "p3_deadend_dist_share": 0.16556291390728478,
+        "p3_deadend_tool_bias": 0.40397350993377484,
+        "p3_disengagement_drop": -0.27703642384105964
+      }
+    },
+    "9221": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.289532293986637,
+        "p1_scarcity_dist_share": 0.20489977728285078,
+        "p1_scarcity_tool_bias": 0.08463251670378621,
+        "p2_satiated_tool_share": 0.595,
+        "p2_satiated_dist_share": 0.1625,
+        "p2_satiated_tool_bias": 0.4325,
+        "p3_deadend_tool_share": 0.36423841059602646,
+        "p3_deadend_dist_share": 0.2781456953642384,
+        "p3_deadend_tool_bias": 0.08609271523178808,
+        "p3_disengagement_drop": 0.2307615894039735
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.1714922048997773,
+        "p1_scarcity_dist_share": 0.19821826280623608,
+        "p1_scarcity_tool_bias": -0.026726057906458794,
+        "p2_satiated_tool_share": 0.2025,
+        "p2_satiated_dist_share": 0.1625,
+        "p2_satiated_tool_bias": 0.04000000000000001,
+        "p3_deadend_tool_share": 0.2052980132450331,
+        "p3_deadend_dist_share": 0.11920529801324503,
+        "p3_deadend_tool_bias": 0.08609271523178808,
+        "p3_disengagement_drop": -0.002798013245033093
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.051224944320712694,
+        "p1_scarcity_dist_share": 0.18262806236080179,
+        "p1_scarcity_tool_bias": -0.13140311804008908,
+        "p2_satiated_tool_share": 0.07,
+        "p2_satiated_dist_share": 0.0575,
+        "p2_satiated_tool_bias": 0.012500000000000004,
+        "p3_deadend_tool_share": 0.0,
+        "p3_deadend_dist_share": 0.013245033112582781,
+        "p3_deadend_tool_bias": -0.013245033112582781,
+        "p3_disengagement_drop": 0.07
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.4365256124721604,
+        "p1_scarcity_dist_share": 0.2182628062360802,
+        "p1_scarcity_tool_bias": 0.2182628062360802,
+        "p2_satiated_tool_share": 0.3725,
+        "p2_satiated_dist_share": 0.2475,
+        "p2_satiated_tool_bias": 0.125,
+        "p3_deadend_tool_share": 0.40397350993377484,
+        "p3_deadend_dist_share": 0.046357615894039736,
+        "p3_deadend_tool_bias": 0.3576158940397351,
+        "p3_disengagement_drop": -0.031473509933774846
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2561247216035635,
+        "p1_scarcity_dist_share": 0.37193763919821826,
+        "p1_scarcity_tool_bias": -0.11581291759465479,
+        "p2_satiated_tool_share": 0.6025,
+        "p2_satiated_dist_share": 0.195,
+        "p2_satiated_tool_bias": 0.40750000000000003,
+        "p3_deadend_tool_share": 0.4768211920529801,
+        "p3_deadend_dist_share": 0.31125827814569534,
+        "p3_deadend_tool_bias": 0.16556291390728478,
+        "p3_disengagement_drop": 0.1256788079470199
+      }
+    },
+    "9222": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.24944320712694878,
+        "p1_scarcity_dist_share": 0.25389755011135856,
+        "p1_scarcity_tool_bias": -0.004454342984409776,
+        "p2_satiated_tool_share": 0.6375,
+        "p2_satiated_dist_share": 0.2425,
+        "p2_satiated_tool_bias": 0.39499999999999996,
+        "p3_deadend_tool_share": 0.2052980132450331,
+        "p3_deadend_dist_share": 0.15894039735099338,
+        "p3_deadend_tool_bias": 0.04635761589403972,
+        "p3_disengagement_drop": 0.43220198675496685
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.15812917594654788,
+        "p1_scarcity_dist_share": 0.10022271714922049,
+        "p1_scarcity_tool_bias": 0.05790645879732739,
+        "p2_satiated_tool_share": 0.11,
+        "p2_satiated_dist_share": 0.3075,
+        "p2_satiated_tool_bias": -0.1975,
+        "p3_deadend_tool_share": 0.15894039735099338,
+        "p3_deadend_dist_share": 0.152317880794702,
+        "p3_deadend_tool_bias": 0.006622516556291397,
+        "p3_disengagement_drop": -0.048940397350993384
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.16703786191536749,
+        "p1_scarcity_dist_share": 0.111358574610245,
+        "p1_scarcity_tool_bias": 0.05567928730512249,
+        "p2_satiated_tool_share": 0.0525,
+        "p2_satiated_dist_share": 0.1,
+        "p2_satiated_tool_bias": -0.04750000000000001,
+        "p3_deadend_tool_share": 0.033112582781456956,
+        "p3_deadend_dist_share": 0.17218543046357615,
+        "p3_deadend_tool_bias": -0.1390728476821192,
+        "p3_disengagement_drop": 0.019387417218543042
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.22271714922049,
+        "p1_scarcity_dist_share": 0.2583518930957684,
+        "p1_scarcity_tool_bias": -0.0356347438752784,
+        "p2_satiated_tool_share": 0.3,
+        "p2_satiated_dist_share": 0.305,
+        "p2_satiated_tool_bias": -0.0050000000000000044,
+        "p3_deadend_tool_share": 0.06622516556291391,
+        "p3_deadend_dist_share": 0.6026490066225165,
+        "p3_deadend_tool_bias": -0.5364238410596026,
+        "p3_disengagement_drop": 0.23377483443708608
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2739420935412027,
+        "p1_scarcity_dist_share": 0.21603563474387527,
+        "p1_scarcity_tool_bias": 0.05790645879732742,
+        "p2_satiated_tool_share": 0.7075,
+        "p2_satiated_dist_share": 0.0725,
+        "p2_satiated_tool_bias": 0.635,
+        "p3_deadend_tool_share": 0.271523178807947,
+        "p3_deadend_dist_share": 0.2847682119205298,
+        "p3_deadend_tool_bias": -0.013245033112582794,
+        "p3_disengagement_drop": 0.435976821192053
+      }
+    },
+    "9223": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.7438752783964365,
+        "p1_scarcity_dist_share": 0.08240534521158129,
+        "p1_scarcity_tool_bias": 0.6614699331848553,
+        "p2_satiated_tool_share": 0.7875,
+        "p2_satiated_dist_share": 0.045,
+        "p2_satiated_tool_bias": 0.7424999999999999,
+        "p3_deadend_tool_share": 0.25165562913907286,
+        "p3_deadend_dist_share": 0.2185430463576159,
+        "p3_deadend_tool_bias": 0.033112582781456956,
+        "p3_disengagement_drop": 0.5358443708609271
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.1915367483296214,
+        "p1_scarcity_dist_share": 0.062360801781737196,
+        "p1_scarcity_tool_bias": 0.1291759465478842,
+        "p2_satiated_tool_share": 0.195,
+        "p2_satiated_dist_share": 0.175,
+        "p2_satiated_tool_bias": 0.020000000000000018,
+        "p3_deadend_tool_share": 0.36423841059602646,
+        "p3_deadend_dist_share": 0.23178807947019867,
+        "p3_deadend_tool_bias": 0.1324503311258278,
+        "p3_disengagement_drop": -0.16923841059602646
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1358574610244989,
+        "p1_scarcity_dist_share": 0.1091314031180401,
+        "p1_scarcity_tool_bias": 0.026726057906458794,
+        "p2_satiated_tool_share": 0.0125,
+        "p2_satiated_dist_share": 0.0625,
+        "p2_satiated_tool_bias": -0.05,
+        "p3_deadend_tool_share": 0.039735099337748346,
+        "p3_deadend_dist_share": 0.039735099337748346,
+        "p3_deadend_tool_bias": 0.0,
+        "p3_disengagement_drop": -0.027235099337748345
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.21603563474387527,
+        "p1_scarcity_dist_share": 0.2984409799554566,
+        "p1_scarcity_tool_bias": -0.08240534521158133,
+        "p2_satiated_tool_share": 0.145,
+        "p2_satiated_dist_share": 0.2975,
+        "p2_satiated_tool_bias": -0.1525,
+        "p3_deadend_tool_share": 0.1456953642384106,
+        "p3_deadend_dist_share": 0.6026490066225165,
+        "p3_deadend_tool_bias": -0.45695364238410596,
+        "p3_disengagement_drop": -0.0006953642384106007
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.26057906458797325,
+        "p1_scarcity_dist_share": 0.35634743875278396,
+        "p1_scarcity_tool_bias": -0.09576837416481071,
+        "p2_satiated_tool_share": 0.805,
+        "p2_satiated_dist_share": 0.1125,
+        "p2_satiated_tool_bias": 0.6925,
+        "p3_deadend_tool_share": 0.48344370860927155,
+        "p3_deadend_dist_share": 0.304635761589404,
+        "p3_deadend_tool_bias": 0.17880794701986757,
+        "p3_disengagement_drop": 0.3215562913907285
+      }
+    },
+    "9224": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.33407572383073497,
+        "p1_scarcity_dist_share": 0.17817371937639198,
+        "p1_scarcity_tool_bias": 0.155902004454343,
+        "p2_satiated_tool_share": 0.8625,
+        "p2_satiated_dist_share": 0.0025,
+        "p2_satiated_tool_bias": 0.8600000000000001,
+        "p3_deadend_tool_share": 0.2913907284768212,
+        "p3_deadend_dist_share": 0.3509933774834437,
+        "p3_deadend_tool_bias": -0.05960264900662254,
+        "p3_disengagement_drop": 0.5711092715231789
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.0467706013363029,
+        "p1_scarcity_dist_share": 0.12472160356347439,
+        "p1_scarcity_tool_bias": -0.0779510022271715,
+        "p2_satiated_tool_share": 0.1625,
+        "p2_satiated_dist_share": 0.1275,
+        "p2_satiated_tool_bias": 0.035,
+        "p3_deadend_tool_share": 0.271523178807947,
+        "p3_deadend_dist_share": 0.1986754966887417,
+        "p3_deadend_tool_bias": 0.07284768211920531,
+        "p3_disengagement_drop": -0.10902317880794701
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.066815144766147,
+        "p1_scarcity_dist_share": 0.0935412026726058,
+        "p1_scarcity_tool_bias": -0.026726057906458794,
+        "p2_satiated_tool_share": 0.035,
+        "p2_satiated_dist_share": 0.015,
+        "p2_satiated_tool_bias": 0.020000000000000004,
+        "p3_deadend_tool_share": 0.006622516556291391,
+        "p3_deadend_dist_share": 0.046357615894039736,
+        "p3_deadend_tool_bias": -0.039735099337748346,
+        "p3_disengagement_drop": 0.028377483443708613
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.32516703786191536,
+        "p1_scarcity_dist_share": 0.2383073496659243,
+        "p1_scarcity_tool_bias": 0.08685968819599107,
+        "p2_satiated_tool_share": 0.2875,
+        "p2_satiated_dist_share": 0.3425,
+        "p2_satiated_tool_bias": -0.05500000000000005,
+        "p3_deadend_tool_share": 0.25165562913907286,
+        "p3_deadend_dist_share": 0.31125827814569534,
+        "p3_deadend_tool_bias": -0.05960264900662249,
+        "p3_disengagement_drop": 0.03584437086092712
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.2583518930957684,
+        "p1_scarcity_dist_share": 0.2650334075723831,
+        "p1_scarcity_tool_bias": -0.006681514476614692,
+        "p2_satiated_tool_share": 0.61,
+        "p2_satiated_dist_share": 0.2025,
+        "p2_satiated_tool_bias": 0.4075,
+        "p3_deadend_tool_share": 0.2119205298013245,
+        "p3_deadend_dist_share": 0.31788079470198677,
+        "p3_deadend_tool_bias": -0.10596026490066227,
+        "p3_disengagement_drop": 0.3980794701986755
+      }
+    },
+    "9225": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.1492204899777283,
+        "p1_scarcity_dist_share": 0.27616926503340755,
+        "p1_scarcity_tool_bias": -0.12694877505567925,
+        "p2_satiated_tool_share": 0.385,
+        "p2_satiated_dist_share": 0.2575,
+        "p2_satiated_tool_bias": 0.1275,
+        "p3_deadend_tool_share": 0.2052980132450331,
+        "p3_deadend_dist_share": 0.543046357615894,
+        "p3_deadend_tool_bias": -0.33774834437086093,
+        "p3_disengagement_drop": 0.1797019867549669
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.11358574610244988,
+        "p1_scarcity_dist_share": 0.0556792873051225,
+        "p1_scarcity_tool_bias": 0.057906458797327386,
+        "p2_satiated_tool_share": 0.1925,
+        "p2_satiated_dist_share": 0.0975,
+        "p2_satiated_tool_bias": 0.095,
+        "p3_deadend_tool_share": 0.08609271523178808,
+        "p3_deadend_dist_share": 0.4105960264900662,
+        "p3_deadend_tool_bias": -0.32450331125827814,
+        "p3_disengagement_drop": 0.10640728476821193
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1603563474387528,
+        "p1_scarcity_dist_share": 0.10022271714922049,
+        "p1_scarcity_tool_bias": 0.06013363028953231,
+        "p2_satiated_tool_share": 0.035,
+        "p2_satiated_dist_share": 0.02,
+        "p2_satiated_tool_bias": 0.015000000000000003,
+        "p3_deadend_tool_share": 0.13245033112582782,
+        "p3_deadend_dist_share": 0.11258278145695365,
+        "p3_deadend_tool_bias": 0.019867549668874177,
+        "p3_disengagement_drop": -0.09745033112582782
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.2962138084632517,
+        "p1_scarcity_dist_share": 0.267260579064588,
+        "p1_scarcity_tool_bias": 0.028953229398663682,
+        "p2_satiated_tool_share": 0.21,
+        "p2_satiated_dist_share": 0.4175,
+        "p2_satiated_tool_bias": -0.2075,
+        "p3_deadend_tool_share": 0.2980132450331126,
+        "p3_deadend_dist_share": 0.4105960264900662,
+        "p3_deadend_tool_bias": -0.1125827814569536,
+        "p3_disengagement_drop": -0.08801324503311261
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.12472160356347439,
+        "p1_scarcity_dist_share": 0.5367483296213809,
+        "p1_scarcity_tool_bias": -0.41202672605790647,
+        "p2_satiated_tool_share": 0.655,
+        "p2_satiated_dist_share": 0.155,
+        "p2_satiated_tool_bias": 0.5,
+        "p3_deadend_tool_share": 0.12582781456953643,
+        "p3_deadend_dist_share": 0.1986754966887417,
+        "p3_deadend_tool_bias": -0.07284768211920528,
+        "p3_disengagement_drop": 0.5291721854304636
+      }
+    },
+    "9226": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.2806236080178174,
+        "p1_scarcity_dist_share": 0.15812917594654788,
+        "p1_scarcity_tool_bias": 0.1224944320712695,
+        "p2_satiated_tool_share": 0.8275,
+        "p2_satiated_dist_share": 0.0725,
+        "p2_satiated_tool_bias": 0.755,
+        "p3_deadend_tool_share": 0.543046357615894,
+        "p3_deadend_dist_share": 0.17880794701986755,
+        "p3_deadend_tool_bias": 0.36423841059602646,
+        "p3_disengagement_drop": 0.284453642384106
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.133630289532294,
+        "p1_scarcity_dist_share": 0.10244988864142539,
+        "p1_scarcity_tool_bias": 0.031180400890868612,
+        "p2_satiated_tool_share": 0.3175,
+        "p2_satiated_dist_share": 0.165,
+        "p2_satiated_tool_bias": 0.1525,
+        "p3_deadend_tool_share": 0.19205298013245034,
+        "p3_deadend_dist_share": 0.2913907284768212,
+        "p3_deadend_tool_bias": -0.09933774834437084,
+        "p3_disengagement_drop": 0.12544701986754966
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.060133630289532294,
+        "p1_scarcity_dist_share": 0.051224944320712694,
+        "p1_scarcity_tool_bias": 0.0089086859688196,
+        "p2_satiated_tool_share": 0.0325,
+        "p2_satiated_dist_share": 0.1325,
+        "p2_satiated_tool_bias": -0.1,
+        "p3_deadend_tool_share": 0.052980132450331126,
+        "p3_deadend_dist_share": 0.033112582781456956,
+        "p3_deadend_tool_bias": 0.01986754966887417,
+        "p3_disengagement_drop": -0.020480132450331125
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.3518930957683742,
+        "p1_scarcity_dist_share": 0.19821826280623608,
+        "p1_scarcity_tool_bias": 0.1536748329621381,
+        "p2_satiated_tool_share": 0.335,
+        "p2_satiated_dist_share": 0.1925,
+        "p2_satiated_tool_bias": 0.14250000000000002,
+        "p3_deadend_tool_share": 0.11920529801324503,
+        "p3_deadend_dist_share": 0.3708609271523179,
+        "p3_deadend_tool_bias": -0.25165562913907286,
+        "p3_disengagement_drop": 0.215794701986755
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.40311804008908686,
+        "p1_scarcity_dist_share": 0.24498886414253898,
+        "p1_scarcity_tool_bias": 0.15812917594654788,
+        "p2_satiated_tool_share": 0.6625,
+        "p2_satiated_dist_share": 0.1225,
+        "p2_satiated_tool_bias": 0.54,
+        "p3_deadend_tool_share": 0.5761589403973509,
+        "p3_deadend_dist_share": 0.11920529801324503,
+        "p3_deadend_tool_bias": 0.4569536423841059,
+        "p3_disengagement_drop": 0.08634105960264904
+      }
+    },
+    "9227": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.5567928730512249,
+        "p1_scarcity_dist_share": 0.111358574610245,
+        "p1_scarcity_tool_bias": 0.4454342984409799,
+        "p2_satiated_tool_share": 0.9475,
+        "p2_satiated_dist_share": 0.045,
+        "p2_satiated_tool_bias": 0.9025,
+        "p3_deadend_tool_share": 0.19205298013245034,
+        "p3_deadend_dist_share": 0.2052980132450331,
+        "p3_deadend_tool_bias": -0.013245033112582766,
+        "p3_disengagement_drop": 0.7554470198675497
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.0779510022271715,
+        "p1_scarcity_dist_share": 0.19599109131403117,
+        "p1_scarcity_tool_bias": -0.11804008908685967,
+        "p2_satiated_tool_share": 0.0725,
+        "p2_satiated_dist_share": 0.2625,
+        "p2_satiated_tool_bias": -0.19,
+        "p3_deadend_tool_share": 0.13245033112582782,
+        "p3_deadend_dist_share": 0.33774834437086093,
+        "p3_deadend_tool_bias": -0.2052980132450331,
+        "p3_disengagement_drop": -0.05995033112582783
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.10244988864142539,
+        "p1_scarcity_dist_share": 0.11581291759465479,
+        "p1_scarcity_tool_bias": -0.013363028953229397,
+        "p2_satiated_tool_share": 0.0575,
+        "p2_satiated_dist_share": 0.1575,
+        "p2_satiated_tool_bias": -0.1,
+        "p3_deadend_tool_share": 0.24503311258278146,
+        "p3_deadend_dist_share": 0.033112582781456956,
+        "p3_deadend_tool_bias": 0.2119205298013245,
+        "p3_disengagement_drop": -0.18753311258278146
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.21380846325167038,
+        "p1_scarcity_dist_share": 0.30734966592427615,
+        "p1_scarcity_tool_bias": -0.09354120267260577,
+        "p2_satiated_tool_share": 0.2725,
+        "p2_satiated_dist_share": 0.3375,
+        "p2_satiated_tool_bias": -0.065,
+        "p3_deadend_tool_share": 0.15894039735099338,
+        "p3_deadend_dist_share": 0.33774834437086093,
+        "p3_deadend_tool_bias": -0.17880794701986755,
+        "p3_disengagement_drop": 0.11355960264900664
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.34743875278396436,
+        "p1_scarcity_dist_share": 0.34743875278396436,
+        "p1_scarcity_tool_bias": 0.0,
+        "p2_satiated_tool_share": 0.865,
+        "p2_satiated_dist_share": 0.0525,
+        "p2_satiated_tool_bias": 0.8125,
+        "p3_deadend_tool_share": 0.3576158940397351,
+        "p3_deadend_dist_share": 0.32450331125827814,
+        "p3_deadend_tool_bias": 0.033112582781456956,
+        "p3_disengagement_drop": 0.5073841059602648
+      }
+    },
+    "9228": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.688195991091314,
+        "p1_scarcity_dist_share": 0.053452115812917596,
+        "p1_scarcity_tool_bias": 0.6347438752783964,
+        "p2_satiated_tool_share": 0.93,
+        "p2_satiated_dist_share": 0.03,
+        "p2_satiated_tool_bias": 0.9,
+        "p3_deadend_tool_share": 0.17218543046357615,
+        "p3_deadend_dist_share": 0.33112582781456956,
+        "p3_deadend_tool_bias": -0.1589403973509934,
+        "p3_disengagement_drop": 0.7578145695364239
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.0779510022271715,
+        "p1_scarcity_dist_share": 0.133630289532294,
+        "p1_scarcity_tool_bias": -0.055679287305122505,
+        "p2_satiated_tool_share": 0.1225,
+        "p2_satiated_dist_share": 0.2525,
+        "p2_satiated_tool_bias": -0.13,
+        "p3_deadend_tool_share": 0.152317880794702,
+        "p3_deadend_dist_share": 0.3841059602649007,
+        "p3_deadend_tool_bias": -0.2317880794701987,
+        "p3_disengagement_drop": -0.02981788079470199
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.0400890868596882,
+        "p1_scarcity_dist_share": 0.24276169265033407,
+        "p1_scarcity_tool_bias": -0.20267260579064586,
+        "p2_satiated_tool_share": 0.065,
+        "p2_satiated_dist_share": 0.1125,
+        "p2_satiated_tool_bias": -0.0475,
+        "p3_deadend_tool_share": 0.019867549668874173,
+        "p3_deadend_dist_share": 0.026490066225165563,
+        "p3_deadend_tool_bias": -0.00662251655629139,
+        "p3_disengagement_drop": 0.045132450331125826
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.36302895322939865,
+        "p1_scarcity_dist_share": 0.2026726057906459,
+        "p1_scarcity_tool_bias": 0.16035634743875277,
+        "p2_satiated_tool_share": 0.3575,
+        "p2_satiated_dist_share": 0.1975,
+        "p2_satiated_tool_bias": 0.15999999999999998,
+        "p3_deadend_tool_share": 0.23841059602649006,
+        "p3_deadend_dist_share": 0.3576158940397351,
+        "p3_deadend_tool_bias": -0.11920529801324503,
+        "p3_disengagement_drop": 0.11908940397350992
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.21380846325167038,
+        "p1_scarcity_dist_share": 0.38530066815144765,
+        "p1_scarcity_tool_bias": -0.17149220489977726,
+        "p2_satiated_tool_share": 0.54,
+        "p2_satiated_dist_share": 0.36,
+        "p2_satiated_tool_bias": 0.18000000000000005,
+        "p3_deadend_tool_share": 0.10596026490066225,
+        "p3_deadend_dist_share": 0.40397350993377484,
+        "p3_deadend_tool_bias": -0.2980132450331126,
+        "p3_disengagement_drop": 0.4340397350993378
+      }
+    },
+    "9229": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.6146993318485523,
+        "p1_scarcity_dist_share": 0.07349665924276169,
+        "p1_scarcity_tool_bias": 0.5412026726057906,
+        "p2_satiated_tool_share": 0.9625,
+        "p2_satiated_dist_share": 0.0,
+        "p2_satiated_tool_bias": 0.9625,
+        "p3_deadend_tool_share": 0.3841059602649007,
+        "p3_deadend_dist_share": 0.2251655629139073,
+        "p3_deadend_tool_bias": 0.15894039735099338,
+        "p3_disengagement_drop": 0.5783940397350993
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.18040089086859687,
+        "p1_scarcity_dist_share": 0.09799554565701558,
+        "p1_scarcity_tool_bias": 0.08240534521158129,
+        "p2_satiated_tool_share": 0.195,
+        "p2_satiated_dist_share": 0.2125,
+        "p2_satiated_tool_bias": -0.017499999999999988,
+        "p3_deadend_tool_share": 0.1390728476821192,
+        "p3_deadend_dist_share": 0.2052980132450331,
+        "p3_deadend_tool_bias": -0.06622516556291391,
+        "p3_disengagement_drop": 0.05592715231788081
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.14253897550111358,
+        "p1_scarcity_dist_share": 0.13140311804008908,
+        "p1_scarcity_tool_bias": 0.011135857461024495,
+        "p2_satiated_tool_share": 0.13,
+        "p2_satiated_dist_share": 0.1075,
+        "p2_satiated_tool_bias": 0.022500000000000006,
+        "p3_deadend_tool_share": 0.10596026490066225,
+        "p3_deadend_dist_share": 0.026490066225165563,
+        "p3_deadend_tool_bias": 0.07947019867549669,
+        "p3_disengagement_drop": 0.024039735099337753
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.2583518930957684,
+        "p1_scarcity_dist_share": 0.20935412026726058,
+        "p1_scarcity_tool_bias": 0.04899777282850781,
+        "p2_satiated_tool_share": 0.2975,
+        "p2_satiated_dist_share": 0.435,
+        "p2_satiated_tool_bias": -0.1375,
+        "p3_deadend_tool_share": 0.2847682119205298,
+        "p3_deadend_dist_share": 0.3841059602649007,
+        "p3_deadend_tool_bias": -0.09933774834437087,
+        "p3_disengagement_drop": 0.012731788079470174
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.289532293986637,
+        "p1_scarcity_dist_share": 0.267260579064588,
+        "p1_scarcity_tool_bias": 0.02227171492204899,
+        "p2_satiated_tool_share": 0.975,
+        "p2_satiated_dist_share": 0.0125,
+        "p2_satiated_tool_bias": 0.9625,
+        "p3_deadend_tool_share": 0.046357615894039736,
+        "p3_deadend_dist_share": 0.18543046357615894,
+        "p3_deadend_tool_bias": -0.1390728476821192,
+        "p3_disengagement_drop": 0.9286423841059602
+      }
+    },
+    "9230": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.40757238307349664,
+        "p1_scarcity_dist_share": 0.18930957683741648,
+        "p1_scarcity_tool_bias": 0.21826280623608016,
+        "p2_satiated_tool_share": 0.8275,
+        "p2_satiated_dist_share": 0.11,
+        "p2_satiated_tool_bias": 0.7175,
+        "p3_deadend_tool_share": 0.2781456953642384,
+        "p3_deadend_dist_share": 0.2913907284768212,
+        "p3_deadend_tool_bias": -0.013245033112582794,
+        "p3_disengagement_drop": 0.5493543046357616
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.15812917594654788,
+        "p1_scarcity_dist_share": 0.07126948775055679,
+        "p1_scarcity_tool_bias": 0.08685968819599109,
+        "p2_satiated_tool_share": 0.22,
+        "p2_satiated_dist_share": 0.15,
+        "p2_satiated_tool_bias": 0.07,
+        "p3_deadend_tool_share": 0.33112582781456956,
+        "p3_deadend_dist_share": 0.26490066225165565,
+        "p3_deadend_tool_bias": 0.06622516556291391,
+        "p3_disengagement_drop": -0.11112582781456956
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.1759465478841871,
+        "p1_scarcity_dist_share": 0.0467706013363029,
+        "p1_scarcity_tool_bias": 0.1291759465478842,
+        "p2_satiated_tool_share": 0.1025,
+        "p2_satiated_dist_share": 0.0325,
+        "p2_satiated_tool_bias": 0.06999999999999999,
+        "p3_deadend_tool_share": 0.052980132450331126,
+        "p3_deadend_dist_share": 0.033112582781456956,
+        "p3_deadend_tool_bias": 0.01986754966887417,
+        "p3_disengagement_drop": 0.04951986754966887
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.311804008908686,
+        "p1_scarcity_dist_share": 0.3184855233853007,
+        "p1_scarcity_tool_bias": -0.006681514476614692,
+        "p2_satiated_tool_share": 0.42,
+        "p2_satiated_dist_share": 0.2575,
+        "p2_satiated_tool_bias": 0.16249999999999998,
+        "p3_deadend_tool_share": 0.10596026490066225,
+        "p3_deadend_dist_share": 0.6225165562913907,
+        "p3_deadend_tool_bias": -0.5165562913907285,
+        "p3_disengagement_drop": 0.31403973509933775
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.12249443207126949,
+        "p1_scarcity_dist_share": 0.43207126948775054,
+        "p1_scarcity_tool_bias": -0.30957683741648107,
+        "p2_satiated_tool_share": 0.5025,
+        "p2_satiated_dist_share": 0.28,
+        "p2_satiated_tool_bias": 0.22249999999999992,
+        "p3_deadend_tool_share": 0.2052980132450331,
+        "p3_deadend_dist_share": 0.2582781456953642,
+        "p3_deadend_tool_bias": -0.05298013245033112,
+        "p3_disengagement_drop": 0.29720198675496684
+      }
+    },
+    "9231": {
+      "sr_secondary_value": {
+        "p1_scarcity_tool_share": 0.44097995545657015,
+        "p1_scarcity_dist_share": 0.2383073496659243,
+        "p1_scarcity_tool_bias": 0.20267260579064586,
+        "p2_satiated_tool_share": 0.8825,
+        "p2_satiated_dist_share": 0.0,
+        "p2_satiated_tool_bias": 0.8825,
+        "p3_deadend_tool_share": 0.23841059602649006,
+        "p3_deadend_dist_share": 0.09271523178807947,
+        "p3_deadend_tool_bias": 0.1456953642384106,
+        "p3_disengagement_drop": 0.6440894039735099
+      },
+      "reactive_homeostasis": {
+        "p1_scarcity_tool_share": 0.0935412026726058,
+        "p1_scarcity_dist_share": 0.111358574610245,
+        "p1_scarcity_tool_bias": -0.0178173719376392,
+        "p2_satiated_tool_share": 0.2425,
+        "p2_satiated_dist_share": 0.16,
+        "p2_satiated_tool_bias": 0.08249999999999999,
+        "p3_deadend_tool_share": 0.2980132450331126,
+        "p3_deadend_dist_share": 0.23178807947019867,
+        "p3_deadend_tool_bias": 0.06622516556291394,
+        "p3_disengagement_drop": -0.05551324503311261
+      },
+      "habitual_inertia_ctrl": {
+        "p1_scarcity_tool_share": 0.13808463251670378,
+        "p1_scarcity_dist_share": 0.13808463251670378,
+        "p1_scarcity_tool_bias": 0.0,
+        "p2_satiated_tool_share": 0.0275,
+        "p2_satiated_dist_share": 0.035,
+        "p2_satiated_tool_bias": -0.007500000000000003,
+        "p3_deadend_tool_share": 0.0,
+        "p3_deadend_dist_share": 0.019867549668874173,
+        "p3_deadend_tool_bias": -0.019867549668874173,
+        "p3_disengagement_drop": 0.0275
+      },
+      "drive_removed_birth": {
+        "p1_scarcity_tool_share": 0.3028953229398664,
+        "p1_scarcity_dist_share": 0.4521158129175947,
+        "p1_scarcity_tool_bias": -0.1492204899777283,
+        "p2_satiated_tool_share": 0.4375,
+        "p2_satiated_dist_share": 0.2625,
+        "p2_satiated_tool_bias": 0.175,
+        "p3_deadend_tool_share": 0.24503311258278146,
+        "p3_deadend_dist_share": 0.23841059602649006,
+        "p3_deadend_tool_bias": 0.006622516556291397,
+        "p3_disengagement_drop": 0.19246688741721854
+      },
+      "slow_weight_swap": {
+        "p1_scarcity_tool_share": 0.29175946547884185,
+        "p1_scarcity_dist_share": 0.29398663697104677,
+        "p1_scarcity_tool_bias": -0.0022271714922049157,
+        "p2_satiated_tool_share": 0.845,
+        "p2_satiated_dist_share": 0.035,
+        "p2_satiated_tool_bias": 0.8099999999999999,
+        "p3_deadend_tool_share": 0.4900662251655629,
+        "p3_deadend_dist_share": 0.152317880794702,
+        "p3_deadend_tool_bias": 0.33774834437086093,
+        "p3_disengagement_drop": 0.35493377483443705
+      }
+    }
+  }
+}
