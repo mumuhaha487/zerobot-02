@@ -79,3 +79,25 @@
   - **H-E1a（超越未完成任务的跨经历新目标形成与延续）**：在基础生存需求永久饱和（0 生存奖赏）的环境中，`compositional_goal_ecology` 从不相关经历合成的 L1 新目标完成数显著高于 `unfinished_task_only_base`（`0`），并能进一步衍生完成 L7 二代目标（显著高于静态脚本 `external_scripted_l0_base`）。
   - **H-E1b（自然放弃防止强迫锁死 & 经历删减因果性）**：相对无放弃机制的 `no_abandonment_obsessive`，`compositional_goal_ecology` 在不可行目标上的浪费尝试次数显著下降、总完成目标数显著提升（Holm $p < 0.01$）；删减 Domain-0 经历后（`experience_ablated_control`），含 Domain-0 的 L1 新目标数降至 `0`；且全部内部能力信念更新次数严格 $> 0$（杜绝第九轮 Exp08 死代码缺陷）。
 - **证伪条件**：若 `self_skill_belief` 更新次数为 0、或带放弃生态无法显著减少不可行目标浪费、或 L7 衍生完成数不显著大于 0，则判定对应环节失败。
+
+---
+
+## 补充纠偏预注册（第二阶段协议提交，在运行任何 `20800..20911` 留出种子前锁定）
+
+> **补充方向纠偏声明**：以上 R9-Fix 至 E1 共 8 项实验聚焦于特定子机制的因果隔离验证，本质上仍属于“针对特定局部题目的机制探针”，**不能**包装为通用认知架构或开放式数字生命。依据第十轮补充纠偏指令，以下新增方向 G 严格遵循“单一冻结通用核心跨结构异构环境 + 无封闭选择题开放式观察 + 简单规则替代对照”原则，使用全新隔离留出种子 `20800–20831`（G1）与 `20900–20911`（G2）。
+
+### H-G1：单一冻结通用预测核心跨 4 类结构异构未见环境与简单规则对照（`expG1_universal_core_cross_env`, N=32, 种子 `20800–20831`）
+
+- **架构冻结声明**：单一模块 [core/universal_predictive_core.py](core/universal_predictive_core.py) 与单一冻结参数集 `CoreParams` 在**全部 4 个维度、物理规律与奖赏结构均不同的环境**（Env-1 `obs=10,act=4,δ≡0` 连续物理沙盒；Env-2 `obs=8,act=5,δ≠0` 非平稳危险生态；Env-3 `obs=10,act=6,δ≡0` 零奖组合炼金；Env-4 `obs=14,act=6` 控制反转+不可控海市蜃楼）中原封不动复用，核心内部严禁出现任何环境专属分支或任务列表（由 AST 静态测试强制验证）。
+- **核心预测**：
+  - **H-G1a（零奖开放沙盒与炼金中的自发分化与去噪）**：在完全无外奖（$\delta \equiv 0$）的 Env-1 与 Env-3 中，相同起点的孪生 `UniversalPredictiveCore` 经短暂不同被动暴露并置回同一中性起点后，其行动分布分叉 JSD 与自身经历谱系偏好均显著高于 `simple_novelty_counter_rule` 与 `simple_linear_q_rule`；且在 Env-1 中借助双头认识论分歧自然降低对混沌 Noisy TV 的陷入比例（低于 `random_walk_control`）。
+  - **H-G1b（非平稳危险与控制反转环境中的跨拓扑泛化）**：不写任何 `if threat` 或 `if abandon` 规则，同一冻结核心在 Env-2 总福利上优于 `simple_novelty_counter_rule`（并诚实检验其相对专用线性 Q `simple_linear_q_rule` 的真实胜负）；在 Env-4 中后期海市蜃楼误入率低于随机对照，且控制反转后的恢复福利优于 `simple_linear_q_rule`。
+- **证伪条件**：若 `UniversalPredictiveCore` 在零奖分化、去噪避险或跨结构泛化上未能显著击败对应简单规则基线（Holm $p \ge 0.01$），则必须如实记录为“当前单一冻结通用核心尚不足以在该类环境超越简单规则”，严禁针对单一环境调参重跑。
+
+### H-G2：真实冻结 `Qwen2.5-0.5B-Instruct` 无选项开放式多轮自发观察（`expG2_open_ended_llm_agency`, N=12 场景 × 3 轮, 种子 `20900–20911`）
+
+- **设计突破**：彻底取消封闭选项菜单（无 `A/B/C/D`、无预设目标评分表、无“请表现出好奇”诱导语），双胞胎在观察不同被动日记片段后进入同一空白房间，连续进行 3 轮无外部输入自由续写，完整保存全部原始多轮文本，并与 `no_exp`、`neutral_filler`（等长度无关走廊日志）、`swap_to_b`、`sampling_noise`（无经历 `T=0.75` 随机采样）及非 LLM `simple_keyword_template_rule` 对照。
+- **核心预测**：
+  - **H-G2a（经历驱动的开放主题特异性与因果翻转）**：确定性贪心解码下，双胞胎自由续写的双向领域特异性显著高于 `neutral_filler` 与 `no_exp`（排除等长前缀伪影）；交换经历（`swap_to_b`）后自由文本内容显著转向供体领域（Holm $p < 0.01$）。
+  - **H-G2b（超越简单关键词模板的新词延展 vs 真实多轮退化审计）**：真实 0.5B LLM 的非照搬新词占比显著高于简单关键词模板基线 `simple_keyword_template_rule`；同时如实测量并披露其多轮自发循环率（`loop_3gram_repeat`）、主动提问率、自愿沉默率与助手人格泄露率（`assistant_persona_leak_rate`）。
+- **证伪条件**：若双胞胎自由续写无法在领域特异性上超越等长度无关填充对照 `neutral_filler`，或 3 轮自由续写普遍退化为高频 3-gram 复读循环（`loop_3gram_repeat > 0.50`）或助手客服模板泄露，必须如实记为开放式弱模型失败边界。

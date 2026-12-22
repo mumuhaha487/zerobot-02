@@ -35,6 +35,8 @@ from experiments import (
     expD1_llm_dynamical_and_replay,
     expD2_llm_nontext_adapter_midlayer,
     expE1_autonomous_purpose_lifecycle,
+    expG1_universal_core_cross_env,
+    expG2_open_ended_llm_agency,
 )
 
 LOW_COST_EXPERIMENTS = [
@@ -44,11 +46,18 @@ LOW_COST_EXPERIMENTS = [
     ("expB1_zero_input_spontaneous", expB1_zero_input_spontaneous),
     ("expC1_non_degenerate_ideation", expC1_non_degenerate_ideation),
     ("expE1_autonomous_purpose_lifecycle", expE1_autonomous_purpose_lifecycle),
+    ("expG1_universal_core_cross_env", expG1_universal_core_cross_env),
 ]
 
 LLM_EXPERIMENTS = [
     ("expD1_llm_dynamical_and_replay", expD1_llm_dynamical_and_replay),
     ("expD2_llm_nontext_adapter_midlayer", expD2_llm_nontext_adapter_midlayer),
+    ("expG2_open_ended_llm_agency", expG2_open_ended_llm_agency),
+]
+
+SUPPLEMENTAL_EXPERIMENTS = [
+    ("expG1_universal_core_cross_env", expG1_universal_core_cross_env),
+    ("expG2_open_ended_llm_agency", expG2_open_ended_llm_agency),
 ]
 
 
@@ -104,6 +113,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--low-cost-only", action="store_true")
     parser.add_argument("--llm-only", action="store_true")
+    parser.add_argument("--supplemental-only", action="store_true")
     args = parser.parse_args()
 
     raw_dir = ROOT / "raw_results"
@@ -111,14 +121,17 @@ def main() -> None:
     res_path = ROOT / "RESULTS.json"
 
     existing: dict[str, Any] = {}
-    if res_path.exists() and (args.low_cost_only or args.llm_only):
+    if res_path.exists() and (args.low_cost_only or args.llm_only or args.supplemental_only):
         existing = json.loads(res_path.read_text(encoding="utf-8")).get("experiments", {})
 
     selected = []
-    if not args.llm_only:
-        selected.extend(LOW_COST_EXPERIMENTS)
-    if not args.low_cost_only:
-        selected.extend(LLM_EXPERIMENTS)
+    if args.supplemental_only:
+        selected.extend(SUPPLEMENTAL_EXPERIMENTS)
+    else:
+        if not args.llm_only:
+            selected.extend(LOW_COST_EXPERIMENTS)
+        if not args.low_cost_only:
+            selected.extend(LLM_EXPERIMENTS)
 
     t_global = time.perf_counter()
     all_results: dict[str, Any] = dict(existing)

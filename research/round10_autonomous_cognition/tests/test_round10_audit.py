@@ -25,6 +25,7 @@ from common.stats import (
     paired_comparison,
     round10_seeds,
 )
+from core.universal_predictive_core import CoreParams, UniversalPredictiveCore
 from experiments import (
     expR9_corrections,
     expA1_differentiation_phase_diagram,
@@ -32,6 +33,7 @@ from experiments import (
     expB1_zero_input_spontaneous,
     expC1_non_degenerate_ideation,
     expE1_autonomous_purpose_lifecycle,
+    expG1_universal_core_cross_env,
 )
 
 
@@ -141,6 +143,56 @@ class TestRound10Audit(unittest.TestCase):
         # Strictly verify self_skill_belief ACTUALLY UPDATES (fixing R9 Exp08 dead-code flaw!)
         self.assertGreater(tel["state_updates"]["self_skill_belief"], 0)
         self.assertGreater(tel["actions"]["pursue_solo"], 0)
+
+    # --- 7. Supplemental General-Core AST Domain-Agnosticism & Cross-Env Reuse ---
+    def test_universal_core_strictly_domain_agnostic_ast(self) -> None:
+        import ast
+        core_path = ROOT / "core" / "universal_predictive_core.py"
+        src = core_path.read_text(encoding="utf-8")
+        tree = ast.parse(src)
+        # Verify ZERO imports from experiments or environment modules
+        for node in ast.walk(tree):
+            if isinstance(node, ast.ImportFrom) and node.module:
+                self.assertFalse(node.module.startswith("experiments"))
+            elif isinstance(node, ast.Import):
+                for alias in node.names:
+                    self.assertFalse(alias.name.startswith("experiments"))
+        # Verify ZERO environment-specific logic identifiers inside executable code (exclude docstring)
+        code_lines = []
+        for node in tree.body:
+            if isinstance(node, ast.Expr) and isinstance(node.value, ast.Constant):
+                continue
+            code_lines.append(ast.get_source_segment(src, node) or "")
+        code_low = "\n".join(code_lines).lower()
+        for forbidden in ("threat", "mirage", "alchemy", "sandbox", "hazard", "resonator", "noisy_tv", "goal_list"):
+            self.assertNotIn(forbidden, code_low)
+        # Verify EXACT same frozen CoreParams runs cleanly across arbitrary (obs_dim, act_dim) shapes
+        frozen = CoreParams()
+        for d_obs, d_act in [(3, 2), (10, 4), (14, 6)]:
+            c = UniversalPredictiveCore(d_obs, d_act, seed=361, params=frozen)
+            acts = [np.eye(d_act)[i] for i in range(d_act)]
+            x = np.zeros(d_obs)
+            idx, _ = c.select_action(x, acts)
+            c.observe(x, acts[idx], x + 0.2, delta=0.0, learn=True)
+            c.idle_step()
+            tel = c.telemetry_dict()
+            self.assertGreater(tel["n_select_calls"], 0)
+            self.assertGreater(tel["n_observe_updates"], 0)
+            self.assertGreater(tel["n_idle_replays"], 0)
+
+    def test_expG1_reward_free_delta_zero_and_determinism(self) -> None:
+        # Verify reward-free environments NEVER leak non-zero delta signals
+        env1 = expG1_universal_core_cross_env.OpenEndedPhysicsSandbox(362)
+        env3 = expG1_universal_core_cross_env.OpenEndedVectorAlchemy(362)
+        for t in range(60):
+            _, d1, _ = env1.step(t % len(env1.actions))
+            _, d3, _ = env3.step(t % len(env3.actions))
+            self.assertEqual(d1, 0.0)
+            self.assertEqual(d3, 0.0)
+        # Verify deterministic reproducibility on dev seed 362
+        r1 = expG1_universal_core_cross_env.run_experiment(seeds=[362])
+        r2 = expG1_universal_core_cross_env.run_experiment(seeds=[362])
+        self.assertEqual(r1["per_seed"], r2["per_seed"])
 
 
 if __name__ == "__main__":

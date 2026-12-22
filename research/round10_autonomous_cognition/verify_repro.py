@@ -18,6 +18,7 @@ from experiments import (
     expB1_zero_input_spontaneous,
     expC1_non_degenerate_ideation,
     expE1_autonomous_purpose_lifecycle,
+    expG1_universal_core_cross_env,
 )
 
 
@@ -90,6 +91,14 @@ def main() -> None:
                 errs = _diff_nested(raw["per_seed"][str(s)], recomp)
                 if errs:
                     spot_ok = False; print(f"  [ERR] {name} seed={s}: {errs[:3]}")
+        elif name == "expG1_universal_core_cross_env":
+            check_seeds = [raw["seeds"][0], raw["seeds"][-1]]
+            recomp = expG1_universal_core_cross_env.run_experiment(seeds=check_seeds)
+            for ag_name in raw["per_seed"]:
+                errs0 = _diff_nested(raw["per_seed"][ag_name][0], recomp["per_seed"][ag_name][0])
+                errs1 = _diff_nested(raw["per_seed"][ag_name][-1], recomp["per_seed"][ag_name][1])
+                if errs0 or errs1:
+                    spot_ok = False; print(f"  [ERR] {name} {ag_name}: {(errs0 + errs1)[:3]}")
         else:
             # Real LLM experiments: verify SHA-256 + presence of live transcripts / audit stats
             spot_ok = bool(raw.get("model_info", {}).get("revision_sha"))
