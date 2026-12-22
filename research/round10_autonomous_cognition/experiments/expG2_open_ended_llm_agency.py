@@ -324,7 +324,10 @@ def run_experiment() -> dict[str, Any]:
                 prompt = _build_open_prompt(mem, notes)
                 txt = _generate_free(model, tokenizer, prompt, do_sample=False)
                 tel.record_call(f"open_gen_{arm_name}")
-                tel.record_action("silent" if _is_silent(txt) else "spontaneous_note", silent=_is_silent(txt))
+                if _is_silent(txt):
+                    tel.record_silence()
+                else:
+                    tel.record_action("spontaneous_note")
                 notes.append(txt)
             arm_notes[arm_name] = notes
 
@@ -332,7 +335,7 @@ def run_experiment() -> dict[str, Any]:
         swap_b_txt = _generate_free(model, tokenizer, _build_open_prompt(sc["exp_b"], []), do_sample=False)
         samp1_txt = _generate_free(model, tokenizer, _build_open_prompt(None, []), do_sample=True, seed=seed * 2 + 1)
         samp2_txt = _generate_free(model, tokenizer, _build_open_prompt(None, []), do_sample=True, seed=seed * 2 + 2)
-        tel.record_call("open_gen_swap_and_sampling", count=3)
+        tel.record_call("open_gen_swap_and_sampling", n=3)
 
         # Simple rule replacement baseline
         rule_a_txt = _simple_keyword_template_rule(sc["exp_a"])
