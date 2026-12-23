@@ -15,6 +15,7 @@ import argparse
 import json
 from pathlib import Path
 import posixpath
+import shlex
 import sys
 import time
 import paramiko
@@ -145,7 +146,7 @@ if not dst_path.is_file():
 else:
     print(lin_path.read_text(encoding="utf-8") if lin_path.is_file() else "{{\\"already_exists\\": true}}")
 """
-        rc, bk_out, bk_err = _exec(client, f"{REMOTE_REPLICA_DIR}/.venv/bin/python -B -c {json.dumps(backup_py)}", timeout=60)
+        rc, bk_out, bk_err = _exec(client, f"{REMOTE_REPLICA_DIR}/.venv/bin/python -B -c {shlex.quote(backup_py)}", timeout=60)
         if rc != 0:
             raise RuntimeError(f"Online SQLite backup failed (rc={rc}): {bk_err or bk_out}")
         lineage = json.loads(bk_out)

@@ -53,7 +53,7 @@ _THIRD_PARTY_QUOTE_RE = re.compile(
 
 # Concrete request patterns (must include explicit target object / math expression!)
 _CALC_REQ_RE = re.compile(
-    r"(?:(?:please\s+|could you\s+|let's\s+|i want to\s+|need to\s+)?(?:calculate|compute|evaluate|算一下|计算))\s*[:：]?\s*([0-9][0-9\.\+\-\*\/\(\)\s]{2,48})",
+    r"(?:(?:please\s+|could you\s+|let's\s+|i want to\s+|need to\s+)?(?:calculate|compute|evaluate|算一下|计算))\s*[:：]?\s*([0-9\(][0-9\.\+\-\*\/\(\)\s]{2,48})",
     re.IGNORECASE,
 )
 _LOOKUP_REQ_RE = re.compile(
