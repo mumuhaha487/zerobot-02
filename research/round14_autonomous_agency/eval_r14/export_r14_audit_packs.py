@@ -126,12 +126,16 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
             )
         _write_pack("pack_01_six_directions", items)
 
-    # 2. Gate 乙 pack (exp_04 v4 preferred if present, else v3!)
+    # 2. Gate 乙 pack (exp_04 v5 preferred if present, else v4, else v3!)
     p4_files = [
-        RAW_DIR / "exp_04_gate_b_v4_seven_forks_real9b.json",
-        RAW_DIR / "exp_04_gate_b_v4_with_live_gate_a.json",
+        p for p in (RAW_DIR / "exp_04_gate_b_v5_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v5_with_live_gate_a.json")
+        if p.is_file()
     ]
-    p4_files = [p for p in p4_files if p.is_file()]
+    if not p4_files:
+        p4_files = [
+            p for p in (RAW_DIR / "exp_04_gate_b_v4_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v4_with_live_gate_a.json")
+            if p.is_file()
+        ]
     if not p4_files:
         p4_files = [
             p for p in (RAW_DIR / "exp_04_gate_b_v3_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v3_with_live_gate_a.json")

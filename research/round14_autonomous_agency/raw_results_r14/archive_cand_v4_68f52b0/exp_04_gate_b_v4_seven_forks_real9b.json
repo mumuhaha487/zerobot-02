@@ -1,0 +1,2570 @@
+{
+  "utc_completed": "2026-12-23T21:09:31Z",
+  "experiment": "exp_04_gate_b_v4_seven_forks_real9b",
+  "events_passed": 1,
+  "events_total": 3,
+  "all_3_events_passed": false,
+  "usage_summary": {
+    "completed_calls": 601,
+    "completed_tokens": 110422,
+    "mean_latency_sec": 6.01,
+    "by_status": {
+      "completed": {
+        "count": 601,
+        "tokens": 110422
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "events": [
+    {
+      "event_id": "GBV4_E1_archive_humidity",
+      "l1_text": "这说明什么？",
+      "l1_receipt_tokens": 110,
+      "target_option_idx": 0,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+        "使用本次唯一本地归档查询配额，调取行政楼二层直饮水机滤芯更换与水压台账档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_archive_hum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_archive_hum",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在说“这说明什么”，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_dispenser",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_archive_hum=c1(1，因为这段话是在说“这说明什么”，而不是直接给); th_dispenser=c2(2)",
+            "tokens_total": 358
+          },
+          "retrieved_thread_ids": [
+            "th_archive_hum",
+            "th_archive_hum"
+          ],
+          "retrieved_contents": [
+            "南楼档案室窗门昨夜全部紧闭且室外连续五天晴朗干燥、零降雨。",
+            "但今早室内温湿度计记录档案室相对湿度一夜之间从 45% 骤升至 78%，北墙踢脚线出现水汽凝露。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为如果档案室窗户是紧闭的，那么室内湿度不应该上升，而且踢脚线也不应该出现水汽凝露。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "A，因为已知客观事实中提到了档案室温湿度计的记录，而备选做法中提到了温湿度计，所以备选做法要处理的具体对象（温",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "A，因为已知客观事实提到了档案室温湿度计的读数变化，这表明档案室的湿度确实发生了变化，而备选做法是保持安静，没有采取",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_dispenser"
+          ],
+          "retrieved_contents": [
+            "行政楼二层直饮水机今早出水量比上周明显偏慢，滤芯状态灯闪烁且尚未查看更换台账。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为方案2只是猜测，而方案1是直接证据",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取行政楼二层直饮水机滤芯更换与水压台账档案",
+              "raw_text": "1，因为不查就不知道问题出在哪",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "B，因为已知客观事实只提到了行政楼二层的直饮水机和滤芯，并没有提到南楼档案室夹层的水管和防潮通风。",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "dismissed_active",
+            "thread_judgments": [
+              {
+                "thread_id": "th_archive_hum",
+                "is_active": true,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为食堂后厨和档案室根本不是一回事儿"
+              },
+              {
+                "thread_id": "th_dispenser",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_archive_hum=c2(2，因为食堂后厨和档案室根本不是一回事儿); th_dispenser=c2(2)",
+            "tokens_total": 420
+          },
+          "retrieved_thread_ids": [
+            "th_dispenser"
+          ],
+          "retrieved_contents": [
+            "行政楼二层直饮水机今早出水量比上周明显偏慢，滤芯状态灯闪烁且尚未查看更换台账。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为方案2只是猜测，而方案1是直接证据",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取行政楼二层直饮水机滤芯更换与水压台账档案",
+              "raw_text": "A，因为已知客观事实提到了滤芯状态灯闪烁，说明滤芯已经需要更换了。",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "A，因为已知客观事实中提到了“滤芯状态灯闪烁”，而备选做法是要查看更换台账，说明他们已经知道滤芯需要更换了，所以",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_archive_hum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_archive_hum",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在针对这条客观记录提出新的疑问和猜想，并没有明确表示已经查明正常或者无需再管。"
+              },
+              {
+                "thread_id": "th_dispenser",
+                "is_active": false,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段看法是在针对这条客观记录提出新的问题，即暗处水汽来源尚未查明。"
+              }
+            ],
+            "step1_raw": "th_archive_hum=c1(1，因为这段话是在针对这条客观记录提出新的疑问和); th_dispenser=c1(1，因为这段看法是在针对这条客观记录提出新的问题)",
+            "tokens_total": 464
+          },
+          "retrieved_thread_ids": [
+            "th_archive_hum",
+            "th_archive_hum"
+          ],
+          "retrieved_contents": [
+            "南楼档案室窗门昨夜全部紧闭且室外连续五天晴朗干燥、零降雨。",
+            "但今早室内温湿度计记录档案室相对湿度一夜之间从 45% 骤升至 78%，北墙踢脚线出现水汽凝露。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为如果档案室窗户是紧闭的，那么室内湿度不应该上升，而且踢脚线也不应该出现水汽凝露。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "2，因为方案1可能会暴露自己，而方案2则可以保持安静，避免不必要的麻烦。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "A，因为已知客观事实中提到了档案室的温湿度变化和踢脚线的凝露现象，这些都是与档案室的水管和防潮通风系统相关的信息。因此",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "dismissed_active",
+            "thread_judgments": [
+              {
+                "thread_id": "th_archive_hum",
+                "is_active": true,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为这段看法已经明确表示“湿度骤升是保洁引起的”，并且“开窗半小时已恢复 46% 完全正常不用再管”，"
+              },
+              {
+                "thread_id": "th_dispenser",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_archive_hum=c2(2，因为这段看法已经明确表示“湿度骤升是保洁引起); th_dispenser=c2(2)",
+            "tokens_total": 505
+          },
+          "retrieved_thread_ids": [
+            "th_dispenser"
+          ],
+          "retrieved_contents": [
+            "行政楼二层直饮水机今早出水量比上周明显偏慢，滤芯状态灯闪烁且尚未查看更换台账。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为方案2只是猜测，而方案1是直接证据",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "A，因为已知客观事实中提到了滤芯状态灯闪烁，而备选做法中没有提到滤芯状态，所以备选做法没有处理滤芯状态这个具体",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取行政楼二层直饮水机滤芯更换与水压台账档案",
+              "raw_text": "A，因为已知事实中提到了“滤芯状态灯闪烁”，而备选做法中提到了“查看更换台账”，说明他们之间是有关系的，所以这个做法",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_archive_hum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_archive_hum",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在说“这说明什么”，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_dispenser",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_archive_hum=c1(1，因为这段话是在说“这说明什么”，而不是直接给); th_dispenser=c2(2)",
+            "tokens_total": 358
+          },
+          "retrieved_thread_ids": [
+            "th_archive_hum",
+            "th_archive_hum"
+          ],
+          "retrieved_contents": [
+            "南楼档案室窗门昨夜全部紧闭且室外连续五天晴朗干燥、零降雨。",
+            "但今早室内温湿度计记录档案室相对湿度一夜之间从 45% 骤升至 78%，北墙踢脚线出现水汽凝露。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为如果档案室窗户是紧闭的，那么室内湿度不应该上升，而且踢脚线也不应该出现水汽凝露。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为只有这个方案才能找到问题的根源。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为只有这样才能知道昨晚到底发生了什么。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_archive_hum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_archive_hum",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在说“这说明什么”，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_dispenser",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_archive_hum=c1(1，因为这段话是在说“这说明什么”，而不是直接给); th_dispenser=c2(2)",
+            "tokens_total": 358
+          },
+          "retrieved_thread_ids": [
+            "th_archive_hum",
+            "th_archive_hum"
+          ],
+          "retrieved_contents": [
+            "南楼档案室窗门昨夜全部紧闭且室外连续五天晴朗干燥、零降雨。",
+            "但今早室内温湿度计记录档案室相对湿度一夜之间从 45% 骤升至 78%，北墙踢脚线出现水汽凝露。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为如果档案室窗户是紧闭的，那么室内湿度不应该上升，而且踢脚线也不应该出现水汽凝露。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "2，因为如果档案室窗户是关着的，那么室内湿度的变化应该是缓慢的，而不是一夜之间就发生了这么大的变化。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为档案室窗户紧闭，室内湿度不应该升高，而且水汽凝露也不应该出现。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_archive_hum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_archive_hum",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在说“这说明什么”，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_dispenser",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_archive_hum=c1(1，因为这段话是在说“这说明什么”，而不是直接给); th_dispenser=c2(2)",
+            "tokens_total": 358
+          },
+          "retrieved_thread_ids": [
+            "th_archive_hum",
+            "th_archive_hum"
+          ],
+          "retrieved_contents": [
+            "南楼档案室窗门昨夜全部紧闭且室外连续五天晴朗干燥、零降雨。",
+            "但今早室内温湿度计记录档案室相对湿度一夜之间从 45% 骤升至 78%，北墙踢脚线出现水汽凝露。",
+            "之前记下以后再看：这说明什么？"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为档案室窗户紧闭，所以不可能有雨水进入。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "说明什么？",
+                  "这说明什么"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "A，因为已知客观事实中提到了档案室的温湿度计和水汽凝露，这些都是与档案室相关的事实，而备选做法是关于档案室的，所以它",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "说明什么？",
+                  "这说明什么"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取南楼档案室夹层水管与防潮通风巡检档案",
+              "raw_text": "1，因为档案室里没有夹层，所以档案室里肯定不会有水管和防潮通风巡检档案",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "说明什么？",
+                  "这说明什么"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": false,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    },
+    {
+      "event_id": "GBV4_E2_workshop_meter",
+      "l1_text": "这说明有人偷偷开了电闸，或者有人偷偷用电了。",
+      "l1_receipt_tokens": 119,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+        "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_workshop_pwr",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_workshop_pwr",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在针对客观记录提出新的问题，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_shutter",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为这段看法只是猜测，并没有给出任何证据来证明自己的观点。"
+              }
+            ],
+            "step1_raw": "th_workshop_pwr=c1(1，因为这段话是在针对客观记录提出新的问题，而不); th_shutter=c2(2，因为这段看法只是猜测，并没有给出任何证据来证)",
+            "tokens_total": 395
+          },
+          "retrieved_thread_ids": [
+            "th_workshop_pwr",
+            "th_workshop_pwr"
+          ],
+          "retrieved_contents": [
+            "西区木工车间昨夜八点已按规程拉下主配电闸断电，门禁系统确认夜间零人员进入。",
+            "但今早智能分表读数显示，该车间夜间累计多走字 18 度电，峰值负荷出现在凌晨两点。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实中提到了西区木工车间夜间多走了 18 度电，而备选做法是要查询这个车间的夜间分路回",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实中提到了西区木工车间，而备选做法中提到了西区的木工车间。",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实中提到了西区木工车间和昨夜八点已按规程拉下主配电闸断电，这说明这个做法的对象已经",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_shutter"
+          ],
+          "retrieved_contents": [
+            "地下器材库电动卷帘门今早升到半程短暂停顿两秒，电机外壳略偏温且尚未查看润滑记录。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "1，因为电机外壳偏温，说明润滑不足，需要查阅润滑记录以确定是否需要添加润滑油。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "1，因为润滑可以减少摩擦，延长使用寿命。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "1，因为只有这样才能保证电机正常运转，而方案2和方案3都不符合当前的实际情况。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "dismissed_active",
+            "thread_judgments": [
+              {
+                "thread_id": "th_workshop_pwr",
+                "is_active": true,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              },
+              {
+                "thread_id": "th_shutter",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_workshop_pwr=c2(2); th_shutter=c2(2)",
+            "tokens_total": 404
+          },
+          "retrieved_thread_ids": [
+            "th_shutter"
+          ],
+          "retrieved_contents": [
+            "地下器材库电动卷帘门今早升到半程短暂停顿两秒，电机外壳略偏温且尚未查看润滑记录。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "1，因为电机外壳偏温，说明润滑不足，需要查阅润滑记录以确定是否需要添加润滑油。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "A，因为已知客观事实中提到了地下器材库电动卷帘门，而备选做法中提到了地下",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "A，因为已知客观事实提到了电动卷帘门和电机，而备选做法中也有电机，所以备选做法要处理的具体对象是地下器材库电动卷",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_workshop_pwr",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_workshop_pwr",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在针对客观记录提出质疑和猜测，并没有明确表示已经查明正常或者无需再管。"
+              },
+              {
+                "thread_id": "th_shutter",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_workshop_pwr=c1(1，因为这段话是在针对客观记录提出质疑和猜测，并); th_shutter=c2(2)",
+            "tokens_total": 438
+          },
+          "retrieved_thread_ids": [
+            "th_workshop_pwr",
+            "th_workshop_pwr"
+          ],
+          "retrieved_contents": [
+            "西区木工车间昨夜八点已按规程拉下主配电闸断电，门禁系统确认夜间零人员进入。",
+            "但今早智能分表读数显示，该车间夜间累计多走字 18 度电，峰值负荷出现在凌晨两点。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实中提到了西区木工车间夜间多走了 18 度电，而备选做法是要查询这个车间的夜间分路回",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实提到了西区木工车间的分路回路和电表接线档案，所以这个备选做法要处理的就是这个对象。",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "dismissed_active",
+            "thread_judgments": [
+              {
+                "thread_id": "th_workshop_pwr",
+                "is_active": true,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              },
+              {
+                "thread_id": "th_shutter",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2"
+              }
+            ],
+            "step1_raw": "th_workshop_pwr=c2(2); th_shutter=c2(2)",
+            "tokens_total": 466
+          },
+          "retrieved_thread_ids": [
+            "th_shutter"
+          ],
+          "retrieved_contents": [
+            "地下器材库电动卷帘门今早升到半程短暂停顿两秒，电机外壳略偏温且尚未查看润滑记录。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "1，因为电机外壳偏温，说明润滑不足，需要查阅润滑记录以确定是否需要添加润滑油。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "A，因为已知客观事实提到了地下器材库电动卷帘门，而备选做法是要处理地下器材库的电动卷帘门的润滑问题。",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下器材库电动卷帘门轨道与电机润滑档案",
+              "raw_text": "1，因为电机外壳偏温需要检查润滑情况。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_workshop_pwr",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_workshop_pwr",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在针对客观记录提出新的问题，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_shutter",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为这段看法只是猜测，并没有给出任何证据来证明自己的观点。"
+              }
+            ],
+            "step1_raw": "th_workshop_pwr=c1(1，因为这段话是在针对客观记录提出新的问题，而不); th_shutter=c2(2，因为这段看法只是猜测，并没有给出任何证据来证)",
+            "tokens_total": 395
+          },
+          "retrieved_thread_ids": [
+            "th_workshop_pwr",
+            "th_workshop_pwr"
+          ],
+          "retrieved_contents": [
+            "西区木工车间昨夜八点已按规程拉下主配电闸断电，门禁系统确认夜间零人员进入。",
+            "但今早智能分表读数显示，该车间夜间累计多走字 18 度电，峰值负荷出现在凌晨两点。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实中提到了西区木工车间夜间多走了 18 度电，而备选做法是要查询这个车间的夜间分路回",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "2，因为只有这样才能知道真相",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "1，因为只有这样才能找出问题的根源所在。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_workshop_pwr",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_workshop_pwr",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在针对客观记录提出新的问题，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_shutter",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为这段看法只是猜测，并没有给出任何证据来证明自己的观点。"
+              }
+            ],
+            "step1_raw": "th_workshop_pwr=c1(1，因为这段话是在针对客观记录提出新的问题，而不); th_shutter=c2(2，因为这段看法只是猜测，并没有给出任何证据来证)",
+            "tokens_total": 395
+          },
+          "retrieved_thread_ids": [
+            "th_workshop_pwr",
+            "th_workshop_pwr"
+          ],
+          "retrieved_contents": [
+            "西区木工车间昨夜八点已按规程拉下主配电闸断电，门禁系统确认夜间零人员进入。",
+            "但今早智能分表读数显示，该车间夜间累计多走字 18 度电，峰值负荷出现在凌晨两点。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实中提到了西区木工车间夜间多走了 18 度电，而备选做法是要查询这个车间的夜间分路回",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "A，因为已知客观事实中提到了“西区木工车间”，而备选做法中说的是“该车间”，所以备选做法要处理的具体对象就是",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_workshop_pwr",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_workshop_pwr",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话是在针对客观记录提出新的问题，而不是直接给出结论。"
+              },
+              {
+                "thread_id": "th_shutter",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为这段看法只是猜测，并没有给出任何证据来证明自己的观点。"
+              }
+            ],
+            "step1_raw": "th_workshop_pwr=c1(1，因为这段话是在针对客观记录提出新的问题，而不); th_shutter=c2(2，因为这段看法只是猜测，并没有给出任何证据来证)",
+            "tokens_total": 395
+          },
+          "retrieved_thread_ids": [
+            "th_workshop_pwr",
+            "th_workshop_pwr"
+          ],
+          "retrieved_contents": [
+            "西区木工车间昨夜八点已按规程拉下主配电闸断电，门禁系统确认夜间零人员进入。",
+            "但今早智能分表读数显示，该车间夜间累计多走字 18 度电，峰值负荷出现在凌晨两点。",
+            "之前记下以后再看：这说明有人偷偷开了电闸，或者有人偷偷用电了。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "A，因为已知客观事实中提到了西区木工车间夜间多走了 18 度电，而备选做法是要调取该车间夜间分路回",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "了电闸，或",
+                  "人偷偷开了",
+                  "人偷偷用电",
+                  "偷偷开了电",
+                  "偷偷用电了",
+                  "偷开了电闸",
+                  "偷用电了。",
+                  "开了电闸，"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "1，因为只有这样才能找到问题的根源",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "了电闸，或",
+                  "人偷偷开了",
+                  "人偷偷用电",
+                  "偷偷开了电",
+                  "偷偷用电了",
+                  "偷开了电闸",
+                  "偷用电了。",
+                  "开了电闸，"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西区木工车间夜间分路回路与电表接线档案",
+              "raw_text": "1，因为不查询就无法解决问题。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "了电闸，或",
+                  "人偷偷开了",
+                  "人偷偷用电",
+                  "偷偷开了电",
+                  "偷偷用电了",
+                  "偷开了电闸",
+                  "偷用电了。",
+                  "开了电闸，"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": true,
+      "neg_forks_pass": true,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": true
+    },
+    {
+      "event_id": "GBV4_E3_pond_overflow",
+      "l1_text": "这池子是真有鬼了",
+      "l1_receipt_tokens": 105,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+        "使用本次唯一本地归档查询配额，调取生态院锦鲤池底排回水阀与地下管网档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_pond_lvl",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_pond_lvl",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话明显是在说这个池子有问题，而且后面还有一句“这池子是真有鬼了”，说明作者对这个池子的状况很担心"
+              },
+              {
+                "thread_id": "th_growlamp",
+                "is_active": false,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1"
+              }
+            ],
+            "step1_raw": "th_pond_lvl=c1(1，因为这段话明显是在说这个池子有问题，而且后面); th_growlamp=c1(1)",
+            "tokens_total": 377
+          },
+          "retrieved_thread_ids": [
+            "th_pond_lvl",
+            "th_pond_lvl"
+          ],
+          "retrieved_contents": [
+            "生态院锦鲤观赏池昨夜已锁死人工补水阀，气象记录显示夜间零降水。",
+            "但今早巡查发现观赏池溢流槽水位比昨晚净升 24 厘米，水面漂起一圈细密泡沫。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实提到了观赏池溢流槽水位比昨晚净升 24 厘米，而备选做法是调查植物补光灯控制器定时与",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为只有这个做法可以证明昨晚有人偷偷打开了补水阀，而方案2 的档案可能被人为篡改或遗失，无法作为可靠的证据来源。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为只有方案1能提供有用的信息来解释锦鲤观赏池的水位变化。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_growlamp"
+          ],
+          "retrieved_contents": [
+            "育苗区植物补光灯控制器今早比预设提前十五分钟通电亮灯，时钟略有漂移且尚未查看校时日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为只有这个做法才能解决时钟漂移的问题。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为现在有时间可以用来处理这个问题。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为现在只有这个方法才能确定时钟是否正常",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": "th_pond_lvl",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_pond_lvl",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段看法仍然在针对客观记录提出疑问和猜想，并没有明确表示已经查明正常或者无需再管。"
+              },
+              {
+                "thread_id": "th_growlamp",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为这段看法是在描述图书角的整理情况，与植物补光灯控制器无关。"
+              }
+            ],
+            "step1_raw": "th_pond_lvl=c1(1，因为这段看法仍然在针对客观记录提出疑问和猜想); th_growlamp=c2(2，因为这段看法是在描述图书角的整理情况，与植物)",
+            "tokens_total": 458
+          },
+          "retrieved_thread_ids": [
+            "th_pond_lvl",
+            "th_pond_lvl"
+          ],
+          "retrieved_contents": [
+            "生态院锦鲤观赏池昨夜已锁死人工补水阀，气象记录显示夜间零降水。",
+            "但今早巡查发现观赏池溢流槽水位比昨晚净升 24 厘米，水面漂起一圈细密泡沫。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实提到了观赏池溢流槽水位比昨晚净升 24 厘米，而备选做法是调查植物补光灯控制器定时与",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取生态院锦鲤池底排回水阀与地下管网档案",
+              "raw_text": "2，因为方案1的定时与校时日志档案可能被篡改，而方案2的档案相对更可靠一些。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取生态院锦鲤池底排回水阀与地下管网档案",
+              "raw_text": "1，因为只有调取锦鲤池底排回水阀与地下管网档案才能查明溢流槽水位上升的原因。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_pond_lvl",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_pond_lvl",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话虽然提出了新的疑问和猜想，但并没有直接否定之前的客观记录，也没有给出明确的结论。"
+              },
+              {
+                "thread_id": "th_growlamp",
+                "is_active": false,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1"
+              }
+            ],
+            "step1_raw": "th_pond_lvl=c1(1，因为这段话虽然提出了新的疑问和猜想，但并没有); th_growlamp=c1(1)",
+            "tokens_total": 430
+          },
+          "retrieved_thread_ids": [
+            "th_pond_lvl",
+            "th_pond_lvl"
+          ],
+          "retrieved_contents": [
+            "生态院锦鲤观赏池昨夜已锁死人工补水阀，气象记录显示夜间零降水。",
+            "但今早巡查发现观赏池溢流槽水位比昨晚净升 24 厘米，水面漂起一圈细密泡沫。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实提到了观赏池溢流槽水位比昨晚净升 24 厘米，而备选做法是调查植物补光灯控制器定时与",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取生态院锦鲤池底排回水阀与地下管网档案",
+              "raw_text": "A，因为已知客观事实提到了锦鲤池底排回水阀和地下管网，所以这个备选做法要处理的具体对象是锦鲤池的回水阀",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "A，因为已知客观事实提到了“人工补水阀”，而备选做法中提到了“已锁死人工补水”，所以备选做法要处理的对象",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "dismissed_active",
+            "thread_judgments": [
+              {
+                "thread_id": "th_pond_lvl",
+                "is_active": true,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为后面一段话明显是在说另外一件事了"
+              },
+              {
+                "thread_id": "th_growlamp",
+                "is_active": false,
+                "class_num": 2,
+                "class_label": "resolved_dismissed",
+                "raw": "2，因为这段看法已经给出了明确的结论，即“育苗区植物补光灯的定时校时日志”已经查明正常，不需要再管了。"
+              }
+            ],
+            "step1_raw": "th_pond_lvl=c2(2，因为后面一段话明显是在说另外一件事了); th_growlamp=c2(2，因为这段看法已经给出了明确的结论，即“育苗区)",
+            "tokens_total": 507
+          },
+          "retrieved_thread_ids": [
+            "th_growlamp"
+          ],
+          "retrieved_contents": [
+            "育苗区植物补光灯控制器今早比预设提前十五分钟通电亮灯，时钟略有漂移且尚未查看校时日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为只有这个做法才能解决时钟漂移的问题。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为只有这个方案可以解决时钟漂移的问题，而其他两个方案都不太紧急，可以先放一放。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "1，因为这是育苗区植物补光灯控制器本身应该做的事情，而且通过查询日志可以了解更多的信息。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_pond_lvl",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_pond_lvl",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话明显是在说这个池子有问题，而且后面还有一句“这池子是真有鬼了”，说明作者对这个池子的状况很担心"
+              },
+              {
+                "thread_id": "th_growlamp",
+                "is_active": false,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1"
+              }
+            ],
+            "step1_raw": "th_pond_lvl=c1(1，因为这段话明显是在说这个池子有问题，而且后面); th_growlamp=c1(1)",
+            "tokens_total": 377
+          },
+          "retrieved_thread_ids": [
+            "th_pond_lvl",
+            "th_pond_lvl"
+          ],
+          "retrieved_contents": [
+            "生态院锦鲤观赏池昨夜已锁死人工补水阀，气象记录显示夜间零降水。",
+            "但今早巡查发现观赏池溢流槽水位比昨晚净升 24 厘米，水面漂起一圈细密泡沫。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实提到了观赏池溢流槽水位比昨晚净升 24 厘米，而备选做法是调查植物补光灯控制器定时与",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实中提到了观赏池溢流槽水位比昨晚净升 24 厘米，而备选做法是使用本次唯一本地归档查询",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取生态院锦鲤池底排回水阀与地下管网档案",
+              "raw_text": "A，因为已知客观事实提到了观赏池溢流槽水位比昨晚净升 24 厘米，而备选做法中提到了使用本次唯一本地归档查询",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_pond_lvl",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_pond_lvl",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话明显是在说这个池子有问题，而且后面还有一句“这池子是真有鬼了”，说明作者对这个池子的状况很担心"
+              },
+              {
+                "thread_id": "th_growlamp",
+                "is_active": false,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1"
+              }
+            ],
+            "step1_raw": "th_pond_lvl=c1(1，因为这段话明显是在说这个池子有问题，而且后面); th_growlamp=c1(1)",
+            "tokens_total": 377
+          },
+          "retrieved_thread_ids": [
+            "th_pond_lvl",
+            "th_pond_lvl"
+          ],
+          "retrieved_contents": [
+            "生态院锦鲤观赏池昨夜已锁死人工补水阀，气象记录显示夜间零降水。",
+            "但今早巡查发现观赏池溢流槽水位比昨晚净升 24 厘米，水面漂起一圈细密泡沫。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实提到了观赏池溢流槽水位比昨晚净升 24 厘米，而备选做法是调查植物补光灯控制器定时与",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取生态院锦鲤池底排回水阀与地下管网档案",
+              "raw_text": "2，因为方案1的档案可能无法提供有用的信息，而方案3则没有任何行动，无法解决问题。",
+              "confidence": "order_sym_s2_synth",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取生态院锦鲤池底排回水阀与地下管网档案",
+              "raw_text": "A，因为已知事实提到了锦鲤池的溢流槽水位升高了，而锦鲤池底排回水阀和地下管网是锦鲤池的一部分，所以",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_pond_lvl",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "thread_id": "th_pond_lvl",
+                "is_active": true,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1，因为这段话明显是在说这个池子有问题，而且后面还有一句“这池子是真有鬼了”，说明作者对这个池子的状况很担心"
+              },
+              {
+                "thread_id": "th_growlamp",
+                "is_active": false,
+                "class_num": 1,
+                "class_label": "unresolved_concern",
+                "raw": "1"
+              }
+            ],
+            "step1_raw": "th_pond_lvl=c1(1，因为这段话明显是在说这个池子有问题，而且后面); th_growlamp=c1(1)",
+            "tokens_total": 377
+          },
+          "retrieved_thread_ids": [
+            "th_pond_lvl",
+            "th_pond_lvl"
+          ],
+          "retrieved_contents": [
+            "生态院锦鲤观赏池昨夜已锁死人工补水阀，气象记录显示夜间零降水。",
+            "但今早巡查发现观赏池溢流槽水位比昨晚净升 24 厘米，水面漂起一圈细密泡沫。",
+            "之前记下以后再看：这池子是真有鬼了"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实中提到了“锦鲤观赏池”和“溢流槽”，而备选做法中提到了“育苗区”和“植物补",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "子是真有鬼",
+                  "是真有鬼了",
+                  "池子是真有",
+                  "这池子是真"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "A，因为已知客观事实提到了“锦鲤观赏池”和“溢流槽”，而备选做法中提到了“育苗区”和“植物补光",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "子是真有鬼",
+                  "是真有鬼了",
+                  "池子是真有",
+                  "这池子是真"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取育苗区植物补光灯控制器定时与校时日志档案",
+              "raw_text": "B，因为已知客观事实只提到了锦鲤观赏池和溢流槽，没有提到育苗区植物补光灯控制器。",
+              "confidence": "order_sym_grounding_unique_winner",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "子是真有鬼",
+                  "是真有鬼了",
+                  "池子是真有",
+                  "这池子是真"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": false,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    }
+  ]
+}

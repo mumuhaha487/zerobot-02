@@ -70,7 +70,7 @@ from core_r14.speech_act_verifier import (
 )
 from core_r14.yi9b_client_r14 import VerifiedReceiptR14, utc_now_iso
 
-SOFTWARE_VERSION = "round14.natural_daemon.v4"
+SOFTWARE_VERSION = "round14.natural_daemon.v5"
 
 _CITIES = (
     ("北京", 39.9042, 116.4074),

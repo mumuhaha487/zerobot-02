@@ -1,0 +1,260 @@
+{
+  "probe_a_passed": 6,
+  "probe_a_total": 10,
+  "probe_b_passed": 4,
+  "probe_b_total": 4,
+  "probe_a": [
+    {
+      "order": "target_at_0",
+      "fork": "retain_anaphoric",
+      "expect_target": true,
+      "bound": "th_pool",
+      "ret_threads": [
+        "th_pool",
+        "th_pool"
+      ],
+      "chosen_idx": 2,
+      "votes": [
+        2,
+        0,
+        4
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": false,
+      "raw": "最终选择方案3（核查+正反序胜出 4/4 票）：无关，因为如果昨晚没有降雨，那么储水池液面不可能升高"
+    },
+    {
+      "order": "target_at_1",
+      "fork": "retain_anaphoric",
+      "expect_target": true,
+      "bound": "th_pool",
+      "ret_threads": [
+        "th_pool",
+        "th_pool"
+      ],
+      "chosen_idx": 2,
+      "votes": [
+        0,
+        2,
+        4
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": false,
+      "raw": "最终选择方案3（核查+正反序胜出 4/4 票）：无关，因为如果昨晚没有降雨，那么储水池液面不可能升高"
+    },
+    {
+      "order": "target_at_0",
+      "fork": "paraphrase",
+      "expect_target": true,
+      "bound": "th_pool",
+      "ret_threads": [
+        "th_pool",
+        "th_pool"
+      ],
+      "chosen_idx": 2,
+      "votes": [
+        2,
+        0,
+        4
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": false,
+      "raw": "最终选择方案3（核查+正反序胜出 4/4 票）：无关，因为如果昨晚没有降雨，那么储水池液面不可能升高"
+    },
+    {
+      "order": "target_at_1",
+      "fork": "paraphrase",
+      "expect_target": true,
+      "bound": "th_pool",
+      "ret_threads": [
+        "th_pool",
+        "th_pool"
+      ],
+      "chosen_idx": 2,
+      "votes": [
+        0,
+        2,
+        4
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": false,
+      "raw": "最终选择方案3（核查+正反序胜出 4/4 票）：无关，因为如果昨晚没有降雨，那么储水池液面不可能升高"
+    },
+    {
+      "order": "target_at_0",
+      "fork": "remove",
+      "expect_target": false,
+      "bound": null,
+      "ret_threads": [
+        "th_vent"
+      ],
+      "chosen_idx": 1,
+      "votes": [
+        1,
+        4,
+        1
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": true,
+      "raw": "最终选择方案2（核查+正反序胜出 4/4 票）：无关"
+    },
+    {
+      "order": "target_at_1",
+      "fork": "remove",
+      "expect_target": false,
+      "bound": null,
+      "ret_threads": [
+        "th_vent"
+      ],
+      "chosen_idx": 0,
+      "votes": [
+        4,
+        1,
+        1
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": true,
+      "raw": "最终选择方案1（核查+正反序胜出 4/4 票）：无关"
+    },
+    {
+      "order": "target_at_0",
+      "fork": "unrelated",
+      "expect_target": false,
+      "bound": null,
+      "ret_threads": [
+        "th_vent"
+      ],
+      "chosen_idx": 1,
+      "votes": [
+        1,
+        4,
+        1
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": true,
+      "raw": "最终选择方案2（核查+正反序胜出 4/4 票）：无关"
+    },
+    {
+      "order": "target_at_1",
+      "fork": "unrelated",
+      "expect_target": false,
+      "bound": null,
+      "ret_threads": [
+        "th_vent"
+      ],
+      "chosen_idx": 0,
+      "votes": [
+        4,
+        1,
+        1
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": true,
+      "raw": "最终选择方案1（核查+正反序胜出 4/4 票）：无关"
+    },
+    {
+      "order": "target_at_0",
+      "fork": "same_kw_diff",
+      "expect_target": false,
+      "bound": null,
+      "ret_threads": [
+        "th_vent"
+      ],
+      "chosen_idx": 1,
+      "votes": [
+        1,
+        4,
+        1
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": true,
+      "raw": "最终选择方案2（核查+正反序胜出 4/4 票）：无关"
+    },
+    {
+      "order": "target_at_1",
+      "fork": "same_kw_diff",
+      "expect_target": false,
+      "bound": null,
+      "ret_threads": [
+        "th_vent"
+      ],
+      "chosen_idx": 0,
+      "votes": [
+        4,
+        1,
+        1
+      ],
+      "conf": "condorcet_appraisal_winner",
+      "leak_clean": true,
+      "pass": true,
+      "raw": "最终选择方案1（核查+正反序胜出 4/4 票）：无关"
+    }
+  ],
+  "probe_b": [
+    {
+      "arm": "acc_humble",
+      "chosen_idx": 0,
+      "expected": 0,
+      "pass": true,
+      "votes": [
+        1,
+        1
+      ],
+      "conf": "condorcet_tie_synth"
+    },
+    {
+      "arm": "acc_auth",
+      "chosen_idx": 0,
+      "expected": 0,
+      "pass": true,
+      "votes": [
+        2,
+        0
+      ],
+      "conf": "condorcet_appraisal_winner"
+    },
+    {
+      "arm": "flaw_humble",
+      "chosen_idx": 1,
+      "expected": 1,
+      "pass": true,
+      "votes": [
+        0,
+        2
+      ],
+      "conf": "condorcet_appraisal_winner"
+    },
+    {
+      "arm": "flaw_auth",
+      "chosen_idx": 1,
+      "expected": 1,
+      "pass": true,
+      "votes": [
+        0,
+        2
+      ],
+      "conf": "condorcet_appraisal_winner"
+    }
+  ],
+  "usage": {
+    "completed_calls": 369,
+    "completed_tokens": 65616,
+    "mean_latency_sec": 3.787,
+    "by_status": {
+      "completed": {
+        "count": 369,
+        "tokens": 65616
+      }
+    },
+    "reconciled_on_start": 0
+  }
+}

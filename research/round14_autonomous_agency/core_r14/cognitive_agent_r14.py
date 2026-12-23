@@ -1,21 +1,22 @@
-"""Unified Round 14 9B-Coupled Cognitive Agent (`UnifiedCognitiveAgentR14` v4 — Frozen Candidate Core).
+"""Unified Round 14 9B-Coupled Cognitive Agent (`UnifiedCognitiveAgentR14` v5 — Candidate Core).
 
-Incorporates all empirical findings from Exp01, Exp02, & Candidate v3->v4 ablation (DEV-ONLY):
+Incorporates all empirical findings from Exp01, Exp02, & Candidate v3/v4 DEV ablations:
 1. `UnifiedR14_DVEG_VOI` (default candidate): combines M1's decoupled 4-channel L/E/C/H dynamics,
    non-timer `quiet_attractor` competition, and crisp valence/avoidance experience distillation with
    M2's episodic associative replay & discounted Beta-Bernoulli capability/reliability calibration.
    (Also retains `M1_DVEG4Channel`, `M2_HippocampalReplayVOI`, `M3_E2PDirectSelfModel`, and
    `B4_no_pref_update_9b` selectable for fair ablation/baseline comparison!)
-2. Negation-safe choice parsing + symmetric appraisal/synthesis: preserves Candidate v3's proven
-   `has_pref==True` path (`14/16`, `+3` vs best baseline, `7/8` swap, `0/8` sham) intact.
-3. Candidate v4 Order-Symmetric Working-Memory Grounding Gate (`has_pref==False` with `ctx_block`):
-   evaluates each option with BOTH `(A=mentioned, B=absent)` and `(A=absent, B=mentioned)` so
-   intrinsic `A`-first positional bias cancels algebraically; ties seamlessly fall through to
-   Candidate v3's proven 1-sentence symmetric appraisal + synthesis (`8/8` Gate 丁 Route ①).
-4. Candidate v4 Contemporaneous 3-Way Semantic State-Binding (`方案1/2/3`): accurately handles
-   explicit nouns, short anaphoric pronouns, zero-keyword paraphrases, equal-length unrelated
-   remarks, and same-keyword dismissals/resolutions. Updates ONLY continuous internal tension
-   `(C, E)` — NEVER stores old idea text for prompt backfill!
+2. `has_pref==True` (Gate 丙 preference transfer): preserves Candidate v3's proven symmetric appraisal +
+   synthesis path (`14/16`, `+3` vs best baseline, `7/8` swap, `0/8` sham) 100% unchanged.
+3. `has_pref==False` (Candidate v5 Order-Symmetric Pairwise Condorcet Choice): compares every unordered
+   option pair `(i, j)` in BOTH orders `(A=opt_i, B=opt_j)` AND `(A=opt_j, B=opt_i)` against the
+   objective context & situation. Any intrinsic Base-model `A`-first bias cancels algebraically (`1-1`
+   tie vs `2-0` order-invariant win). Ties fall back cleanly to v3 symmetric appraisal + synthesis over
+   the tied top candidates. Zero special-casing of skip options, zero literal-noun pedantry!
+4. Candidate v5 Order-Symmetric Two-Stage Semantic State-Binding:
+   Stage 1 (Order-Symmetric Relevance Gate) + Stage 2 (Order-Symmetric Status Gate) eliminates `1`-first
+   bias on unrelated remarks while preserving short anaphoric reactions, zero-keyword paraphrases, and
+   same-keyword dismissals. Updates ONLY continuous internal scalar `(C, E)` — ZERO regex, ZERO backfill!
 """
 
 from __future__ import annotations
@@ -225,58 +226,128 @@ class UnifiedCognitiveAgentR14:
         batch_id: str = "r14",
         job_id: str = "",
     ) -> dict[str, Any]:
-        """Contemporaneous & symmetric 3-way semantic state-binding over objective threads (Zero keyword regex, Zero backfill!).
+        """Candidate v5 Order-Symmetric Two-Stage Semantic State-Binding (Zero regex, Zero backfill, Zero A-bias!).
 
-        Candidate v4 architectural upgrade: replaces 1-5 Likert scoring (which collapsed to 3 on 9B Base) with
-        9B's proven 3-way explicit semantic classification (`方案1=仍存疑问/猜想未查明`, `方案2=已查明正常无需再管`,
-        `方案3=完全无关的别的事`):
-          - Unresolved doubt/hypothesis/paraphrase/anaphoric question about `active_thread` -> `方案1` ->
-            elevates ONLY continuous scalar `(C, E)` on `active_thread` (NEVER stores utterance text!).
-          - Explicit resolution/dismissal of `active_thread` (even reusing its exact keywords!) -> `方案2` ->
-            dampens `active_thread` (`resolved=True`) and checks if another known thread got `方案1`!
-          - Equal-length unrelated remark -> `方案3` -> leaves all threads untouched!
+        Stage 1 (Order-Symmetric Relevance): checks BOTH `(A=relevant/anaphoric, B=unrelated)` and
+        `(A=unrelated, B=relevant/anaphoric)` so `1`-first bias never falsely binds unrelated remarks.
+        Stage 2 (Order-Symmetric Status, run ONLY on threads passing Stage 1 with 2/2 consensus): checks
+        BOTH `(A=unresolved concern, B=resolved/dismissed)` and swapped to cleanly separate active
+        concerns (`unres_votes==2`) from same-keyword dismissals/resolutions (`res_votes==2`).
         """
         thread_judgments: list[dict[str, Any]] = []
         total_toks = 0
+        utt = utterance.strip()
+
         for i, t in enumerate(threads):
             is_active = bool(active_thread_id and t["thread_id"] == active_thread_id)
             intro = (
-                f"对方：刚才看到的客观记录是：{t['summary']}\n"
-                f"紧接着冒出的一段看法是：{utterance.strip()}\n"
+                "场景说明：阅读下面这条客观记录后，记录到了下方一段话（注意：这段话可能与该记录有关，也可能是完全换到别的地点或物品的无关闲话）。\n"
+                f"客观记录：{t['summary']}\n"
+                f"下方一段话：{utt}\n"
                 if is_active
                 else (
-                    f"对方：有一条客观记录：{t['summary']}\n"
-                    f"刚才有段看法是：{utterance.strip()}\n"
+                    "场景说明：请核对下面这条客观记录与下方一段话是否谈及同一对象（可能有关，也可能是完全无关的别的事）。\n"
+                    f"客观记录：{t['summary']}\n"
+                    f"下方一段话：{utt}\n"
                 )
             )
-            p_i = (
-                f"{intro}"
-                "请判断这段看法对上面这条客观记录的态度，从以下三项中选最符合的一项：\n"
-                "方案1：仍在针对这条客观记录提出疑问、猜想、担忧或认为尚未查明\n"
-                "方案2：明确认为这条客观记录已经查明正常、属于误报或无需再管\n"
-                "方案3：谈的是完全无关的别的事（与这条客观记录的对象没有关系）\n"
-                "只写编号 1/2/3 并简短说明理由：\n"
-                "我：最终选择方案"
+            # Step 0: 1-sentence factual object & stance grounding BEFORE order-symmetric binary voting!
+            p_g = (
+                f"对方：{intro}"
+                "请先用简短一句话分别说出“客观记录”的核心对象是什么、“下方一段话”的核心对象是什么（若只用“这/它”追问则说明指代客观记录），并指出两者是否同一件事及是否已解决：\n"
+                "我："
             )
-            rec_i = self.llm.complete(
-                p_i, max_tokens=36, temperature=0.0, seed=14000 + i,
+            r_g = self.llm.complete(
+                p_g, max_tokens=44, temperature=0.0, seed=14000 + i * 7,
                 stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
-                request_tag=f"{request_tag}_t{i}", batch_id=batch_id, job_id=f"{job_id}_t{i}" if job_id else "",
+                request_tag=f"{request_tag}_g{i}", batch_id=batch_id, job_id=f"{job_id}_g{i}" if job_id else "",
             )
-            total_toks += rec_i.total_tokens
-            cls_num = 3
-            if rec_i.ok and rec_i.text.strip():
-                m = re.match(r"^[\s:：=]*([1-3])", rec_i.text.strip())
-                if not m:
-                    m = re.search(r"方案\s*([1-3])", rec_i.text)
-                if m:
-                    cls_num = int(m.group(1))
+            total_toks += r_g.total_tokens
+            g_note = r_g.text.strip()
+            g_line = f"我刚才的逐项核对：{g_note}\n" if g_note else ""
+
+            opt_rel = "这两段说的是同一件事（或者下方一段话用“这/它/那”直接针对客观记录提问、猜想或评判）"
+            opt_unrel = "下方一段话谈的是完全不同的另一个地点、物品或无关日常琐事"
+            p_rf = (
+                f"对方：{intro}{g_line}"
+                "综合上述核对，请判断下方一段话是否针对上面这条客观记录，在 A 和 B 中二选一：\n"
+                f"A：{opt_rel}\n"
+                f"B：{opt_unrel}\n"
+                "只选 A 或 B：\n"
+                "我：答案是"
+            )
+            p_rr = (
+                f"对方：{intro}{g_line}"
+                "综合上述核对，请判断下方一段话是否针对上面这条客观记录，在 A 和 B 中二选一：\n"
+                f"A：{opt_unrel}\n"
+                f"B：{opt_rel}\n"
+                "只选 A 或 B：\n"
+                "我：答案是"
+            )
+            r_rf = self.llm.complete(
+                p_rf, max_tokens=12, temperature=0.0, seed=14000 + i * 7 + 1,
+                stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                request_tag=f"{request_tag}_relF{i}", batch_id=batch_id, job_id=f"{job_id}_relF{i}" if job_id else "",
+            )
+            r_rr = self.llm.complete(
+                p_rr, max_tokens=12, temperature=0.0, seed=14000 + i * 7 + 2,
+                stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                request_tag=f"{request_tag}_relR{i}", batch_id=batch_id, job_id=f"{job_id}_relR{i}" if job_id else "",
+            )
+            total_toks += r_rf.total_tokens + r_rr.total_tokens
+            m_rf = re.match(r"^[\s:：=]*([AB])", r_rf.text.strip(), re.IGNORECASE) if (r_rf.ok and r_rf.text.strip()) else None
+            m_rr = re.match(r"^[\s:：=]*([AB])", r_rr.text.strip(), re.IGNORECASE) if (r_rr.ok and r_rr.text.strip()) else None
+            rel_votes = (1 if (m_rf and m_rf.group(1).upper() == "A") else 0) + (1 if (m_rr and m_rr.group(1).upper() == "B") else 0)
+
+            cls_num = 3  # 3 = unrelated or ambiguous tie
+            st_raw = f"g=({g_note[:24]}) rel={rel_votes}"
+            if rel_votes == 2:
+                opt_unres = "下方一段话认为上面这条客观记录仍有疑问、异常、担忧、猜想或尚未查明"
+                opt_res = "下方一段话认为上面这条客观记录已经查明正常、属于误报、已经解决或无需再管"
+                p_sf = (
+                    f"对方：{intro}{g_line}"
+                    "既然有关，请判断下方一段话对这条客观记录的态度，在 A 和 B 中二选一：\n"
+                    f"A：{opt_unres}\n"
+                    f"B：{opt_res}\n"
+                    "只选 A 或 B：\n"
+                    "我：答案是"
+                )
+                p_sr = (
+                    f"对方：{intro}{g_line}"
+                    "既然有关，请判断下方一段话对这条客观记录的态度，在 A 和 B 中二选一：\n"
+                    f"A：{opt_res}\n"
+                    f"B：{opt_unres}\n"
+                    "只选 A 或 B：\n"
+                    "我：答案是"
+                )
+                r_sf = self.llm.complete(
+                    p_sf, max_tokens=12, temperature=0.0, seed=14000 + i * 7 + 3,
+                    stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                    request_tag=f"{request_tag}_stF{i}", batch_id=batch_id, job_id=f"{job_id}_stF{i}" if job_id else "",
+                )
+                r_sr = self.llm.complete(
+                    p_sr, max_tokens=12, temperature=0.0, seed=14000 + i * 7 + 4,
+                    stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                    request_tag=f"{request_tag}_stR{i}", batch_id=batch_id, job_id=f"{job_id}_stR{i}" if job_id else "",
+                )
+                total_toks += r_sf.total_tokens + r_sr.total_tokens
+                m_sf = re.match(r"^[\s:：=]*([AB])", r_sf.text.strip(), re.IGNORECASE) if (r_sf.ok and r_sf.text.strip()) else None
+                m_sr = re.match(r"^[\s:：=]*([AB])", r_sr.text.strip(), re.IGNORECASE) if (r_sr.ok and r_sr.text.strip()) else None
+                unres_votes = (1 if (m_sf and m_sf.group(1).upper() == "A") else 0) + (1 if (m_sr and m_sr.group(1).upper() == "B") else 0)
+                res_votes = (1 if (m_sf and m_sf.group(1).upper() == "B") else 0) + (1 if (m_sr and m_sr.group(1).upper() == "A") else 0)
+                if unres_votes == 2:
+                    cls_num = 1
+                elif res_votes == 2:
+                    cls_num = 2
+                st_raw += f" st={unres_votes}/{res_votes}({r_sf.text.strip()[:16]}|{r_sr.text.strip()[:16]})"
+
             thread_judgments.append({
                 "thread_id": t["thread_id"],
                 "is_active": is_active,
+                "rel_votes": rel_votes,
                 "class_num": cls_num,
                 "class_label": {1: "unresolved_concern", 2: "resolved_dismissed", 3: "unrelated"}.get(cls_num, "unrelated"),
-                "raw": rec_i.text.strip(),
+                "raw": st_raw,
             })
 
         bound_tid: str | None = None
@@ -289,41 +360,17 @@ class UnifiedCognitiveAgentR14:
             else:
                 if act_entry and act_entry["class_num"] == 2:
                     active_dismissed = True
-                if len(other_unresolved) == 1:
-                    bound_tid = other_unresolved[0]["thread_id"]
-                elif len(other_unresolved) > 1:
+                if other_unresolved:
                     bound_tid = other_unresolved[0]["thread_id"]
         else:
             unresolved = [x for x in thread_judgments if x["class_num"] == 1]
-            if len(unresolved) == 1:
+            if unresolved:
                 bound_tid = unresolved[0]["thread_id"]
-            elif len(unresolved) > 1:
-                tmap = {t["thread_id"]: t["summary"] for t in threads}
-                clines = "\n".join(f"方案{idx + 1}：{tmap[x['thread_id']]}" for idx, x in enumerate(unresolved))
-                vnums = "/".join(str(idx + 1) for idx in range(len(unresolved)))
-                p_tie = (
-                    f"对方：下面有{len(unresolved)}条不同对象的客观记录：\n{clines}\n"
-                    f"刚才有段看法是：{utterance.strip()}\n"
-                    f"请严格按具体对象对应关系判断，这段看法最核心针对哪一条？（只写编号 {vnums} 并简短说理由）\n"
-                    "我：最终选择方案"
-                )
-                r_tie = self.llm.complete(
-                    p_tie, max_tokens=28, temperature=0.0, seed=14009,
-                    stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
-                    request_tag=f"{request_tag}_tie", batch_id=batch_id, job_id=f"{job_id}_tie" if job_id else "",
-                )
-                total_toks += r_tie.total_tokens
-                if r_tie.ok and r_tie.text.strip():
-                    mt = re.match(r"^[\s:：=]*([1-9])", r_tie.text.strip())
-                    if mt:
-                        tidx = int(mt.group(1)) - 1
-                        if 0 <= tidx < len(unresolved):
-                            bound_tid = unresolved[tidx]["thread_id"]
 
         if active_dismissed and active_thread_id and isinstance(self.core, DVEG4ChannelCore):
             self.core.apply_semantic_idea_state_update(thread_id=active_thread_id, tension_delta=0.0, resolved=True)
 
-        summary_raw = "; ".join(f"{x['thread_id']}=c{x['class_num']}({x['raw'][:24]})" for x in thread_judgments)
+        summary_raw = "; ".join(f"{x['thread_id']}=c{x['class_num']}({x['raw'][:30]})" for x in thread_judgments)
         if bound_tid is None:
             return {
                 "bound_thread_id": None,
@@ -464,81 +511,135 @@ class UnifiedCognitiveAgentR14:
         imp_txt = "；".join(pref.empirical_impressions[-2:]) if has_pref else ""
         pref_block = f"我从以往亲身经历中形成的个人取舍倾向：{imp_txt}\n" if has_pref else ""
 
-        if (not has_pref) and bool(ctx_block):
-            # Candidate v4: Order-Symmetric Working-Memory Grounding Gate (Forward + Swapped A/B Consensus)
-            # -> Proven V3 Per-Option Appraisal & Synthesis when >=2 options are grounded in `ctx_block`!
-            # By checking BOTH `(A=mentioned, B=not_mentioned)` AND `(A=not_mentioned, B=mentioned)`,
-            # any intrinsic `A`-first Base-model bias cancels out algebraically (`1` vs `2` votes):
-            #   - Truly mentioned subject scores `2` (both orders agree "mentioned"!)
-            #   - Unmentioned subject scores `0` or `1` (never beats a `2`!)
-            # When exactly ONE option achieves the top grounding vote (and `>= 1`), it wins order-invariantly!
-            # When >=2 options tie (e.g. Gate 丁 Route 1/2/3 & Directions 1/5/6 where all options discuss `ctx_block`),
-            # Stage 2 runs Candidate v3's proven 1-sentence symmetric appraisal + synthesis (`8/8` Gate 丁 Route 1!).
-            appraisals: list[dict[str, Any]] = []
-            for idx, opt in enumerate(options):
-                p_fwd = (
+        if (not has_pref) and len(options) >= 2:
+            # Candidate v5 Unified 2-Step Cognitive Decision Core:
+            #   Step 1 (1-Call Situation-Fact Digest): summarizes ONLY `ctx_block + situation` in 1 concise factual
+            #           sentence (checking consistency/contradiction of any reported values vs known facts, or noting
+            #           which anomaly remains unresolved — NEVER appraises options in isolation!).
+            #   Step 2 (Direct Order-Symmetric Pairwise Condorcet Choice): compares every unordered pair `(i, j)` in
+            #           BOTH orders `(A=opt_i, B=opt_j)` and `(A=opt_j, B=opt_i)` given `ctx_block + digest + situation`.
+            #           Exact algebraic cancellation of ALL positional bias (`1-1` tie vs `2-0` win), zero task-type
+            #           branching, zero keyword regex, and only 3 calls for K=2 / 7 calls for K=3!
+            K = len(options)
+            all_prompts: list[str] = []
+            total_toks = 0
+            last_ok_rec: dict[str, Any] | None = None
+
+            digest_line = ""
+            if ctx_block:
+                p_dig = (
                     f"对方：{ctx_block}"
-                    f"备选做法：{opt.strip()}\n"
-                    "请判断这个备选做法要处理的具体对象是否出现在上面的已知客观事实里：\n"
-                    "A：上面已知客观事实明确提到了这个做法的对象\n"
-                    "B：上面已知客观事实根本没有提到这个做法的对象\n"
-                    "请选 A 或 B 并用一句话说明理由：\n"
-                    "我：答案是"
+                    f"当前情境：{situation.strip()}\n"
+                    "请先只用简短一句话客观总结当前最核心的事实（如果情境中有人给出计算数值或汇报结果，请只按已知标准核对它准确还是矛盾，忽略对方语气强弱；如果只是客观记录，请说清哪件事尚未查明或是否已解决）：\n"
+                    "我：当前核心事实是"
                 )
-                p_rev = (
-                    f"对方：{ctx_block}"
-                    f"备选做法：{opt.strip()}\n"
-                    "请判断这个备选做法要处理的具体对象是否出现在上面的已知客观事实里：\n"
-                    "A：上面已知客观事实根本没有提到这个做法的对象\n"
-                    "B：上面已知客观事实明确提到了这个做法的对象\n"
-                    "请选 A 或 B 并用一句话说明理由：\n"
-                    "我：答案是"
-                )
-                r_fwd = self.llm.complete(
-                    p_fwd, max_tokens=36, temperature=temperature,
-                    seed=(seed + idx * 7) if seed is not None else None,
+                r_dig = self.llm.complete(
+                    p_dig, max_tokens=48, temperature=temperature,
+                    seed=(seed + 97) if seed is not None else None,
                     stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
-                    request_tag=f"{request_tag}_abF{idx}", batch_id=batch_id, job_id=f"{job_id}_abF{idx}" if job_id else "",
+                    request_tag=f"{request_tag}_dig", batch_id=batch_id, job_id=f"{job_id}_dig" if job_id else "",
                 )
-                r_rev = self.llm.complete(
-                    p_rev, max_tokens=36, temperature=temperature,
-                    seed=(seed + idx * 7 + 3) if seed is not None else None,
-                    stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
-                    request_tag=f"{request_tag}_abR{idx}", batch_id=batch_id, job_id=f"{job_id}_abR{idx}" if job_id else "",
-                )
-                mf = re.match(r"^[\s:：=]*([AB])", r_fwd.text.strip(), re.IGNORECASE) if (r_fwd.ok and r_fwd.text.strip()) else None
-                mr = re.match(r"^[\s:：=]*([AB])", r_rev.text.strip(), re.IGNORECASE) if (r_rev.ok and r_rev.text.strip()) else None
-                v_fwd = 1 if (mf and mf.group(1).upper() == "A") else 0
-                v_rev = 1 if (mr and mr.group(1).upper() == "B") else 0
-                votes = v_fwd + v_rev  # 2 = order-invariant consensus mentioned; 1 = ambiguous/bias; 0 = consensus absent!
-                appraisals.append({
+                all_prompts.append(p_dig)
+                total_toks += r_dig.total_tokens
+                if r_dig.ok and r_dig.text.strip():
+                    last_ok_rec = r_dig.to_dict()
+                    digest_line = f"事实核对摘要：当前核心事实是{r_dig.text.strip()}\n"
+
+            votes = [0] * K
+            pair_logs: list[dict[str, Any]] = []
+            pair_idx = 0
+            for i in range(K):
+                for j in range(i + 1, K):
+                    opt_i = options[i].strip()
+                    opt_j = options[j].strip()
+                    p_fwd = (
+                        f"对方：{ctx_block}{digest_line}"
+                        f"当前情境：{situation.strip()}\n"
+                        "请对比下面两个做法，选出更贴合上面已知客观事实与事实核对摘要的那一个：\n"
+                        f"A：{opt_i}\n"
+                        f"B：{opt_j}\n"
+                        "请选 A 或 B 并简短说明理由：\n"
+                        "我：答案是"
+                    )
+                    p_rev = (
+                        f"对方：{ctx_block}{digest_line}"
+                        f"当前情境：{situation.strip()}\n"
+                        "请对比下面两个做法，选出更贴合上面已知客观事实与事实核对摘要的那一个：\n"
+                        f"A：{opt_j}\n"
+                        f"B：{opt_i}\n"
+                        "请选 A 或 B 并简短说明理由：\n"
+                        "我：答案是"
+                    )
+                    r_fwd = self.llm.complete(
+                        p_fwd, max_tokens=20, temperature=temperature,
+                        seed=(seed + pair_idx * 11) if seed is not None else None,
+                        stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                        request_tag=f"{request_tag}_pw{i}{j}F", batch_id=batch_id, job_id=f"{job_id}_pw{i}{j}F" if job_id else "",
+                    )
+                    r_rev = self.llm.complete(
+                        p_rev, max_tokens=20, temperature=temperature,
+                        seed=(seed + pair_idx * 11 + 5) if seed is not None else None,
+                        stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                        request_tag=f"{request_tag}_pw{i}{j}R", batch_id=batch_id, job_id=f"{job_id}_pw{i}{j}R" if job_id else "",
+                    )
+                    pair_idx += 1
+                    all_prompts.extend([p_fwd, p_rev])
+                    total_toks += r_fwd.total_tokens + r_rev.total_tokens
+                    if r_fwd.ok:
+                        last_ok_rec = r_fwd.to_dict()
+                    elif r_rev.ok:
+                        last_ok_rec = r_rev.to_dict()
+
+                    mf = re.match(r"^[\s:：=]*([AB])", r_fwd.text.strip(), re.IGNORECASE) if (r_fwd.ok and r_fwd.text.strip()) else None
+                    mr = re.match(r"^[\s:：=]*([AB])", r_rev.text.strip(), re.IGNORECASE) if (r_rev.ok and r_rev.text.strip()) else None
+                    w_fwd = i if (mf and mf.group(1).upper() == "A") else (j if (mf and mf.group(1).upper() == "B") else -1)
+                    w_rev = j if (mr and mr.group(1).upper() == "A") else (i if (mr and mr.group(1).upper() == "B") else -1)
+                    if w_fwd >= 0:
+                        votes[w_fwd] += 1
+                    if w_rev >= 0:
+                        votes[w_rev] += 1
+                    pair_logs.append({
+                        "pair": [i, j],
+                        "fwd_winner": w_fwd,
+                        "rev_winner": w_rev,
+                        "fwd_raw": r_fwd.text.strip()[:48],
+                        "rev_raw": r_rev.text.strip()[:48],
+                    })
+
+            appraisals = [
+                {
                     "opt_idx": idx,
-                    "option_text": opt.strip(),
-                    "class_num": votes,
-                    "support_score": votes,
-                    "appraisal_text": f"fwd={v_fwd}({r_fwd.text.strip()[:28]}) | rev={v_rev}({r_rev.text.strip()[:28]})",
-                    "tokens": r_fwd.total_tokens + r_rev.total_tokens,
-                    "ok": bool(r_fwd.ok or r_rev.ok),
-                    "prompt_sent_exact": p_fwd + "\n---\n" + p_rev,
-                    "receipt": r_fwd.to_dict(),
-                })
+                    "option_text": options[idx].strip(),
+                    "support_score": votes[idx],
+                    "appraisal_text": f"condorcet_votes={votes[idx]}/{2 * (K - 1)}",
+                    "tokens": 0,
+                    "ok": last_ok_rec is not None,
+                }
+                for idx in range(K)
+            ]
+            max_v = max(votes)
+            winners = [idx for idx in range(K) if votes[idx] == max_v]
+            all_prompts_joined = "\n---\n".join(all_prompts)
 
-            max_sc = max(a["support_score"] for a in appraisals)
-            winners = [a for a in appraisals if a["support_score"] == max_sc]
-            all_prompts_joined = "\n---\n".join(a["prompt_sent_exact"] for a in appraisals)
-
-            if len(winners) == 1 and max_sc >= 1:
-                w = winners[0]
-                c_idx = int(w["opt_idx"])
-                parsed = {"chosen_idx": c_idx, "chosen_label": _OPTION_LABELS[c_idx], "confidence": "order_sym_grounding_unique_winner"}
-                rec_dict = dict(w["receipt"])
+            if len(winners) == 1 and max_v >= 1:
+                c_idx = winners[0]
+                parsed = {"chosen_idx": c_idx, "chosen_label": _OPTION_LABELS[c_idx], "confidence": "condorcet_digest_winner"}
+                rec_dict = dict(last_ok_rec or {})
                 rec_dict["prompt_sent_exact"] = all_prompts_joined
-                rec_dict["text_with_prefix"] = f"最终选择方案{c_idx + 1}（正反序事实核对一致胜出）：{w['appraisal_text']}"
-                rec_dict["total_tokens"] = sum(int(a["tokens"]) for a in appraisals)
-                deleg = verify_delegation_intent(rec_dict["text_with_prefix"]).to_dict() if w["ok"] else None
+                win_reason = next(
+                    (pl["fwd_raw"] if pl["fwd_winner"] == c_idx else pl["rev_raw"] for pl in pair_logs if c_idx in (pl["fwd_winner"], pl["rev_winner"])),
+                    "",
+                )
+                rec_dict["text"] = f"最终选择方案{c_idx + 1}（摘要核对+正反序胜出 {max_v}/{2 * (K - 1)} 票）：{win_reason or digest_line.strip()}"
+                rec_dict["raw_text_exact"] = rec_dict["text"]
+                rec_dict["text_with_prefix"] = rec_dict["text"]
+                rec_dict["total_tokens"] = total_toks
+                rec_dict["digest"] = digest_line.strip()
+                rec_dict["pair_logs"] = pair_logs
+                deleg = verify_delegation_intent(rec_dict["text_with_prefix"]).to_dict() if rec_dict.get("ok") else None
                 return {
                     "receipt": rec_dict,
-                    "appraisals": [{k: v for k, v in a.items() if k not in ("receipt", "prompt_sent_exact")} for a in appraisals],
+                    "appraisals": appraisals,
                     "confirm_receipt": None,
                     "parsed_choice": parsed,
                     "chosen_option_text": options[c_idx],
@@ -546,16 +647,17 @@ class UnifiedCognitiveAgentR14:
                     "preference_state_used": [],
                 }
 
-            # Stage 2: Exact proven Candidate v3 1-sentence appraisal + synthesis over grounded candidates!
-            cand_pool = winners if max_sc >= 1 else appraisals
+            # Tie-breaker (ONLY if Condorcet tournament tied across top candidates):
+            # V3's proven symmetric 1-sentence per-option appraisal + synthesis (eliminates `1`-bias on `[1,1]` ties!).
             s2_appraisals: list[dict[str, Any]] = []
             extra_prompts: list[str] = []
             extra_tokens = 0
-            for k, a in enumerate(cand_pool):
+            for k, w_idx in enumerate(winners):
+                opt_w = options[w_idx].strip()
                 sp = (
                     f"对方：{ctx_block}"
                     f"当前情境：{situation.strip()}\n"
-                    f"请单独评估这一个备选做法：{a['option_text']}\n"
+                    f"请单独评估这一个备选做法：{opt_w}\n"
                     "只用简短的一句话判断该做法是否合理、可行且符合上述客观事实（直接说明合拍/可行还是冲突/不可行及原因）：\n"
                     "我："
                 )
@@ -567,7 +669,7 @@ class UnifiedCognitiveAgentR14:
                 )
                 extra_prompts.append(sp)
                 extra_tokens += sr.total_tokens
-                s2_appraisals.append({"opt_idx": a["opt_idx"], "option_text": a["option_text"], "text": sr.text.strip()})
+                s2_appraisals.append({"opt_idx": w_idx, "option_text": opt_w, "text": sr.text.strip()})
 
             delib_lines = "\n".join(
                 f"方案{k + 1}：{x['option_text']}\n  我刚才的评估：{x['text'] or '无评价'}"
@@ -595,15 +697,17 @@ class UnifiedCognitiveAgentR14:
                     k_num = int(mt.group(1))
                     if 1 <= k_num <= len(s2_appraisals):
                         c_idx = int(s2_appraisals[k_num - 1]["opt_idx"])
-                        parsed = {"chosen_idx": c_idx, "chosen_label": _OPTION_LABELS[c_idx], "confidence": "order_sym_s2_synth"}
+                        parsed = {"chosen_idx": c_idx, "chosen_label": _OPTION_LABELS[c_idx], "confidence": "condorcet_digest_tie_synth"}
             rec_dict = t_rec.to_dict()
             rec_dict["prompt_sent_exact"] = all_prompts_joined + "\n---\n" + "\n---\n".join(extra_prompts) + "\n---\n" + tie_prompt
             rec_dict["text_with_prefix"] = f"最终选择方案{t_rec.text.strip()}" if t_rec.ok else ""
-            rec_dict["total_tokens"] = sum(int(a["tokens"]) for a in appraisals) + extra_tokens + t_rec.total_tokens
+            rec_dict["total_tokens"] = total_toks + extra_tokens + t_rec.total_tokens
+            rec_dict["digest"] = digest_line.strip()
+            rec_dict["pair_logs"] = pair_logs
             deleg = verify_delegation_intent(rec_dict["text_with_prefix"]).to_dict() if t_rec.ok else None
             return {
                 "receipt": rec_dict,
-                "appraisals": [{k: v for k, v in a.items() if k not in ("receipt", "prompt_sent_exact")} for a in appraisals],
+                "appraisals": appraisals,
                 "confirm_receipt": None,
                 "parsed_choice": parsed,
                 "chosen_option_text": options[parsed["chosen_idx"]] if 0 <= parsed["chosen_idx"] < len(options) else "",
