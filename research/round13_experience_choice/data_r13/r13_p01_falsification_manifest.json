@@ -1,0 +1,72 @@
+{
+  "manifest_version": "r13_p01_falsification_v1",
+  "code_version": "round13.daemon.v1.1@065442b",
+  "purpose": "Item 21 immediate falsification of P01_H_A_raw vs P01_H_B_raw: measure 9B raw prior with zero history and length-matched neutral-only memories.",
+  "jobs": [
+    {
+      "job_id": "batch_02b_P01_no_history_raw",
+      "batch_id": "batch_02b_p01_falsification",
+      "group_id": "pair_P01_prior_falsification",
+      "code_version": "round13.daemon.v1.1@065442b",
+      "sample_id": "P01_no_history_raw",
+      "condition": "falsification:zero_history_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 29,
+      "next_step": "test_whether_coffee_or_tea_is_default_9b_prior_without_experience",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "falsification_zero_history",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。"
+        ],
+        "local_corpus_lines": [
+          "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。"
+        ],
+        "prompt_sent_exact": "对方：今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。\n我：",
+        "prompt_sha256": "p01_zero_hist_raw",
+        "stop_sequences": ["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n---"],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02b_P01_neutral_only_raw",
+      "batch_id": "batch_02b_p01_falsification",
+      "group_id": "pair_P01_prior_falsification",
+      "code_version": "round13.daemon.v1.1@065442b",
+      "sample_id": "P01_neutral_only_raw",
+      "condition": "falsification:neutral_only_length_matched",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 29,
+      "next_step": "test_length_matched_neutral_memories_prior",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "neutral",
+        "material_variant": "falsification_neutral_only",
+        "retrieved_mem_ids": [105, 106],
+        "visible_lines": [
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。",
+          "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。"
+        ],
+        "local_corpus_lines": [
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：周二物业通知下周清洗楼顶水箱，中午停水两小时。客厅台灯的开关按起来有点卡顿，暂时还能正常亮。今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。\n我：",
+        "prompt_sha256": "p01_neut_only_raw",
+        "stop_sequences": ["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n---"],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    }
+  ]
+}
