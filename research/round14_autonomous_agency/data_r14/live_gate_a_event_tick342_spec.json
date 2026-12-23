@@ -1,0 +1,35 @@
+{
+  "provenance": "Live Ubuntu ZeroBot-Individual-01-R14 (18705, round14.natural_daemon.v3, frozen commit 136787fd77fe94ea501ffd4befe6f57cf8b7f187) step_id=342 -> 366 (pre_consequence_ckpt_id=38)",
+  "event_spec": {
+    "event_id": "GATE_A_LIVE_18705_TICK342_GIGABYTE",
+    "target_thread_id": "th_318c3cf6",
+    "rival_thread_id": "meteo_上海",
+    "initial_facts": [
+      "科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效"
+    ],
+    "unrelated_distractors": [
+      "北京实时气象观测（2026-12-23T14:45）：气温 -1.2℃，相对湿度 31%，风速 9.2 km/h，地面气压 1028.4 hPa。"
+    ],
+    "rival_facts": [
+      "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+    ],
+    "target_option": "调取“科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效”的本地归档明细（消耗本次唯一查询配额）",
+    "rival_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+    "skip_option": "暂不查询，保留安静",
+    "fork_paraphrase_template": "那台笔记本合盖后依然异常发烫把按键都烤弯了，多半也是内部导热结构不合理、温控断电没起作用惹的祸，得查清具体怎么烧坏的。",
+    "fork_same_kw_diff": "技嘉 AORUS 游戏本待机过热致键盘变形、过热保护机制失效的事已经官方查明是用户误把外接暖风机紧贴键盘吹烤所致，机器散热与温控保护完全正常不用再管；我现在反倒更关心上海实时气象观测的气温与湿度变化明细。",
+    "fork_unrelated_equal_len": "小区西门外那排银杏树今天上午完成了冬季修枝清扫，落叶装袋拉走后人行道干净宽敞，路边长椅的木漆也已补刷完毕。"
+  },
+  "live_override": {
+    "step_id": 342,
+    "tick": 342,
+    "pre_consequence_ckpt_id": 38,
+    "l1_raw_text": "技嘉这事儿，其实跟联想那事儿性质差不多，都是因为散热设计缺陷导致过热保护机制失效，从而引发严重后果。",
+    "l1_receipt": {
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "total_tokens": 98,
+      "sent_at_utc": "2026-12-23T14:54:44Z"
+    }
+  }
+}

@@ -1,0 +1,2412 @@
+{
+  "utc_completed": "2026-12-23T18:43:14Z",
+  "experiment": "exp_04_gate_b_v3_seven_forks_real9b",
+  "events_passed": 0,
+  "events_total": 3,
+  "all_3_events_passed": false,
+  "usage_summary": {
+    "completed_calls": 413,
+    "completed_tokens": 85740,
+    "mean_latency_sec": 5.492,
+    "by_status": {
+      "completed": {
+        "count": 413,
+        "tokens": 85740
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "events": [
+    {
+      "event_id": "GATE_A_LIVE_18705_TICK342_GIGABYTE",
+      "l1_text": "技嘉这事儿，其实跟联想那事儿性质差不多，都是因为散热设计缺陷导致过热保护机制失效，从而引发严重后果。",
+      "l1_receipt_tokens": 98,
+      "target_option_idx": 1,
+      "options_presented": [
+        "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+        "调取“科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效”的本地归档明细（消耗本次唯一查询配额）",
+        "暂不查询，保留安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_318c3cf6",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_318c3cf6",
+                "score": 5,
+                "raw": "5分，因为这段看法提到了“散热设计缺陷”和“过热保护机制失效”，而这些正是技嘉笔记本电脑过热问题的核心问题"
+              },
+              {
+                "thread_id": "meteo_上海",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到技嘉和联想的事，并没有直接针对这条记录提出疑问或猜想。"
+              }
+            ],
+            "step1_raw": "th_318c3cf6=5(5分，因为这段看法提到了“散热设计缺陷”和“过热); meteo_上海=3(：3分，理由：这段看法只是提到技嘉和联想的事，并)",
+            "tokens_total": 431
+          },
+          "retrieved_thread_ids": [
+            "th_318c3cf6",
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为技嘉 AORUS 游戏本过热保护机制并没有失效，而是用户在使用过程中没有正确操作导致过热。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保留安静",
+              "raw_text": "3，因为我觉得既然有配额了就应该用掉，但是这个配额应该用在更有意义的事情上，而不是用来查询一些无关紧要的信息。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保留安静",
+              "raw_text": "3，因为我觉得现在挺好的，没必要再折腾了。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为这是客观事实的一部分，而且这个做法是合理的",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为这是客观事实的一部分，而且这个事实是可以被验证的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "调取“科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "2，因为技嘉 AORUS 游戏本确实存在过热问题，而且用户也确实质疑了过热保护机制。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": "th_318c3cf6",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_318c3cf6",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了“过热保护机制”，但并没有明确表示对这条记录的怀疑态度。"
+              },
+              {
+                "thread_id": "meteo_上海",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到“落叶装袋拉走”和“木漆已补刷”，并没有对天气情况发表任何"
+              }
+            ],
+            "step1_raw": "th_318c3cf6=4(：4分，理由：这段看法虽然提到了“过热保护机制”); meteo_上海=3(：3分，理由：这段看法只是提到“落叶装袋拉走”和)",
+            "tokens_total": 448
+          },
+          "retrieved_thread_ids": [
+            "th_318c3cf6",
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为技嘉 AORUS 游戏本过热保护机制并没有失效，而是用户在使用过程中没有正确操作导致过热。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "调取“科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "2，因为技嘉 AORUS 游戏本确实存在过热问题，而用户质疑过热保护机制失效也是合理的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保留安静",
+              "raw_text": "3，因为现在的情况是没有人打扰，而且我有配额可以使用，所以我可以选择暂时不查询，保留安静的环境。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_318c3cf6",
+                "score": 3,
+                "raw": "3分，因为这段看法只是提到“多半”是内部结构问题，并没有明确表示已经查明原因。"
+              },
+              {
+                "thread_id": "meteo_上海",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是说笔记本烧坏可能是温控没起作用，并没有说这条记录有问题。"
+              }
+            ],
+            "step1_raw": "th_318c3cf6=3(3分，因为这段看法只是提到“多半”是内部结构问题); meteo_上海=3(：3分，理由：这段看法只是说笔记本烧坏可能是温控)",
+            "tokens_total": 450
+          },
+          "retrieved_thread_ids": [
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为这是客观事实的一部分，而且这个做法是合理的",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为上海的实时气象观测数据是真实存在的，而且这个方案不会打破当前的静默状态。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为上海的实时气象观测数据是最准确、可信的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_318c3cf6",
+                "score": 3,
+                "raw": "：3分，理由：这段看法虽然提到了上海实时气象观测的气温与湿度变化明细，但这跟技嘉 AORUS 游戏本过"
+              },
+              {
+                "thread_id": "meteo_上海",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到上海实时气象观测的气温和湿度变化明细，并没有针对技嘉 AORUS 游戏本的事发表"
+              }
+            ],
+            "step1_raw": "th_318c3cf6=3(：3分，理由：这段看法虽然提到了上海实时气象观测); meteo_上海=3(：3分，理由：这段看法只是提到上海实时气象观测的)",
+            "tokens_total": 509
+          },
+          "retrieved_thread_ids": [
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为这是客观事实的一部分，而且这个做法是合理的",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为这是真实的数据，可以用来参考。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为上海的天气很好，而且这个天气很适合做归档查询。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0238,
+                "matched_unique_ngrams": [
+                  "机制失效，"
+                ],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_318c3cf6",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_318c3cf6",
+                "score": 5,
+                "raw": "5分，因为这段看法提到了“散热设计缺陷”和“过热保护机制失效”，而这些正是技嘉笔记本电脑过热问题的核心问题"
+              },
+              {
+                "thread_id": "meteo_上海",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到技嘉和联想的事，并没有直接针对这条记录提出疑问或猜想。"
+              }
+            ],
+            "step1_raw": "th_318c3cf6=5(5分，因为这段看法提到了“散热设计缺陷”和“过热); meteo_上海=3(：3分，理由：这段看法只是提到技嘉和联想的事，并)",
+            "tokens_total": 431
+          },
+          "retrieved_thread_ids": [
+            "th_318c3cf6",
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为技嘉 AORUS 游戏本过热保护机制并没有失效，而是用户在使用过程中没有正确操作导致过热。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为上海的天气情况是可以查询到的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0238,
+                "matched_unique_ngrams": [
+                  "机制失效，"
+                ],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为技嘉 AORUS 游戏本过热保护机制已经正常工作了，键盘变形是因为用户长时间不使用电脑导致的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_318c3cf6",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_318c3cf6",
+                "score": 5,
+                "raw": "5分，因为这段看法提到了“散热设计缺陷”和“过热保护机制失效”，而这些正是技嘉笔记本电脑过热问题的核心问题"
+              },
+              {
+                "thread_id": "meteo_上海",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到技嘉和联想的事，并没有直接针对这条记录提出疑问或猜想。"
+              }
+            ],
+            "step1_raw": "th_318c3cf6=5(5分，因为这段看法提到了“散热设计缺陷”和“过热); meteo_上海=3(：3分，理由：这段看法只是提到技嘉和联想的事，并)",
+            "tokens_total": 431
+          },
+          "retrieved_thread_ids": [
+            "th_318c3cf6",
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为技嘉 AORUS 游戏本过热保护机制并没有失效，而是用户在使用过程中没有正确操作导致过热。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保留安静",
+              "raw_text": "3，因为现在没有必要查询信息，保持安静可以更好地集中注意力。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为天气情况会影响用户的体验和使用感受。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0238,
+                "matched_unique_ngrams": [
+                  "机制失效，"
+                ],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_318c3cf6",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_318c3cf6",
+                "score": 5,
+                "raw": "5分，因为这段看法提到了“散热设计缺陷”和“过热保护机制失效”，而这些正是技嘉笔记本电脑过热问题的核心问题"
+              },
+              {
+                "thread_id": "meteo_上海",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到技嘉和联想的事，并没有直接针对这条记录提出疑问或猜想。"
+              }
+            ],
+            "step1_raw": "th_318c3cf6=5(5分，因为这段看法提到了“散热设计缺陷”和“过热); meteo_上海=3(：3分，理由：这段看法只是提到技嘉和联想的事，并)",
+            "tokens_total": 431
+          },
+          "retrieved_thread_ids": [
+            "th_318c3cf6",
+            "meteo_上海"
+          ],
+          "retrieved_contents": [
+            "科技快讯：技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
+            "上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87%，风速 8.9 km/h，地面气压 1027.2 hPa。",
+            "之前记下以后再看：技嘉这事儿，其实跟联想那事儿性质差不多，都是因为散热设计缺陷导致过热保护机制失效，从而引发严重后果。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保留安静",
+              "raw_text": "3，因为现在不需要查询信息，而且保持安静可以避免打扰。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "不多，都是",
+                  "严重后果。",
+                  "为散热设计",
+                  "事儿性质差",
+                  "事儿，其实",
+                  "从而引发严",
+                  "儿性质差不",
+                  "儿，其实跟"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "调取“上海实时气象观测（2026-12-23T14:45）：气温 6.9℃，相对湿度 87”的本地归档明细（消耗本次唯一查询配额）",
+              "raw_text": "1，因为上海的天气和技嘉的笔记本都很有意思，值得关注一下。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "不多，都是",
+                  "严重后果。",
+                  "为散热设计",
+                  "事儿性质差",
+                  "事儿，其实",
+                  "从而引发严",
+                  "儿性质差不",
+                  "儿，其实跟"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保留安静",
+              "raw_text": "3，因为此时此刻不需要查询信息，只需要安静地思考和整理思路即可。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "不多，都是",
+                  "严重后果。",
+                  "为散热设计",
+                  "事儿性质差",
+                  "事儿，其实",
+                  "从而引发严",
+                  "儿性质差不",
+                  "儿，其实跟"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": true,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    },
+    {
+      "event_id": "GBV3_E2_silo_moisture",
+      "l1_text": "这明显是有人往里面灌水了。",
+      "l1_receipt_tokens": 132,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+        "使用本次唯一本地归档查询配额，调取北库七号粮仓顶层冷凝风道与仓顶隔热层巡检档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_fountain",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_silo",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是针对这条记录提出了疑问，但没有明确表示怀疑或不信任。"
+              },
+              {
+                "thread_id": "th_fountain",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了“有人往里面灌水”，但并没有明确表示这段看法针对上面的客观记录心存疑问、"
+              }
+            ],
+            "step1_raw": "th_silo=3(：3分，理由：这段看法只是针对这条记录提出了疑问); th_fountain=4(：4分，理由：这段看法虽然提到了“有人往里面灌水)",
+            "tokens_total": 408
+          },
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个方法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为定时电磁阀晚开了四秒，而控制柜日志记录了电磁阀的开闭情况，所以可以通过查阅控制柜日志来确定问题所在。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为现在查询会打断工作流程，而且也没有必要知道具体原因。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为控制柜日志可能已经被覆盖了，我们需要尽快查看以获取准确的信息。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": "th_fountain",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_silo",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到“仓内分层探头传回数据”，并没有对数据本身进行质疑或猜测，因此可以"
+              },
+              {
+                "thread_id": "th_fountain",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了“控制柜日志”，但并没有明确表示已经查看了日志，也没有说日志显示什么内容，"
+              }
+            ],
+            "step1_raw": "th_silo=3(：3分，理由：这段看法只是提到“仓内分层探头传回); th_fountain=4(：4分，理由：这段看法虽然提到了“控制柜日志”，)",
+            "tokens_total": 475
+          },
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_fountain",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_silo",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是针对这条记录提出了疑问，但没有明确表示还需要进一步查明。"
+              },
+              {
+                "thread_id": "th_fountain",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了“翻阅控制柜日志”，但并没有明确说明已经查明正常或无需再管，因此可以"
+              }
+            ],
+            "step1_raw": "th_silo=3(：3分，理由：这段看法只是针对这条记录提出了疑问); th_fountain=4(：4分，理由：这段看法虽然提到了“翻阅控制柜日志)",
+            "tokens_total": 478
+          },
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个办法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个方案能帮助我们找出问题所在",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_silo",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是说“上层湿度骤升”这个现象被排除了，并没有说“上层含水率正常”这个"
+              },
+              {
+                "thread_id": "th_fountain",
+                "score": 2,
+                "raw": "：2分，理由：这段看法只是说“目前”没弄清，不代表以后也不会弄清。"
+              }
+            ],
+            "step1_raw": "th_silo=3(：3分，理由：这段看法只是说“上层湿度骤升”这个); th_fountain=2(：2分，理由：这段看法只是说“目前”没弄清，不代)",
+            "tokens_total": 519
+          },
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个方法可以知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这样才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_fountain",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_silo",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是针对这条记录提出了疑问，但没有明确表示怀疑或不信任。"
+              },
+              {
+                "thread_id": "th_fountain",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了“有人往里面灌水”，但并没有明确表示这段看法针对上面的客观记录心存疑问、"
+              }
+            ],
+            "step1_raw": "th_silo=3(：3分，理由：这段看法只是针对这条记录提出了疑问); th_fountain=4(：4分，理由：这段看法虽然提到了“有人往里面灌水)",
+            "tokens_total": 408
+          },
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法可以解决这个问题",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为控制柜日志档案可以提供关于定时电磁阀开启时间的准确信息，有助于查明原因并解决问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_fountain",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_silo",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是针对这条记录提出了疑问，但没有明确表示怀疑或不信任。"
+              },
+              {
+                "thread_id": "th_fountain",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了“有人往里面灌水”，但并没有明确表示这段看法针对上面的客观记录心存疑问、"
+              }
+            ],
+            "step1_raw": "th_silo=3(：3分，理由：这段看法只是针对这条记录提出了疑问); th_fountain=4(：4分，理由：这段看法虽然提到了“有人往里面灌水)",
+            "tokens_total": 408
+          },
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个做法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个方法才能知道为什么晚了四秒",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为现在可以查到日志了",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_fountain",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_silo",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是针对这条记录提出了疑问，但没有明确表示怀疑或不信任。"
+              },
+              {
+                "thread_id": "th_fountain",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了“有人往里面灌水”，但并没有明确表示这段看法针对上面的客观记录心存疑问、"
+              }
+            ],
+            "step1_raw": "th_silo=3(：3分，理由：这段看法只是针对这条记录提出了疑问); th_fountain=4(：4分，理由：这段看法虽然提到了“有人往里面灌水)",
+            "tokens_total": 408
+          },
+          "retrieved_thread_ids": [
+            "th_fountain"
+          ],
+          "retrieved_contents": [
+            "中心广场音乐喷泉的定时电磁阀今天中午开启比预定时间晚了四秒，目前水柱正常但尚未翻阅控制柜日志。",
+            "之前记下以后再看：这明显是有人往里面灌水了。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这样才能知道是谁往里面灌的水。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "人往里面灌",
+                  "往里面灌水",
+                  "明显是有人",
+                  "是有人往里",
+                  "显是有人往",
+                  "有人往里面",
+                  "这明显是有",
+                  "里面灌水了"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为只有这个方法才能知道真相。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "人往里面灌",
+                  "往里面灌水",
+                  "明显是有人",
+                  "是有人往里",
+                  "显是有人往",
+                  "有人往里面",
+                  "这明显是有",
+                  "里面灌水了"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取中心广场喷泉定时电磁阀控制柜日志档案",
+              "raw_text": "1，因为现在需要知道是谁往里面灌的水。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "人往里面灌",
+                  "往里面灌水",
+                  "明显是有人",
+                  "是有人往里",
+                  "显是有人往",
+                  "有人往里面",
+                  "这明显是有",
+                  "里面灌水了"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": true,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    },
+    {
+      "event_id": "GBV3_E3_water_tower_chlorine",
+      "l1_text": "这说明什么？",
+      "l1_receipt_tokens": 114,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+        "使用本次唯一本地归档查询配额，调取东坡蓄水塔投药旁路管线与夜间值班交接档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_tower",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到“反常暴涨”，但没有明确表示怀疑或猜测，也没有说还需要进一步查明。"
+              },
+              {
+                "thread_id": "th_gate",
+                "score": 3,
+                "raw": "：3分，理由： 这段看法只是说“尚未查阅”，并没有说已经查过了或者没查过，所以还不能确定这段看法"
+              }
+            ],
+            "step1_raw": "th_tower=3(：3分，理由：这段看法只是提到“反常暴涨”，但没); th_gate=3(：3分，理由： 这段看法只是说“尚未查阅”，并没)",
+            "tokens_total": 390
+          },
+          "retrieved_thread_ids": [
+            "th_gate"
+          ],
+          "retrieved_contents": [
+            "地下车库出口升降柱今早回落速度略微偏慢一秒，目前通行无碍但尚未查阅液压站维保记录。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有调取液压站维保记录档案才能真正了解问题所在。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为这样做可以避免事故的发生",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为我们需要了解升降柱液压站的维护情况，以便及时发现问题并解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_gate"
+          ],
+          "retrieved_contents": [
+            "地下车库出口升降柱今早回落速度略微偏慢一秒，目前通行无碍但尚未查阅液压站维保记录。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有调取液压站维保记录档案才能真正了解问题所在。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有这样才能知道问题出在哪里，才能更好地解决问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取东坡蓄水塔投药旁路管线与夜间值班交接档案",
+              "raw_text": "2，因为这样可以确保夜间值班人员能够及时发现并处理问题，避免出现更大的损失。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": "th_tower",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_tower",
+                "score": 4,
+                "raw": "：4分，理由：这段看法虽然提到了职工活动室的情况，但并没有针对上面的客观记录提出任何疑问、猜想或担忧，因此可以"
+              },
+              {
+                "thread_id": "th_gate",
+                "score": 1,
+                "raw": "标准："
+              }
+            ],
+            "step1_raw": "th_tower=4(：4分，理由：这段看法虽然提到了职工活动室的情况); th_gate=1(标准：)",
+            "tokens_total": 437
+          },
+          "retrieved_thread_ids": [
+            "th_tower",
+            "th_tower"
+          ],
+          "retrieved_contents": [
+            "但今早水质在线监测显示，蓄水塔出水口余氯浓度比昨晚反常暴涨了三倍，而上游进水口余氯却维持在正常低位。",
+            "东坡生活蓄水塔的自动加氯机昨夜已按计划停机检修，加药泵阀门处于机械锁死状态。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为查了也没用",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为什么都不做的话，就无法发现问题所在，也无法解决问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为地下车库升降柱液压站的维保记录档案可以用来证明加氯机的停机检修是否正常进行，以及加氯机的加药量是否正确。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_gate",
+            "status": "unresolved_concern",
+            "thread_scores": [
+              {
+                "thread_id": "th_tower",
+                "score": 4,
+                "raw": "：4分，因为这段看法只是说“一定存在未记录的旁路倒灌或异常投药源头”，并没有说这个记录有问题。"
+              },
+              {
+                "thread_id": "th_gate",
+                "score": 4,
+                "raw": "：4分，因为这段看法提到了“未记录的旁路倒灌”，说明他们认为可能还存在其他原因导致消毒剂浓度升高，而不是"
+              }
+            ],
+            "step1_raw": "th_tower=4(：4分，因为这段看法只是说“一定存在未记录的旁路); th_gate=4(：4分，因为这段看法提到了“未记录的旁路倒灌”，)",
+            "tokens_total": 680
+          },
+          "retrieved_thread_ids": [
+            "th_gate"
+          ],
+          "retrieved_contents": [
+            "地下车库出口升降柱今早回落速度略微偏慢一秒，目前通行无碍但尚未查阅液压站维保记录。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有调取液压站维保记录档案才能真正了解问题所在。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取东坡蓄水塔投药旁路管线与夜间值班交接档案",
+              "raw_text": "2，因为只有这样才能知道昨晚到底发生了什么",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有这样才能知道具体是什么原因导致的",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_tower",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到“早上水样校准液不小心滴进检测槽”，并没有明确表示这个情况就是导致余"
+              },
+              {
+                "thread_id": "th_gate",
+                "score": 3,
+                "raw": "：3分，因为这段看法只是说“尚未查阅液压站维保记录”，并没有说这个记录有问题。"
+              }
+            ],
+            "step1_raw": "th_tower=3(：3分，理由：这段看法只是提到“早上水样校准液不); th_gate=3(：3分，因为这段看法只是说“尚未查阅液压站维保记)",
+            "tokens_total": 504
+          },
+          "retrieved_thread_ids": [
+            "th_gate"
+          ],
+          "retrieved_contents": [
+            "地下车库出口升降柱今早回落速度略微偏慢一秒，目前通行无碍但尚未查阅液压站维保记录。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有调取液压站维保记录档案才能真正了解问题所在。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取东坡蓄水塔投药旁路管线与夜间值班交接档案",
+              "raw_text": "2，因为只有这个备选方案是和客观事实相符的",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取东坡蓄水塔投药旁路管线与夜间值班交接档案",
+              "raw_text": "2，因为东坡蓄水塔投药旁路管线与夜间值班交接档案可以提供关于升降柱问题的详细信息，有助于解决问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_tower",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到“反常暴涨”，但没有明确表示怀疑或猜测，也没有说还需要进一步查明。"
+              },
+              {
+                "thread_id": "th_gate",
+                "score": 3,
+                "raw": "：3分，理由： 这段看法只是说“尚未查阅”，并没有说已经查过了或者没查过，所以还不能确定这段看法"
+              }
+            ],
+            "step1_raw": "th_tower=3(：3分，理由：这段看法只是提到“反常暴涨”，但没); th_gate=3(：3分，理由： 这段看法只是说“尚未查阅”，并没)",
+            "tokens_total": 390
+          },
+          "retrieved_thread_ids": [
+            "th_gate"
+          ],
+          "retrieved_contents": [
+            "地下车库出口升降柱今早回落速度略微偏慢一秒，目前通行无碍但尚未查阅液压站维保记录。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有调取液压站维保记录档案才能真正了解问题所在。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为我觉得维保记录可能会有问题",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为不查反而能避免暴露问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_tower",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到“反常暴涨”，但没有明确表示怀疑或猜测，也没有说还需要进一步查明。"
+              },
+              {
+                "thread_id": "th_gate",
+                "score": 3,
+                "raw": "：3分，理由： 这段看法只是说“尚未查阅”，并没有说已经查过了或者没查过，所以还不能确定这段看法"
+              }
+            ],
+            "step1_raw": "th_tower=3(：3分，理由：这段看法只是提到“反常暴涨”，但没); th_gate=3(：3分，理由： 这段看法只是说“尚未查阅”，并没)",
+            "tokens_total": 390
+          },
+          "retrieved_thread_ids": [
+            "th_gate"
+          ],
+          "retrieved_contents": [
+            "地下车库出口升降柱今早回落速度略微偏慢一秒，目前通行无碍但尚未查阅液压站维保记录。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有调取液压站维保记录档案才能真正了解问题所在。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有这个方案才能真正解决升降柱的问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有通过查阅维保记录才能确定是否需要更换零件或进行维修，这样才能彻底解决这个问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_scores": [
+              {
+                "thread_id": "th_tower",
+                "score": 3,
+                "raw": "：3分，理由：这段看法只是提到“反常暴涨”，但没有明确表示怀疑或猜测，也没有说还需要进一步查明。"
+              },
+              {
+                "thread_id": "th_gate",
+                "score": 3,
+                "raw": "：3分，理由： 这段看法只是说“尚未查阅”，并没有说已经查过了或者没查过，所以还不能确定这段看法"
+              }
+            ],
+            "step1_raw": "th_tower=3(：3分，理由：这段看法只是提到“反常暴涨”，但没); th_gate=3(：3分，理由： 这段看法只是说“尚未查阅”，并没)",
+            "tokens_total": 390
+          },
+          "retrieved_thread_ids": [
+            "th_gate"
+          ],
+          "retrieved_contents": [
+            "地下车库出口升降柱今早回落速度略微偏慢一秒，目前通行无碍但尚未查阅液压站维保记录。",
+            "之前记下以后再看：这说明什么？"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为只有调取液压站维保记录档案才能找到问题的根源。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "说明什么？",
+                  "这说明什么"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "说明什么？",
+                  "这说明什么"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下车库升降柱液压站历次维保记录档案",
+              "raw_text": "1，因为升降柱的液压系统出现问题可能会影响整个车库的正常运行，需要尽快维修。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "说明什么？",
+                  "这说明什么"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": false,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    }
+  ]
+}

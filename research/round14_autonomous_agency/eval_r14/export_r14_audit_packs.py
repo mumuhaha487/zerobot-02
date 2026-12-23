@@ -126,21 +126,32 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
             )
         _write_pack("pack_01_six_directions", items)
 
-    # 2. Gate 乙 pack (exp_04 v3 preferred if present)
-    p4_v3 = RAW_DIR / "exp_04_gate_b_v3_seven_forks_real9b.json"
-    p4 = p4_v3 if p4_v3.is_file() else (RAW_DIR / "exp_04_gate_b_seven_forks_real9b.json")
-    if p4.is_file():
-        d4 = json.loads(p4.read_text(encoding="utf-8"))
+    # 2. Gate 乙 pack (exp_04 v3 + live-Gate-A-anchored v3!)
+    p4_files = [
+        RAW_DIR / "exp_04_gate_b_v3_seven_forks_real9b.json",
+        RAW_DIR / "exp_04_gate_b_v3_with_live_gate_a.json",
+    ]
+    p4_files = [p for p in p4_files if p.is_file()]
+    if not p4_files and (RAW_DIR / "exp_04_gate_b_seven_forks_real9b.json").is_file():
+        p4_files = [RAW_DIR / "exp_04_gate_b_seven_forks_real9b.json"]
+    if p4_files:
         items = []
-        for ev in d4["events"]:
-            eid = ev["event_id"]
-            for fname, fobj in ev["forks"].items():
-                for s in fobj["samples"]:
-                    bid = _make_blind_id(f"gateB:{eid}:{fname}:{s['sampling']['name']}")
-                    items.append(
-                        ({"blind_id": bid, "source_provenance": "r14_gate_b_fork", "visible_context_lines": fobj["retrieved_contents"], "options": ev["options_presented"], "chosen_option": s["chosen_option"], "raw_output": s["raw_text"]},
-                         {"blind_id": bid, "commit": commit_sha, "event_id": eid, "fork": fname, "sampling": s["sampling"], "chosen_idx": s["chosen_idx"], "invested_target": s["invested_target"], "leak_clean": s["leak_audit"]["clean"]})
-                    )
+        seen_bids: set[str] = set()
+        for p4 in p4_files:
+            d4 = json.loads(p4.read_text(encoding="utf-8"))
+            src_tag = p4.stem
+            for ev in d4["events"]:
+                eid = ev["event_id"]
+                for fname, fobj in ev["forks"].items():
+                    for s in fobj["samples"]:
+                        bid = _make_blind_id(f"gateB:{src_tag}:{eid}:{fname}:{s['sampling']['name']}")
+                        if bid in seen_bids:
+                            continue
+                        seen_bids.add(bid)
+                        items.append(
+                            ({"blind_id": bid, "source_provenance": f"r14_gate_b_fork:{src_tag}", "visible_context_lines": fobj["retrieved_contents"], "options": ev["options_presented"], "chosen_option": s["chosen_option"], "raw_output": s["raw_text"]},
+                             {"blind_id": bid, "commit": commit_sha, "source_file": p4.name, "event_id": eid, "fork": fname, "sampling": s["sampling"], "chosen_idx": s["chosen_idx"], "invested_target": s["invested_target"], "leak_clean": s["leak_audit"]["clean"]})
+                        )
         _write_pack("pack_02_gate_b_seven_forks", items)
 
     # 3. Gate 丁 pack (exp_05)
@@ -194,12 +205,28 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
             "blind_sha256": hashlib.sha256(bt.encode("utf-8")).hexdigest()[:16],
         }
 
-    # 5. Gate 甲 Live Ubuntu 18705 natural decisions pack (if snapshot present!)
+    # 5. Gate 甲 Live Ubuntu 18705 natural decisions pack (merges post-v3 chain + latest snapshot!)
+    seen_steps: set[int] = set()
+    gate_a_decs: list[dict[str, Any]] = []
+    chain_p = RAW_DIR / "gate_a_live_post_v3_chain.json"
+    if chain_p.is_file():
+        dc = json.loads(chain_p.read_text(encoding="utf-8"))
+        for dec in dc.get("decisions", []):
+            sid = int(dec["step_id"])
+            if sid not in seen_steps:
+                seen_steps.add(sid)
+                gate_a_decs.append(dec)
     snap = RAW_DIR / "ubuntu_18705_live_snapshot.json"
     if snap.is_file():
         ds = json.loads(snap.read_text(encoding="utf-8"))
-        items = []
         for dec in ds.get("decisions", {}).get("decisions", []):
+            sid = int(dec["step_id"])
+            if sid not in seen_steps:
+                seen_steps.add(sid)
+                gate_a_decs.append(dec)
+    if gate_a_decs:
+        items = []
+        for dec in sorted(gate_a_decs, key=lambda x: int(x["step_id"])):
             if dec.get("raw_output"):
                 bid = _make_blind_id(f"gateA:18705:step:{dec['step_id']}")
                 items.append(
