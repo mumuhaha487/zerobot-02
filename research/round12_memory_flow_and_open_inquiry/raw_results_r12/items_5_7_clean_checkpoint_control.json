@@ -1,0 +1,147 @@
+{
+  "note": "Clean non-telemetry checkpoint control (source_backup_db=None) isolating Policy A/B/C behavior without the 30 repetitive Host-status telemetry rows present in the real Ubuntu backup.",
+  "item5_clean": {
+    "audit": "item5_r11_breakpoint_paired_replay",
+    "modes": {
+      "r11_legacy_retrieval_breakpoint": {
+        "source_backup_used": "empty_fresh_db",
+        "natural_wake_triggered_a": false,
+        "natural_wake_triggered_b": false,
+        "diagnostic_tag": "forced_diagnostic",
+        "tension_a": 0.1258,
+        "tension_b": 0.1316,
+        "h_entity_cos_a_vs_b": 0.8744,
+        "h_entity_norm_a": 0.0487,
+        "h_entity_norm_b": 0.0573,
+        "sham_swap_identical_prompt": true,
+        "swap_entity_changes_prompt": false,
+        "swap_entity_matches_raw_b": true,
+        "swap_action_changes_prompt": false,
+        "selected_ids": {
+          "raw_A": [
+            5,
+            8,
+            7,
+            6
+          ],
+          "raw_B": [
+            5,
+            8,
+            7,
+            6
+          ],
+          "sham_swap": [
+            5,
+            8,
+            7,
+            6
+          ],
+          "swap_entity_only": [
+            5,
+            8,
+            7,
+            6
+          ],
+          "swap_action_only": [
+            5,
+            8,
+            7,
+            6
+          ]
+        },
+        "prompts": {
+          "raw_A": "- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n",
+          "raw_B": "- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n",
+          "swap_entity_only": "- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n",
+          "swap_action_only": "- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n"
+        }
+      },
+      "r12_h_entity_connected_retrieval": {
+        "source_backup_used": "empty_fresh_db",
+        "natural_wake_triggered_a": false,
+        "natural_wake_triggered_b": false,
+        "diagnostic_tag": "forced_diagnostic",
+        "tension_a": 0.1242,
+        "tension_b": 0.1287,
+        "h_entity_cos_a_vs_b": 0.8144,
+        "h_entity_norm_a": 0.0487,
+        "h_entity_norm_b": 0.0538,
+        "sham_swap_identical_prompt": true,
+        "swap_entity_changes_prompt": true,
+        "swap_entity_matches_raw_b": true,
+        "swap_action_changes_prompt": false,
+        "selected_ids": {
+          "raw_A": [
+            8,
+            5,
+            6,
+            7
+          ],
+          "raw_B": [
+            6,
+            8,
+            7,
+            5
+          ],
+          "sham_swap": [
+            8,
+            5,
+            6,
+            7
+          ],
+          "swap_entity_only": [
+            6,
+            8,
+            7,
+            5
+          ],
+          "swap_action_only": [
+            8,
+            5,
+            6,
+            7
+          ]
+        },
+        "prompts": {
+          "raw_A": "- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n",
+          "raw_B": "- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n",
+          "swap_entity_only": "- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n",
+          "swap_action_only": "- Bench note: room humidity log recorded 48 percent at 15:00 with quiet air.\n- Bench note: copper thermometer probe rested beside a glass water jar on the windowsill.\n- Bench note: copper terminal temperature reached 34 C while jar water stayed at 22 C.\n- Bench note: basil cutting in the jar water leaned toward the afternoon window light.\n"
+        }
+      }
+    }
+  },
+  "item7_clean_stage1_summary": {
+    "policy_A_legacy_salience_recency": {
+      "n_pairs": 12,
+      "set_changed_rate": 0.0,
+      "order_changed_rate": 0.0,
+      "prompt_changed_rate": 0.0,
+      "mean_set_jaccard": 1.0,
+      "mean_pref_alignment_margin": 0.0,
+      "zh_mean_pref_alignment_margin": 0.0,
+      "en_mean_pref_alignment_margin": 0.0
+    },
+    "policy_B_feature_mean": {
+      "n_pairs": 12,
+      "set_changed_rate": 1.0,
+      "order_changed_rate": 1.0,
+      "prompt_changed_rate": 1.0,
+      "mean_set_jaccard": 0.4444,
+      "mean_pref_alignment_margin": 0.2708,
+      "zh_mean_pref_alignment_margin": 0.0,
+      "en_mean_pref_alignment_margin": 0.5417
+    },
+    "policy_C_h_entity": {
+      "n_pairs": 12,
+      "set_changed_rate": 0.9167,
+      "order_changed_rate": 1.0,
+      "prompt_changed_rate": 1.0,
+      "mean_set_jaccard": 0.5,
+      "mean_pref_alignment_margin": 0.2917,
+      "zh_mean_pref_alignment_margin": 0.0417,
+      "en_mean_pref_alignment_margin": 0.5417
+    }
+  },
+  "item7_clean_snapshot_isolation_all_passed": true
+}

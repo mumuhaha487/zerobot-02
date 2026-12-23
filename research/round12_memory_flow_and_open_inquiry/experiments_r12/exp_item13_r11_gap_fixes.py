@@ -356,8 +356,9 @@ def run_fix_E() -> dict[str, Any]:
 
     expE_mod = _load_r11_module("r11_ro_expE", "experiments/expE_runtime_state_llm_coupling.py")
     env_mod = _load_r11_module("r11_ro_envs", "environments/cross_env_suite.py")
-    model_dir = expE_mod._resolve_qwen_dir()
-    if model_dir is None:
+    resolved = expE_mod._resolve_qwen_dir()
+    model_dir = resolved[0] if isinstance(resolved, tuple) else resolved
+    if not model_dir:
         return {"fix": "fix_E_shortcut_audit", "status": "blocked_missing_local_qwen_weights", "yi9b_whitebox_status": "unavailable_locally_no_gpu"}
 
     torch.manual_seed(1205)
@@ -382,7 +383,7 @@ def run_fix_E() -> dict[str, Any]:
     def _train_bridge(state_dim: int, states_list: list[dict[str, np.ndarray]], steps: int = 36):
         bridge = expE_mod.GatedMidLayerBridge(state_dim, hidden_size, layers, rank=8, max_norm=1.8)
         opt = torch.optim.Adam(bridge.parameters(), lr=1.4e-2)
-        p_ids_list = [tok(expE_mod._prompt(a, b), return_tensors="pt").input_ids for a, b in expE_mod.TRAIN_PAIRS]
+        p_ids_list = [tok(expE_mod._prompt(a, b), return_tensors="pt").input_ids for a, b in expE_mod.TRAIN_OPEN_PAIRS[:6]]
         base_logits = []
         with torch.no_grad():
             for ids in p_ids_list:
@@ -425,7 +426,7 @@ def run_fix_E() -> dict[str, Any]:
             ob = nb
         return {"A_reordered": c_a.get_runtime_state_vector(8).astype(np.float32), "B_reordered": c_b.get_runtime_state_vector(8).astype(np.float32)}
 
-    eval_pairs = expE_mod.UNSEEN_EVAL_PAIRS[:8]
+    eval_pairs = expE_mod.HELDOUT_OPEN_PAIRS[:8]
     shifts_8d_orig, shifts_8d_reord, shifts_1d = [], [], []
     flips_8d_orig, flips_8d_reord, flips_1d = 0, 0, 0
 

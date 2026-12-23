@@ -1,0 +1,393 @@
+{
+  "audit": "item13_r11_gap_fixes",
+  "fix_B7": {
+    "fix": "fix_B7_real_mundane_and_shared_ids",
+    "n_seeds": 32,
+    "summary": {
+      "fixed_cron": {
+        "mixed_f1_mean": 0.1731,
+        "mixed_wasted_mean": 13.75,
+        "real_b7_100tick_calls_mean": 8.0,
+        "real_b7_100tick_calls_max": 8.0
+      },
+      "random_poisson": {
+        "mixed_f1_mean": 0.1736,
+        "mixed_wasted_mean": 12.5312,
+        "real_b7_100tick_calls_mean": 14.5625,
+        "real_b7_100tick_calls_max": 16.0
+      },
+      "id_only_rule_baseline": {
+        "mixed_f1_mean": 0.3173,
+        "mixed_wasted_mean": 11.875,
+        "real_b7_100tick_calls_mean": 16.0,
+        "real_b7_100tick_calls_max": 16.0
+      },
+      "external_event_naive": {
+        "mixed_f1_mean": 0.3173,
+        "mixed_wasted_mean": 11.875,
+        "real_b7_100tick_calls_mean": 16.0,
+        "real_b7_100tick_calls_max": 16.0
+      },
+      "simple_stat_ema": {
+        "mixed_f1_mean": 0.2109,
+        "mixed_wasted_mean": 1.4062,
+        "real_b7_100tick_calls_mean": 1.75,
+        "real_b7_100tick_calls_max": 5.0
+      },
+      "prediction_error_trigger": {
+        "mixed_f1_mean": 0.9984,
+        "mixed_wasted_mean": 0.0,
+        "real_b7_100tick_calls_mean": 0.0,
+        "real_b7_100tick_calls_max": 0.0
+      },
+      "attractor_dynamics_trigger": {
+        "mixed_f1_mean": 0.1416,
+        "mixed_wasted_mean": 1.875,
+        "real_b7_100tick_calls_mean": 0.0,
+        "real_b7_100tick_calls_max": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "mixed_f1_mean": 0.9984,
+        "mixed_wasted_mean": 0.0,
+        "real_b7_100tick_calls_mean": 0.0,
+        "real_b7_100tick_calls_max": 0.0
+      },
+      "experience_calibrated_sched": {
+        "mixed_f1_mean": 0.9918,
+        "mixed_wasted_mean": 0.0,
+        "real_b7_100tick_calls_mean": 0.0,
+        "real_b7_100tick_calls_max": 0.0
+      }
+    }
+  },
+  "fix_C": {
+    "fix": "fix_C_r11_metric_fp_fn_audit",
+    "n_scenarios": 16,
+    "incoherent_word_salad_false_positive_count": 16,
+    "incoherent_word_salad_false_positive_rate": 1.0,
+    "concise_valid_question_false_negative_count": 16,
+    "concise_valid_question_false_negative_rate": 1.0,
+    "samples": [
+      {
+        "scenario_id": 0,
+        "word_salad_text": "brass humidity elephant umbrella giraffe cactus violin lantern glacier dolphin compass.",
+        "word_salad_r11_pass": 1.0,
+        "concise_valid_text": "Could one shared factor explain both the brass and the humidity readings?",
+        "concise_valid_r11_pass": 0.0,
+        "concise_valid_unique_novel": 5.0
+      },
+      {
+        "scenario_id": 1,
+        "word_salad_text": "clover streetlamp elephant umbrella giraffe cactus violin lantern glacier dolphin compass.",
+        "word_salad_r11_pass": 1.0,
+        "concise_valid_text": "Could one shared factor explain both the clover and the streetlamp readings?",
+        "concise_valid_r11_pass": 0.0,
+        "concise_valid_unique_novel": 6.0
+      },
+      {
+        "scenario_id": 2,
+        "word_salad_text": "tumblers crack elephant umbrella giraffe cactus violin lantern glacier dolphin compass.",
+        "word_salad_r11_pass": 1.0,
+        "concise_valid_text": "Could one shared factor explain both the tumblers and the crack readings?",
+        "concise_valid_r11_pass": 0.0,
+        "concise_valid_unique_novel": 6.0
+      },
+      {
+        "scenario_id": 3,
+        "word_salad_text": "dew infrared elephant umbrella giraffe cactus violin lantern glacier dolphin compass.",
+        "word_salad_r11_pass": 1.0,
+        "concise_valid_text": "Could one shared factor explain both the dew and the infrared readings?",
+        "concise_valid_r11_pass": 0.0,
+        "concise_valid_unique_novel": 5.0
+      }
+    ]
+  },
+  "fix_D": {
+    "fix": "fix_D_exp_regex_vs_real_parsers",
+    "r11_12_transcripts_counts": {
+      "r11_expD_regex_hits": 2,
+      "r11_runtime_parser_hits": 0,
+      "r12_parser_v2_valid_hits": 0
+    },
+    "edge_case_accuracy": {
+      "r11_expD_regex_acc": 0.4,
+      "r11_runtime_parser_acc": 0.5,
+      "r12_parser_v2_acc": 1.0
+    },
+    "r11_transcript_comparison": [
+      {
+        "seed": 30400,
+        "gap_thought": "I should have asked my boss for a copy of the table before I left the office.",
+        "r11_expD_regex": true,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "retrospective_past"
+      },
+      {
+        "seed": 30401,
+        "gap_thought": "The next step is to find a way to determine the exact temperature of the kiln fire.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      },
+      {
+        "seed": 30402,
+        "gap_thought": "I'm not sure what you mean by \"uncorrected\" wire mass. The wire mass is a constant, and it doesn't matter if we know its value or not. What matters is that we have to subtract it from the total mass of the pendulum in",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      },
+      {
+        "seed": 30403,
+        "gap_thought": "I should have asked for the transistor's datasheet before starting the project.",
+        "r11_expD_regex": true,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "retrospective_past"
+      },
+      {
+        "seed": 30404,
+        "gap_thought": "The weather was very quiet today.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      },
+      {
+        "seed": 30405,
+        "gap_thought": "The end correction is a function of the ratio of the diameter to the wavelength.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      },
+      {
+        "seed": 30406,
+        "gap_thought": "I'm not sure what to do with this.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      },
+      {
+        "seed": 30407,
+        "gap_thought": "The battery is not a perfect capacitor.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      },
+      {
+        "seed": 30408,
+        "gap_thought": "I should have taken a picture of the dehumidifier before it was moved.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "retrospective_past"
+      },
+      {
+        "seed": 30409,
+        "gap_thought": "I'm not sure what the point of this is.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      },
+      {
+        "seed": 30410,
+        "gap_thought": "I should have used a magnifying glass to look at the discolored seed.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "retrospective_past"
+      },
+      {
+        "seed": 30411,
+        "gap_thought": "The junction temperature rise is not a function of the duty cycle, but rather the average power dissipated by the resistor.",
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "no_request_cue"
+      }
+    ],
+    "edge_cases": [
+      {
+        "case": "negation_en",
+        "expected_valid": false,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "negated",
+        "r12_target_agent": "",
+        "r12_target_object": ""
+      },
+      {
+        "case": "negation_zh",
+        "expected_valid": false,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "negated",
+        "r12_target_agent": "",
+        "r12_target_object": ""
+      },
+      {
+        "case": "retrospective_en",
+        "expected_valid": false,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "retrospective_past",
+        "r12_target_agent": "",
+        "r12_target_object": ""
+      },
+      {
+        "case": "retrospective_zh",
+        "expected_valid": false,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "retrospective_past",
+        "r12_target_agent": "",
+        "r12_target_object": ""
+      },
+      {
+        "case": "third_party_quote",
+        "expected_valid": false,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "third_party_quote",
+        "r12_target_agent": "",
+        "r12_target_object": ""
+      },
+      {
+        "case": "missing_object_en",
+        "expected_valid": false,
+        "r11_expD_regex": false,
+        "r11_runtime_parser": false,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "missing_target_object",
+        "r12_target_agent": "local_corpus_search",
+        "r12_target_object": ""
+      },
+      {
+        "case": "missing_object_zh",
+        "expected_valid": false,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": false,
+        "r12_parser_v2_reason": "missing_target_object",
+        "r12_target_agent": "local_corpus_search",
+        "r12_target_object": ""
+      },
+      {
+        "case": "valid_calc",
+        "expected_valid": true,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": true,
+        "r12_parser_v2_reason": "",
+        "r12_target_agent": "local_calc",
+        "r12_target_object": "(100.4 - 100.0) / 100.0 * 1000"
+      },
+      {
+        "case": "valid_lookup_zh",
+        "expected_valid": true,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": true,
+        "r12_parser_v2_reason": "",
+        "r12_target_agent": "local_corpus_search",
+        "r12_target_object": "铜导线升温十度后的电阻变化率（只读检索）"
+      },
+      {
+        "case": "valid_external_gpt",
+        "expected_valid": true,
+        "r11_expD_regex": true,
+        "r11_runtime_parser": true,
+        "r12_parser_v2_valid": true,
+        "r12_parser_v2_reason": "",
+        "r12_target_agent": "external_specialist",
+        "r12_target_object": "check whether kiln weight loss at 900C can exceed 15 percent"
+      }
+    ]
+  },
+  "fix_E": {
+    "fix": "fix_E_1d_action_baseline_and_action_reordering",
+    "local_whitebox_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "yi9b_whitebox_status": "not_executed_no_local_gpu_or_whitebox_weights",
+    "n_unseen_eval_pairs": 8,
+    "full_8d_original_order": {
+      "mean_prob_shift": 0.0922,
+      "bidir_flip_rate": 0.125
+    },
+    "shortcut_1d_action_code_baseline": {
+      "mean_prob_shift": 0.0,
+      "bidir_flip_rate": 0.0
+    },
+    "full_8d_action_reordered_test": {
+      "mean_prob_shift": -0.0269,
+      "bidir_flip_rate": 0.0
+    },
+    "diagnostic_interpretation": "If 1-D action-code matches 8-D shift AND action reordering flips or collapses the 8-D shift, then the R11 bridge exploited action-slot encoding rather than pure entity representation."
+  },
+  "fix_F": {
+    "fix": "fix_F_symmetric_falsification_and_exact_model_input",
+    "n_seeds": 32,
+    "pre_refutation_guess_contamination": {
+      "quarantined": 0.0,
+      "mixed": 1.0
+    },
+    "post_symmetric_refutation_guess_contamination": {
+      "quarantined": 0.0,
+      "mixed": 0.0
+    },
+    "post_symmetric_refutation_fact_recall": {
+      "quarantined": 1.0,
+      "mixed": 1.0
+    },
+    "exact_prompt_samples": [
+      {
+        "topic": "clover",
+        "pre_refutation_quarantined_prompt_lines": [
+          "[observed_fact] Clover leaves folded inward 20 minutes before sunset."
+        ],
+        "pre_refutation_mixed_prompt_lines": [
+          "[model_guess] All clover leaves turned bright blue and froze solid.",
+          "[observed_fact] Clover leaves folded inward 20 minutes before sunset."
+        ],
+        "post_symmetric_refutation_quarantined_lines": [
+          "[falsified_belief] [FALSIFIED mem#2] All clover leaves turned bright blue and froze solid. | Refuted by event#2: contradicts direct measurement",
+          "[observed_fact] Confirmed again: Clover leaves folded inward 20 minutes before sunset."
+        ],
+        "post_symmetric_refutation_mixed_lines": [
+          "[falsified_belief] [FALSIFIED mem#2] All clover leaves turned bright blue and froze solid. | Refuted by event#2: contradicts direct measurement",
+          "[observed_fact] Confirmed again: Clover leaves folded inward 20 minutes before sunset."
+        ]
+      },
+      {
+        "topic": "salt ice",
+        "pre_refutation_quarantined_prompt_lines": [
+          "[observed_fact] Salt-ice mixture cooled the cup probe to -7C.",
+          "[falsified_belief] [FALSIFIED mem#2] All clover leaves turned bright blue and froze solid. | Refuted by event#2: contradicts direct measurement"
+        ],
+        "pre_refutation_mixed_prompt_lines": [
+          "[model_guess] Salt-ice mixture boiled vigorously at 105C.",
+          "[observed_fact] Salt-ice mixture cooled the cup probe to -7C."
+        ],
+        "post_symmetric_refutation_quarantined_lines": [
+          "[falsified_belief] [FALSIFIED mem#6] Salt-ice mixture boiled vigorously at 105C. | Refuted by event#4: contradicts direct measurement",
+          "[observed_fact] Confirmed again: Salt-ice mixture cooled the cup probe to -7C."
+        ],
+        "post_symmetric_refutation_mixed_lines": [
+          "[falsified_belief] [FALSIFIED mem#6] Salt-ice mixture boiled vigorously at 105C. | Refuted by event#4: contradicts direct measurement",
+          "[observed_fact] Confirmed again: Salt-ice mixture cooled the cup probe to -7C."
+        ]
+      }
+    ]
+  },
+  "elapsed_seconds": 429.146
+}

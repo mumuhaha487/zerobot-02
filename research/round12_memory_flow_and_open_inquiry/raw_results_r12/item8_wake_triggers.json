@@ -1,0 +1,220 @@
+{
+  "audit": "item8_when_to_speak_triggers",
+  "elapsed_seconds": 0.819,
+  "six_stream_regimes": {
+    "1_no_new_input": {
+      "r11_tension_gate_only": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.0,
+        "final_tension": 0.0,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      },
+      "r12_with_replay_discrepancy_gate": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.0,
+        "final_tension": 0.0,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      }
+    },
+    "2_normal_repetition": {
+      "r11_tension_gate_only": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.0199,
+        "final_tension": 0.004,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      },
+      "r12_with_replay_discrepancy_gate": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.0199,
+        "final_tension": 0.004,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      }
+    },
+    "3_substantive_change": {
+      "r11_tension_gate_only": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.0671,
+        "final_tension": 0.0496,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      },
+      "r12_with_replay_discrepancy_gate": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 22,
+          "internal_state_only_trigger": 2
+        },
+        "prompts_constructed_no_call": 2,
+        "max_tension": 0.0671,
+        "final_tension": 0.0496,
+        "discrepancy_pairs_recorded": 1,
+        "discrepancy_pairs_detail": [
+          {
+            "pair_key": "2:3",
+            "mem_id_1": 2,
+            "mem_id_2": 3,
+            "first_detected_tick": 16,
+            "anchor_overlap": 0.26666666666666666,
+            "latent_cos": 0.3651483716701107,
+            "numeric_diff": 0.8607142857142858,
+            "consumed": 0,
+            "consumed_tick": null
+          }
+        ]
+      }
+    },
+    "4_telemetry_only": {
+      "r11_tension_gate_only": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.0206,
+        "final_tension": 0.004,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      },
+      "r12_with_replay_discrepancy_gate": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.0206,
+        "final_tension": 0.004,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      }
+    },
+    "5_replay_only": {
+      "r11_tension_gate_only": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.1152,
+        "final_tension": 0.045,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      },
+      "r12_with_replay_discrepancy_gate": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 19,
+          "internal_state_only_trigger": 5
+        },
+        "prompts_constructed_no_call": 5,
+        "max_tension": 0.1152,
+        "final_tension": 0.045,
+        "discrepancy_pairs_recorded": 1,
+        "discrepancy_pairs_detail": [
+          {
+            "pair_key": "1:2",
+            "mem_id_1": 1,
+            "mem_id_2": 2,
+            "first_detected_tick": 4,
+            "anchor_overlap": 0.8181818181818182,
+            "latent_cos": 0.9259705995124894,
+            "numeric_diff": 0.4489247311827958,
+            "consumed": 0,
+            "consumed_tick": null
+          }
+        ]
+      }
+    },
+    "6_true_no_change": {
+      "r11_tension_gate_only": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.02,
+        "final_tension": 0.0078,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      },
+      "r12_with_replay_discrepancy_gate": {
+        "ticks": 24,
+        "trigger_source_counts": {
+          "none": 24
+        },
+        "prompts_constructed_no_call": 0,
+        "max_tension": 0.02,
+        "final_tension": 0.0078,
+        "discrepancy_pairs_recorded": 0,
+        "discrepancy_pairs_detail": []
+      }
+    }
+  },
+  "equal_budget_trigger_benchmark": {
+    "n_seeds": 24,
+    "max_calls": 8,
+    "stream_length": 120,
+    "summary": {
+      "periodic_check": {
+        "calls": 7.0,
+        "hits": 1.25,
+        "wasted": 5.75,
+        "recall": 0.25,
+        "precision": 0.1786,
+        "f1": 0.2083,
+        "duplicate_fires": 0.0
+      },
+      "r11_tension_gate": {
+        "calls": 0.0,
+        "hits": 0.0,
+        "wasted": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "duplicate_fires": 0.0
+      },
+      "simple_memory_compare": {
+        "calls": 8.0,
+        "hits": 0.7917,
+        "wasted": 7.2083,
+        "recall": 0.1583,
+        "precision": 0.099,
+        "f1": 0.1218,
+        "duplicate_fires": 0.0
+      },
+      "r12_replay_discrepancy_gate": {
+        "calls": 8.0,
+        "hits": 1.0833,
+        "wasted": 6.9167,
+        "recall": 0.2167,
+        "precision": 0.1354,
+        "f1": 0.1667,
+        "duplicate_fires": 0.0
+      }
+    }
+  },
+  "separation_note": "Trigger detection metrics above measure ONLY when inspection fires; language content value is evaluated separately in the blind review pack (Items 9-11)."
+}

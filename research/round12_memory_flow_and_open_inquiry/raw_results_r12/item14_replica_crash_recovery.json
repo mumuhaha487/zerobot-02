@@ -1,0 +1,99 @@
+{
+  "audit": "item14_replica_crash_and_recovery_suite",
+  "elapsed_seconds": 0.534,
+  "source_backup_used": "replica_01_source_backup.sqlite3",
+  "control_snapshot": {
+    "last_processed_seq_id": 100,
+    "total_events": 100,
+    "pending_queue": [],
+    "last_obs_vec": [
+      0.0,
+      0.0,
+      0.0,
+      0.52915,
+      0.0,
+      0.52915,
+      0.52915,
+      -1.058301,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "recent_outputs": [
+      "- Host status at 2026-12-23 13:49:07: load=1.38/1.21/1.19, avail_ram=11820MB. No external task assigned.",
+      "Please calculate 3.74 - 2.15."
+    ],
+    "h_entity": [
+      0.075954,
+      -0.022095,
+      -0.042607,
+      -0.0103,
+      -0.028352,
+      -0.007564,
+      0.056788,
+      -0.005112,
+      0.010217,
+      -0.039484,
+      -0.034142,
+      -0.03481
+    ],
+    "h_action": [
+      0.044228,
+      -0.020697,
+      0.00092,
+      -5e-06,
+      -0.003254,
+      -0.025513,
+      0.004728,
+      0.04582,
+      0.000343,
+      0.030691,
+      0.091892,
+      -0.028816
+    ],
+    "tension": 0.032625,
+    "feature_mean_count": 100,
+    "delegation_ledger_count": 1,
+    "hourly_calls_used": 1,
+    "sqlite_integrity_check": "ok"
+  },
+  "scenarios": {
+    "1_graceful_restart_vs_control": {
+      "exact_h_entity_match": true,
+      "exact_cursor_match": true,
+      "exact_queue_match": true,
+      "exact_recent_outputs_match": true,
+      "exact_hourly_budget_match": true,
+      "delegation_count_match": true,
+      "sqlite_integrity_check": "ok"
+    },
+    "2_abrupt_crash_post_ckpt_gap_and_dup_delivery": {
+      "recovered_gap_events": 2,
+      "gap_fully_caught_up": true,
+      "exact_h_entity_match_vs_control": true,
+      "exact_last_obs_match_vs_control": true,
+      "exact_cursor_match_vs_control": true,
+      "duplicate_event_created_flag": false,
+      "delegation_not_duplicated_on_repeat": true,
+      "sqlite_integrity_check": "ok"
+    },
+    "3_model_timeout_and_recovery": {
+      "timeout_tick_state": "llm_request_failed",
+      "recovered_tick_state": "candidate_idea_recorded",
+      "hourly_calls_recorded": 2,
+      "sqlite_integrity_check": "ok"
+    },
+    "4_budget_exhaustion_survives_restart": {
+      "pre_restart_states": [
+        "candidate_idea_recorded",
+        "duplicate_suppressed"
+      ],
+      "post_restart_state": "budget_exhausted_sleep",
+      "blocked_after_restart": true,
+      "calls_used_1h": 2,
+      "effective_cap": 2
+    }
+  },
+  "integrity_scope_note": "SQLite PRAGMA integrity_check verifies only database B-tree/page structure; semantic continuity is verified separately via field-by-field state parity against the uninterrupted control."
+}

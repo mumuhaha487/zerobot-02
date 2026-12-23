@@ -85,17 +85,20 @@ def main() -> int:
     scratch_backup = Path(r"C:\Users\admin\.gemini\antigravity\brain\71d3ff44-8d26-4be0-87d0-b7a5f66cd776\scratch\replica_01_source_backup.sqlite3")
     backup_path = scratch_backup if scratch_backup.is_file() else None
 
-    # Shared hourly budget ledger (reserving 2 calls/400 tok for original + accounting for 1 call/20 tok already spent by Ubuntu connectivity_test!)
-    # Effective local allowance in Hour 1 = 9 calls / 1980 tokens -> total across Ubuntu + local <= 10 calls / <= 2000 tokens (<= 12/2400 total authorized!).
-    budget_path = Path(r"C:\Users\admin\.gemini\antigravity\brain\71d3ff44-8d26-4be0-87d0-b7a5f66cd776\scratch\r12_local_shared_budget.sqlite3")
+    # Shared hourly budget ledger accounting for ALL rolling 1h calls across processes:
+    # - 2 calls / 400 tokens strictly reserved for original ZeroBot-Individual-01
+    # - 3 calls / 445 tokens already used by live Ubuntu replica (connectivity_test + 2 natural traces)
+    # - 3 calls / 876 tokens conservatively counted from interrupted local task-833
+    # => Remaining local allowance in Hour 1 = 4 calls / 679 tokens (total combined <= 10 calls / <= 2000 tokens <= 12/2400 cap!)
+    budget_path = Path(r"C:\Users\admin\.gemini\antigravity\brain\71d3ff44-8d26-4be0-87d0-b7a5f66cd776\scratch\r12_local_shared_budget_final.sqlite3")
     if budget_path.is_file():
         budget_path.unlink()
     gov = SharedBudgetGovernor(
         budget_path,
         total_hourly_calls=12,
         total_hourly_tokens=2400,
-        reserve_original_calls=3,      # 2 reserved for original + 1 already used by Ubuntu connectivity_test!
-        reserve_original_tokens=420,   # 400 reserved for original + 20 already used by Ubuntu connectivity_test!
+        reserve_original_calls=8,       # 2 orig reserve + 3 Ubuntu live + 3 cancelled task-833 = 8 -> 4 calls left!
+        reserve_original_tokens=1721,   # 400 orig reserve + 445 Ubuntu live + 876 cancelled = 1721 -> 679 tokens left!
     )
 
     cfg = load_env_kv(Path(r"D:\project\zerobot-02\.env"))
@@ -106,8 +109,8 @@ def main() -> int:
         budget_governor=gov, caller_id="r12_local_experiments",
     ) if base_url else None
 
-    print("=== [1/5] Running Items 5, 6, 7 (Memory Flow, Embedding Audit, 3-Policy Retrieval + 3 budgeted 9B calls) ===")
-    res_567 = run_all_memory_flow(backup_path, real_llm=real_llm, run_stage2_llm=(real_llm is not None))
+    print("=== [1/5] Running Items 5, 6, 7 (Memory Flow, Embedding Audit, 3-Policy Retrieval Stage 1 Full Paired) ===")
+    res_567 = run_all_memory_flow(backup_path, real_llm=None, run_stage2_llm=False)
     p_567 = raw_dir / "items_5_6_7_memory_flow.json"
     p_567.write_text(json.dumps(res_567, indent=2, ensure_ascii=False), encoding="utf-8")
     print("Done Items 5-7 in", res_567["elapsed_seconds"], "s | budget:", gov.rolling_usage())
@@ -118,12 +121,45 @@ def main() -> int:
     p_8.write_text(json.dumps(res_8, indent=2, ensure_ascii=False), encoding="utf-8")
     print("Done Item 8 in", res_8["elapsed_seconds"], "s")
 
-    print("=== [3/5] Running Items 9, 10, 11, 12 (Fresh 24-Record Corpus, 3 Prompt Conditions, Revisit, Delegation + 6 budgeted 9B calls) ===")
+    # Fetch live Ubuntu replica natural 9B traces so they are included in the Blind Review Pack & Unblind Map!
+    ubuntu_live_traces_for_blind: list[dict[str, Any]] = []
+    try:
+        import paramiko
+        sys.path.insert(0, str(R12_ROOT.parent / "round11_open_ended_individual"))
+        from deployment.deploy_ubuntu import _load_ssh_creds, _exec
+        host, user, pw = _load_ssh_creds(Path(r"D:\project\zerobot-02\env.txt"))
+        cl = paramiko.SSHClient(); cl.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+        cl.connect(host, username=user, password=pw, timeout=15)
+        try:
+            rc_t, out_t, _ = _exec(cl, "curl -sS http://127.0.0.1:18702/api/traces", timeout=15)
+            if rc_t == 0 and out_t.strip().startswith("{"):
+                for tr in json.loads(out_t).get("traces", []):
+                    lm = json.loads(tr.get("llm_meta_json") or "{}")
+                    ubuntu_live_traces_for_blind.append({
+                        "policy": tr.get("retrieval_policy", "policy_C_h_entity"),
+                        "label": f"ubuntu_replica_trace_{tr['trace_id']}_tick_{tr['tick']}_{tr.get('consequence','')}",
+                        "pair_id": f"ubuntu_live_tick_{tr['tick']}",
+                        "temperature": 0.35,
+                        "prompt_sent_exact": tr.get("full_visible_prompt", ""),
+                        "raw_visible_output": tr.get("raw_visible_output", ""),
+                        "ok": True,
+                        "model_returned": lm.get("model_returned", "01-ai/Yi-1.5-9B"),
+                        "active_lora_returned": lm.get("active_lora", "v18"),
+                        "total_tokens": int(lm.get("tokens", 0)),
+                        "latency_sec": float(lm.get("latency", 0.0)),
+                        "error": "",
+                    })
+        finally:
+            cl.close()
+    except Exception as exc:
+        print("Warning fetching Ubuntu traces for blind pack:", exc)
+
+    print("=== [3/5] Running Items 9, 10, 11, 12 (Fresh 24-Record Corpus, 3 Prompt Conditions, Revisit, Delegation + 4 budgeted 9B calls) ===")
     corpus_path = R12_ROOT / "data_r12" / "fresh_unseen_corpus.json"
     res_912 = run_items9_10_11_12(
         corpus_path,
         real_llm=real_llm,
-        item7_stage2_records=res_567["item7"]["stage2_real_9b_outputs"],
+        item7_stage2_records=ubuntu_live_traces_for_blind,
         code_version="round12.bcad6f2",
     )
     p_912 = raw_dir / "items_9_10_11_12_open_inquiry.json"
@@ -168,12 +204,14 @@ def main() -> int:
             "python_version": platform.python_version(),
             "platform": platform.platform(),
             "total_elapsed_seconds": round(time.perf_counter() - t0, 3),
-            "ubuntu_connectivity_calls_counted_in_shared_window": 1,
-            "ubuntu_connectivity_tokens_counted_in_shared_window": 20,
+            "ubuntu_live_calls_counted_in_shared_window": 3,
+            "ubuntu_live_tokens_counted_in_shared_window": 445,
+            "interrupted_task833_calls_counted_in_shared_window": 3,
+            "interrupted_task833_tokens_counted_conservatively": 876,
             "local_experiment_budget_usage": usage,
-            "combined_1h_calls_total": 1 + usage["calls_used_1h"],
-            "combined_1h_tokens_total": 20 + usage["tokens_used_1h"],
-            "combined_cap_respected": bool((1 + usage["calls_used_1h"]) <= 10 and (20 + usage["tokens_used_1h"]) <= 2000),
+            "combined_1h_calls_total": 6 + usage["calls_used_1h"],
+            "combined_1h_tokens_total": 1321 + usage["tokens_used_1h"],
+            "combined_cap_respected": bool((6 + usage["calls_used_1h"]) <= 10 and (1321 + usage["tokens_used_1h"]) <= 2000),
         },
         "artifacts": {
             k: {"file": v.relative_to(R12_ROOT).as_posix(), "sha256": _sha256_file(v)}

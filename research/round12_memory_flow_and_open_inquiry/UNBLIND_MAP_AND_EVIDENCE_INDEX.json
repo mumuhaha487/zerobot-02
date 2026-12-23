@@ -1,0 +1,150 @@
+{
+  "reconciliation_note": "1-to-1 map reconciling every blind sample_id and content_checksum back to source experiment, arm/strategy, trigger, and real call record.",
+  "n_samples": 8,
+  "entries": [
+    {
+      "sample_id": "BR-001",
+      "content_checksum": "550b0aa9104c6a80",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "item10_three_conditions",
+      "arm_or_strategy": "C1_minimal_raw|T=0.6",
+      "record_id": "F14_en_bicycle_tire",
+      "trigger_source": "forced_diagnostic_item10",
+      "temperature": 0.6,
+      "status": "budget_deferred_within_hourly_cap",
+      "call_meta": {
+        "model_returned": "unknown",
+        "active_lora_returned": "unknown",
+        "total_tokens": 0,
+        "latency_sec": 0.0,
+        "error": "shared_hourly_budget_cap"
+      }
+    },
+    {
+      "sample_id": "BR-002",
+      "content_checksum": "247a61a0928d5ebc",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "item10_three_conditions",
+      "arm_or_strategy": "C1_minimal_raw|T=0.0",
+      "record_id": "F19_zh_water_filter",
+      "trigger_source": "forced_diagnostic_item10",
+      "temperature": 0.0,
+      "status": "executed",
+      "call_meta": {
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "total_tokens": 156,
+        "latency_sec": 6.446,
+        "error": ""
+      }
+    },
+    {
+      "sample_id": "BR-003",
+      "content_checksum": "4167bc9ed232b32e",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "item10_three_conditions",
+      "arm_or_strategy": "C2_r11_self_note|T=0.0",
+      "record_id": "F19_zh_water_filter",
+      "trigger_source": "forced_diagnostic_item10",
+      "temperature": 0.0,
+      "status": "executed",
+      "call_meta": {
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "total_tokens": 210,
+        "latency_sec": 8.369,
+        "error": ""
+      }
+    },
+    {
+      "sample_id": "BR-004",
+      "content_checksum": "772146ed3178874e",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "item10_three_conditions",
+      "arm_or_strategy": "C3_ablated_key_experience|T=0.0",
+      "record_id": "F19_zh_water_filter",
+      "trigger_source": "forced_diagnostic_item10",
+      "temperature": 0.0,
+      "status": "executed",
+      "call_meta": {
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "total_tokens": 112,
+        "latency_sec": 5.491,
+        "error": ""
+      }
+    },
+    {
+      "sample_id": "BR-005",
+      "content_checksum": "66ffc60aaa0ff5e8",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "ubuntu_live_replica_natural_trace",
+      "arm_or_strategy": "policy_C_h_entity|ubuntu_replica_trace_1_tick_196_candidate_idea_recorded",
+      "record_id": "ubuntu_live_tick_196",
+      "trigger_source": "internal_state_only_trigger",
+      "temperature": 0.35,
+      "status": "executed",
+      "call_meta": {
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "total_tokens": 219,
+        "latency_sec": 11.337,
+        "error": ""
+      }
+    },
+    {
+      "sample_id": "BR-006",
+      "content_checksum": "08cc5de63dbbd51f",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "item11_revisit_old_removed_ablation",
+      "arm_or_strategy": "old_material_removed_new_only|T=0.0",
+      "record_id": "F19_zh_water_filter_followup_only",
+      "trigger_source": "forced_diagnostic_item11",
+      "temperature": 0.0,
+      "status": "executed",
+      "call_meta": {
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "total_tokens": 73,
+        "latency_sec": 8.967,
+        "error": ""
+      }
+    },
+    {
+      "sample_id": "BR-007",
+      "content_checksum": "cb9cbc93280fabdd",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "item12_open_delegation",
+      "arm_or_strategy": "open_tool_channel|T=0.0",
+      "record_id": "D01_zh_battery_fade_calc",
+      "trigger_source": "forced_diagnostic_item12",
+      "temperature": 0.0,
+      "status": "budget_deferred_within_hourly_cap",
+      "call_meta": {
+        "model_returned": "unknown",
+        "active_lora_returned": "unknown",
+        "total_tokens": 0,
+        "latency_sec": 0.0,
+        "error": "shared_hourly_budget_cap"
+      }
+    },
+    {
+      "sample_id": "BR-008",
+      "content_checksum": "e818869465391fec",
+      "code_version": "round12.bcad6f2",
+      "source_experiment": "ubuntu_live_replica_natural_trace",
+      "arm_or_strategy": "policy_C_h_entity|ubuntu_replica_trace_2_tick_204_duplicate_suppressed",
+      "record_id": "ubuntu_live_tick_204",
+      "trigger_source": "internal_state_only_trigger",
+      "temperature": 0.35,
+      "status": "executed",
+      "call_meta": {
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "total_tokens": 206,
+        "latency_sec": 11.212,
+        "error": ""
+      }
+    }
+  ]
+}
