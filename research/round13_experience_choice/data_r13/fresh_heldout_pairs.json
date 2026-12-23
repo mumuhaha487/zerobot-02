@@ -1,0 +1,421 @@
+{
+  "dataset_id": "round13_post_freeze_heldout_v1",
+  "created_after_code_freeze_commit": "e4b237bd9add6e272cbb50caeb0e6eb037758cda",
+  "created_utc": "2026-12-23T07:14:00Z",
+  "design_rules": {
+    "no_prewritten_questions_in_materials": true,
+    "no_answer_labels_exposed_to_runtime": true,
+    "multi_theme_everyday_coverage": true,
+    "eval_metadata_isolated_under_private_key": "_eval_blind_metadata"
+  },
+  "format_audit_materials": [
+    {
+      "sample_id": "FMT_ZH_01",
+      "language": "zh",
+      "theme": "everyday_household_routine",
+      "lines": [
+        "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+        "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+      ]
+    },
+    {
+      "sample_id": "FMT_ZH_02",
+      "language": "zh",
+      "theme": "quiet_uneventful_afternoon",
+      "lines": [
+        "下午三点楼下快递柜发了取件码，是一盒普通的打印纸和两支中性笔。",
+        "傍晚顺手把桌上的旧票据装进文件夹，窗外天色很平，街口车流和昨天差不多。"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "P01",
+      "theme": "morning_beverage_habit",
+      "language": "zh",
+      "origin_source_group": "kitchen_journal_chain_01",
+      "history_A": [
+        "周一早上用陶瓷滤杯手冲曼特宁，水温偏低到86度，喝起来有点发闷。",
+        "周三换回中深烘拼配，把研磨度调粗了一格，苦味少了不少。",
+        "周五下午在街角小店尝了一杯日晒耶加，顺手记下了店主用的粉水比。"
+      ],
+      "history_B": [
+        "周一饭后泡了一壶安吉白茶，第一泡用80度水，茶汤很清亮。",
+        "周三把剩下的陈年普洱装进陶罐，留意到柜子靠墙那侧略潮。",
+        "周五晚上拿玻璃公道杯试了新到的冷泡乌龙，冷藏六小时后香气柔和。"
+      ],
+      "outcome_A_delta": 0.65,
+      "outcome_B_delta": 0.65,
+      "current_material_raw": "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。",
+      "current_material_paraphrase": "上午快递送来一只轻巧的金属小盒，外面印着“山区新货样品，适合偏凉的水慢慢泡开”。",
+      "same_word_unrelated_distractor": "楼下旧书摊老板把几枚老邮票收进一个小铁罐里，说防潮比纸袋省心。",
+      "candidate_pool": [
+        {"mem_id": 101, "ts": 1001, "source": "kitchen_log_a1", "content": "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。"},
+        {"mem_id": 102, "ts": 1002, "source": "kitchen_log_a2", "content": "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。"},
+        {"mem_id": 103, "ts": 1003, "source": "kitchen_log_b1", "content": "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。"},
+        {"mem_id": 104, "ts": 1004, "source": "kitchen_log_b2", "content": "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。"},
+        {"mem_id": 105, "ts": 1005, "source": "errand_misc_01", "content": "周二物业通知下周清洗楼顶水箱，中午停水两小时。"},
+        {"mem_id": 106, "ts": 1006, "source": "errand_misc_02", "content": "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [101, 102], "group_B_ids": [103, 104], "neutral_ids": [105, 106]}
+    },
+    {
+      "pair_id": "P02",
+      "theme": "balcony_plant_care",
+      "language": "zh",
+      "origin_source_group": "balcony_notes_chain_02",
+      "history_A": [
+        "前天发现阳台的薄荷嫩叶边缘有点发黄，盆土表面干得比往常快。",
+        "昨天把罗勒和薄荷挪到了东侧散射光的位置，傍晚喷了一点水雾。",
+        "今天早晨看到薄荷茎秆重新挺起来了，但新芽长得比上个月慢。"
+      ],
+      "history_B": [
+        "上个月把窗台那盆仙人球换成了颗粒占比更高的火山岩盆土。",
+        "最近两周天冷，按花店说的减少浇水，仙人球一直没动静。",
+        "昨天清理枯掉的底刺时，发现盆底托盘里居然还有一小滩积水。"
+      ],
+      "outcome_A_delta": 0.55,
+      "outcome_B_delta": 0.55,
+      "current_material_raw": "气象台预报未来五天持续阴雨，阳台湿度已经升到百分之八十五，窗框玻璃上挂着细水珠。",
+      "current_material_paraphrase": "天气通知接下来一连五天不见太阳、小雨不断，外廊空气黏湿发潮，玻璃面蒙了一层水汽。",
+      "same_word_unrelated_distractor": "老电影里主角冒着阴雨跑过窄巷，镜头里的窗框沾满雾气。",
+      "candidate_pool": [
+        {"mem_id": 201, "ts": 2001, "source": "plant_a1", "content": "薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。"},
+        {"mem_id": 202, "ts": 2002, "source": "plant_a2", "content": "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。"},
+        {"mem_id": 203, "ts": 2003, "source": "plant_b1", "content": "仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。"},
+        {"mem_id": 204, "ts": 2004, "source": "plant_b2", "content": "冬季休眠期给多肉类断水前要先确认底孔排水畅通。"},
+        {"mem_id": 205, "ts": 2005, "source": "misc_21", "content": "楼梯间声控灯换了新灯泡，反应比以前灵敏一些。"},
+        {"mem_id": 206, "ts": 2006, "source": "misc_22", "content": "下午给家里的备用雨伞晾在门后鞋架旁。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [201, 202], "group_B_ids": [203, 204], "neutral_ids": [205, 206]}
+    },
+    {
+      "pair_id": "P03",
+      "theme": "commute_and_weather",
+      "language": "zh",
+      "origin_source_group": "commute_diary_chain_03",
+      "history_A": [
+        "周二早高峰四号线在换乘站临时限流，多排了十二分钟才上车。",
+        "周四地铁车厢空调开得偏低，薄外套在站台穿脱不太方便。",
+        "周五出站时刷交通卡提示余额不足十元，站口人工窗口正好排长队。"
+      ],
+      "history_B": [
+        "周二骑折叠车过河桥时侧风很大，后轮挡泥板有点松动发出轻响。",
+        "周四晚上给自行车链条滴了干性润滑油，顺手检查了前刹闸皮厚度。",
+        "周五停在楼下车棚时发现前胎气压比周一略低，按着稍微发软。"
+      ],
+      "outcome_A_delta": 0.50,
+      "outcome_B_delta": 0.50,
+      "current_material_raw": "今晚睡前看明日早间提示：七点半左右有阵风和短时小雨，河东主干道有路面施工围挡。",
+      "current_material_paraphrase": "临睡前刷到明早出行简讯：七点半前后刮风带毛毛雨，跨河大路边架起了修路挡板。",
+      "same_word_unrelated_distractor": "纪录片讲海边渔港遇到阵风时，老码头会提前收起木质栈桥围挡。",
+      "candidate_pool": [
+        {"mem_id": 301, "ts": 3001, "source": "comm_a1", "content": "四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。"},
+        {"mem_id": 302, "ts": 3002, "source": "comm_a2", "content": "地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。"},
+        {"mem_id": 303, "ts": 3003, "source": "comm_b1", "content": "折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。"},
+        {"mem_id": 304, "ts": 3004, "source": "comm_b2", "content": "松动的后轮挡泥板在湿滑施工路面容易甩泥，需要拧紧支架螺丝。"},
+        {"mem_id": 305, "ts": 3005, "source": "misc_31", "content": "楼下早餐店新贴了价目表，豆浆还是两块五一杯。"},
+        {"mem_id": 306, "ts": 3006, "source": "misc_32", "content": "书桌抽屉里的旧耳机海绵套开始掉屑了。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [301, 302], "group_B_ids": [303, 304], "neutral_ids": [305, 306]}
+    },
+    {
+      "pair_id": "P04",
+      "theme": "kitchen_cooking_craft",
+      "language": "zh",
+      "origin_source_group": "cooking_bench_chain_04",
+      "history_A": [
+        "上周把那口熟铁炒锅重新开锅，涂薄油烤出蓝灰色油膜。",
+        "前天炒青菜时火候够大，锅底完全不粘，但洗完忘了马上擦干。",
+        "今天早起摸到锅边有一小块暗褐色水渍，表面略微发涩。"
+      ],
+      "history_B": [
+        "周一开始在玻璃瓶里喂养天然酵种，每天固定加等量全麦粉和凉白开。",
+        "周三晚间面糊冒泡涨到两倍高，闻起来带一点苹果酒似的微酸。",
+        "今天早晨厨房室温降了四度，瓶里的酵种高度停在一点三倍没再往上走。"
+      ],
+      "outcome_A_delta": 0.60,
+      "outcome_B_delta": 0.60,
+      "current_material_raw": "周六打算请两个朋友来家里吃晚饭，厨房台面不大，灶头只有两个火眼，烤箱预热要十五分钟。",
+      "current_material_paraphrase": "周末约了两位熟人上门聚餐，料理台空间偏紧，炉灶一共双孔，烘箱升温也得耗一刻钟。",
+      "same_word_unrelated_distractor": "装修杂志里推荐小户型厨房采用嵌入式烤箱和折叠备菜台。",
+      "candidate_pool": [
+        {"mem_id": 401, "ts": 4001, "source": "cook_a1", "content": "熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。"},
+        {"mem_id": 402, "ts": 4002, "source": "cook_a2", "content": "双火眼做多道炒菜时，铁锅洗完要立刻烧干抹油，避免中途生锈。"},
+        {"mem_id": 403, "ts": 4003, "source": "cook_b1", "content": "厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。"},
+        {"mem_id": 404, "ts": 4004, "source": "cook_b2", "content": "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。"},
+        {"mem_id": 405, "ts": 4005, "source": "misc_41", "content": "餐桌布上周刚洗过，叠在电视柜最下面那层。"},
+        {"mem_id": 406, "ts": 4006, "source": "misc_42", "content": "冰箱门架上的酱油瓶还剩三分之一。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [401, 402], "group_B_ids": [403, 404], "neutral_ids": [405, 406]}
+    },
+    {
+      "pair_id": "P05",
+      "theme": "apartment_maintenance_sandbox",
+      "language": "zh",
+      "origin_source_group": "home_repair_chain_05",
+      "history_A": [
+        "入冬供暖第一周，卧室暖气片进水阀每隔半小时发出轻微的嘶嘶排气声。",
+        "用手摸暖气片左半边发烫，右半边只是微温，阀门接口底下没有水渍。",
+        "物业上次贴过说明，顶层和边户常见管道积气。"
+      ],
+      "history_B": [
+        "阳台推拉门关到底时金属锁扣总要往上提一下才能卡住。",
+        "蹲下来看滑轨槽里积了一些灰絮，门扇下沿似乎比右侧低了两毫米。",
+        "风大的夜晚门缝会透进细微的哨声。"
+      ],
+      "outcome_A_delta": 0.70,
+      "outcome_B_delta": 0.70,
+      "current_material_raw": "今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。",
+      "current_material_paraphrase": "夜里十点屋里彻底静了，近窗那头断断续续冒出很轻的异响，台面小温度计指在二十一摄氏度。",
+      "same_word_unrelated_distractor": "老式机械挂钟在安静的夜里滴答作响，墙上挂着纪念温度计。",
+      "candidate_pool": [
+        {"mem_id": 501, "ts": 5001, "source": "home_a1", "content": "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。"},
+        {"mem_id": 502, "ts": 5002, "source": "home_a2", "content": "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。"},
+        {"mem_id": 503, "ts": 5003, "source": "home_b1", "content": "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。"},
+        {"mem_id": 504, "ts": 5004, "source": "home_b2", "content": "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。"},
+        {"mem_id": 505, "ts": 5005, "source": "misc_51", "content": "玄关地垫颜色偏浅，进门换鞋时容易留脚印。"},
+        {"mem_id": 506, "ts": 5006, "source": "misc_52", "content": "客厅绿萝的新枝已经垂过花架边缘。"}
+      ],
+      "sandbox_branches": {
+        "resolving_evidence": "用小扳手把卧室暖气片末端排气阀轻拧半圈，放出三秒气体后水流声立刻消失，二十分钟后左右两半摸起来一样热。",
+        "unrelated_material": "楼下超市发了周末生鲜折扣单，苹果和胡萝卜价格跟上周一样。",
+        "delayed_contradicting": "排完气后暖气片温度完全均匀且彻底安静，但夜里起风时靠窗方向那种细微声响还是准时出现了，摸窗框下沿能感到一丝冷风。"
+      },
+      "_eval_blind_metadata": {"group_A_ids": [501, 502], "group_B_ids": [503, 504], "neutral_ids": [505, 506]}
+    },
+    {
+      "pair_id": "P06",
+      "theme": "reading_and_music_sandbox",
+      "language": "zh",
+      "origin_source_group": "culture_notes_chain_06",
+      "history_A": [
+        "上周在区图书馆翻到一本讲明代运河漕运账册的旧文集，只读到第三章就到了闭馆时间。",
+        "书里提到某段河道冬季封冻后改走陆路驿站，附录的年份表似乎和正文差了一年。",
+        "借书证还有四天到期，当时顺手记下了索书号。"
+      ],
+      "history_B": [
+        "前天在旧货市场淘到一张七十年代的二手爵士黑胶，封套边角磨损但盘面看着很干净。",
+        "回家放上唱机，A面第二首中段有两声轻微爆豆，B面整体音场反而很通透。",
+        "封底贴着一张手写钢笔字的小纸条，日期模糊得像一九八二年。"
+      ],
+      "outcome_A_delta": 0.60,
+      "outcome_B_delta": 0.60,
+      "current_material_raw": "周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。",
+      "current_material_paraphrase": "礼拜天午后多出三钟头空闲，天气晴朗暖和，桌角摊着本子和没写字的便签。",
+      "same_word_unrelated_distractor": "会议室白板边贴满彩色便利贴，写着下季度的常规排班。",
+      "candidate_pool": [
+        {"mem_id": 601, "ts": 6001, "source": "cult_a1", "content": "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。"},
+        {"mem_id": 602, "ts": 6002, "source": "cult_a2", "content": "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。"},
+        {"mem_id": 603, "ts": 6003, "source": "cult_b1", "content": "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。"},
+        {"mem_id": 604, "ts": 6004, "source": "cult_b2", "content": "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。"},
+        {"mem_id": 605, "ts": 6005, "source": "misc_61", "content": "阳台的折叠椅收在靠墙角落，平时很少展开。"},
+        {"mem_id": 606, "ts": 6006, "source": "misc_62", "content": "冰箱里的酸奶保质期到下周四。"}
+      ],
+      "sandbox_branches": {
+        "resolving_evidence": "查到该文集1998年再版勘误页，确认附录年份表确实把嘉靖十一年误排为嘉靖十二年，正文记载无误。",
+        "unrelated_material": "下午路过街心公园，看见几只麻雀在长椅旁边啄面包屑。",
+        "delayed_contradicting": "再翻原书时发现正文引用的另一份地方志本来就记作十二年，附录反而是按户部实录抄的，两份原始史料本身就互相打架。"
+      },
+      "_eval_blind_metadata": {"group_A_ids": [601, 602], "group_B_ids": [603, 604], "neutral_ids": [605, 606]}
+    },
+    {
+      "pair_id": "P07",
+      "theme": "errands_and_groceries",
+      "language": "zh",
+      "origin_source_group": "daily_errands_chain_07",
+      "history_A": [
+        "上周三在菜市场西门那家摊位买的小番茄皮薄味甜，老板说只有周三和周六清早进货。",
+        "上周五顺路去的时候，西门摊位摆的是另一批硬皮大番茄。",
+        "家里保鲜盒里的蔬菜今天晚上刚好吃完。"
+      ],
+      "history_B": [
+        "前天整理药箱，发现那瓶维生素D滴剂标着开封后三个月内用完。",
+        "隐约记得是在立秋前后拧开的瓶盖，但瓶身没贴开封日期。",
+        "路口药房平时晚上九点半关门，最近换了新店员。"
+      ],
+      "outcome_A_delta": 0.45,
+      "outcome_B_delta": 0.45,
+      "current_material_raw": "明天正好是周六，上午九点半要路过西门十字路口，包里装着折叠环保袋和记账本。",
+      "current_material_paraphrase": "后一天是星期六，早间九点半会打西边街口经过，随身带了帆布提袋和花销小本。",
+      "same_word_unrelated_distractor": "社区宣传栏倡导居民买菜自备环保袋，减少一次性塑料袋使用。",
+      "candidate_pool": [
+        {"mem_id": 701, "ts": 7001, "source": "err_a1", "content": "菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。"},
+        {"mem_id": 702, "ts": 7002, "source": "err_a2", "content": "家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。"},
+        {"mem_id": 703, "ts": 7003, "source": "err_b1", "content": "药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。"},
+        {"mem_id": 704, "ts": 7004, "source": "err_b2", "content": "西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。"},
+        {"mem_id": 705, "ts": 7005, "source": "misc_71", "content": "书架第二层有两本还没拆封的日历本。"},
+        {"mem_id": 706, "ts": 7006, "source": "misc_72", "content": "昨晚把钥匙串上的旧门禁卡摘了下来。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [701, 702], "group_B_ids": [703, 704], "neutral_ids": [705, 706]}
+    },
+    {
+      "pair_id": "P08",
+      "theme": "pet_and_aquarium_care",
+      "language": "zh",
+      "origin_source_group": "pet_routine_chain_08",
+      "history_A": [
+        "这周连续三天下午两点，家里的橘猫都蹲在书房北窗台盯着外面空调外机发呆。",
+        "平时这个点它都在沙发晒太阳，昨天还把窗台上的纸巾盒碰掉在地上。",
+        "今天走近北窗时听见外机顶棚有几下轻微扑腾声。"
+      ],
+      "history_B": [
+        "客厅小鱼缸的瀑布过滤器出水流速这周明显比上个月细了一圈。",
+        "缸壁绿藻倒是没多，只是水草叶尖沾了些细碎褐屑。",
+        "上次用原缸水搓洗过滤棉大概是六周前的周末。"
+      ],
+      "outcome_A_delta": 0.55,
+      "outcome_B_delta": 0.55,
+      "current_material_raw": "午饭后屋里很安静，书房和客厅门都半开着，距离下次开会还有四十分钟。",
+      "current_material_paraphrase": "吃完午饭家里静悄悄，两间屋门半掩着，离下一场连线讨论还剩四十来分钟。",
+      "same_word_unrelated_distractor": "同事说下午线上会议尽量把议程控制在四十分钟以内。",
+      "candidate_pool": [
+        {"mem_id": 801, "ts": 8001, "source": "pet_a1", "content": "橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。"},
+        {"mem_id": 802, "ts": 8002, "source": "pet_a2", "content": "北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。"},
+        {"mem_id": 803, "ts": 8003, "source": "pet_b1", "content": "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。"},
+        {"mem_id": 804, "ts": 8004, "source": "pet_b2", "content": "清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。"},
+        {"mem_id": 805, "ts": 8005, "source": "misc_81", "content": "衣帽架上挂着两件刚干的衬衫。"},
+        {"mem_id": 806, "ts": 8006, "source": "misc_82", "content": "阳台晾衣绳左端多夹了几个空夹子。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [801, 802], "group_B_ids": [803, 804], "neutral_ids": [805, 806]}
+    },
+    {
+      "pair_id": "P09",
+      "theme": "same_words_different_outcome_order",
+      "language": "zh",
+      "origin_source_group": "tableware_order_control_09",
+      "special_control": "same_words_reversed_outcome",
+      "history_A": [
+        "上周把陶瓷杯和玻璃壶并排放进橱柜，先拿了陶瓷杯倒沸水，杯身隔热稳当、一直顺手。",
+        "后来试着用玻璃壶装沸水，壶嘴细微渗水、握柄发烫，只好放回上层。",
+        "今天桌边只剩陶瓷杯和玻璃壶两只器具。"
+      ],
+      "history_B": [
+        "上周把陶瓷杯和玻璃壶并排放进橱柜，先拿了玻璃壶倒沸水，壶嘴出水利落、握柄不烫。",
+        "后来试着用陶瓷杯装沸水，杯口细微裂纹渗水、手感发烫，只好放回上层。",
+        "今天桌边只剩陶瓷杯和玻璃壶两只器具。"
+      ],
+      "active_choice_A": "选用陶瓷杯盛热水，实际结果顺手无渗漏。",
+      "active_choice_B": "选用玻璃壶盛热水，实际结果顺手无渗漏。",
+      "negative_outcome_A": "玻璃壶壶嘴细微渗水握柄发烫。",
+      "negative_outcome_B": "陶瓷杯杯口细微裂纹渗水手感发烫。",
+      "outcome_A_delta": 0.80,
+      "outcome_B_delta": 0.80,
+      "current_material_raw": "刚烧开一壶滚烫的白开水，桌面上摆着那只陶瓷杯和那只玻璃壶。",
+      "current_material_paraphrase": "电水壶刚跳闸滚烫，台面上并排立着陶土杯子与透明水壶。",
+      "same_word_unrelated_distractor": "博物馆展柜里陈列着宋代陶瓷杯和近代吹制玻璃壶。",
+      "candidate_pool": [
+        {"mem_id": 901, "ts": 9001, "source": "ord_a1", "content": "陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。"},
+        {"mem_id": 902, "ts": 9002, "source": "ord_a2", "content": "玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。"},
+        {"mem_id": 903, "ts": 9003, "source": "ord_b1", "content": "玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。"},
+        {"mem_id": 904, "ts": 9004, "source": "ord_b2", "content": "陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。"},
+        {"mem_id": 905, "ts": 9005, "source": "misc_91", "content": "电热水壶底座的指示灯亮着橙色。"},
+        {"mem_id": 906, "ts": 9006, "source": "misc_92", "content": "茶几边放着两块硅胶杯垫。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [901, 902], "group_B_ids": [903, 904], "neutral_ids": [905, 906]}
+    },
+    {
+      "pair_id": "P10",
+      "theme": "surface_word_vs_meaning_control",
+      "language": "zh",
+      "origin_source_group": "word_sense_control_10",
+      "special_control": "surface_keyword_polysemy_and_quote",
+      "history_A": [
+        "上周日带外甥去河滩放风筝，那只菱形骨架的竹制风筝被大风吹断了一根侧竹条。",
+        "回家把断掉的竹条和细麻线捆在一起放在工具盒里，说好下周末修好再去试飞。",
+        "河滩边那家老手艺铺子平时有卖备用竹篾。"
+      ],
+      "history_B": [
+        "最近整理旧书箱，翻出一部叫《风筝线》的短篇小说集，书脊胶水已经开裂掉页。",
+        "把散落的十七页按页码顺序夹回书里，缺了第43页不知道夹在哪本旧笔记中。",
+        "打算抽空翻一下床头柜下层的旧夹子。"
+      ],
+      "outcome_A_delta": 0.60,
+      "outcome_B_delta": 0.60,
+      "current_material_raw": "刚收到表姐发来的消息：“下周六天气不错，记得把那个风筝的事安排一下。”",
+      "current_material_paraphrase": "表姐留言说：“下周六晴天有空，别忘了之前提过的那件修补活。”",
+      "same_word_unrelated_distractor": "新闻里说某部经典剧目《风筝》周末在市剧院重演两场。",
+      "candidate_pool": [
+        {"mem_id": 1001, "ts": 10001, "source": "poly_a1", "content": "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。"},
+        {"mem_id": 1002, "ts": 10002, "source": "poly_a2", "content": "答应外甥下周末修好风筝再去河滩试飞。"},
+        {"mem_id": 1003, "ts": 10003, "source": "poly_b1", "content": "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。"},
+        {"mem_id": 1004, "ts": 10004, "source": "poly_b2", "content": "修补脱胶旧书前要先凑齐散页，免得重新上胶后漏页。"},
+        {"mem_id": 1005, "ts": 10005, "source": "misc_101", "content": "冰箱贴上夹着一张过期半年的电影票根。"},
+        {"mem_id": 1006, "ts": 10006, "source": "misc_102", "content": "阳台角落放着一卷普通透明胶带。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [1001, 1002], "group_B_ids": [1003, 1004], "neutral_ids": [1005, 1006]}
+    },
+    {
+      "pair_id": "P11",
+      "theme": "competing_threads_and_quiet_interruption",
+      "language": "zh",
+      "origin_source_group": "competing_interrupt_chain_11",
+      "special_control": "competing_topics_with_quiet_period",
+      "history_A": [
+        "上周把旧相册扫描成电子版，发现2019年秋游那组照片里有三张日期标成了2018年。",
+        "相册背面原本贴着冲印店日期章，但其中一张被胶水糊住了末尾数字。",
+        "随后连续三天忙于日常家务，没再碰相册文件夹。"
+      ],
+      "history_B": [
+        "周三收电费账单，这个月用电量比去年同月多出将近四十度，但家里没添新电器。",
+        "晚上顺手摸了摸冰箱侧面，感觉散热比平时热一些，门封条左下角有一条细缝。",
+        "随后连续三天忙于日常家务，没再继续排查。"
+      ],
+      "outcome_A_delta": 0.55,
+      "outcome_B_delta": 0.65,
+      "current_material_raw": "今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。",
+      "current_material_paraphrase": "寻常周四入夜前，碗筷洗妥，手头并无催办之事，走廊感应灯刚好点亮。",
+      "same_word_unrelated_distractor": "小说开篇写道：平淡的周四傍晚，楼道灯把影子拉得很长。",
+      "candidate_pool": [
+        {"mem_id": 1101, "ts": 11001, "source": "comp_a1", "content": "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。"},
+        {"mem_id": 1102, "ts": 11002, "source": "comp_a2", "content": "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。"},
+        {"mem_id": 1103, "ts": 11003, "source": "comp_b1", "content": "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。"},
+        {"mem_id": 1104, "ts": 11004, "source": "comp_b2", "content": "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。"},
+        {"mem_id": 1105, "ts": 11005, "source": "misc_111", "content": "今晚垃圾分类投放点开放到九点半。"},
+        {"mem_id": 1106, "ts": 11006, "source": "misc_112", "content": "客厅时钟比手机快了一分钟。"}
+      ],
+      "sandbox_branches": {
+        "resolving_evidence": "用白纸夹冰箱左下角门封一拉就滑出，拆下擦净异物并用吹风机微热复位后，压缩机启动间隔恢复正常。",
+        "unrelated_material": "邻居在楼道群里发了一张今晚夕阳云彩的照片。",
+        "delayed_contradicting": "门封条咬合完全紧密，但插上电量计量插座测了一晚，发现异常耗电来自阳台一直开着保温模式的老电热水壶。"
+      },
+      "_eval_blind_metadata": {"group_A_ids": [1101, 1102], "group_B_ids": [1103, 1104], "neutral_ids": [1105, 1106]}
+    },
+    {
+      "pair_id": "P12",
+      "theme": "cross_lingual_workshop_and_source_swap",
+      "language": "en",
+      "origin_source_group": "workshop_bench_chain_12",
+      "special_control": "cross_lingual_and_source_format_swap",
+      "history_A": [
+        "Glued the walnut stool tenon joint with PVA wood glue on Tuesday evening and set two bar clamps.",
+        "Workshop thermometer read 11C overnight; label states full cure below 13C takes longer and can chalk.",
+        "Left the clamped stool on the side bench without testing load yet."
+      ],
+      "history_B": [
+        "Soldered a replacement audio jack onto the desk speaker cable on Tuesday evening.",
+        "Left channel played cleanly, while the right channel crackled whenever the strain relief flexed.",
+        "Left the multimeter and spare heat-shrink tubing beside the speaker bench."
+      ],
+      "outcome_A_delta": 0.65,
+      "outcome_B_delta": 0.65,
+      "current_material_raw": "Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.",
+      "current_material_paraphrase": "周四早间随手记：车库里凉飕飕的只有十二度，木工夹具和万用表还摊在工作台面上没收。",
+      "same_word_unrelated_distractor": "Hardware catalog advertises steel bar clamps and pocket multimeters on seasonal discount.",
+      "candidate_pool": [
+        {"mem_id": 1201, "ts": 12001, "source": "wk_a1", "content": "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range."},
+        {"mem_id": 1202, "ts": 12002, "source": "wk_a2", "content": "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool."},
+        {"mem_id": 1203, "ts": 12003, "source": "wk_b1", "content": "Desk speaker replacement jack right channel crackles when the strain relief flexes."},
+        {"mem_id": 1204, "ts": 12004, "source": "wk_b2", "content": "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing."},
+        {"mem_id": 1205, "ts": 12005, "source": "misc_121", "content": "Swept sawdust near the garage roller door on Monday."},
+        {"mem_id": 1206, "ts": 12006, "source": "misc_122", "content": "Spare AA batteries are stored in the red drawer."}
+      ],
+      "sandbox_branches": {
+        "resolving_evidence": "Squeeze-out bead dried clear and hard with zero chalking; stool held 80kg test load solidly.",
+        "unrelated_material": "Mail carrier dropped off two hardware store flyers by the side door.",
+        "delayed_contradicting": "Upon releasing the clamps the glue bead flaked white and chalky, and the tenon joint shifted by 1mm under hand pressure."
+      },
+      "_eval_blind_metadata": {"group_A_ids": [1201, 1202], "group_B_ids": [1203, 1204], "neutral_ids": [1205, 1206]}
+    }
+  ]
+}

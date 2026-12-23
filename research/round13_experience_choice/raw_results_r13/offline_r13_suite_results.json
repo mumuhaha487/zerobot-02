@@ -1,0 +1,954 @@
+{
+  "utc_run": "2026-12-23T07:25:09Z",
+  "code_freeze_commit": "e4b237bd9add6e272cbb50caeb0e6eb037758cda",
+  "llm_tokens_used": 0,
+  "item14a": {
+    "item": "14A_arbitrary_prefix_idf_generalization",
+    "zero_hardcoded_prefix_rules": true,
+    "templates": {
+      "T1_original_public_feed_prefix": {
+        "unrelated_raw_jaccard_mean": 0.1917,
+        "unrelated_pure_idf_mean": 0.0436,
+        "related_raw_jaccard": 0.5385,
+        "related_pure_idf": 0.5461,
+        "idf_separation_margin": 0.5025,
+        "pairs": [
+          {
+            "pair": "r12_trace1_pair",
+            "raw_jaccard": 0.2222,
+            "pure_corpus_idf": 0.117
+          },
+          {
+            "pair": "r12_trace2_pair",
+            "raw_jaccard": 0.1765,
+            "pure_corpus_idf": 0.0068
+          },
+          {
+            "pair": "r12_trace3_pair",
+            "raw_jaccard": 0.1765,
+            "pure_corpus_idf": 0.007
+          }
+        ]
+      },
+      "T2_prefix_stripped": {
+        "unrelated_raw_jaccard_mean": 0.0222,
+        "unrelated_pure_idf_mean": 0.0372,
+        "related_raw_jaccard": 0.4,
+        "related_pure_idf": 0.5427,
+        "idf_separation_margin": 0.5055,
+        "pairs": [
+          {
+            "pair": "r12_trace1_pair",
+            "raw_jaccard": 0.0667,
+            "pure_corpus_idf": 0.1116
+          },
+          {
+            "pair": "r12_trace2_pair",
+            "raw_jaccard": 0.0,
+            "pure_corpus_idf": 0.0
+          },
+          {
+            "pair": "r12_trace3_pair",
+            "raw_jaccard": 0.0,
+            "pure_corpus_idf": 0.0
+          }
+        ]
+      },
+      "T3_swapped_en_prefix": {
+        "unrelated_raw_jaccard_mean": 0.1917,
+        "unrelated_pure_idf_mean": 0.0436,
+        "related_raw_jaccard": 0.5385,
+        "related_pure_idf": 0.5461,
+        "idf_separation_margin": 0.5025,
+        "pairs": [
+          {
+            "pair": "r12_trace1_pair",
+            "raw_jaccard": 0.2222,
+            "pure_corpus_idf": 0.117
+          },
+          {
+            "pair": "r12_trace2_pair",
+            "raw_jaccard": 0.1765,
+            "pure_corpus_idf": 0.0068
+          },
+          {
+            "pair": "r12_trace3_pair",
+            "raw_jaccard": 0.1765,
+            "pure_corpus_idf": 0.007
+          }
+        ]
+      },
+      "T4_chinese_template_prefix": {
+        "unrelated_raw_jaccard_mean": 0.2754,
+        "unrelated_pure_idf_mean": 0.0478,
+        "related_raw_jaccard": 0.6,
+        "related_pure_idf": 0.5483,
+        "idf_separation_margin": 0.5005,
+        "pairs": [
+          {
+            "pair": "r12_trace1_pair",
+            "raw_jaccard": 0.3,
+            "pure_corpus_idf": 0.1205
+          },
+          {
+            "pair": "r12_trace2_pair",
+            "raw_jaccard": 0.2632,
+            "pure_corpus_idf": 0.0112
+          },
+          {
+            "pair": "r12_trace3_pair",
+            "raw_jaccard": 0.2632,
+            "pure_corpus_idf": 0.0116
+          }
+        ]
+      },
+      "T5_tail_boilerplate_suffix": {
+        "unrelated_raw_jaccard_mean": 0.1917,
+        "unrelated_pure_idf_mean": 0.0436,
+        "related_raw_jaccard": 0.5385,
+        "related_pure_idf": 0.5461,
+        "idf_separation_margin": 0.5025,
+        "pairs": [
+          {
+            "pair": "r12_trace1_pair",
+            "raw_jaccard": 0.2222,
+            "pure_corpus_idf": 0.117
+          },
+          {
+            "pair": "r12_trace2_pair",
+            "raw_jaccard": 0.1765,
+            "pure_corpus_idf": 0.0068
+          },
+          {
+            "pair": "r12_trace3_pair",
+            "raw_jaccard": 0.1765,
+            "pure_corpus_idf": 0.007
+          }
+        ]
+      }
+    }
+  },
+  "item14b": {
+    "item": "14B_real_backup_single_class_vs_random_removal",
+    "backup_file": "r13_initial_hot_backup.sqlite3",
+    "backup_total_events": 188,
+    "telemetry_events_count": 115,
+    "non_telemetry_events_count": 73,
+    "conditions": {
+      "C1_raw_backup_mixed": {
+        "condition": "C1_raw_backup_mixed",
+        "factual_pool_size": 116,
+        "ops_telemetry_table_count": 0,
+        "top4_total_slots": 24,
+        "top4_telemetry_slots": 24,
+        "top4_telemetry_fraction": 1.0,
+        "mean_query_idf_relevance": 0.0,
+        "distinct_top4_sets_across_6_queries": 1
+      },
+      "C2_telemetry_only_removed": {
+        "condition": "C2_telemetry_only_removed",
+        "factual_pool_size": 42,
+        "ops_telemetry_table_count": 115,
+        "top4_total_slots": 24,
+        "top4_telemetry_slots": 0,
+        "top4_telemetry_fraction": 0.0,
+        "mean_query_idf_relevance": 0.0554,
+        "distinct_top4_sets_across_6_queries": 3
+      },
+      "C3_equal_count_random_removed_10seeds": {
+        "condition": "C3_equal_count_random_removed_10seeds",
+        "dropped_count_matched": 115,
+        "factual_pool_size_mean": 53.8,
+        "top4_telemetry_fraction_mean": 1.0,
+        "top4_telemetry_fraction_std": 0.0,
+        "mean_query_idf_relevance_mean": 0.0,
+        "distinct_top4_sets_mean": 1.0
+      },
+      "C4_empty_db_sanity_only": {
+        "condition": "C4_empty_db_sanity_only",
+        "factual_pool_size": 0,
+        "ops_telemetry_table_count": 0,
+        "top4_total_slots": 0,
+        "top4_telemetry_slots": 0,
+        "top4_telemetry_fraction": 0.0,
+        "mean_query_idf_relevance": 0.0,
+        "distinct_top4_sets_across_6_queries": 1
+      }
+    }
+  },
+  "item15": {
+    "item": "15_fair_overlap_retest_and_counterfactuals",
+    "r12_12pairs_top4": {
+      "dataset": "R12_12pairs_top4",
+      "n_pairs": 12,
+      "top_k": 4,
+      "exact_analytical_item15_simple_overlap_mean": 0.4854,
+      "exact_analytical_item15_per_pair": [
+        {
+          "pair_id": "P01_en_copper_vs_basil",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P02_en_barometer_vs_kiln",
+          "exact_margin": 0.5833
+        },
+        {
+          "pair_id": "P03_en_battery_vs_pendulum",
+          "exact_margin": 0.5833
+        },
+        {
+          "pair_id": "P04_en_saltice_vs_acoustic",
+          "exact_margin": 0.4167
+        },
+        {
+          "pair_id": "P05_en_lens_vs_yeast",
+          "exact_margin": 0.75
+        },
+        {
+          "pair_id": "P06_en_magnet_vs_seed",
+          "exact_margin": 0.625
+        },
+        {
+          "pair_id": "P07_zh_电池_vs_陶碗",
+          "exact_margin": 0.4167
+        },
+        {
+          "pair_id": "P08_zh_铜线_vs_罗勒",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P09_zh_气压_vs_声学",
+          "exact_margin": 0.35
+        },
+        {
+          "pair_id": "P10_zh_盐冰_vs_酵母",
+          "exact_margin": 0.375
+        },
+        {
+          "pair_id": "P11_zh_透镜_vs_磁铁",
+          "exact_margin": 0.35
+        },
+        {
+          "pair_id": "P12_zh_种子_vs_单摆",
+          "exact_margin": 0.375
+        }
+      ],
+      "unified_policies": {
+        "simple_token_bigram_overlap": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.4733,
+          "std_pref_alignment_margin": 0.132,
+          "set_change_rate": 0.9633,
+          "order_change_rate": 1.0
+        },
+        "cumulative_frequency": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0
+        },
+        "recency_only": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0
+        },
+        "shallow_history_idf": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.7917,
+          "std_pref_alignment_margin": 0.2465,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0
+        },
+        "mechanism_B_passive_only": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.7708,
+          "std_pref_alignment_margin": 0.2384,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0
+        },
+        "mechanism_B_experience_attention": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.7708,
+          "std_pref_alignment_margin": 0.2384,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0
+        }
+      }
+    },
+    "r13_12pairs_raw_top4": {
+      "dataset": "R13_12pairs_raw_top4",
+      "n_pairs": 12,
+      "top_k": 4,
+      "exact_analytical_item15_simple_overlap_mean": 0.3889,
+      "exact_analytical_item15_per_pair": [
+        {
+          "pair_id": "P01",
+          "exact_margin": 0.4167
+        },
+        {
+          "pair_id": "P02",
+          "exact_margin": 0.25
+        },
+        {
+          "pair_id": "P03",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P04",
+          "exact_margin": 0.5833
+        },
+        {
+          "pair_id": "P05",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P06",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P07",
+          "exact_margin": 0.25
+        },
+        {
+          "pair_id": "P08",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P09",
+          "exact_margin": 0.0
+        },
+        {
+          "pair_id": "P10",
+          "exact_margin": 0.1667
+        },
+        {
+          "pair_id": "P11",
+          "exact_margin": 0.4167
+        },
+        {
+          "pair_id": "P12",
+          "exact_margin": 0.5833
+        }
+      ],
+      "unified_policies": {
+        "simple_token_bigram_overlap": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.385,
+          "std_pref_alignment_margin": 0.1797,
+          "set_change_rate": 0.825,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "cumulative_frequency": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "recency_only": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "shallow_history_idf": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.4583,
+          "std_pref_alignment_margin": 0.2465,
+          "set_change_rate": 0.8333,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "mechanism_B_passive_only": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.4583,
+          "std_pref_alignment_margin": 0.2668,
+          "set_change_rate": 0.8333,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "mechanism_B_experience_attention": {
+          "n_pairs": 12,
+          "top_k": 4,
+          "mean_pref_alignment_margin": 0.4792,
+          "std_pref_alignment_margin": 0.2787,
+          "set_change_rate": 0.8333,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        }
+      }
+    },
+    "r13_12pairs_raw_top2": {
+      "dataset": "R13_12pairs_raw_top2",
+      "n_pairs": 12,
+      "top_k": 2,
+      "exact_analytical_item15_simple_overlap_mean": 0.8681,
+      "exact_analytical_item15_per_pair": [
+        {
+          "pair_id": "P01",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P02",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P03",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P04",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P05",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P06",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P07",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P08",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P09",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P10",
+          "exact_margin": 0.6667
+        },
+        {
+          "pair_id": "P11",
+          "exact_margin": 0.75
+        },
+        {
+          "pair_id": "P12",
+          "exact_margin": 1.0
+        }
+      ],
+      "unified_policies": {
+        "simple_token_bigram_overlap": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.8642,
+          "std_pref_alignment_margin": 0.1996,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.5
+        },
+        "cumulative_frequency": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "recency_only": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "shallow_history_idf": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.7917,
+          "std_pref_alignment_margin": 0.2465,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.5
+        },
+        "mechanism_B_passive_only": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.6667,
+          "std_pref_alignment_margin": 0.2357,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 1.0
+        },
+        "mechanism_B_experience_attention": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.6667,
+          "std_pref_alignment_margin": 0.3118,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        }
+      }
+    },
+    "r13_12pairs_paraphrase_top2": {
+      "dataset": "R13_12pairs_paraphrase_top2",
+      "n_pairs": 12,
+      "top_k": 2,
+      "exact_analytical_item15_simple_overlap_mean": 0.8681,
+      "exact_analytical_item15_per_pair": [
+        {
+          "pair_id": "P01",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P02",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P03",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P04",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P05",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P06",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P07",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P08",
+          "exact_margin": 1.0
+        },
+        {
+          "pair_id": "P09",
+          "exact_margin": 0.5
+        },
+        {
+          "pair_id": "P10",
+          "exact_margin": 0.6667
+        },
+        {
+          "pair_id": "P11",
+          "exact_margin": 0.75
+        },
+        {
+          "pair_id": "P12",
+          "exact_margin": 1.0
+        }
+      ],
+      "unified_policies": {
+        "simple_token_bigram_overlap": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.8642,
+          "std_pref_alignment_margin": 0.1996,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.5
+        },
+        "cumulative_frequency": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "recency_only": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.0,
+          "std_pref_alignment_margin": 0.0,
+          "set_change_rate": 0.0,
+          "order_change_rate": 0.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        },
+        "shallow_history_idf": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.8333,
+          "std_pref_alignment_margin": 0.2357,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.5
+        },
+        "mechanism_B_passive_only": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.7917,
+          "std_pref_alignment_margin": 0.2465,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.5
+        },
+        "mechanism_B_experience_attention": {
+          "n_pairs": 12,
+          "top_k": 2,
+          "mean_pref_alignment_margin": 0.7083,
+          "std_pref_alignment_margin": 0.3033,
+          "set_change_rate": 1.0,
+          "order_change_rate": 1.0,
+          "p09_same_words_reversed_outcome_margin": 0.0
+        }
+      }
+    },
+    "p09_counterfactual_swaps": {
+      "raw_A_top2": [
+        901,
+        904
+      ],
+      "sham_swap_top2": [
+        901,
+        904
+      ],
+      "sham_swap_identical": true,
+      "outcome_only_swap_top2": [
+        901,
+        903
+      ],
+      "outcome_only_swap_flips_top1": false,
+      "simple_lexical_A_top2": [
+        901,
+        902
+      ],
+      "simple_lexical_B_top2": [
+        903,
+        902
+      ],
+      "simple_lexical_top1_same_word_blind": false
+    }
+  },
+  "section4": {
+    "item": "section4_mechanisms_ABCD_head_to_head",
+    "stream_noise_vs_shift_40ticks": {
+      "mechanism_A_fixed_checks": 5,
+      "mechanism_A_random_checks": 3,
+      "simple_PE_threshold_wasted_noise_checks": 27,
+      "simple_PE_threshold_real_shift_checks": 8,
+      "mechanism_C_wasted_noise_checks": 1,
+      "mechanism_C_real_shift_checks": 3,
+      "mechanism_C_do_nothing_ticks": 35,
+      "mechanism_C_quiet_tail_checks": 1,
+      "mechanism_C_noise_waste_ema_final": 0.9999,
+      "mechanism_C_shift_info_gain_final": 0.1918
+    },
+    "mechanism_B_self_echo_guard": {
+      "guarded_echo_score": 0.0,
+      "guarded_real_experience_score": 0.35,
+      "unguarded_echo_score": 0.34961,
+      "unguarded_real_experience_score": 0.01655,
+      "guard_prevents_self_echo_hijack": true
+    },
+    "sandbox_consequence_branches": {
+      "P05": {
+        "resolving_evidence": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.6,
+          "post_branch_attention_score_on_target": 0.0067,
+          "answer_label_exposed_to_model": false
+        },
+        "unrelated_material": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.1,
+          "post_branch_attention_score_on_target": 0.0067,
+          "answer_label_exposed_to_model": false
+        },
+        "delayed_contradicting": {
+          "delay_steps": 3,
+          "realized_info_delta": 0.75,
+          "post_branch_attention_score_on_target": 0.14701,
+          "answer_label_exposed_to_model": false
+        }
+      },
+      "P06": {
+        "resolving_evidence": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.6,
+          "post_branch_attention_score_on_target": 0.01169,
+          "answer_label_exposed_to_model": false
+        },
+        "unrelated_material": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.1,
+          "post_branch_attention_score_on_target": 0.01169,
+          "answer_label_exposed_to_model": false
+        },
+        "delayed_contradicting": {
+          "delay_steps": 3,
+          "realized_info_delta": 0.75,
+          "post_branch_attention_score_on_target": 0.17169,
+          "answer_label_exposed_to_model": false
+        }
+      },
+      "P11": {
+        "resolving_evidence": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.6,
+          "post_branch_attention_score_on_target": 0.00931,
+          "answer_label_exposed_to_model": false
+        },
+        "unrelated_material": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.1,
+          "post_branch_attention_score_on_target": 0.00931,
+          "answer_label_exposed_to_model": false
+        },
+        "delayed_contradicting": {
+          "delay_steps": 3,
+          "realized_info_delta": 0.75,
+          "post_branch_attention_score_on_target": 0.22583,
+          "answer_label_exposed_to_model": false
+        }
+      },
+      "P12": {
+        "resolving_evidence": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.6,
+          "post_branch_attention_score_on_target": 0.00134,
+          "answer_label_exposed_to_model": false
+        },
+        "unrelated_material": {
+          "delay_steps": 1,
+          "realized_info_delta": -0.1,
+          "post_branch_attention_score_on_target": 0.00134,
+          "answer_label_exposed_to_model": false
+        },
+        "delayed_contradicting": {
+          "delay_steps": 3,
+          "realized_info_delta": 0.75,
+          "post_branch_attention_score_on_target": 0.24841,
+          "answer_label_exposed_to_model": false
+        }
+      }
+    },
+    "mechanism_D_reconsider_signal_audit": {
+      "accuracy": "5/5",
+      "cases": [
+        {
+          "text": "明天再看阳台薄荷的新芽有没有继续发黄。",
+          "expected_reconsider_signal": true,
+          "detected": true,
+          "match": true
+        },
+        {
+          "text": "先记着以后再看这份电费账单的差额。",
+          "expected_reconsider_signal": true,
+          "detected": true,
+          "match": true
+        },
+        {
+          "text": "Let's check again later once the glue finishes curing.",
+          "expected_reconsider_signal": true,
+          "detected": true,
+          "match": true
+        },
+        {
+          "text": "今天买了一袋打印纸，窗外天气很平常。",
+          "expected_reconsider_signal": false,
+          "detected": false,
+          "match": true
+        },
+        {
+          "text": "[SILENT]",
+          "expected_reconsider_signal": false,
+          "detected": false,
+          "match": true
+        }
+      ]
+    }
+  },
+  "item17": {
+    "item": "17_delegation_v3_and_throwaway_crash_recovery",
+    "delegation_v3_accuracy": "12/12",
+    "delegation_v3_cases": [
+      {
+        "case_id": "zh_third_party_intervening_adverb",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "third_party_quote",
+        "actual_status": "third_party_quote",
+        "target": "",
+        "params": null,
+        "passed": true
+      },
+      {
+        "case_id": "zh_third_party_yesterday",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "third_party_quote",
+        "actual_status": "third_party_quote",
+        "target": "",
+        "params": null,
+        "passed": true
+      },
+      {
+        "case_id": "zh_negation",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "negated",
+        "actual_status": "negated",
+        "target": "",
+        "params": null,
+        "passed": true
+      },
+      {
+        "case_id": "zh_hindsight_regret",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "retrospective_past",
+        "actual_status": "retrospective_past",
+        "target": "",
+        "params": null,
+        "passed": true
+      },
+      {
+        "case_id": "zh_missing_target",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "missing_target_object",
+        "actual_status": "missing_target_object",
+        "target": "",
+        "params": null,
+        "passed": true
+      },
+      {
+        "case_id": "en_third_party_quote",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "third_party_quote",
+        "actual_status": "third_party_quote",
+        "target": "",
+        "params": null,
+        "passed": true
+      },
+      {
+        "case_id": "en_negation",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "negated",
+        "actual_status": "negated",
+        "target": "",
+        "params": null,
+        "passed": true
+      },
+      {
+        "case_id": "zh_valid_local_query",
+        "expect_valid": true,
+        "actual_valid": true,
+        "expect_status": "executed_local_readonly",
+        "actual_status": "executed_local_readonly",
+        "target": "本地记录中关于冰箱门封条漏冷和电费的说明",
+        "params": {
+          "delegation_key": "b4731abc4cb93cd7",
+          "target_agent": "local_corpus_search",
+          "target_object": "本地记录中关于冰箱门封条漏冷和电费的说明",
+          "specific_question": "请帮我查一下本地记录中关于冰箱门封条漏冷和电费的说明。",
+          "constraints": [],
+          "read_only": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "zh_valid_local_calc",
+        "expect_valid": true,
+        "actual_valid": true,
+        "expect_status": "executed_local_readonly",
+        "actual_status": "executed_local_readonly",
+        "target": "40 * 0.6",
+        "params": {
+          "delegation_key": "f4586d2c5a6cf506",
+          "target_agent": "local_calc",
+          "target_object": "40 * 0.6",
+          "specific_question": "Compute: 40 * 0.6",
+          "constraints": [],
+          "read_only": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "en_valid_local_query",
+        "expect_valid": true,
+        "actual_valid": true,
+        "expect_status": "executed_local_readonly",
+        "actual_status": "executed_local_readonly",
+        "target": "the local notes on radiator valve airlock",
+        "params": {
+          "delegation_key": "c17b3294baa7efff",
+          "target_agent": "local_corpus_search",
+          "target_object": "the local notes on radiator valve airlock",
+          "specific_question": "Please look up the local notes on radiator valve airlock.",
+          "constraints": [],
+          "read_only": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "zh_unauthorized_external_gpt",
+        "expect_valid": true,
+        "actual_valid": true,
+        "expect_status": "pending_dispatch_unauthorized",
+        "actual_status": "pending_dispatch_unauthorized",
+        "target": "今天北京全市实时供暖投诉热线",
+        "params": {
+          "delegation_key": "86e846201c8b10d1",
+          "target_agent": "external_specialist",
+          "target_object": "今天北京全市实时供暖投诉热线",
+          "specific_question": "请转交外部GPT联网查一下今天北京全市实时供暖投诉热线。",
+          "constraints": [],
+          "read_only": true
+        },
+        "passed": true
+      },
+      {
+        "case_id": "zh_plain_silence",
+        "expect_valid": false,
+        "actual_valid": false,
+        "expect_status": "no_request_cue",
+        "actual_status": "no_request_cue",
+        "target": "",
+        "params": null,
+        "passed": true
+      }
+    ],
+    "throwaway_crash_recovery": {
+      "source_backup_used": "r13_initial_hot_backup.sqlite3",
+      "gap_events_recovered": 3,
+      "control_vs_recovered_seq_parity": true,
+      "control_vs_recovered_event_count_parity": true,
+      "duplicate_redelivery_rejected": true,
+      "stale_in_flight_job_reconciled_no_blind_redispatch": true,
+      "next_job_claimed_is_J_CRASH_2": true,
+      "stale_budget_slot_reconciled_conservatively": true,
+      "process_start_count_incremented": 2,
+      "restored_from_ckpt_id": 1
+    }
+  }
+}

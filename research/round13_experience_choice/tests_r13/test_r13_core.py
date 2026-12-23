@@ -149,6 +149,32 @@ class TestRound13Core(unittest.TestCase):
             self.assertEqual(nxt["job_id"], "j2")
             q2.close()
 
+    def test_07_mechanism_c_benign_jitter_vs_real_shift(self) -> None:
+        """Regression for v1 catch: benign sub-unit jitter must NOT suppress a subsequent genuine persistent shift."""
+        learner = PredictionOutcomeLearner(do_nothing_baseline=0.32)
+        for t in range(1, 15):
+            learner.observe_and_predict(text="humid", tick=t, idf={}, value_override=50.0 + (t % 2) * 0.2, topic_override="humid")
+        # Genuine persistent shift arrives at tick 15..20
+        fired = 0
+        for idx, t in enumerate(range(15, 22)):
+            learner.observe_and_predict(text="humid", tick=t, idf={}, value_override=64.0 + idx * 2.5, topic_override="humid")
+            if learner.compete_and_decide(tick=t, cooldown_ticks=3)["action"] == "inspect_topic":
+                fired += 1
+        self.assertGreaterEqual(fired, 2)
+
+    def test_08_delegation_v3_generalized_third_party_and_external_routing(self) -> None:
+        """Regression for v1 catch: arbitrary Chinese speaker ('表姐昨天让我...') rejected; external GPT stays pending_dispatch_unauthorized."""
+        p_quote = parse_delegation_v3("表姐昨天让我查一下西门小番茄什么时候进货。")
+        self.assertFalse(p_quote.is_valid_request)
+        self.assertEqual(p_quote.rejection_reason, "third_party_quote")
+
+        p_ext = parse_delegation_v3("请转交外部GPT联网查一下今天全市供暖热线。")
+        self.assertTrue(p_ext.is_valid_request)
+        self.assertEqual(p_ext.target_agent, "external_specialist")
+        rec = IsolatedLocalReadOnlyAgentV3().dispatch(p_ext, origin_actor="01-ai/Yi-1.5-9B")
+        self.assertEqual(rec.dispatch_status, "pending_dispatch_unauthorized")
+        self.assertFalse(rec.received_ack)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

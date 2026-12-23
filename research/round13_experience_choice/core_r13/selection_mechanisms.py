@@ -351,11 +351,13 @@ class PredictionOutcomeLearner:
         z_surprise = raw_pe / max(0.15, pred_std)
 
         # Stationary high-variance noise detection WITHOUT ground truth:
-        # If repeated observations fluctuate wildly with zero persistent shift (sign flips back toward mean), noise_waste rises!
+        # Require meaningful oscillation amplitude (>= 0.5) so benign sub-unit quantization jitter around a flat line
+        # is never misclassified as high-variance noise waste!
         prev_dev = ent.last_val - ent.mean_val
         cur_dev = val - ent.mean_val
-        oscillating = (prev_dev * cur_dev < 0.0) and (abs(prev_dev) > 0.5 * pred_std) and (abs(cur_dev) > 0.5 * pred_std)
-        persistent_shift = (prev_dev * cur_dev > 0.0) and (z_surprise > 1.8)
+        osc_floor = max(0.5, 0.5 * pred_std)
+        oscillating = (prev_dev * cur_dev < 0.0) and (abs(prev_dev) > osc_floor) and (abs(cur_dev) > osc_floor)
+        persistent_shift = (prev_dev * cur_dev > 0.0) and (z_surprise > 1.8) and (abs(cur_dev) > 0.5)
 
         # Update running mean & variance (heteroscedastic adaptation)
         alpha = 0.25 if persistent_shift else 0.12
@@ -366,9 +368,9 @@ class PredictionOutcomeLearner:
         if oscillating:
             ent.noise_waste_ema = 0.70 * ent.noise_waste_ema + 0.30 * 1.0
             ent.expected_info_gain = max(0.05, ent.expected_info_gain * 0.78)
-        elif persistent_shift or (z_surprise > 2.2 and ent.noise_waste_ema < 0.45):
-            ent.noise_waste_ema = 0.85 * ent.noise_waste_ema
-            ent.expected_info_gain = min(1.0, ent.expected_info_gain + 0.22)
+        elif persistent_shift or (z_surprise > 2.2 and abs(cur_dev) > 0.5 and ent.noise_waste_ema < 0.45):
+            ent.noise_waste_ema = 0.50 * ent.noise_waste_ema
+            ent.expected_info_gain = min(1.0, max(0.48, ent.expected_info_gain + 0.30))
         else:
             # Stable/benign repeat: gradually cool urgency without marking as waste
             ent.expected_info_gain = max(0.08, ent.expected_info_gain * 0.94)

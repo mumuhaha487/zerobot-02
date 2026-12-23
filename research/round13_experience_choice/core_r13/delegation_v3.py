@@ -25,11 +25,11 @@ _SAFE_OPS = {
     ast.Mod: operator.mod,
 }
 
-# Generalized Chinese & English third-party quote / reported-request detector (handles intervening adverbs like 刚才/之前/昨天!)
+# Generalized Chinese & English third-party quote / reported-request detector (no finite speaker noun list!)
 _THIRD_PARTY_QUOTE_RE = re.compile(
-    r"(?:\b(?:he|she|they|bob|alice|someone|my boss|colleague|manager|friend|user)\s+(?:\w+\s+){0,3}(?:asked|told|said|wanted|requested)\b"
+    r"(?:\b(?:he|she|they|bob|alice|someone|my\s+\w+|colleague|manager|friend|user)\s+(?:\w+\s+){0,3}(?:asked|told|said|wanted|requested)\b"
     r"|['\"“][^'\"”]{3,}(?:check|verify|look up|calculate|compute|查一下|核实|计算|算一下)[^'\"”]*['\"”]"
-    r"|(?:他说|她说|有人|同事|老板|朋友|邻居|客户|对方)[\u4e00-\u9fff]{0,6}(?:让我|叫我|要我|托我|请我|要求|说过|提到要))",
+    r"|(?:他说|她说|有人|对方|[\u4e00-\u9fff]{1,4}(?:刚才|昨天|前天|上次|之前|一直|刚刚|刚才还)?)[\u4e00-\u9fff]{0,4}(?:让我|叫我|要我|托我|请我|嘱咐我|要求我)[\u4e00-\u9fff]{0,4}(?:查|核实|检索|算|计算|问|看|处理))",
     re.IGNORECASE,
 )
 
@@ -57,7 +57,7 @@ _LOOKUP_REQ_RE = re.compile(
 )
 
 _EXTERNAL_AGENT_RE = re.compile(
-    r"(?:(?:ask|delegate to|consult|request help from|请|委派|求助)\s*(?:gpt|codex|gemini|claude|an? external (?:specialist|agent|expert)|外部专家|外部智能体))\s*(?:to|about|on|帮忙|核实|查)?\s*([^\n\.\?!。？！；;]{0,120})",
+    r"(?:(?:ask|delegate to|consult|request help from|请|委派|求助|转交|交给)\s*(?:外部\s*)?(?:gpt|codex|gemini|claude|联网|an? external (?:specialist|agent|expert)|外部专家|外部智能体|外部代理))\s*(?:to|about|on|帮忙|核实|查一下|查|联网查一下|联网查)?\s*([^\n\.\?!。？！；;]{0,120})",
     re.IGNORECASE,
 )
 

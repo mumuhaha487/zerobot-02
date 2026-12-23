@@ -51,7 +51,7 @@ from core_r13.selection_mechanisms import (
     rank_memories_unified,
 )
 
-SOFTWARE_VERSION = "round13.daemon.v1"
+SOFTWARE_VERSION = "round13.daemon.v1.1"
 MILESTONE_SECONDS = [
     ("T+10m", 600),
     ("T+30m", 1800),

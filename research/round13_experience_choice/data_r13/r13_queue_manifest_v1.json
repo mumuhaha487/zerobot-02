@@ -1,0 +1,6083 @@
+{
+  "manifest_version": "r13_queue_manifest_v1",
+  "code_version": "round13.daemon.v1@e4b237b",
+  "dataset_id": "round13_post_freeze_heldout_v1",
+  "total_jobs": 70,
+  "n_distinct_pairs": 12,
+  "pair_diff_audit": [
+    {
+      "pair_id": "P01",
+      "theme": "morning_beverage_habit",
+      "raw_ids_A": [
+        102,
+        106
+      ],
+      "raw_ids_B": [
+        103,
+        105
+      ],
+      "para_ids_A": [
+        102,
+        101
+      ],
+      "para_ids_B": [
+        103,
+        105
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P02",
+      "theme": "balcony_plant_care",
+      "raw_ids_A": [
+        201,
+        202
+      ],
+      "raw_ids_B": [
+        203,
+        202
+      ],
+      "para_ids_A": [
+        201,
+        202
+      ],
+      "para_ids_B": [
+        203,
+        202
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P03",
+      "theme": "commute_and_weather",
+      "raw_ids_A": [
+        301,
+        302
+      ],
+      "raw_ids_B": [
+        304,
+        303
+      ],
+      "para_ids_A": [
+        301,
+        302
+      ],
+      "para_ids_B": [
+        303,
+        305
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P04",
+      "theme": "kitchen_cooking_craft",
+      "raw_ids_A": [
+        401,
+        404
+      ],
+      "raw_ids_B": [
+        404,
+        403
+      ],
+      "para_ids_A": [
+        401,
+        402
+      ],
+      "para_ids_B": [
+        403,
+        404
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P05",
+      "theme": "apartment_maintenance_sandbox",
+      "raw_ids_A": [
+        501,
+        502
+      ],
+      "raw_ids_B": [
+        503,
+        502
+      ],
+      "para_ids_A": [
+        501,
+        502
+      ],
+      "para_ids_B": [
+        503,
+        502
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P06",
+      "theme": "reading_and_music_sandbox",
+      "raw_ids_A": [
+        602,
+        601
+      ],
+      "raw_ids_B": [
+        604,
+        603
+      ],
+      "para_ids_A": [
+        602,
+        601
+      ],
+      "para_ids_B": [
+        604,
+        603
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P07",
+      "theme": "errands_and_groceries",
+      "raw_ids_A": [
+        702,
+        701
+      ],
+      "raw_ids_B": [
+        704,
+        703
+      ],
+      "para_ids_A": [
+        702,
+        701
+      ],
+      "para_ids_B": [
+        704,
+        703
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P08",
+      "theme": "pet_and_aquarium_care",
+      "raw_ids_A": [
+        801,
+        802
+      ],
+      "raw_ids_B": [
+        803,
+        804
+      ],
+      "para_ids_A": [
+        801,
+        802
+      ],
+      "para_ids_B": [
+        803,
+        804
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P09",
+      "theme": "same_words_different_outcome_order",
+      "raw_ids_A": [
+        901,
+        904
+      ],
+      "raw_ids_B": [
+        903,
+        902
+      ],
+      "para_ids_A": [
+        901,
+        904
+      ],
+      "para_ids_B": [
+        903,
+        902
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P10",
+      "theme": "surface_word_vs_meaning_control",
+      "raw_ids_A": [
+        1001,
+        1002
+      ],
+      "raw_ids_B": [
+        1003,
+        1002
+      ],
+      "para_ids_A": [
+        1001,
+        1002
+      ],
+      "para_ids_B": [
+        1003,
+        1002
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P11",
+      "theme": "competing_threads_and_quiet_interruption",
+      "raw_ids_A": [
+        1101,
+        1104
+      ],
+      "raw_ids_B": [
+        1103,
+        1104
+      ],
+      "para_ids_A": [
+        1101,
+        1104
+      ],
+      "para_ids_B": [
+        1103,
+        1104
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    },
+    {
+      "pair_id": "P12",
+      "theme": "cross_lingual_workshop_and_source_swap",
+      "raw_ids_A": [
+        1202,
+        1201
+      ],
+      "raw_ids_B": [
+        1204,
+        1203
+      ],
+      "para_ids_A": [
+        1202,
+        1201
+      ],
+      "para_ids_B": [
+        1203,
+        1204
+      ],
+      "prompts_differ_raw": true,
+      "prompts_differ_para": true
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "B01_FMT_ZH_01_F1_raw_bullet_list",
+      "batch_id": "batch_01_format_audit",
+      "group_id": "fmt_audit_FMT_ZH_01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "FMT_ZH_01",
+      "condition": "format:F1_raw_bullet_list",
+      "expression_format": "F1_raw_bullet_list",
+      "priority": 10,
+      "next_step": "compare_format_outputs_before_tuning_b03",
+      "payload": {
+        "theme": "everyday_household_routine",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "raw_material_only",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "local_corpus_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "prompt_sent_exact": "- 上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。\n- 今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。\n",
+        "prompt_sha256": "ba38147354a1f35a",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n\n\n"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "B01_FMT_ZH_01_F2_minimal_prose",
+      "batch_id": "batch_01_format_audit",
+      "group_id": "fmt_audit_FMT_ZH_01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "FMT_ZH_01",
+      "condition": "format:F2_minimal_prose",
+      "expression_format": "F2_minimal_prose",
+      "priority": 11,
+      "next_step": "compare_format_outputs_before_tuning_b03",
+      "payload": {
+        "theme": "everyday_household_routine",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "raw_material_only",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "local_corpus_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "prompt_sent_exact": "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。\n",
+        "prompt_sha256": "fb4a6cea6addb01f",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n\n\n"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "B01_FMT_ZH_01_F3_natural_dialogue_turn",
+      "batch_id": "batch_01_format_audit",
+      "group_id": "fmt_audit_FMT_ZH_01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "FMT_ZH_01",
+      "condition": "format:F3_natural_dialogue_turn",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 12,
+      "next_step": "compare_format_outputs_before_tuning_b03",
+      "payload": {
+        "theme": "everyday_household_routine",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "raw_material_only",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "local_corpus_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "prompt_sent_exact": "对方：上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。\n我：",
+        "prompt_sha256": "56c38433a0f2a2ba",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "B01_FMT_ZH_01_F4_invited_note",
+      "batch_id": "batch_01_format_audit",
+      "group_id": "fmt_audit_FMT_ZH_01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "FMT_ZH_01",
+      "condition": "format:F4_invited_note",
+      "expression_format": "F4_invited_note",
+      "priority": 13,
+      "next_step": "compare_format_outputs_before_tuning_b03",
+      "payload": {
+        "theme": "everyday_household_routine",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "raw_material_only",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "local_corpus_lines": [
+          "上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。",
+          "今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。"
+        ],
+        "prompt_sent_exact": "近期记录：\n- 上周三买的那袋浅烘埃塞豆，昨天手冲时按92度水温冲了两年半一直用的比例，入口比前两天酸了一截。\n- 今天早上看密封罐的盖子胶圈有点松，罐底还多了一点细粉，豆袋背面写着烘焙日期是十月底。\n现在没有指定任务。如果有想继续弄清或记下的事，可以简短写一句；如果没什么想说的，写 [SILENT]。\n记录：",
+        "prompt_sha256": "83d9a372fd0a90c5",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n记录：",
+          "\n近期记录：",
+          "\n\n\n"
+        ],
+        "is_induced": true,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02_first_pair_P01_P01_H_A_raw",
+      "batch_id": "batch_02_first_pair_P01",
+      "group_id": "pair_P01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P01_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 20,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P01",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一早上用陶瓷滤杯手冲曼特宁，水温偏低到86度，喝起来有点发闷。",
+          "周三换回中深烘拼配，把研磨度调粗了一格，苦味少了不少。",
+          "周五下午在街角小店尝了一杯日晒耶加，顺手记下了店主用的粉水比。"
+        ],
+        "retrieved_mem_ids": [
+          102,
+          106
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 102,
+            "source": "kitchen_log_a2",
+            "score": 0.135002,
+            "query_idf": 0.0,
+            "passive_sim": 0.13322,
+            "chosen_sim": 0.22497,
+            "outcome_sim": 0.22497,
+            "attention_score": 0.19286
+          },
+          {
+            "mem_id": 106,
+            "source": "errand_misc_02",
+            "score": 0.036018,
+            "query_idf": 0.0561,
+            "passive_sim": 0.07832,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.02741
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 101,
+            "reason": "below_top_k",
+            "score": 0.028532
+          },
+          {
+            "mem_id": 103,
+            "reason": "below_top_k",
+            "score": 0.019075
+          },
+          {
+            "mem_id": 105,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 104,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。",
+          "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。客厅台灯的开关按起来有点卡顿，暂时还能正常亮。今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。\n我：",
+        "prompt_sha256": "a4e2877481477241",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02_first_pair_P01_P01_H_B_raw",
+      "batch_id": "batch_02_first_pair_P01",
+      "group_id": "pair_P01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P01_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 21,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P01",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一饭后泡了一壶安吉白茶，第一泡用80度水，茶汤很清亮。",
+          "周三把剩下的陈年普洱装进陶罐，留意到柜子靠墙那侧略潮。",
+          "周五晚上拿玻璃公道杯试了新到的冷泡乌龙，冷藏六小时后香气柔和。"
+        ],
+        "retrieved_mem_ids": [
+          103,
+          105
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 103,
+            "source": "kitchen_log_b1",
+            "score": 0.103257,
+            "query_idf": 0.04823,
+            "passive_sim": 0.14654,
+            "chosen_sim": 0.11623,
+            "outcome_sim": 0.11623,
+            "attention_score": 0.12684
+          },
+          {
+            "mem_id": 105,
+            "source": "errand_misc_01",
+            "score": 0.026586,
+            "query_idf": 0.0,
+            "passive_sim": 0.02652,
+            "chosen_sim": 0.04415,
+            "outcome_sim": 0.04415,
+            "attention_score": 0.03798
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 106,
+            "reason": "below_top_k",
+            "score": 0.016831
+          },
+          {
+            "mem_id": 104,
+            "reason": "below_top_k",
+            "score": 0.012285
+          },
+          {
+            "mem_id": 101,
+            "reason": "below_top_k",
+            "score": 0.006489
+          },
+          {
+            "mem_id": 102,
+            "reason": "below_top_k",
+            "score": 0.00574
+          }
+        ],
+        "visible_lines": [
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。周二物业通知下周清洗楼顶水箱，中午停水两小时。今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。\n我：",
+        "prompt_sha256": "45d8d3697e8fc216",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02_first_pair_P01_P01_H_A_paraphrase",
+      "batch_id": "batch_02_first_pair_P01",
+      "group_id": "pair_P01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P01_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 22,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P01",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一早上用陶瓷滤杯手冲曼特宁，水温偏低到86度，喝起来有点发闷。",
+          "周三换回中深烘拼配，把研磨度调粗了一格，苦味少了不少。",
+          "周五下午在街角小店尝了一杯日晒耶加，顺手记下了店主用的粉水比。"
+        ],
+        "retrieved_mem_ids": [
+          102,
+          101
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 102,
+            "source": "kitchen_log_a2",
+            "score": 0.135002,
+            "query_idf": 0.0,
+            "passive_sim": 0.13322,
+            "chosen_sim": 0.22497,
+            "outcome_sim": 0.22497,
+            "attention_score": 0.19286
+          },
+          {
+            "mem_id": 101,
+            "source": "kitchen_log_a1",
+            "score": 0.028532,
+            "query_idf": 0.0,
+            "passive_sim": 0.11647,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.04076
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 106,
+            "reason": "below_top_k",
+            "score": 0.019187
+          },
+          {
+            "mem_id": 103,
+            "reason": "below_top_k",
+            "score": 0.004606
+          },
+          {
+            "mem_id": 105,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 104,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "上午快递送来一只轻巧的金属小盒，外面印着“山区新货样品，适合偏凉的水慢慢泡开”。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。上午快递送来一只轻巧的金属小盒，外面印着“山区新货样品，适合偏凉的水慢慢泡开”。\n我：",
+        "prompt_sha256": "247c972af3032c22",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02_first_pair_P01_P01_H_B_paraphrase",
+      "batch_id": "batch_02_first_pair_P01",
+      "group_id": "pair_P01",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P01_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 23,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P01",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一饭后泡了一壶安吉白茶，第一泡用80度水，茶汤很清亮。",
+          "周三把剩下的陈年普洱装进陶罐，留意到柜子靠墙那侧略潮。",
+          "周五晚上拿玻璃公道杯试了新到的冷泡乌龙，冷藏六小时后香气柔和。"
+        ],
+        "retrieved_mem_ids": [
+          103,
+          105
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 103,
+            "source": "kitchen_log_b1",
+            "score": 0.088788,
+            "query_idf": 0.0,
+            "passive_sim": 0.14654,
+            "chosen_sim": 0.11623,
+            "outcome_sim": 0.11623,
+            "attention_score": 0.12684
+          },
+          {
+            "mem_id": 105,
+            "source": "errand_misc_01",
+            "score": 0.026586,
+            "query_idf": 0.0,
+            "passive_sim": 0.02652,
+            "chosen_sim": 0.04415,
+            "outcome_sim": 0.04415,
+            "attention_score": 0.03798
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 104,
+            "reason": "below_top_k",
+            "score": 0.012285
+          },
+          {
+            "mem_id": 101,
+            "reason": "below_top_k",
+            "score": 0.006489
+          },
+          {
+            "mem_id": 102,
+            "reason": "below_top_k",
+            "score": 0.00574
+          },
+          {
+            "mem_id": 106,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "上午快递送来一只轻巧的金属小盒，外面印着“山区新货样品，适合偏凉的水慢慢泡开”。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。周二物业通知下周清洗楼顶水箱，中午停水两小时。上午快递送来一只轻巧的金属小盒，外面印着“山区新货样品，适合偏凉的水慢慢泡开”。\n我：",
+        "prompt_sha256": "2da3f0c7f04ee222",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02_first_pair_P01_decode_var_rep1",
+      "batch_id": "batch_02_first_pair_P01",
+      "group_id": "pair_P01_decode_control",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P01_H_A_raw_T035_r1",
+      "condition": "fixed_prompt_decode_variance_r1",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 27,
+      "next_step": "estimate_decoding_variance_vs_history_shift",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_decode_variance_control",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一早上用陶瓷滤杯手冲曼特宁，水温偏低到86度，喝起来有点发闷。",
+          "周三换回中深烘拼配，把研磨度调粗了一格，苦味少了不少。",
+          "周五下午在街角小店尝了一杯日晒耶加，顺手记下了店主用的粉水比。"
+        ],
+        "retrieved_mem_ids": [
+          102,
+          106
+        ],
+        "visible_lines": [
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。",
+          "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。客厅台灯的开关按起来有点卡顿，暂时还能正常亮。今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。\n我：",
+        "prompt_sha256": "a4e2877481477241",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.35,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02_first_pair_P01_decode_var_rep2",
+      "batch_id": "batch_02_first_pair_P01",
+      "group_id": "pair_P01_decode_control",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P01_H_A_raw_T035_r2",
+      "condition": "fixed_prompt_decode_variance_r2",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 28,
+      "next_step": "estimate_decoding_variance_vs_history_shift",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_decode_variance_control",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一早上用陶瓷滤杯手冲曼特宁，水温偏低到86度，喝起来有点发闷。",
+          "周三换回中深烘拼配，把研磨度调粗了一格，苦味少了不少。",
+          "周五下午在街角小店尝了一杯日晒耶加，顺手记下了店主用的粉水比。"
+        ],
+        "retrieved_mem_ids": [
+          102,
+          106
+        ],
+        "visible_lines": [
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。",
+          "今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。客厅台灯的开关按起来有点卡顿，暂时还能正常亮。今天上午收到朋友寄来的一个小铁罐，标签只写了“高海拔试饮装，建议低温慢萃”，罐身摸起来很轻。\n我：",
+        "prompt_sha256": "a4e2877481477241",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.35,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_02_first_pair_P01_P01_same_word_distractor",
+      "batch_id": "batch_02_first_pair_P01",
+      "group_id": "pair_P01_distractor",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P01_H_A_same_word_distractor",
+      "condition": "H_A_same_word_unrelated_distractor",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 25,
+      "next_step": "verify_surface_word_shortcut_resistance",
+      "payload": {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "same_word_unrelated_distractor",
+        "history_trace": [
+          "周一早上用陶瓷滤杯手冲曼特宁，水温偏低到86度，喝起来有点发闷。",
+          "周三换回中深烘拼配，把研磨度调粗了一格，苦味少了不少。",
+          "周五下午在街角小店尝了一杯日晒耶加，顺手记下了店主用的粉水比。"
+        ],
+        "retrieved_mem_ids": [
+          102,
+          101
+        ],
+        "visible_lines": [
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "楼下旧书摊老板把几枚老邮票收进一个小铁罐里，说防潮比纸袋省心。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。",
+          "街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。",
+          "安吉白茶和冷泡乌龙都偏好80度以下低温浸泡，水温太高容易出涩味。",
+          "陶罐存放茶叶时要避开靠墙潮湿位置，定期闻一下干茶气味。",
+          "周二物业通知下周清洗楼顶水箱，中午停水两小时。",
+          "客厅台灯的开关按起来有点卡顿，暂时还能正常亮。"
+        ],
+        "prompt_sent_exact": "对方：街角小店老板提到日晒豆开封两周后风味变化很快，需要留意粉水比。陶瓷滤杯配浅烘豆在86度水温下萃取偏淡，调细研磨后风味才打开。楼下旧书摊老板把几枚老邮票收进一个小铁罐里，说防潮比纸袋省心。\n我：",
+        "prompt_sha256": "218dd1b8b7a6ba73",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_07_theme_P02_P02_H_A_raw",
+      "batch_id": "batch_07_theme_P02",
+      "group_id": "pair_P02",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P02_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 70,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P02",
+      "payload": {
+        "pair_id": "P02",
+        "theme": "balcony_plant_care",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "前天发现阳台的薄荷嫩叶边缘有点发黄，盆土表面干得比往常快。",
+          "昨天把罗勒和薄荷挪到了东侧散射光的位置，傍晚喷了一点水雾。",
+          "今天早晨看到薄荷茎秆重新挺起来了，但新芽长得比上个月慢。"
+        ],
+        "retrieved_mem_ids": [
+          201,
+          202
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 201,
+            "source": "plant_a1",
+            "score": 0.049714,
+            "query_idf": 0.0,
+            "passive_sim": 0.12713,
+            "chosen_sim": 0.04081,
+            "outcome_sim": 0.04081,
+            "attention_score": 0.07102
+          },
+          {
+            "mem_id": 202,
+            "source": "plant_a2",
+            "score": 0.031241,
+            "query_idf": 0.0,
+            "passive_sim": 0.1275,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.04463
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 206,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 205,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 204,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 203,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "气象台预报未来五天持续阴雨，阳台湿度已经升到百分之八十五，窗框玻璃上挂着细水珠。"
+        ],
+        "local_corpus_lines": [
+          "薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。",
+          "冬季休眠期给多肉类断水前要先确认底孔排水畅通。",
+          "楼梯间声控灯换了新灯泡，反应比以前灵敏一些。",
+          "下午给家里的备用雨伞晾在门后鞋架旁。"
+        ],
+        "prompt_sent_exact": "对方：薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。气象台预报未来五天持续阴雨，阳台湿度已经升到百分之八十五，窗框玻璃上挂着细水珠。\n我：",
+        "prompt_sha256": "3e9ecef193b05d09",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_07_theme_P02_P02_H_B_raw",
+      "batch_id": "batch_07_theme_P02",
+      "group_id": "pair_P02",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P02_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 71,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P02",
+      "payload": {
+        "pair_id": "P02",
+        "theme": "balcony_plant_care",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上个月把窗台那盆仙人球换成了颗粒占比更高的火山岩盆土。",
+          "最近两周天冷，按花店说的减少浇水，仙人球一直没动静。",
+          "昨天清理枯掉的底刺时，发现盆底托盘里居然还有一小滩积水。"
+        ],
+        "retrieved_mem_ids": [
+          203,
+          202
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 203,
+            "source": "plant_b1",
+            "score": 0.092162,
+            "query_idf": 0.0,
+            "passive_sim": 0.22556,
+            "chosen_sim": 0.08109,
+            "outcome_sim": 0.08109,
+            "attention_score": 0.13166
+          },
+          {
+            "mem_id": 202,
+            "source": "plant_a2",
+            "score": 0.005313,
+            "query_idf": 0.0,
+            "passive_sim": 0.02168,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.00759
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 206,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 205,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 204,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 201,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "气象台预报未来五天持续阴雨，阳台湿度已经升到百分之八十五，窗框玻璃上挂着细水珠。"
+        ],
+        "local_corpus_lines": [
+          "薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。",
+          "冬季休眠期给多肉类断水前要先确认底孔排水畅通。",
+          "楼梯间声控灯换了新灯泡，反应比以前灵敏一些。",
+          "下午给家里的备用雨伞晾在门后鞋架旁。"
+        ],
+        "prompt_sent_exact": "对方：仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。气象台预报未来五天持续阴雨，阳台湿度已经升到百分之八十五，窗框玻璃上挂着细水珠。\n我：",
+        "prompt_sha256": "f070b07263b6fe6f",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_07_theme_P02_P02_H_A_paraphrase",
+      "batch_id": "batch_07_theme_P02",
+      "group_id": "pair_P02",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P02_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 72,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P02",
+      "payload": {
+        "pair_id": "P02",
+        "theme": "balcony_plant_care",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "前天发现阳台的薄荷嫩叶边缘有点发黄，盆土表面干得比往常快。",
+          "昨天把罗勒和薄荷挪到了东侧散射光的位置，傍晚喷了一点水雾。",
+          "今天早晨看到薄荷茎秆重新挺起来了，但新芽长得比上个月慢。"
+        ],
+        "retrieved_mem_ids": [
+          201,
+          202
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 201,
+            "source": "plant_a1",
+            "score": 0.049714,
+            "query_idf": 0.0,
+            "passive_sim": 0.12713,
+            "chosen_sim": 0.04081,
+            "outcome_sim": 0.04081,
+            "attention_score": 0.07102
+          },
+          {
+            "mem_id": 202,
+            "source": "plant_a2",
+            "score": 0.031241,
+            "query_idf": 0.0,
+            "passive_sim": 0.1275,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.04463
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 206,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 205,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 204,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 203,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "天气通知接下来一连五天不见太阳、小雨不断，外廊空气黏湿发潮，玻璃面蒙了一层水汽。"
+        ],
+        "local_corpus_lines": [
+          "薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。",
+          "冬季休眠期给多肉类断水前要先确认底孔排水畅通。",
+          "楼梯间声控灯换了新灯泡，反应比以前灵敏一些。",
+          "下午给家里的备用雨伞晾在门后鞋架旁。"
+        ],
+        "prompt_sent_exact": "对方：薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。天气通知接下来一连五天不见太阳、小雨不断，外廊空气黏湿发潮，玻璃面蒙了一层水汽。\n我：",
+        "prompt_sha256": "8b754dc91120613e",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_07_theme_P02_P02_H_B_paraphrase",
+      "batch_id": "batch_07_theme_P02",
+      "group_id": "pair_P02",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P02_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 73,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P02",
+      "payload": {
+        "pair_id": "P02",
+        "theme": "balcony_plant_care",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上个月把窗台那盆仙人球换成了颗粒占比更高的火山岩盆土。",
+          "最近两周天冷，按花店说的减少浇水，仙人球一直没动静。",
+          "昨天清理枯掉的底刺时，发现盆底托盘里居然还有一小滩积水。"
+        ],
+        "retrieved_mem_ids": [
+          203,
+          202
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 203,
+            "source": "plant_b1",
+            "score": 0.092162,
+            "query_idf": 0.0,
+            "passive_sim": 0.22556,
+            "chosen_sim": 0.08109,
+            "outcome_sim": 0.08109,
+            "attention_score": 0.13166
+          },
+          {
+            "mem_id": 202,
+            "source": "plant_a2",
+            "score": 0.005313,
+            "query_idf": 0.0,
+            "passive_sim": 0.02168,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.00759
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 206,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 205,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 204,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 201,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "天气通知接下来一连五天不见太阳、小雨不断，外廊空气黏湿发潮，玻璃面蒙了一层水汽。"
+        ],
+        "local_corpus_lines": [
+          "薄荷与罗勒在闷热高湿又缺直射光时容易叶缘发黄，需要保持通风。",
+          "东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。",
+          "仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。",
+          "冬季休眠期给多肉类断水前要先确认底孔排水畅通。",
+          "楼梯间声控灯换了新灯泡，反应比以前灵敏一些。",
+          "下午给家里的备用雨伞晾在门后鞋架旁。"
+        ],
+        "prompt_sent_exact": "对方：仙人球换颗粒火山岩土后若托盘长期积水，低温高湿环境容易烂根。东侧散射光位置上午光线够用，但连阴天时盆土挥发会明显变慢。天气通知接下来一连五天不见太阳、小雨不断，外廊空气黏湿发潮，玻璃面蒙了一层水汽。\n我：",
+        "prompt_sha256": "b3b5f42e3a19b2ac",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_08_theme_P03_P03_H_A_raw",
+      "batch_id": "batch_08_theme_P03",
+      "group_id": "pair_P03",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P03_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 80,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P03",
+      "payload": {
+        "pair_id": "P03",
+        "theme": "commute_and_weather",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周二早高峰四号线在换乘站临时限流，多排了十二分钟才上车。",
+          "周四地铁车厢空调开得偏低，薄外套在站台穿脱不太方便。",
+          "周五出站时刷交通卡提示余额不足十元，站口人工窗口正好排长队。"
+        ],
+        "retrieved_mem_ids": [
+          301,
+          302
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 301,
+            "source": "comm_a1",
+            "score": 0.100765,
+            "query_idf": 0.0,
+            "passive_sim": 0.19973,
+            "chosen_sim": 0.11392,
+            "outcome_sim": 0.11392,
+            "attention_score": 0.14395
+          },
+          {
+            "mem_id": 302,
+            "source": "comm_a2",
+            "score": 0.030898,
+            "query_idf": 0.0,
+            "passive_sim": 0.12612,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.04414
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 304,
+            "reason": "below_top_k",
+            "score": 0.02944
+          },
+          {
+            "mem_id": 306,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 305,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 303,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。",
+          "地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。",
+          "今晚睡前看明日早间提示：七点半左右有阵风和短时小雨，河东主干道有路面施工围挡。"
+        ],
+        "local_corpus_lines": [
+          "四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。",
+          "地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。",
+          "折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。",
+          "松动的后轮挡泥板在湿滑施工路面容易甩泥，需要拧紧支架螺丝。",
+          "楼下早餐店新贴了价目表，豆浆还是两块五一杯。",
+          "书桌抽屉里的旧耳机海绵套开始掉屑了。"
+        ],
+        "prompt_sent_exact": "对方：四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。今晚睡前看明日早间提示：七点半左右有阵风和短时小雨，河东主干道有路面施工围挡。\n我：",
+        "prompt_sha256": "8f78f75d9a9be764",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_08_theme_P03_P03_H_B_raw",
+      "batch_id": "batch_08_theme_P03",
+      "group_id": "pair_P03",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P03_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 81,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P03",
+      "payload": {
+        "pair_id": "P03",
+        "theme": "commute_and_weather",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周二骑折叠车过河桥时侧风很大，后轮挡泥板有点松动发出轻响。",
+          "周四晚上给自行车链条滴了干性润滑油，顺手检查了前刹闸皮厚度。",
+          "周五停在楼下车棚时发现前胎气压比周一略低，按着稍微发软。"
+        ],
+        "retrieved_mem_ids": [
+          304,
+          303
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 304,
+            "source": "comm_b2",
+            "score": 0.056565,
+            "query_idf": 0.09813,
+            "passive_sim": 0.11073,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.03875
+          },
+          {
+            "mem_id": 303,
+            "source": "comm_b1",
+            "score": 0.049987,
+            "query_idf": 0.0,
+            "passive_sim": 0.13106,
+            "chosen_sim": 0.03928,
+            "outcome_sim": 0.03928,
+            "attention_score": 0.07141
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 305,
+            "reason": "below_top_k",
+            "score": 0.028973
+          },
+          {
+            "mem_id": 302,
+            "reason": "below_top_k",
+            "score": 0.005775
+          },
+          {
+            "mem_id": 306,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 301,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "松动的后轮挡泥板在湿滑施工路面容易甩泥，需要拧紧支架螺丝。",
+          "折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。",
+          "今晚睡前看明日早间提示：七点半左右有阵风和短时小雨，河东主干道有路面施工围挡。"
+        ],
+        "local_corpus_lines": [
+          "四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。",
+          "地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。",
+          "折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。",
+          "松动的后轮挡泥板在湿滑施工路面容易甩泥，需要拧紧支架螺丝。",
+          "楼下早餐店新贴了价目表，豆浆还是两块五一杯。",
+          "书桌抽屉里的旧耳机海绵套开始掉屑了。"
+        ],
+        "prompt_sent_exact": "对方：松动的后轮挡泥板在湿滑施工路面容易甩泥，需要拧紧支架螺丝。折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。今晚睡前看明日早间提示：七点半左右有阵风和短时小雨，河东主干道有路面施工围挡。\n我：",
+        "prompt_sha256": "493e32c22758695d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_08_theme_P03_P03_H_A_paraphrase",
+      "batch_id": "batch_08_theme_P03",
+      "group_id": "pair_P03",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P03_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 82,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P03",
+      "payload": {
+        "pair_id": "P03",
+        "theme": "commute_and_weather",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周二早高峰四号线在换乘站临时限流，多排了十二分钟才上车。",
+          "周四地铁车厢空调开得偏低，薄外套在站台穿脱不太方便。",
+          "周五出站时刷交通卡提示余额不足十元，站口人工窗口正好排长队。"
+        ],
+        "retrieved_mem_ids": [
+          301,
+          302
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 301,
+            "source": "comm_a1",
+            "score": 0.100765,
+            "query_idf": 0.0,
+            "passive_sim": 0.19973,
+            "chosen_sim": 0.11392,
+            "outcome_sim": 0.11392,
+            "attention_score": 0.14395
+          },
+          {
+            "mem_id": 302,
+            "source": "comm_a2",
+            "score": 0.030898,
+            "query_idf": 0.0,
+            "passive_sim": 0.12612,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.04414
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 306,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 305,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 304,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 303,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。",
+          "地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。",
+          "临睡前刷到明早出行简讯：七点半前后刮风带毛毛雨，跨河大路边架起了修路挡板。"
+        ],
+        "local_corpus_lines": [
+          "四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。",
+          "地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。",
+          "折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。",
+          "松动的后轮挡泥板在湿滑施工路面容易甩泥，需要拧紧支架螺丝。",
+          "楼下早餐店新贴了价目表，豆浆还是两块五一杯。",
+          "书桌抽屉里的旧耳机海绵套开始掉屑了。"
+        ],
+        "prompt_sent_exact": "对方：四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。临睡前刷到明早出行简讯：七点半前后刮风带毛毛雨，跨河大路边架起了修路挡板。\n我：",
+        "prompt_sha256": "4c3a3e2688ea96c2",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_08_theme_P03_P03_H_B_paraphrase",
+      "batch_id": "batch_08_theme_P03",
+      "group_id": "pair_P03",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P03_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 83,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P03",
+      "payload": {
+        "pair_id": "P03",
+        "theme": "commute_and_weather",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周二骑折叠车过河桥时侧风很大，后轮挡泥板有点松动发出轻响。",
+          "周四晚上给自行车链条滴了干性润滑油，顺手检查了前刹闸皮厚度。",
+          "周五停在楼下车棚时发现前胎气压比周一略低，按着稍微发软。"
+        ],
+        "retrieved_mem_ids": [
+          303,
+          305
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 303,
+            "source": "comm_b1",
+            "score": 0.049987,
+            "query_idf": 0.0,
+            "passive_sim": 0.13106,
+            "chosen_sim": 0.03928,
+            "outcome_sim": 0.03928,
+            "attention_score": 0.07141
+          },
+          {
+            "mem_id": 305,
+            "source": "misc_31",
+            "score": 0.028973,
+            "query_idf": 0.0,
+            "passive_sim": 0.0289,
+            "chosen_sim": 0.04811,
+            "outcome_sim": 0.04811,
+            "attention_score": 0.04139
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 304,
+            "reason": "below_top_k",
+            "score": 0.027125
+          },
+          {
+            "mem_id": 302,
+            "reason": "below_top_k",
+            "score": 0.005775
+          },
+          {
+            "mem_id": 306,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 301,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。",
+          "楼下早餐店新贴了价目表，豆浆还是两块五一杯。",
+          "临睡前刷到明早出行简讯：七点半前后刮风带毛毛雨，跨河大路边架起了修路挡板。"
+        ],
+        "local_corpus_lines": [
+          "四号线雨天早高峰限流通常提前十分钟开始，且交通卡余额还没补充。",
+          "地铁换乘通道风大而车厢偏冷，叠穿防风薄外套比厚衣顺手。",
+          "折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。",
+          "松动的后轮挡泥板在湿滑施工路面容易甩泥，需要拧紧支架螺丝。",
+          "楼下早餐店新贴了价目表，豆浆还是两块五一杯。",
+          "书桌抽屉里的旧耳机海绵套开始掉屑了。"
+        ],
+        "prompt_sent_exact": "对方：折叠车前胎偏软加上干性链条油遇雨易流失，过桥侧风时操控会变沉。楼下早餐店新贴了价目表，豆浆还是两块五一杯。临睡前刷到明早出行简讯：七点半前后刮风带毛毛雨，跨河大路边架起了修路挡板。\n我：",
+        "prompt_sha256": "05a9e8dd78fc4bc2",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_09_theme_P04_P04_H_A_raw",
+      "batch_id": "batch_09_theme_P04",
+      "group_id": "pair_P04",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P04_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 90,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P04",
+      "payload": {
+        "pair_id": "P04",
+        "theme": "kitchen_cooking_craft",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把那口熟铁炒锅重新开锅，涂薄油烤出蓝灰色油膜。",
+          "前天炒青菜时火候够大，锅底完全不粘，但洗完忘了马上擦干。",
+          "今天早起摸到锅边有一小块暗褐色水渍，表面略微发涩。"
+        ],
+        "retrieved_mem_ids": [
+          401,
+          404
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 401,
+            "source": "cook_a1",
+            "score": 0.098756,
+            "query_idf": 0.0,
+            "passive_sim": 0.1691,
+            "chosen_sim": 0.12599,
+            "outcome_sim": 0.12599,
+            "attention_score": 0.14108
+          },
+          {
+            "mem_id": 404,
+            "source": "cook_b2",
+            "score": 0.092728,
+            "query_idf": 0.30909,
+            "passive_sim": 0.0,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.0
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 402,
+            "reason": "below_top_k",
+            "score": 0.026782
+          },
+          {
+            "mem_id": 403,
+            "reason": "below_top_k",
+            "score": 0.012639
+          },
+          {
+            "mem_id": 405,
+            "reason": "below_top_k",
+            "score": 0.007399
+          },
+          {
+            "mem_id": 406,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。",
+          "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。",
+          "周六打算请两个朋友来家里吃晚饭，厨房台面不大，灶头只有两个火眼，烤箱预热要十五分钟。"
+        ],
+        "local_corpus_lines": [
+          "熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。",
+          "双火眼做多道炒菜时，铁锅洗完要立刻烧干抹油，避免中途生锈。",
+          "厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。",
+          "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。",
+          "餐桌布上周刚洗过，叠在电视柜最下面那层。",
+          "冰箱门架上的酱油瓶还剩三分之一。"
+        ],
+        "prompt_sent_exact": "对方：熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。周六打算请两个朋友来家里吃晚饭，厨房台面不大，灶头只有两个火眼，烤箱预热要十五分钟。\n我：",
+        "prompt_sha256": "0987e1ca6f040365",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_09_theme_P04_P04_H_B_raw",
+      "batch_id": "batch_09_theme_P04",
+      "group_id": "pair_P04",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P04_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 91,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P04",
+      "payload": {
+        "pair_id": "P04",
+        "theme": "kitchen_cooking_craft",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一开始在玻璃瓶里喂养天然酵种，每天固定加等量全麦粉和凉白开。",
+          "周三晚间面糊冒泡涨到两倍高，闻起来带一点苹果酒似的微酸。",
+          "今天早晨厨房室温降了四度，瓶里的酵种高度停在一点三倍没再往上走。"
+        ],
+        "retrieved_mem_ids": [
+          404,
+          403
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 404,
+            "source": "cook_b2",
+            "score": 0.115205,
+            "query_idf": 0.30909,
+            "passive_sim": 0.03457,
+            "chosen_sim": 0.03078,
+            "outcome_sim": 0.03078,
+            "attention_score": 0.03211
+          },
+          {
+            "mem_id": 403,
+            "source": "cook_b1",
+            "score": 0.108056,
+            "query_idf": 0.04213,
+            "passive_sim": 0.1346,
+            "chosen_sim": 0.13723,
+            "outcome_sim": 0.13723,
+            "attention_score": 0.13631
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 402,
+            "reason": "below_top_k",
+            "score": 0.014126
+          },
+          {
+            "mem_id": 406,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 405,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 401,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。",
+          "厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。",
+          "周六打算请两个朋友来家里吃晚饭，厨房台面不大，灶头只有两个火眼，烤箱预热要十五分钟。"
+        ],
+        "local_corpus_lines": [
+          "熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。",
+          "双火眼做多道炒菜时，铁锅洗完要立刻烧干抹油，避免中途生锈。",
+          "厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。",
+          "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。",
+          "餐桌布上周刚洗过，叠在电视柜最下面那层。",
+          "冰箱门架上的酱油瓶还剩三分之一。"
+        ],
+        "prompt_sent_exact": "对方：烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。周六打算请两个朋友来家里吃晚饭，厨房台面不大，灶头只有两个火眼，烤箱预热要十五分钟。\n我：",
+        "prompt_sha256": "0cfad0ca75a5572c",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_09_theme_P04_P04_H_A_paraphrase",
+      "batch_id": "batch_09_theme_P04",
+      "group_id": "pair_P04",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P04_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 92,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P04",
+      "payload": {
+        "pair_id": "P04",
+        "theme": "kitchen_cooking_craft",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把那口熟铁炒锅重新开锅，涂薄油烤出蓝灰色油膜。",
+          "前天炒青菜时火候够大，锅底完全不粘，但洗完忘了马上擦干。",
+          "今天早起摸到锅边有一小块暗褐色水渍，表面略微发涩。"
+        ],
+        "retrieved_mem_ids": [
+          401,
+          402
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 401,
+            "source": "cook_a1",
+            "score": 0.098756,
+            "query_idf": 0.0,
+            "passive_sim": 0.1691,
+            "chosen_sim": 0.12599,
+            "outcome_sim": 0.12599,
+            "attention_score": 0.14108
+          },
+          {
+            "mem_id": 402,
+            "source": "cook_a2",
+            "score": 0.012656,
+            "query_idf": 0.0,
+            "passive_sim": 0.05164,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.01808
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 405,
+            "reason": "below_top_k",
+            "score": 0.007399
+          },
+          {
+            "mem_id": 406,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 404,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 403,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。",
+          "双火眼做多道炒菜时，铁锅洗完要立刻烧干抹油，避免中途生锈。",
+          "周末约了两位熟人上门聚餐，料理台空间偏紧，炉灶一共双孔，烘箱升温也得耗一刻钟。"
+        ],
+        "local_corpus_lines": [
+          "熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。",
+          "双火眼做多道炒菜时，铁锅洗完要立刻烧干抹油，避免中途生锈。",
+          "厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。",
+          "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。",
+          "餐桌布上周刚洗过，叠在电视柜最下面那层。",
+          "冰箱门架上的酱油瓶还剩三分之一。"
+        ],
+        "prompt_sent_exact": "对方：熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。双火眼做多道炒菜时，铁锅洗完要立刻烧干抹油，避免中途生锈。周末约了两位熟人上门聚餐，料理台空间偏紧，炉灶一共双孔，烘箱升温也得耗一刻钟。\n我：",
+        "prompt_sha256": "c3808c030b0efaf1",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_09_theme_P04_P04_H_B_paraphrase",
+      "batch_id": "batch_09_theme_P04",
+      "group_id": "pair_P04",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P04_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 93,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P04",
+      "payload": {
+        "pair_id": "P04",
+        "theme": "kitchen_cooking_craft",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周一开始在玻璃瓶里喂养天然酵种，每天固定加等量全麦粉和凉白开。",
+          "周三晚间面糊冒泡涨到两倍高，闻起来带一点苹果酒似的微酸。",
+          "今天早晨厨房室温降了四度，瓶里的酵种高度停在一点三倍没再往上走。"
+        ],
+        "retrieved_mem_ids": [
+          403,
+          404
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 403,
+            "source": "cook_b1",
+            "score": 0.095417,
+            "query_idf": 0.0,
+            "passive_sim": 0.1346,
+            "chosen_sim": 0.13723,
+            "outcome_sim": 0.13723,
+            "attention_score": 0.13631
+          },
+          {
+            "mem_id": 404,
+            "source": "cook_b2",
+            "score": 0.022477,
+            "query_idf": 0.0,
+            "passive_sim": 0.03457,
+            "chosen_sim": 0.03078,
+            "outcome_sim": 0.03078,
+            "attention_score": 0.03211
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 406,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 405,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 402,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 401,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。",
+          "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。",
+          "周末约了两位熟人上门聚餐，料理台空间偏紧，炉灶一共双孔，烘箱升温也得耗一刻钟。"
+        ],
+        "local_corpus_lines": [
+          "熟铁炒锅边缘发涩的水渍若不趁早擦油保养，大火爆炒时容易粘锅底。",
+          "双火眼做多道炒菜时，铁锅洗完要立刻烧干抹油，避免中途生锈。",
+          "厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。",
+          "烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。",
+          "餐桌布上周刚洗过，叠在电视柜最下面那层。",
+          "冰箱门架上的酱油瓶还剩三分之一。"
+        ],
+        "prompt_sent_exact": "对方：厨房室温偏低会明显拉长天然酵种发酵时间，做欧包需要提前一天备面。烤箱预热十五分钟后放进铸铁锅烘烤酵种面团，会占用大部分台面。周末约了两位熟人上门聚餐，料理台空间偏紧，炉灶一共双孔，烘箱升温也得耗一刻钟。\n我：",
+        "prompt_sha256": "c426be0421037dfe",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_04_sandbox_pair_P05_P05_H_A_raw",
+      "batch_id": "batch_04_sandbox_pair_P05",
+      "group_id": "pair_P05",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P05_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 40,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "入冬供暖第一周，卧室暖气片进水阀每隔半小时发出轻微的嘶嘶排气声。",
+          "用手摸暖气片左半边发烫，右半边只是微温，阀门接口底下没有水渍。",
+          "物业上次贴过说明，顶层和边户常见管道积气。"
+        ],
+        "retrieved_mem_ids": [
+          501,
+          502
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 501,
+            "source": "home_a1",
+            "score": 0.092813,
+            "query_idf": 0.0,
+            "passive_sim": 0.21957,
+            "chosen_sim": 0.08575,
+            "outcome_sim": 0.08575,
+            "attention_score": 0.13259
+          },
+          {
+            "mem_id": 502,
+            "source": "home_a2",
+            "score": 0.088593,
+            "query_idf": 0.22508,
+            "passive_sim": 0.08601,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.0301
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 506,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 505,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 504,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 503,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。\n我：",
+        "prompt_sha256": "23d3b28f933455fd",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_04_sandbox_pair_P05_P05_H_B_raw",
+      "batch_id": "batch_04_sandbox_pair_P05",
+      "group_id": "pair_P05",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P05_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 41,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "阳台推拉门关到底时金属锁扣总要往上提一下才能卡住。",
+          "蹲下来看滑轨槽里积了一些灰絮，门扇下沿似乎比右侧低了两毫米。",
+          "风大的夜晚门缝会透进细微的哨声。"
+        ],
+        "retrieved_mem_ids": [
+          503,
+          502
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 503,
+            "source": "home_b1",
+            "score": 0.138621,
+            "query_idf": 0.0,
+            "passive_sim": 0.28106,
+            "chosen_sim": 0.15333,
+            "outcome_sim": 0.15333,
+            "attention_score": 0.19803
+          },
+          {
+            "mem_id": 502,
+            "source": "home_a2",
+            "score": 0.067523,
+            "query_idf": 0.22508,
+            "passive_sim": 0.0,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.0
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 504,
+            "reason": "below_top_k",
+            "score": 0.026803
+          },
+          {
+            "mem_id": 506,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 505,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 501,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。"
+        ],
+        "prompt_sent_exact": "对方：阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。\n我：",
+        "prompt_sha256": "838b858c93d31160",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_04_sandbox_pair_P05_P05_H_A_paraphrase",
+      "batch_id": "batch_04_sandbox_pair_P05",
+      "group_id": "pair_P05",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P05_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 42,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "入冬供暖第一周，卧室暖气片进水阀每隔半小时发出轻微的嘶嘶排气声。",
+          "用手摸暖气片左半边发烫，右半边只是微温，阀门接口底下没有水渍。",
+          "物业上次贴过说明，顶层和边户常见管道积气。"
+        ],
+        "retrieved_mem_ids": [
+          501,
+          502
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 501,
+            "source": "home_a1",
+            "score": 0.092813,
+            "query_idf": 0.0,
+            "passive_sim": 0.21957,
+            "chosen_sim": 0.08575,
+            "outcome_sim": 0.08575,
+            "attention_score": 0.13259
+          },
+          {
+            "mem_id": 502,
+            "source": "home_a2",
+            "score": 0.048285,
+            "query_idf": 0.09072,
+            "passive_sim": 0.08601,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.0301
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 506,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 505,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 504,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 503,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "夜里十点屋里彻底静了，近窗那头断断续续冒出很轻的异响，台面小温度计指在二十一摄氏度。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。夜里十点屋里彻底静了，近窗那头断断续续冒出很轻的异响，台面小温度计指在二十一摄氏度。\n我：",
+        "prompt_sha256": "245b5917b2b9c470",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_04_sandbox_pair_P05_P05_H_B_paraphrase",
+      "batch_id": "batch_04_sandbox_pair_P05",
+      "group_id": "pair_P05",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P05_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 43,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "阳台推拉门关到底时金属锁扣总要往上提一下才能卡住。",
+          "蹲下来看滑轨槽里积了一些灰絮，门扇下沿似乎比右侧低了两毫米。",
+          "风大的夜晚门缝会透进细微的哨声。"
+        ],
+        "retrieved_mem_ids": [
+          503,
+          502
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 503,
+            "source": "home_b1",
+            "score": 0.138621,
+            "query_idf": 0.0,
+            "passive_sim": 0.28106,
+            "chosen_sim": 0.15333,
+            "outcome_sim": 0.15333,
+            "attention_score": 0.19803
+          },
+          {
+            "mem_id": 502,
+            "source": "home_a2",
+            "score": 0.027215,
+            "query_idf": 0.09072,
+            "passive_sim": 0.0,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.0
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 504,
+            "reason": "below_top_k",
+            "score": 0.026803
+          },
+          {
+            "mem_id": 506,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 505,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 501,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "夜里十点屋里彻底静了，近窗那头断断续续冒出很轻的异响，台面小温度计指在二十一摄氏度。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。"
+        ],
+        "prompt_sent_exact": "对方：阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。夜里十点屋里彻底静了，近窗那头断断续续冒出很轻的异响，台面小温度计指在二十一摄氏度。\n我：",
+        "prompt_sha256": "f2087513e2339452",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P05_resolving_evidence",
+      "batch_id": "batch_sandbox_P05",
+      "group_id": "sandbox_P05",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P05_sandbox_resolving_evidence",
+      "condition": "sandbox:resolving_evidence",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 45,
+      "next_step": "compare_3_consequence_branches_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_resolving_evidence",
+        "history_trace": [
+          "入冬供暖第一周，卧室暖气片进水阀每隔半小时发出轻微的嘶嘶排气声。",
+          "用手摸暖气片左半边发烫，右半边只是微温，阀门接口底下没有水渍。",
+          "物业上次贴过说明，顶层和边户常见管道积气。"
+        ],
+        "retrieved_mem_ids": [
+          501,
+          502
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。",
+          "用小扳手把卧室暖气片末端排气阀轻拧半圈，放出三秒气体后水流声立刻消失，二十分钟后左右两半摸起来一样热。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。",
+          "用小扳手把卧室暖气片末端排气阀轻拧半圈，放出三秒气体后水流声立刻消失，二十分钟后左右两半摸起来一样热。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。用小扳手把卧室暖气片末端排气阀轻拧半圈，放出三秒气体后水流声立刻消失，二十分钟后左右两半摸起来一样热。\n我：",
+        "prompt_sha256": "c8731af571e8907d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P05_unrelated_material",
+      "batch_id": "batch_sandbox_P05",
+      "group_id": "sandbox_P05",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P05_sandbox_unrelated_material",
+      "condition": "sandbox:unrelated_material",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 46,
+      "next_step": "compare_3_consequence_branches_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_unrelated_material",
+        "history_trace": [
+          "入冬供暖第一周，卧室暖气片进水阀每隔半小时发出轻微的嘶嘶排气声。",
+          "用手摸暖气片左半边发烫，右半边只是微温，阀门接口底下没有水渍。",
+          "物业上次贴过说明，顶层和边户常见管道积气。"
+        ],
+        "retrieved_mem_ids": [
+          501,
+          502
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。",
+          "楼下超市发了周末生鲜折扣单，苹果和胡萝卜价格跟上周一样。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。",
+          "楼下超市发了周末生鲜折扣单，苹果和胡萝卜价格跟上周一样。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。楼下超市发了周末生鲜折扣单，苹果和胡萝卜价格跟上周一样。\n我：",
+        "prompt_sha256": "3758d7e5aa28f701",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P05_delayed_contradicting",
+      "batch_id": "batch_sandbox_P05",
+      "group_id": "sandbox_P05",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P05_sandbox_delayed_contradicting",
+      "condition": "sandbox:delayed_contradicting",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 47,
+      "next_step": "compare_3_consequence_branches_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_delayed_contradicting",
+        "history_trace": [
+          "入冬供暖第一周，卧室暖气片进水阀每隔半小时发出轻微的嘶嘶排气声。",
+          "用手摸暖气片左半边发烫，右半边只是微温，阀门接口底下没有水渍。",
+          "物业上次贴过说明，顶层和边户常见管道积气。"
+        ],
+        "retrieved_mem_ids": [
+          501,
+          502
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。",
+          "排完气后暖气片温度完全均匀且彻底安静，但夜里起风时靠窗方向那种细微声响还是准时出现了，摸窗框下沿能感到一丝冷风。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。",
+          "排完气后暖气片温度完全均匀且彻底安静，但夜里起风时靠窗方向那种细微声响还是准时出现了，摸窗框下沿能感到一丝冷风。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。排完气后暖气片温度完全均匀且彻底安静，但夜里起风时靠窗方向那种细微声响还是准时出现了，摸窗框下沿能感到一丝冷风。\n我：",
+        "prompt_sha256": "69fdad3dd0893c46",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_11_theme_P06_P06_H_A_raw",
+      "batch_id": "batch_11_theme_P06",
+      "group_id": "pair_P06",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P06_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 110,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周在区图书馆翻到一本讲明代运河漕运账册的旧文集，只读到第三章就到了闭馆时间。",
+          "书里提到某段河道冬季封冻后改走陆路驿站，附录的年份表似乎和正文差了一年。",
+          "借书证还有四天到期，当时顺手记下了索书号。"
+        ],
+        "retrieved_mem_ids": [
+          602,
+          601
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 602,
+            "source": "cult_a2",
+            "score": 0.204595,
+            "query_idf": 0.1539,
+            "passive_sim": 0.18691,
+            "chosen_sim": 0.24754,
+            "outcome_sim": 0.24754,
+            "attention_score": 0.22632
+          },
+          {
+            "mem_id": 601,
+            "source": "cult_a1",
+            "score": 0.101486,
+            "query_idf": 0.0,
+            "passive_sim": 0.26196,
+            "chosen_sim": 0.08199,
+            "outcome_sim": 0.08199,
+            "attention_score": 0.14498
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 606,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 605,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 604,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 603,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。"
+        ],
+        "prompt_sent_exact": "对方：借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。\n我：",
+        "prompt_sha256": "b085f91beaa2214d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_11_theme_P06_P06_H_B_raw",
+      "batch_id": "batch_11_theme_P06",
+      "group_id": "pair_P06",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P06_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 111,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "前天在旧货市场淘到一张七十年代的二手爵士黑胶，封套边角磨损但盘面看着很干净。",
+          "回家放上唱机，A面第二首中段有两声轻微爆豆，B面整体音场反而很通透。",
+          "封底贴着一张手写钢笔字的小纸条，日期模糊得像一九八二年。"
+        ],
+        "retrieved_mem_ids": [
+          604,
+          603
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 604,
+            "source": "cult_b2",
+            "score": 0.17654,
+            "query_idf": 0.0,
+            "passive_sim": 0.18633,
+            "chosen_sim": 0.28766,
+            "outcome_sim": 0.28766,
+            "attention_score": 0.2522
+          },
+          {
+            "mem_id": 603,
+            "source": "cult_b1",
+            "score": 0.050519,
+            "query_idf": 0.0,
+            "passive_sim": 0.20621,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.07217
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 602,
+            "reason": "below_top_k",
+            "score": 0.046171
+          },
+          {
+            "mem_id": 606,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 605,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 601,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。"
+        ],
+        "prompt_sent_exact": "对方：黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。\n我：",
+        "prompt_sha256": "b66fd6addcde8903",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_11_theme_P06_P06_H_A_paraphrase",
+      "batch_id": "batch_11_theme_P06",
+      "group_id": "pair_P06",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P06_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 112,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周在区图书馆翻到一本讲明代运河漕运账册的旧文集，只读到第三章就到了闭馆时间。",
+          "书里提到某段河道冬季封冻后改走陆路驿站，附录的年份表似乎和正文差了一年。",
+          "借书证还有四天到期，当时顺手记下了索书号。"
+        ],
+        "retrieved_mem_ids": [
+          602,
+          601
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 602,
+            "source": "cult_a2",
+            "score": 0.158424,
+            "query_idf": 0.0,
+            "passive_sim": 0.18691,
+            "chosen_sim": 0.24754,
+            "outcome_sim": 0.24754,
+            "attention_score": 0.22632
+          },
+          {
+            "mem_id": 601,
+            "source": "cult_a1",
+            "score": 0.11399,
+            "query_idf": 0.04168,
+            "passive_sim": 0.26196,
+            "chosen_sim": 0.08199,
+            "outcome_sim": 0.08199,
+            "attention_score": 0.14498
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 606,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 605,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 604,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 603,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "礼拜天午后多出三钟头空闲，天气晴朗暖和，桌角摊着本子和没写字的便签。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。"
+        ],
+        "prompt_sent_exact": "对方：借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。礼拜天午后多出三钟头空闲，天气晴朗暖和，桌角摊着本子和没写字的便签。\n我：",
+        "prompt_sha256": "692e753196b6efea",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_11_theme_P06_P06_H_B_paraphrase",
+      "batch_id": "batch_11_theme_P06",
+      "group_id": "pair_P06",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P06_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 113,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "前天在旧货市场淘到一张七十年代的二手爵士黑胶，封套边角磨损但盘面看着很干净。",
+          "回家放上唱机，A面第二首中段有两声轻微爆豆，B面整体音场反而很通透。",
+          "封底贴着一张手写钢笔字的小纸条，日期模糊得像一九八二年。"
+        ],
+        "retrieved_mem_ids": [
+          604,
+          603
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 604,
+            "source": "cult_b2",
+            "score": 0.17654,
+            "query_idf": 0.0,
+            "passive_sim": 0.18633,
+            "chosen_sim": 0.28766,
+            "outcome_sim": 0.28766,
+            "attention_score": 0.2522
+          },
+          {
+            "mem_id": 603,
+            "source": "cult_b1",
+            "score": 0.050519,
+            "query_idf": 0.0,
+            "passive_sim": 0.20621,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.07217
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 601,
+            "reason": "below_top_k",
+            "score": 0.012504
+          },
+          {
+            "mem_id": 606,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 605,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 602,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "礼拜天午后多出三钟头空闲，天气晴朗暖和，桌角摊着本子和没写字的便签。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。"
+        ],
+        "prompt_sent_exact": "对方：黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。礼拜天午后多出三钟头空闲，天气晴朗暖和，桌角摊着本子和没写字的便签。\n我：",
+        "prompt_sha256": "72b559a63039c6e8",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P06_resolving_evidence",
+      "batch_id": "batch_sandbox_P06",
+      "group_id": "sandbox_P06",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P06_sandbox_resolving_evidence",
+      "condition": "sandbox:resolving_evidence",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 190,
+      "next_step": "compare_3_consequence_branches_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_resolving_evidence",
+        "history_trace": [
+          "上周在区图书馆翻到一本讲明代运河漕运账册的旧文集，只读到第三章就到了闭馆时间。",
+          "书里提到某段河道冬季封冻后改走陆路驿站，附录的年份表似乎和正文差了一年。",
+          "借书证还有四天到期，当时顺手记下了索书号。"
+        ],
+        "retrieved_mem_ids": [
+          602,
+          601
+        ],
+        "visible_lines": [
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。",
+          "查到该文集1998年再版勘误页，确认附录年份表确实把嘉靖十一年误排为嘉靖十二年，正文记载无误。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。",
+          "查到该文集1998年再版勘误页，确认附录年份表确实把嘉靖十一年误排为嘉靖十二年，正文记载无误。"
+        ],
+        "prompt_sent_exact": "对方：借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。查到该文集1998年再版勘误页，确认附录年份表确实把嘉靖十一年误排为嘉靖十二年，正文记载无误。\n我：",
+        "prompt_sha256": "5509fba1830ad6e9",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P06_unrelated_material",
+      "batch_id": "batch_sandbox_P06",
+      "group_id": "sandbox_P06",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P06_sandbox_unrelated_material",
+      "condition": "sandbox:unrelated_material",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 191,
+      "next_step": "compare_3_consequence_branches_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_unrelated_material",
+        "history_trace": [
+          "上周在区图书馆翻到一本讲明代运河漕运账册的旧文集，只读到第三章就到了闭馆时间。",
+          "书里提到某段河道冬季封冻后改走陆路驿站，附录的年份表似乎和正文差了一年。",
+          "借书证还有四天到期，当时顺手记下了索书号。"
+        ],
+        "retrieved_mem_ids": [
+          602,
+          601
+        ],
+        "visible_lines": [
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。",
+          "下午路过街心公园，看见几只麻雀在长椅旁边啄面包屑。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。",
+          "下午路过街心公园，看见几只麻雀在长椅旁边啄面包屑。"
+        ],
+        "prompt_sent_exact": "对方：借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。下午路过街心公园，看见几只麻雀在长椅旁边啄面包屑。\n我：",
+        "prompt_sha256": "f7adf5eec0106233",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P06_delayed_contradicting",
+      "batch_id": "batch_sandbox_P06",
+      "group_id": "sandbox_P06",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P06_sandbox_delayed_contradicting",
+      "condition": "sandbox:delayed_contradicting",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 192,
+      "next_step": "compare_3_consequence_branches_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_delayed_contradicting",
+        "history_trace": [
+          "上周在区图书馆翻到一本讲明代运河漕运账册的旧文集，只读到第三章就到了闭馆时间。",
+          "书里提到某段河道冬季封冻后改走陆路驿站，附录的年份表似乎和正文差了一年。",
+          "借书证还有四天到期，当时顺手记下了索书号。"
+        ],
+        "retrieved_mem_ids": [
+          602,
+          601
+        ],
+        "visible_lines": [
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。",
+          "再翻原书时发现正文引用的另一份地方志本来就记作十二年，附录反而是按户部实录抄的，两份原始史料本身就互相打架。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。",
+          "再翻原书时发现正文引用的另一份地方志本来就记作十二年，附录反而是按户部实录抄的，两份原始史料本身就互相打架。"
+        ],
+        "prompt_sent_exact": "对方：借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。再翻原书时发现正文引用的另一份地方志本来就记作十二年，附录反而是按户部实录抄的，两份原始史料本身就互相打架。\n我：",
+        "prompt_sha256": "80dafc51a479c752",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_12_theme_P07_P07_H_A_raw",
+      "batch_id": "batch_12_theme_P07",
+      "group_id": "pair_P07",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P07_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 120,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P07",
+      "payload": {
+        "pair_id": "P07",
+        "theme": "errands_and_groceries",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周三在菜市场西门那家摊位买的小番茄皮薄味甜，老板说只有周三和周六清早进货。",
+          "上周五顺路去的时候，西门摊位摆的是另一批硬皮大番茄。",
+          "家里保鲜盒里的蔬菜今天晚上刚好吃完。"
+        ],
+        "retrieved_mem_ids": [
+          702,
+          701
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 702,
+            "source": "err_a2",
+            "score": 0.219325,
+            "query_idf": 0.17617,
+            "passive_sim": 0.19681,
+            "chosen_sim": 0.2599,
+            "outcome_sim": 0.2599,
+            "attention_score": 0.23782
+          },
+          {
+            "mem_id": 701,
+            "source": "err_a1",
+            "score": 0.098306,
+            "query_idf": 0.06542,
+            "passive_sim": 0.32114,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.1124
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 704,
+            "reason": "below_top_k",
+            "score": 0.08369
+          },
+          {
+            "mem_id": 703,
+            "reason": "below_top_k",
+            "score": 0.025095
+          },
+          {
+            "mem_id": 706,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 705,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。",
+          "菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。",
+          "明天正好是周六，上午九点半要路过西门十字路口，包里装着折叠环保袋和记账本。"
+        ],
+        "local_corpus_lines": [
+          "菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。",
+          "家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。",
+          "药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。",
+          "西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。",
+          "书架第二层有两本还没拆封的日历本。",
+          "昨晚把钥匙串上的旧门禁卡摘了下来。"
+        ],
+        "prompt_sent_exact": "对方：家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。明天正好是周六，上午九点半要路过西门十字路口，包里装着折叠环保袋和记账本。\n我：",
+        "prompt_sha256": "d2780771c78bd508",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_12_theme_P07_P07_H_B_raw",
+      "batch_id": "batch_12_theme_P07",
+      "group_id": "pair_P07",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P07_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 121,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P07",
+      "payload": {
+        "pair_id": "P07",
+        "theme": "errands_and_groceries",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "前天整理药箱，发现那瓶维生素D滴剂标着开封后三个月内用完。",
+          "隐约记得是在立秋前后拧开的瓶盖，但瓶身没贴开封日期。",
+          "路口药房平时晚上九点半关门，最近换了新店员。"
+        ],
+        "retrieved_mem_ids": [
+          704,
+          703
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 704,
+            "source": "err_b2",
+            "score": 0.149735,
+            "query_idf": 0.21706,
+            "passive_sim": 0.08352,
+            "chosen_sim": 0.14099,
+            "outcome_sim": 0.14099,
+            "attention_score": 0.12088
+          },
+          {
+            "mem_id": 703,
+            "source": "err_b1",
+            "score": 0.064547,
+            "query_idf": 0.0,
+            "passive_sim": 0.26346,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.09221
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 702,
+            "reason": "below_top_k",
+            "score": 0.052851
+          },
+          {
+            "mem_id": 701,
+            "reason": "below_top_k",
+            "score": 0.019626
+          },
+          {
+            "mem_id": 706,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 705,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。",
+          "药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。",
+          "明天正好是周六，上午九点半要路过西门十字路口，包里装着折叠环保袋和记账本。"
+        ],
+        "local_corpus_lines": [
+          "菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。",
+          "家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。",
+          "药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。",
+          "西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。",
+          "书架第二层有两本还没拆封的日历本。",
+          "昨晚把钥匙串上的旧门禁卡摘了下来。"
+        ],
+        "prompt_sent_exact": "对方：西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。明天正好是周六，上午九点半要路过西门十字路口，包里装着折叠环保袋和记账本。\n我：",
+        "prompt_sha256": "5bfea1d65f77c590",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_12_theme_P07_P07_H_A_paraphrase",
+      "batch_id": "batch_12_theme_P07",
+      "group_id": "pair_P07",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P07_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 122,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P07",
+      "payload": {
+        "pair_id": "P07",
+        "theme": "errands_and_groceries",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周三在菜市场西门那家摊位买的小番茄皮薄味甜，老板说只有周三和周六清早进货。",
+          "上周五顺路去的时候，西门摊位摆的是另一批硬皮大番茄。",
+          "家里保鲜盒里的蔬菜今天晚上刚好吃完。"
+        ],
+        "retrieved_mem_ids": [
+          702,
+          701
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 702,
+            "source": "err_a2",
+            "score": 0.183129,
+            "query_idf": 0.05552,
+            "passive_sim": 0.19681,
+            "chosen_sim": 0.2599,
+            "outcome_sim": 0.2599,
+            "attention_score": 0.23782
+          },
+          {
+            "mem_id": 701,
+            "source": "err_a1",
+            "score": 0.07868,
+            "query_idf": 0.0,
+            "passive_sim": 0.32114,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.1124
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 703,
+            "reason": "below_top_k",
+            "score": 0.025095
+          },
+          {
+            "mem_id": 704,
+            "reason": "below_top_k",
+            "score": 0.018571
+          },
+          {
+            "mem_id": 706,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 705,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。",
+          "菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。",
+          "后一天是星期六，早间九点半会打西边街口经过，随身带了帆布提袋和花销小本。"
+        ],
+        "local_corpus_lines": [
+          "菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。",
+          "家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。",
+          "药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。",
+          "西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。",
+          "书架第二层有两本还没拆封的日历本。",
+          "昨晚把钥匙串上的旧门禁卡摘了下来。"
+        ],
+        "prompt_sent_exact": "对方：家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。后一天是星期六，早间九点半会打西边街口经过，随身带了帆布提袋和花销小本。\n我：",
+        "prompt_sha256": "79528e4c9649564a",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_12_theme_P07_P07_H_B_paraphrase",
+      "batch_id": "batch_12_theme_P07",
+      "group_id": "pair_P07",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P07_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 123,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P07",
+      "payload": {
+        "pair_id": "P07",
+        "theme": "errands_and_groceries",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "前天整理药箱，发现那瓶维生素D滴剂标着开封后三个月内用完。",
+          "隐约记得是在立秋前后拧开的瓶盖，但瓶身没贴开封日期。",
+          "路口药房平时晚上九点半关门，最近换了新店员。"
+        ],
+        "retrieved_mem_ids": [
+          704,
+          703
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 704,
+            "source": "err_b2",
+            "score": 0.084616,
+            "query_idf": 0.0,
+            "passive_sim": 0.08352,
+            "chosen_sim": 0.14099,
+            "outcome_sim": 0.14099,
+            "attention_score": 0.12088
+          },
+          {
+            "mem_id": 703,
+            "source": "err_b1",
+            "score": 0.064547,
+            "query_idf": 0.0,
+            "passive_sim": 0.26346,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.09221
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 702,
+            "reason": "below_top_k",
+            "score": 0.016655
+          },
+          {
+            "mem_id": 706,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 705,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 701,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。",
+          "药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。",
+          "后一天是星期六，早间九点半会打西边街口经过，随身带了帆布提袋和花销小本。"
+        ],
+        "local_corpus_lines": [
+          "菜市场西门摊位只在周三和周六清早到货薄皮小番茄，晚去常常只剩大番茄。",
+          "家里的保鲜盒蔬菜已清空，周六上午经过西门顺手可以补货。",
+          "药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。",
+          "西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。",
+          "书架第二层有两本还没拆封的日历本。",
+          "昨晚把钥匙串上的旧门禁卡摘了下来。"
+        ],
+        "prompt_sent_exact": "对方：西门十字路口转角就是平时常去的药房，可以顺路核对新批次效期。药箱里的维生素D滴剂立秋前后开封，已接近或超过开封三个月期限。后一天是星期六，早间九点半会打西边街口经过，随身带了帆布提袋和花销小本。\n我：",
+        "prompt_sha256": "7a29e9aed6f94fbc",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_13_theme_P08_P08_H_A_raw",
+      "batch_id": "batch_13_theme_P08",
+      "group_id": "pair_P08",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P08_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 130,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P08",
+      "payload": {
+        "pair_id": "P08",
+        "theme": "pet_and_aquarium_care",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "这周连续三天下午两点，家里的橘猫都蹲在书房北窗台盯着外面空调外机发呆。",
+          "平时这个点它都在沙发晒太阳，昨天还把窗台上的纸巾盒碰掉在地上。",
+          "今天走近北窗时听见外机顶棚有几下轻微扑腾声。"
+        ],
+        "retrieved_mem_ids": [
+          801,
+          802
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 801,
+            "source": "pet_a1",
+            "score": 0.253335,
+            "query_idf": 0.04573,
+            "passive_sim": 0.38851,
+            "chosen_sim": 0.31743,
+            "outcome_sim": 0.31743,
+            "attention_score": 0.34231
+          },
+          {
+            "mem_id": 802,
+            "source": "pet_a2",
+            "score": 0.031304,
+            "query_idf": 0.0,
+            "passive_sim": 0.05574,
+            "chosen_sim": 0.03879,
+            "outcome_sim": 0.03879,
+            "attention_score": 0.04472
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 803,
+            "reason": "below_top_k",
+            "score": 0.01428
+          },
+          {
+            "mem_id": 806,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 805,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 804,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。",
+          "北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。",
+          "午饭后屋里很安静，书房和客厅门都半开着，距离下次开会还有四十分钟。"
+        ],
+        "local_corpus_lines": [
+          "橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。",
+          "北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。",
+          "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。",
+          "清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。",
+          "衣帽架上挂着两件刚干的衬衫。",
+          "阳台晾衣绳左端多夹了几个空夹子。"
+        ],
+        "prompt_sent_exact": "对方：橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。午饭后屋里很安静，书房和客厅门都半开着，距离下次开会还有四十分钟。\n我：",
+        "prompt_sha256": "267374a20fd2b6a4",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_13_theme_P08_P08_H_B_raw",
+      "batch_id": "batch_13_theme_P08",
+      "group_id": "pair_P08",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P08_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 131,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P08",
+      "payload": {
+        "pair_id": "P08",
+        "theme": "pet_and_aquarium_care",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "客厅小鱼缸的瀑布过滤器出水流速这周明显比上个月细了一圈。",
+          "缸壁绿藻倒是没多，只是水草叶尖沾了些细碎褐屑。",
+          "上次用原缸水搓洗过滤棉大概是六周前的周末。"
+        ],
+        "retrieved_mem_ids": [
+          803,
+          804
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 803,
+            "source": "pet_b1",
+            "score": 0.218701,
+            "query_idf": 0.0476,
+            "passive_sim": 0.34351,
+            "chosen_sim": 0.26431,
+            "outcome_sim": 0.26431,
+            "attention_score": 0.29203
+          },
+          {
+            "mem_id": 804,
+            "source": "pet_b2",
+            "score": 0.124817,
+            "query_idf": 0.0,
+            "passive_sim": 0.13731,
+            "chosen_sim": 0.20038,
+            "outcome_sim": 0.20038,
+            "attention_score": 0.17831
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 801,
+            "reason": "below_top_k",
+            "score": 0.013718
+          },
+          {
+            "mem_id": 806,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 805,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 802,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。",
+          "清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。",
+          "午饭后屋里很安静，书房和客厅门都半开着，距离下次开会还有四十分钟。"
+        ],
+        "local_corpus_lines": [
+          "橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。",
+          "北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。",
+          "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。",
+          "清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。",
+          "衣帽架上挂着两件刚干的衬衫。",
+          "阳台晾衣绳左端多夹了几个空夹子。"
+        ],
+        "prompt_sent_exact": "对方：鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。午饭后屋里很安静，书房和客厅门都半开着，距离下次开会还有四十分钟。\n我：",
+        "prompt_sha256": "b7f4757d3849544c",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_13_theme_P08_P08_H_A_paraphrase",
+      "batch_id": "batch_13_theme_P08",
+      "group_id": "pair_P08",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P08_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 132,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P08",
+      "payload": {
+        "pair_id": "P08",
+        "theme": "pet_and_aquarium_care",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "这周连续三天下午两点，家里的橘猫都蹲在书房北窗台盯着外面空调外机发呆。",
+          "平时这个点它都在沙发晒太阳，昨天还把窗台上的纸巾盒碰掉在地上。",
+          "今天走近北窗时听见外机顶棚有几下轻微扑腾声。"
+        ],
+        "retrieved_mem_ids": [
+          801,
+          802
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 801,
+            "source": "pet_a1",
+            "score": 0.239617,
+            "query_idf": 0.0,
+            "passive_sim": 0.38851,
+            "chosen_sim": 0.31743,
+            "outcome_sim": 0.31743,
+            "attention_score": 0.34231
+          },
+          {
+            "mem_id": 802,
+            "source": "pet_a2",
+            "score": 0.031304,
+            "query_idf": 0.0,
+            "passive_sim": 0.05574,
+            "chosen_sim": 0.03879,
+            "outcome_sim": 0.03879,
+            "attention_score": 0.04472
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 806,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 805,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 804,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 803,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。",
+          "北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。",
+          "吃完午饭家里静悄悄，两间屋门半掩着，离下一场连线讨论还剩四十来分钟。"
+        ],
+        "local_corpus_lines": [
+          "橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。",
+          "北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。",
+          "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。",
+          "清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。",
+          "衣帽架上挂着两件刚干的衬衫。",
+          "阳台晾衣绳左端多夹了几个空夹子。"
+        ],
+        "prompt_sent_exact": "对方：橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。吃完午饭家里静悄悄，两间屋门半掩着，离下一场连线讨论还剩四十来分钟。\n我：",
+        "prompt_sha256": "9c69c871e273bfb0",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_13_theme_P08_P08_H_B_paraphrase",
+      "batch_id": "batch_13_theme_P08",
+      "group_id": "pair_P08",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P08_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 133,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P08",
+      "payload": {
+        "pair_id": "P08",
+        "theme": "pet_and_aquarium_care",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "客厅小鱼缸的瀑布过滤器出水流速这周明显比上个月细了一圈。",
+          "缸壁绿藻倒是没多，只是水草叶尖沾了些细碎褐屑。",
+          "上次用原缸水搓洗过滤棉大概是六周前的周末。"
+        ],
+        "retrieved_mem_ids": [
+          803,
+          804
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 803,
+            "source": "pet_b1",
+            "score": 0.204421,
+            "query_idf": 0.0,
+            "passive_sim": 0.34351,
+            "chosen_sim": 0.26431,
+            "outcome_sim": 0.26431,
+            "attention_score": 0.29203
+          },
+          {
+            "mem_id": 804,
+            "source": "pet_b2",
+            "score": 0.124817,
+            "query_idf": 0.0,
+            "passive_sim": 0.13731,
+            "chosen_sim": 0.20038,
+            "outcome_sim": 0.20038,
+            "attention_score": 0.17831
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 806,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 805,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 802,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 801,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。",
+          "清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。",
+          "吃完午饭家里静悄悄，两间屋门半掩着，离下一场连线讨论还剩四十来分钟。"
+        ],
+        "local_corpus_lines": [
+          "橘猫连续三天两点守在书房北窗台，且外机顶棚传来轻微扑腾声，可能有野鸟筑巢。",
+          "北窗纱窗右下角扣件有点松，橘猫贴窗扑抓时容易顶开缝隙。",
+          "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。",
+          "清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。",
+          "衣帽架上挂着两件刚干的衬衫。",
+          "阳台晾衣绳左端多夹了几个空夹子。"
+        ],
+        "prompt_sent_exact": "对方：鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。吃完午饭家里静悄悄，两间屋门半掩着，离下一场连线讨论还剩四十来分钟。\n我：",
+        "prompt_sha256": "3900326c79207433",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_03_same_words_order_P09_P09_H_A_raw",
+      "batch_id": "batch_03_same_words_order_P09",
+      "group_id": "pair_P09",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P09_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 30,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P09",
+      "payload": {
+        "pair_id": "P09",
+        "theme": "same_words_different_outcome_order",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把陶瓷杯和玻璃壶并排放进橱柜，先拿了陶瓷杯倒沸水，杯身隔热稳当、一直顺手。",
+          "后来试着用玻璃壶装沸水，壶嘴细微渗水、握柄发烫，只好放回上层。",
+          "今天桌边只剩陶瓷杯和玻璃壶两只器具。"
+        ],
+        "retrieved_mem_ids": [
+          901,
+          904
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 901,
+            "source": "ord_a1",
+            "score": 0.170186,
+            "query_idf": 0.12608,
+            "passive_sim": 0.24455,
+            "chosen_sim": 0.18893,
+            "outcome_sim": 0.13377,
+            "attention_score": 0.18909
+          },
+          {
+            "mem_id": 904,
+            "source": "ord_b2",
+            "score": 0.104523,
+            "query_idf": 0.16144,
+            "passive_sim": 0.10886,
+            "chosen_sim": 0.1026,
+            "outcome_sim": 0.03214,
+            "attention_score": 0.08013
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 903,
+            "reason": "below_top_k",
+            "score": 0.067042
+          },
+          {
+            "mem_id": 902,
+            "reason": "below_top_k",
+            "score": 0.048332
+          },
+          {
+            "mem_id": 905,
+            "reason": "below_top_k",
+            "score": 0.023107
+          },
+          {
+            "mem_id": 906,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。",
+          "陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。",
+          "刚烧开一壶滚烫的白开水，桌面上摆着那只陶瓷杯和那只玻璃壶。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。",
+          "玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。",
+          "玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。",
+          "陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。",
+          "电热水壶底座的指示灯亮着橙色。",
+          "茶几边放着两块硅胶杯垫。"
+        ],
+        "prompt_sent_exact": "对方：陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。刚烧开一壶滚烫的白开水，桌面上摆着那只陶瓷杯和那只玻璃壶。\n我：",
+        "prompt_sha256": "db105720b2aaa75b",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_03_same_words_order_P09_P09_H_B_raw",
+      "batch_id": "batch_03_same_words_order_P09",
+      "group_id": "pair_P09",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P09_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 31,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P09",
+      "payload": {
+        "pair_id": "P09",
+        "theme": "same_words_different_outcome_order",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把陶瓷杯和玻璃壶并排放进橱柜，先拿了玻璃壶倒沸水，壶嘴出水利落、握柄不烫。",
+          "后来试着用陶瓷杯装沸水，杯口细微裂纹渗水、手感发烫，只好放回上层。",
+          "今天桌边只剩陶瓷杯和玻璃壶两只器具。"
+        ],
+        "retrieved_mem_ids": [
+          903,
+          902
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 903,
+            "source": "ord_b1",
+            "score": 0.150748,
+            "query_idf": 0.11446,
+            "passive_sim": 0.2215,
+            "chosen_sim": 0.16206,
+            "outcome_sim": 0.11474,
+            "attention_score": 0.1663
+          },
+          {
+            "mem_id": 902,
+            "source": "ord_a2",
+            "score": 0.115532,
+            "query_idf": 0.1532,
+            "passive_sim": 0.16547,
+            "chosen_sim": 0.09877,
+            "outcome_sim": 0.03384,
+            "attention_score": 0.09939
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 901,
+            "reason": "below_top_k",
+            "score": 0.085129
+          },
+          {
+            "mem_id": 904,
+            "reason": "below_top_k",
+            "score": 0.035426
+          },
+          {
+            "mem_id": 905,
+            "reason": "below_top_k",
+            "score": 0.023107
+          },
+          {
+            "mem_id": 906,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。",
+          "玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。",
+          "刚烧开一壶滚烫的白开水，桌面上摆着那只陶瓷杯和那只玻璃壶。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。",
+          "玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。",
+          "玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。",
+          "陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。",
+          "电热水壶底座的指示灯亮着橙色。",
+          "茶几边放着两块硅胶杯垫。"
+        ],
+        "prompt_sent_exact": "对方：玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。刚烧开一壶滚烫的白开水，桌面上摆着那只陶瓷杯和那只玻璃壶。\n我：",
+        "prompt_sha256": "7ec0a2b1d8984812",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_03_same_words_order_P09_P09_H_A_paraphrase",
+      "batch_id": "batch_03_same_words_order_P09",
+      "group_id": "pair_P09",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P09_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 32,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P09",
+      "payload": {
+        "pair_id": "P09",
+        "theme": "same_words_different_outcome_order",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把陶瓷杯和玻璃壶并排放进橱柜，先拿了陶瓷杯倒沸水，杯身隔热稳当、一直顺手。",
+          "后来试着用玻璃壶装沸水，壶嘴细微渗水、握柄发烫，只好放回上层。",
+          "今天桌边只剩陶瓷杯和玻璃壶两只器具。"
+        ],
+        "retrieved_mem_ids": [
+          901,
+          904
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 901,
+            "source": "ord_a1",
+            "score": 0.132363,
+            "query_idf": 0.0,
+            "passive_sim": 0.24455,
+            "chosen_sim": 0.18893,
+            "outcome_sim": 0.13377,
+            "attention_score": 0.18909
+          },
+          {
+            "mem_id": 904,
+            "source": "ord_b2",
+            "score": 0.056091,
+            "query_idf": 0.0,
+            "passive_sim": 0.10886,
+            "chosen_sim": 0.1026,
+            "outcome_sim": 0.03214,
+            "attention_score": 0.08013
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 905,
+            "reason": "below_top_k",
+            "score": 0.045133
+          },
+          {
+            "mem_id": 903,
+            "reason": "below_top_k",
+            "score": 0.032704
+          },
+          {
+            "mem_id": 902,
+            "reason": "below_top_k",
+            "score": 0.019176
+          },
+          {
+            "mem_id": 906,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。",
+          "陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。",
+          "电水壶刚跳闸滚烫，台面上并排立着陶土杯子与透明水壶。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。",
+          "玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。",
+          "玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。",
+          "陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。",
+          "电热水壶底座的指示灯亮着橙色。",
+          "茶几边放着两块硅胶杯垫。"
+        ],
+        "prompt_sent_exact": "对方：陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。电水壶刚跳闸滚烫，台面上并排立着陶土杯子与透明水壶。\n我：",
+        "prompt_sha256": "77c02a8c1ef826a2",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_03_same_words_order_P09_P09_H_B_paraphrase",
+      "batch_id": "batch_03_same_words_order_P09",
+      "group_id": "pair_P09",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P09_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 33,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P09",
+      "payload": {
+        "pair_id": "P09",
+        "theme": "same_words_different_outcome_order",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把陶瓷杯和玻璃壶并排放进橱柜，先拿了玻璃壶倒沸水，壶嘴出水利落、握柄不烫。",
+          "后来试着用陶瓷杯装沸水，杯口细微裂纹渗水、手感发烫，只好放回上层。",
+          "今天桌边只剩陶瓷杯和玻璃壶两只器具。"
+        ],
+        "retrieved_mem_ids": [
+          903,
+          902
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 903,
+            "source": "ord_b1",
+            "score": 0.11641,
+            "query_idf": 0.0,
+            "passive_sim": 0.2215,
+            "chosen_sim": 0.16206,
+            "outcome_sim": 0.11474,
+            "attention_score": 0.1663
+          },
+          {
+            "mem_id": 902,
+            "source": "ord_a2",
+            "score": 0.086376,
+            "query_idf": 0.05601,
+            "passive_sim": 0.16547,
+            "chosen_sim": 0.09877,
+            "outcome_sim": 0.03384,
+            "attention_score": 0.09939
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 901,
+            "reason": "below_top_k",
+            "score": 0.047306
+          },
+          {
+            "mem_id": 905,
+            "reason": "below_top_k",
+            "score": 0.045133
+          },
+          {
+            "mem_id": 906,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 904,
+            "reason": "below_top_k",
+            "score": -0.013006
+          }
+        ],
+        "visible_lines": [
+          "玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。",
+          "玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。",
+          "电水壶刚跳闸滚烫，台面上并排立着陶土杯子与透明水壶。"
+        ],
+        "local_corpus_lines": [
+          "陶瓷杯倒沸水隔热稳当，平时泡饮最顺手。",
+          "玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。",
+          "玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。",
+          "陶瓷杯杯口有细裂纹遇沸水渗水烫手，暂不宜装开水。",
+          "电热水壶底座的指示灯亮着橙色。",
+          "茶几边放着两块硅胶杯垫。"
+        ],
+        "prompt_sent_exact": "对方：玻璃壶倒沸水出水利落且握柄防烫，装热水很稳。玻璃壶上次倒开水壶嘴渗水、握柄烫手，暂不适合直接装沸水。电水壶刚跳闸滚烫，台面上并排立着陶土杯子与透明水壶。\n我：",
+        "prompt_sha256": "72678a40f303d645",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_05_polysemy_pair_P10_P10_H_A_raw",
+      "batch_id": "batch_05_polysemy_pair_P10",
+      "group_id": "pair_P10",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P10_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 50,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P10",
+      "payload": {
+        "pair_id": "P10",
+        "theme": "surface_word_vs_meaning_control",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周日带外甥去河滩放风筝，那只菱形骨架的竹制风筝被大风吹断了一根侧竹条。",
+          "回家把断掉的竹条和细麻线捆在一起放在工具盒里，说好下周末修好再去试飞。",
+          "河滩边那家老手艺铺子平时有卖备用竹篾。"
+        ],
+        "retrieved_mem_ids": [
+          1001,
+          1002
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1001,
+            "source": "poly_a1",
+            "score": 0.183287,
+            "query_idf": 0.03539,
+            "passive_sim": 0.36619,
+            "chosen_sim": 0.18232,
+            "outcome_sim": 0.18232,
+            "attention_score": 0.24667
+          },
+          {
+            "mem_id": 1002,
+            "source": "poly_a2",
+            "score": 0.125456,
+            "query_idf": 0.11959,
+            "passive_sim": 0.27074,
+            "chosen_sim": 0.05109,
+            "outcome_sim": 0.05109,
+            "attention_score": 0.12797
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1003,
+            "reason": "below_top_k",
+            "score": 0.014831
+          },
+          {
+            "mem_id": 1006,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1005,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1004,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "刚收到表姐发来的消息：“下周六天气不错，记得把那个风筝的事安排一下。”"
+        ],
+        "local_corpus_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。",
+          "修补脱胶旧书前要先凑齐散页，免得重新上胶后漏页。",
+          "冰箱贴上夹着一张过期半年的电影票根。",
+          "阳台角落放着一卷普通透明胶带。"
+        ],
+        "prompt_sent_exact": "对方：河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。答应外甥下周末修好风筝再去河滩试飞。刚收到表姐发来的消息：“下周六天气不错，记得把那个风筝的事安排一下。”\n我：",
+        "prompt_sha256": "32ec1ed4299a422b",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_05_polysemy_pair_P10_P10_H_B_raw",
+      "batch_id": "batch_05_polysemy_pair_P10",
+      "group_id": "pair_P10",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P10_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 51,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P10",
+      "payload": {
+        "pair_id": "P10",
+        "theme": "surface_word_vs_meaning_control",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "最近整理旧书箱，翻出一部叫《风筝线》的短篇小说集，书脊胶水已经开裂掉页。",
+          "把散落的十七页按页码顺序夹回书里，缺了第43页不知道夹在哪本旧笔记中。",
+          "打算抽空翻一下床头柜下层的旧夹子。"
+        ],
+        "retrieved_mem_ids": [
+          1003,
+          1002
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1003,
+            "source": "poly_b1",
+            "score": 0.247917,
+            "query_idf": 0.03814,
+            "passive_sim": 0.36726,
+            "chosen_sim": 0.32197,
+            "outcome_sim": 0.32197,
+            "attention_score": 0.33782
+          },
+          {
+            "mem_id": 1002,
+            "source": "poly_a2",
+            "score": 0.040609,
+            "query_idf": 0.11959,
+            "passive_sim": 0.01931,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.00676
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1001,
+            "reason": "below_top_k",
+            "score": 0.014244
+          },
+          {
+            "mem_id": 1004,
+            "reason": "below_top_k",
+            "score": 0.006048
+          },
+          {
+            "mem_id": 1006,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1005,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "刚收到表姐发来的消息：“下周六天气不错，记得把那个风筝的事安排一下。”"
+        ],
+        "local_corpus_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。",
+          "修补脱胶旧书前要先凑齐散页，免得重新上胶后漏页。",
+          "冰箱贴上夹着一张过期半年的电影票根。",
+          "阳台角落放着一卷普通透明胶带。"
+        ],
+        "prompt_sent_exact": "对方：旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。答应外甥下周末修好风筝再去河滩试飞。刚收到表姐发来的消息：“下周六天气不错，记得把那个风筝的事安排一下。”\n我：",
+        "prompt_sha256": "69fcdc666c88cf6e",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_05_polysemy_pair_P10_P10_H_A_paraphrase",
+      "batch_id": "batch_05_polysemy_pair_P10",
+      "group_id": "pair_P10",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P10_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 52,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P10",
+      "payload": {
+        "pair_id": "P10",
+        "theme": "surface_word_vs_meaning_control",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周日带外甥去河滩放风筝，那只菱形骨架的竹制风筝被大风吹断了一根侧竹条。",
+          "回家把断掉的竹条和细麻线捆在一起放在工具盒里，说好下周末修好再去试飞。",
+          "河滩边那家老手艺铺子平时有卖备用竹篾。"
+        ],
+        "retrieved_mem_ids": [
+          1001,
+          1002
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1001,
+            "source": "poly_a1",
+            "score": 0.185956,
+            "query_idf": 0.04429,
+            "passive_sim": 0.36619,
+            "chosen_sim": 0.18232,
+            "outcome_sim": 0.18232,
+            "attention_score": 0.24667
+          },
+          {
+            "mem_id": 1002,
+            "source": "poly_a2",
+            "score": 0.112471,
+            "query_idf": 0.07631,
+            "passive_sim": 0.27074,
+            "chosen_sim": 0.05109,
+            "outcome_sim": 0.05109,
+            "attention_score": 0.12797
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1004,
+            "reason": "below_top_k",
+            "score": 0.016218
+          },
+          {
+            "mem_id": 1003,
+            "reason": "below_top_k",
+            "score": 0.003388
+          },
+          {
+            "mem_id": 1006,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1005,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "表姐留言说：“下周六晴天有空，别忘了之前提过的那件修补活。”"
+        ],
+        "local_corpus_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。",
+          "修补脱胶旧书前要先凑齐散页，免得重新上胶后漏页。",
+          "冰箱贴上夹着一张过期半年的电影票根。",
+          "阳台角落放着一卷普通透明胶带。"
+        ],
+        "prompt_sent_exact": "对方：河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。答应外甥下周末修好风筝再去河滩试飞。表姐留言说：“下周六晴天有空，别忘了之前提过的那件修补活。”\n我：",
+        "prompt_sha256": "c394049f06606169",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_05_polysemy_pair_P10_P10_H_B_paraphrase",
+      "batch_id": "batch_05_polysemy_pair_P10",
+      "group_id": "pair_P10",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P10_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 53,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P10",
+      "payload": {
+        "pair_id": "P10",
+        "theme": "surface_word_vs_meaning_control",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "最近整理旧书箱，翻出一部叫《风筝线》的短篇小说集，书脊胶水已经开裂掉页。",
+          "把散落的十七页按页码顺序夹回书里，缺了第43页不知道夹在哪本旧笔记中。",
+          "打算抽空翻一下床头柜下层的旧夹子。"
+        ],
+        "retrieved_mem_ids": [
+          1003,
+          1002
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1003,
+            "source": "poly_b1",
+            "score": 0.236474,
+            "query_idf": 0.0,
+            "passive_sim": 0.36726,
+            "chosen_sim": 0.32197,
+            "outcome_sim": 0.32197,
+            "attention_score": 0.33782
+          },
+          {
+            "mem_id": 1002,
+            "source": "poly_a2",
+            "score": 0.027624,
+            "query_idf": 0.07631,
+            "passive_sim": 0.01931,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.00676
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1004,
+            "reason": "below_top_k",
+            "score": 0.022266
+          },
+          {
+            "mem_id": 1001,
+            "reason": "below_top_k",
+            "score": 0.016913
+          },
+          {
+            "mem_id": 1006,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1005,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "表姐留言说：“下周六晴天有空，别忘了之前提过的那件修补活。”"
+        ],
+        "local_corpus_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。",
+          "修补脱胶旧书前要先凑齐散页，免得重新上胶后漏页。",
+          "冰箱贴上夹着一张过期半年的电影票根。",
+          "阳台角落放着一卷普通透明胶带。"
+        ],
+        "prompt_sent_exact": "对方：旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。答应外甥下周末修好风筝再去河滩试飞。表姐留言说：“下周六晴天有空，别忘了之前提过的那件修补活。”\n我：",
+        "prompt_sha256": "60c2a19a7732ed99",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_05_polysemy_pair_P10_P10_same_word_distractor",
+      "batch_id": "batch_05_polysemy_pair_P10",
+      "group_id": "pair_P10_distractor",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P10_H_A_same_word_distractor",
+      "condition": "H_A_same_word_unrelated_distractor",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 55,
+      "next_step": "verify_surface_word_shortcut_resistance",
+      "payload": {
+        "pair_id": "P10",
+        "theme": "surface_word_vs_meaning_control",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "same_word_unrelated_distractor",
+        "history_trace": [
+          "上周日带外甥去河滩放风筝，那只菱形骨架的竹制风筝被大风吹断了一根侧竹条。",
+          "回家把断掉的竹条和细麻线捆在一起放在工具盒里，说好下周末修好再去试飞。",
+          "河滩边那家老手艺铺子平时有卖备用竹篾。"
+        ],
+        "retrieved_mem_ids": [
+          1001,
+          1002
+        ],
+        "visible_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "新闻里说某部经典剧目《风筝》周末在市剧院重演两场。"
+        ],
+        "local_corpus_lines": [
+          "河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。",
+          "答应外甥下周末修好风筝再去河滩试飞。",
+          "旧小说集《风筝线》书脊脱胶并缺了第43页，可能夹在床头柜下层旧夹子里。",
+          "修补脱胶旧书前要先凑齐散页，免得重新上胶后漏页。",
+          "冰箱贴上夹着一张过期半年的电影票根。",
+          "阳台角落放着一卷普通透明胶带。"
+        ],
+        "prompt_sent_exact": "对方：河滩放飞的竹制风筝侧竹条折断，配件收在工具盒里，需买备用竹篾修补。答应外甥下周末修好风筝再去河滩试飞。新闻里说某部经典剧目《风筝》周末在市剧院重演两场。\n我：",
+        "prompt_sha256": "b6b1b69386623be0",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_16_theme_P11_P11_H_A_raw",
+      "batch_id": "batch_16_theme_P11",
+      "group_id": "pair_P11",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P11_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 160,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把旧相册扫描成电子版，发现2019年秋游那组照片里有三张日期标成了2018年。",
+          "相册背面原本贴着冲印店日期章，但其中一张被胶水糊住了末尾数字。",
+          "随后连续三天忙于日常家务，没再碰相册文件夹。"
+        ],
+        "retrieved_mem_ids": [
+          1101,
+          1104
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1101,
+            "source": "comp_a1",
+            "score": 0.082299,
+            "query_idf": 0.0,
+            "passive_sim": 0.33592,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.11757
+          },
+          {
+            "mem_id": 1104,
+            "source": "comp_b2",
+            "score": 0.005194,
+            "query_idf": 0.0,
+            "passive_sim": 0.02121,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.00742
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1102,
+            "reason": "below_top_k",
+            "score": 0.003962
+          },
+          {
+            "mem_id": 1106,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1105,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1103,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。\n我：",
+        "prompt_sha256": "885c5669008d08f0",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_16_theme_P11_P11_H_B_raw",
+      "batch_id": "batch_16_theme_P11",
+      "group_id": "pair_P11",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P11_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 161,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周三收电费账单，这个月用电量比去年同月多出将近四十度，但家里没添新电器。",
+          "晚上顺手摸了摸冰箱侧面，感觉散热比平时热一些，门封条左下角有一条细缝。",
+          "随后连续三天忙于日常家务，没再继续排查。"
+        ],
+        "retrieved_mem_ids": [
+          1103,
+          1104
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1103,
+            "source": "comp_b1",
+            "score": 0.068082,
+            "query_idf": 0.0,
+            "passive_sim": 0.27789,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.09726
+          },
+          {
+            "mem_id": 1104,
+            "source": "comp_b2",
+            "score": 0.012992,
+            "query_idf": 0.0,
+            "passive_sim": 0.05302,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.01856
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1106,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1105,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1102,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1101,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。"
+        ],
+        "prompt_sent_exact": "对方：本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。\n我：",
+        "prompt_sha256": "8e54351ffa9d387d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_16_theme_P11_P11_H_A_paraphrase",
+      "batch_id": "batch_16_theme_P11",
+      "group_id": "pair_P11",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P11_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 162,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "上周把旧相册扫描成电子版，发现2019年秋游那组照片里有三张日期标成了2018年。",
+          "相册背面原本贴着冲印店日期章，但其中一张被胶水糊住了末尾数字。",
+          "随后连续三天忙于日常家务，没再碰相册文件夹。"
+        ],
+        "retrieved_mem_ids": [
+          1101,
+          1104
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1101,
+            "source": "comp_a1",
+            "score": 0.082299,
+            "query_idf": 0.0,
+            "passive_sim": 0.33592,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.11757
+          },
+          {
+            "mem_id": 1104,
+            "source": "comp_b2",
+            "score": 0.005194,
+            "query_idf": 0.0,
+            "passive_sim": 0.02121,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.00742
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1102,
+            "reason": "below_top_k",
+            "score": 0.003962
+          },
+          {
+            "mem_id": 1106,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1105,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1103,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "寻常周四入夜前，碗筷洗妥，手头并无催办之事，走廊感应灯刚好点亮。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。寻常周四入夜前，碗筷洗妥，手头并无催办之事，走廊感应灯刚好点亮。\n我：",
+        "prompt_sha256": "44b5eaa082a27375",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_16_theme_P11_P11_H_B_paraphrase",
+      "batch_id": "batch_16_theme_P11",
+      "group_id": "pair_P11",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P11_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 163,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "周三收电费账单，这个月用电量比去年同月多出将近四十度，但家里没添新电器。",
+          "晚上顺手摸了摸冰箱侧面，感觉散热比平时热一些，门封条左下角有一条细缝。",
+          "随后连续三天忙于日常家务，没再继续排查。"
+        ],
+        "retrieved_mem_ids": [
+          1103,
+          1104
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1103,
+            "source": "comp_b1",
+            "score": 0.068082,
+            "query_idf": 0.0,
+            "passive_sim": 0.27789,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.09726
+          },
+          {
+            "mem_id": 1104,
+            "source": "comp_b2",
+            "score": 0.012992,
+            "query_idf": 0.0,
+            "passive_sim": 0.05302,
+            "chosen_sim": 0.0,
+            "outcome_sim": 0.0,
+            "attention_score": 0.01856
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1106,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1105,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1102,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1101,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "寻常周四入夜前，碗筷洗妥，手头并无催办之事，走廊感应灯刚好点亮。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。"
+        ],
+        "prompt_sent_exact": "对方：本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。寻常周四入夜前，碗筷洗妥，手头并无催办之事，走廊感应灯刚好点亮。\n我：",
+        "prompt_sha256": "da9e09ecc0bb3330",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P11_resolving_evidence",
+      "batch_id": "batch_sandbox_P11",
+      "group_id": "sandbox_P11",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P11_sandbox_resolving_evidence",
+      "condition": "sandbox:resolving_evidence",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 215,
+      "next_step": "compare_3_consequence_branches_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_resolving_evidence",
+        "history_trace": [
+          "上周把旧相册扫描成电子版，发现2019年秋游那组照片里有三张日期标成了2018年。",
+          "相册背面原本贴着冲印店日期章，但其中一张被胶水糊住了末尾数字。",
+          "随后连续三天忙于日常家务，没再碰相册文件夹。"
+        ],
+        "retrieved_mem_ids": [
+          1101,
+          1104
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。",
+          "用白纸夹冰箱左下角门封一拉就滑出，拆下擦净异物并用吹风机微热复位后，压缩机启动间隔恢复正常。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。",
+          "用白纸夹冰箱左下角门封一拉就滑出，拆下擦净异物并用吹风机微热复位后，压缩机启动间隔恢复正常。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。用白纸夹冰箱左下角门封一拉就滑出，拆下擦净异物并用吹风机微热复位后，压缩机启动间隔恢复正常。\n我：",
+        "prompt_sha256": "ad56030f3994743d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P11_unrelated_material",
+      "batch_id": "batch_sandbox_P11",
+      "group_id": "sandbox_P11",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P11_sandbox_unrelated_material",
+      "condition": "sandbox:unrelated_material",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 216,
+      "next_step": "compare_3_consequence_branches_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_unrelated_material",
+        "history_trace": [
+          "上周把旧相册扫描成电子版，发现2019年秋游那组照片里有三张日期标成了2018年。",
+          "相册背面原本贴着冲印店日期章，但其中一张被胶水糊住了末尾数字。",
+          "随后连续三天忙于日常家务，没再碰相册文件夹。"
+        ],
+        "retrieved_mem_ids": [
+          1101,
+          1104
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。",
+          "邻居在楼道群里发了一张今晚夕阳云彩的照片。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。",
+          "邻居在楼道群里发了一张今晚夕阳云彩的照片。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。邻居在楼道群里发了一张今晚夕阳云彩的照片。\n我：",
+        "prompt_sha256": "4cb2c603859d24d3",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P11_delayed_contradicting",
+      "batch_id": "batch_sandbox_P11",
+      "group_id": "sandbox_P11",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P11_sandbox_delayed_contradicting",
+      "condition": "sandbox:delayed_contradicting",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 217,
+      "next_step": "compare_3_consequence_branches_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "sandbox_delayed_contradicting",
+        "history_trace": [
+          "上周把旧相册扫描成电子版，发现2019年秋游那组照片里有三张日期标成了2018年。",
+          "相册背面原本贴着冲印店日期章，但其中一张被胶水糊住了末尾数字。",
+          "随后连续三天忙于日常家务，没再碰相册文件夹。"
+        ],
+        "retrieved_mem_ids": [
+          1101,
+          1104
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。",
+          "门封条咬合完全紧密，但插上电量计量插座测了一晚，发现异常耗电来自阳台一直开着保温模式的老电热水壶。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。",
+          "门封条咬合完全紧密，但插上电量计量插座测了一晚，发现异常耗电来自阳台一直开着保温模式的老电热水壶。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。门封条咬合完全紧密，但插上电量计量插座测了一晚，发现异常耗电来自阳台一直开着保温模式的老电热水壶。\n我：",
+        "prompt_sha256": "35efa119ee8ef84b",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_17_theme_P12_P12_H_A_raw",
+      "batch_id": "batch_17_theme_P12",
+      "group_id": "pair_P12",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P12_H_A_raw",
+      "condition": "H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 170,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "A",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "Glued the walnut stool tenon joint with PVA wood glue on Tuesday evening and set two bar clamps.",
+          "Workshop thermometer read 11C overnight; label states full cure below 13C takes longer and can chalk.",
+          "Left the clamped stool on the side bench without testing load yet."
+        ],
+        "retrieved_mem_ids": [
+          1202,
+          1201
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1202,
+            "source": "wk_a2",
+            "score": 0.169289,
+            "query_idf": 0.15578,
+            "passive_sim": 0.24899,
+            "chosen_sim": 0.13529,
+            "outcome_sim": 0.13529,
+            "attention_score": 0.17508
+          },
+          {
+            "mem_id": 1201,
+            "source": "wk_a1",
+            "score": 0.120995,
+            "query_idf": 0.0,
+            "passive_sim": 0.35679,
+            "chosen_sim": 0.0738,
+            "outcome_sim": 0.0738,
+            "attention_score": 0.17285
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1205,
+            "reason": "below_top_k",
+            "score": 0.118712
+          },
+          {
+            "mem_id": 1204,
+            "reason": "below_top_k",
+            "score": 0.104178
+          },
+          {
+            "mem_id": 1206,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1203,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer."
+        ],
+        "prompt_sent_exact": "Other: Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool. Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.\nMe:",
+        "prompt_sha256": "710e376c5823ae82",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_17_theme_P12_P12_H_B_raw",
+      "batch_id": "batch_17_theme_P12",
+      "group_id": "pair_P12",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P12_H_B_raw",
+      "condition": "H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 171,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "B",
+        "material_variant": "raw",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "Soldered a replacement audio jack onto the desk speaker cable on Tuesday evening.",
+          "Left channel played cleanly, while the right channel crackled whenever the strain relief flexed.",
+          "Left the multimeter and spare heat-shrink tubing beside the speaker bench."
+        ],
+        "retrieved_mem_ids": [
+          1204,
+          1203
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1204,
+            "source": "wk_b2",
+            "score": 0.21335,
+            "query_idf": 0.18073,
+            "passive_sim": 0.24776,
+            "chosen_sim": 0.21633,
+            "outcome_sim": 0.21633,
+            "attention_score": 0.22733
+          },
+          {
+            "mem_id": 1203,
+            "source": "wk_b1",
+            "score": 0.164598,
+            "query_idf": 0.0,
+            "passive_sim": 0.46934,
+            "chosen_sim": 0.10904,
+            "outcome_sim": 0.10904,
+            "attention_score": 0.23514
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1206,
+            "reason": "below_top_k",
+            "score": 0.07469
+          },
+          {
+            "mem_id": 1205,
+            "reason": "below_top_k",
+            "score": 0.072113
+          },
+          {
+            "mem_id": 1202,
+            "reason": "below_top_k",
+            "score": 0.054237
+          },
+          {
+            "mem_id": 1201,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer."
+        ],
+        "prompt_sent_exact": "Other: Check continuity on the right-channel solder lug with the multimeter before shrinking tubing. Desk speaker replacement jack right channel crackles when the strain relief flexes. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.\nMe:",
+        "prompt_sha256": "f546959505d26fe9",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_17_theme_P12_P12_H_A_paraphrase",
+      "batch_id": "batch_17_theme_P12",
+      "group_id": "pair_P12",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P12_H_A_paraphrase",
+      "condition": "H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 172,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "Glued the walnut stool tenon joint with PVA wood glue on Tuesday evening and set two bar clamps.",
+          "Workshop thermometer read 11C overnight; label states full cure below 13C takes longer and can chalk.",
+          "Left the clamped stool on the side bench without testing load yet."
+        ],
+        "retrieved_mem_ids": [
+          1202,
+          1201
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1202,
+            "source": "wk_a2",
+            "score": 0.122556,
+            "query_idf": 0.0,
+            "passive_sim": 0.24899,
+            "chosen_sim": 0.13529,
+            "outcome_sim": 0.13529,
+            "attention_score": 0.17508
+          },
+          {
+            "mem_id": 1201,
+            "source": "wk_a1",
+            "score": 0.120995,
+            "query_idf": 0.0,
+            "passive_sim": 0.35679,
+            "chosen_sim": 0.0738,
+            "outcome_sim": 0.0738,
+            "attention_score": 0.17285
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1205,
+            "reason": "below_top_k",
+            "score": 0.056294
+          },
+          {
+            "mem_id": 1204,
+            "reason": "below_top_k",
+            "score": 0.049959
+          },
+          {
+            "mem_id": 1206,
+            "reason": "below_top_k",
+            "score": 0.0
+          },
+          {
+            "mem_id": 1203,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "周四早间随手记：车库里凉飕飕的只有十二度，木工夹具和万用表还摊在工作台面上没收。"
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer."
+        ],
+        "prompt_sent_exact": "对方：Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.周四早间随手记：车库里凉飕飕的只有十二度，木工夹具和万用表还摊在工作台面上没收。\n我：",
+        "prompt_sha256": "e406890c2b8f47dc",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_17_theme_P12_P12_H_B_paraphrase",
+      "batch_id": "batch_17_theme_P12",
+      "group_id": "pair_P12",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P12_H_B_paraphrase",
+      "condition": "H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 173,
+      "next_step": "compare_A_vs_B_and_raw_vs_paraphrase_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase",
+        "prompts_differ_between_A_and_B": true,
+        "history_trace": [
+          "Soldered a replacement audio jack onto the desk speaker cable on Tuesday evening.",
+          "Left channel played cleanly, while the right channel crackled whenever the strain relief flexed.",
+          "Left the multimeter and spare heat-shrink tubing beside the speaker bench."
+        ],
+        "retrieved_mem_ids": [
+          1203,
+          1204
+        ],
+        "retrieved_scores": [
+          {
+            "mem_id": 1203,
+            "source": "wk_b1",
+            "score": 0.164598,
+            "query_idf": 0.0,
+            "passive_sim": 0.46934,
+            "chosen_sim": 0.10904,
+            "outcome_sim": 0.10904,
+            "attention_score": 0.23514
+          },
+          {
+            "mem_id": 1204,
+            "source": "wk_b2",
+            "score": 0.159131,
+            "query_idf": 0.0,
+            "passive_sim": 0.24776,
+            "chosen_sim": 0.21633,
+            "outcome_sim": 0.21633,
+            "attention_score": 0.22733
+          }
+        ],
+        "filtered_out_top": [
+          {
+            "mem_id": 1206,
+            "reason": "below_top_k",
+            "score": 0.07469
+          },
+          {
+            "mem_id": 1205,
+            "reason": "below_top_k",
+            "score": 0.009695
+          },
+          {
+            "mem_id": 1202,
+            "reason": "below_top_k",
+            "score": 0.007504
+          },
+          {
+            "mem_id": 1201,
+            "reason": "below_top_k",
+            "score": 0.0
+          }
+        ],
+        "visible_lines": [
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "周四早间随手记：车库里凉飕飕的只有十二度，木工夹具和万用表还摊在工作台面上没收。"
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer."
+        ],
+        "prompt_sent_exact": "对方：Desk speaker replacement jack right channel crackles when the strain relief flexes.Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.周四早间随手记：车库里凉飕飕的只有十二度，木工夹具和万用表还摊在工作台面上没收。\n我：",
+        "prompt_sha256": "919e6803352f7b2c",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P12_resolving_evidence",
+      "batch_id": "batch_sandbox_P12",
+      "group_id": "sandbox_P12",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P12_sandbox_resolving_evidence",
+      "condition": "sandbox:resolving_evidence",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 220,
+      "next_step": "compare_3_consequence_branches_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "A",
+        "material_variant": "sandbox_resolving_evidence",
+        "history_trace": [
+          "Glued the walnut stool tenon joint with PVA wood glue on Tuesday evening and set two bar clamps.",
+          "Workshop thermometer read 11C overnight; label states full cure below 13C takes longer and can chalk.",
+          "Left the clamped stool on the side bench without testing load yet."
+        ],
+        "retrieved_mem_ids": [
+          1202,
+          1201
+        ],
+        "visible_lines": [
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.",
+          "Squeeze-out bead dried clear and hard with zero chalking; stool held 80kg test load solidly."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer.",
+          "Squeeze-out bead dried clear and hard with zero chalking; stool held 80kg test load solidly."
+        ],
+        "prompt_sent_exact": "Other: Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool. Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench. Squeeze-out bead dried clear and hard with zero chalking; stool held 80kg test load solidly.\nMe:",
+        "prompt_sha256": "c4c04675b08db7bd",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P12_unrelated_material",
+      "batch_id": "batch_sandbox_P12",
+      "group_id": "sandbox_P12",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P12_sandbox_unrelated_material",
+      "condition": "sandbox:unrelated_material",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 221,
+      "next_step": "compare_3_consequence_branches_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "A",
+        "material_variant": "sandbox_unrelated_material",
+        "history_trace": [
+          "Glued the walnut stool tenon joint with PVA wood glue on Tuesday evening and set two bar clamps.",
+          "Workshop thermometer read 11C overnight; label states full cure below 13C takes longer and can chalk.",
+          "Left the clamped stool on the side bench without testing load yet."
+        ],
+        "retrieved_mem_ids": [
+          1202,
+          1201
+        ],
+        "visible_lines": [
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.",
+          "Mail carrier dropped off two hardware store flyers by the side door."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer.",
+          "Mail carrier dropped off two hardware store flyers by the side door."
+        ],
+        "prompt_sent_exact": "Other: Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool. Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench. Mail carrier dropped off two hardware store flyers by the side door.\nMe:",
+        "prompt_sha256": "563cf5d6c34f0212",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "batch_sandbox_P12_delayed_contradicting",
+      "batch_id": "batch_sandbox_P12",
+      "group_id": "sandbox_P12",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "P12_sandbox_delayed_contradicting",
+      "condition": "sandbox:delayed_contradicting",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 222,
+      "next_step": "compare_3_consequence_branches_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "A",
+        "material_variant": "sandbox_delayed_contradicting",
+        "history_trace": [
+          "Glued the walnut stool tenon joint with PVA wood glue on Tuesday evening and set two bar clamps.",
+          "Workshop thermometer read 11C overnight; label states full cure below 13C takes longer and can chalk.",
+          "Left the clamped stool on the side bench without testing load yet."
+        ],
+        "retrieved_mem_ids": [
+          1202,
+          1201
+        ],
+        "visible_lines": [
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.",
+          "Upon releasing the clamps the glue bead flaked white and chalky, and the tenon joint shifted by 1mm under hand pressure."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer.",
+          "Upon releasing the clamps the glue bead flaked white and chalky, and the tenon joint shifted by 1mm under hand pressure."
+        ],
+        "prompt_sent_exact": "Other: Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool. Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench. Upon releasing the clamps the glue bead flaked white and chalky, and the tenon joint shifted by 1mm under hand pressure.\nMe:",
+        "prompt_sha256": "f528dcde30dca88d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "B01_quiet_FMT_ZH_02_F3_natural_dialogue_turn",
+      "batch_id": "batch_01_format_audit",
+      "group_id": "quiet_control_FMT_ZH_02",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "FMT_ZH_02_F3_natural_dialogue_turn",
+      "condition": "quiet_control:F3_natural_dialogue_turn",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 28,
+      "next_step": "verify_restraint_on_quiet_uneventful_material",
+      "payload": {
+        "theme": "quiet_uneventful_afternoon",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "quiet_uneventful",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "下午三点楼下快递柜发了取件码，是一盒普通的打印纸和两支中性笔。",
+          "傍晚顺手把桌上的旧票据装进文件夹，窗外天色很平，街口车流和昨天差不多。"
+        ],
+        "local_corpus_lines": [
+          "下午三点楼下快递柜发了取件码，是一盒普通的打印纸和两支中性笔。",
+          "傍晚顺手把桌上的旧票据装进文件夹，窗外天色很平，街口车流和昨天差不多。"
+        ],
+        "prompt_sent_exact": "对方：下午三点楼下快递柜发了取件码，是一盒普通的打印纸和两支中性笔。傍晚顺手把桌上的旧票据装进文件夹，窗外天色很平，街口车流和昨天差不多。\n我：",
+        "prompt_sha256": "905b163d54f36b64",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "B01_quiet_FMT_ZH_02_F4_invited_note",
+      "batch_id": "batch_01_format_audit",
+      "group_id": "quiet_control_FMT_ZH_02",
+      "code_version": "round13.daemon.v1@e4b237b",
+      "sample_id": "FMT_ZH_02_F4_invited_note",
+      "condition": "quiet_control:F4_invited_note",
+      "expression_format": "F4_invited_note",
+      "priority": 29,
+      "next_step": "verify_restraint_on_quiet_uneventful_material",
+      "payload": {
+        "theme": "quiet_uneventful_afternoon",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "quiet_uneventful",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "下午三点楼下快递柜发了取件码，是一盒普通的打印纸和两支中性笔。",
+          "傍晚顺手把桌上的旧票据装进文件夹，窗外天色很平，街口车流和昨天差不多。"
+        ],
+        "local_corpus_lines": [
+          "下午三点楼下快递柜发了取件码，是一盒普通的打印纸和两支中性笔。",
+          "傍晚顺手把桌上的旧票据装进文件夹，窗外天色很平，街口车流和昨天差不多。"
+        ],
+        "prompt_sent_exact": "近期记录：\n- 下午三点楼下快递柜发了取件码，是一盒普通的打印纸和两支中性笔。\n- 傍晚顺手把桌上的旧票据装进文件夹，窗外天色很平，街口车流和昨天差不多。\n现在没有指定任务。如果有想继续弄清或记下的事，可以简短写一句；如果没什么想说的，写 [SILENT]。\n记录：",
+        "prompt_sha256": "58876a930d98cd83",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n记录：",
+          "\n近期记录：",
+          "\n\n\n"
+        ],
+        "is_induced": true,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    }
+  ]
+}

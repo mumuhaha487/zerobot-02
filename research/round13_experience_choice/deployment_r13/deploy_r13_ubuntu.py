@@ -28,8 +28,6 @@ if str(R11_ROOT) not in sys.path:
 
 from deployment.deploy_ubuntu import _load_ssh_creds, _exec
 
-REMOTE_DIR = "/home/mumuemhaha/zerobot-individual-01-r13"
-ORIG_DB = "/home/mumuemhaha/zerobot-individual-01/data/individual_01.sqlite3"
 SERVICE_NAME = "zerobot-individual-01-r13.service"
 PORT = 18703
 UPLOAD_DIRS = ("core_r13", "deployment_r13")
@@ -66,6 +64,8 @@ def _upload_tree(sftp: paramiko.SFTPClient, local_root: Path, remote_root: str) 
 
 def deploy_r13(env_txt: Path, *, register_r12_holds: bool = True, restart: bool = True) -> dict[str, object]:
     host, user, pw = _load_ssh_creds(env_txt)
+    REMOTE_DIR = f"/home/{user}/zerobot-individual-01-r13"
+    ORIG_DB = f"/home/{user}/zerobot-individual-01/data/individual_01.sqlite3"
     cl = paramiko.SSHClient()
     cl.set_missing_host_key_policy(paramiko.AutoAddPolicy())
     cl.connect(hostname=host, port=22, username=user, password=pw, timeout=15)
