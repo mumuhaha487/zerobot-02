@@ -126,13 +126,13 @@ def deploy_and_start(env_txt: Path | None, restart: bool = True) -> dict[str, ob
         is_active = lines[0] if lines else "unknown"
         main_pid = int(lines[1]) if len(lines) > 1 and lines[1].isdigit() else 0
 
-        # Verify live HTTP observer endpoint
-        health_url = f"http://{host}:{OBSERVER_PORT}/health"
-        status_url = f"http://{host}:{OBSERVER_PORT}/api/status"
-        with urllib.request.urlopen(health_url, timeout=8) as r:
-            health = json.loads(r.read().decode("utf-8"))
-        with urllib.request.urlopen(status_url, timeout=8) as r:
-            status = json.loads(r.read().decode("utf-8"))
+        # Verify live HTTP observer endpoint via localhost on Ubuntu (firewall safely keeps port internal!)
+        rc_h, h_raw, _ = _exec(client, f"curl -sS http://127.0.0.1:{OBSERVER_PORT}/health", timeout=10)
+        rc_s, s_raw, _ = _exec(client, f"curl -sS http://127.0.0.1:{OBSERVER_PORT}/api/status", timeout=10)
+        if rc_h != 0 or rc_s != 0:
+            raise RuntimeError(f"Local observer health/status check failed (rc_h={rc_h}, rc_s={rc_s})")
+        health = json.loads(h_raw)
+        status = json.loads(s_raw)
 
         return {
             "ok": True,
