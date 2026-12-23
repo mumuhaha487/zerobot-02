@@ -1,0 +1,302 @@
+{
+  "utc_run": "2026-12-23T07:29:25Z",
+  "llm_tokens_used": 0,
+  "counterfactual_12pairs": {
+    "n_pairs": 12,
+    "sham_swap_false_shift_rate": "0/12",
+    "full_experience_swap_shift_rate": "12/12",
+    "passive_only_swap_shift_rate": "11/12",
+    "active_outcome_only_swap_shift_rate": "10/12",
+    "history_order_reverse_shift_rate": "4/12",
+    "paraphrase_top1_aligned_mechanism_B": "12/12",
+    "paraphrase_top1_aligned_simple_lexical": "12/12",
+    "same_word_distractor_still_pulls_A_mechanism_B": "12/12",
+    "same_word_distractor_still_pulls_A_simple_lexical": "12/12",
+    "honest_diagnostic_note": "Notice both Mechanism B and simple lexical overlap remain sensitive to history-side tokens even when the current observation is an unrelated distractor sharing a surface keyword; sparse token retrieval alone cannot disambiguate polysemy without 9B contextual reading.",
+    "per_pair": [
+      {
+        "pair_id": "P01",
+        "theme": "morning_beverage_habit",
+        "raw_A": [
+          102,
+          106
+        ],
+        "raw_B": [
+          103,
+          105
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": true,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P02",
+        "theme": "balcony_plant_care",
+        "raw_A": [
+          201,
+          202
+        ],
+        "raw_B": [
+          203,
+          202
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P03",
+        "theme": "commute_and_weather",
+        "raw_A": [
+          301,
+          302
+        ],
+        "raw_B": [
+          304,
+          303
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": false,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P04",
+        "theme": "kitchen_cooking_craft",
+        "raw_A": [
+          401,
+          404
+        ],
+        "raw_B": [
+          404,
+          403
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "raw_A": [
+          501,
+          502
+        ],
+        "raw_B": [
+          503,
+          502
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "raw_A": [
+          602,
+          601
+        ],
+        "raw_B": [
+          604,
+          603
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": true,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P07",
+        "theme": "errands_and_groceries",
+        "raw_A": [
+          702,
+          701
+        ],
+        "raw_B": [
+          704,
+          703
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": true,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P08",
+        "theme": "pet_and_aquarium_care",
+        "raw_A": [
+          801,
+          802
+        ],
+        "raw_B": [
+          803,
+          804
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P09",
+        "theme": "same_words_different_outcome_order",
+        "raw_A": [
+          901,
+          904
+        ],
+        "raw_B": [
+          903,
+          902
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": false,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P10",
+        "theme": "surface_word_vs_meaning_control",
+        "raw_A": [
+          1001,
+          1002
+        ],
+        "raw_B": [
+          1003,
+          1002
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "raw_A": [
+          1101,
+          1104
+        ],
+        "raw_B": [
+          1103,
+          1104
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": true,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": false,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      },
+      {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "raw_A": [
+          1202,
+          1201
+        ],
+        "raw_B": [
+          1204,
+          1203
+        ],
+        "sham_identical": true,
+        "history_order_reverse_changed": false,
+        "passive_only_swap_changed": true,
+        "active_outcome_only_swap_changed": true,
+        "paraphrase_B_top1_in_A": true,
+        "distractor_B_top1_in_A": true
+      }
+    ]
+  },
+  "replay_vs_noreplay_quiet_control": {
+    "total_quiet_ticks": 20,
+    "overlap_threshold": 0.12,
+    "replay_triggers_total": 1,
+    "replay_duplicate_pair_retriggers": 0,
+    "quiet_window_1_ticks_4_to_12_triggers": 0,
+    "quiet_window_2_ticks_14_to_24_triggers": 1,
+    "replay_events": [
+      {
+        "tick": 14,
+        "pair_mem_ids": [
+          2,
+          4
+        ],
+        "idf_overlap": 0.1491,
+        "classification": "new_post_arrival_cross_memory_diff",
+        "newest_member_arrived_tick": 13,
+        "duplicate_consumed": false
+      }
+    ],
+    "all_final_pair_overlaps": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "idf_overlap": 0.0
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "idf_overlap": 0.0
+      },
+      {
+        "pair": [
+          1,
+          4
+        ],
+        "idf_overlap": 0.0
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "idf_overlap": 0.0
+      },
+      {
+        "pair": [
+          2,
+          4
+        ],
+        "idf_overlap": 0.1491
+      },
+      {
+        "pair": [
+          3,
+          4
+        ],
+        "idf_overlap": 0.0
+      }
+    ],
+    "noreplay_equal_opportunity_triggers": 1,
+    "audit_note": "Measured: Window 1 (ticks 4..12) triggers=0, Window 2 (ticks 14..24) triggers=1, duplicate_retriggers=0."
+  }
+}
