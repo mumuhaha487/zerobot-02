@@ -90,7 +90,13 @@ def _generate_real_runtime_states(seed: int) -> dict[str, np.ndarray]:
         nb, db, eb = w_b.step(2 + (t % 2))
         c_b.observe(ob, w_b.actions[2 + (t % 2)], nb, delta=db, entity_feature=eb, learn=True)
         ob = nb
+    # Quiet ambient experience for idle state S (so S is distinct from neutral unprimed anchor s == 0!)
+    quiet_obs = np.zeros(w_a.obs_dim)
+    quiet_obs[-1] = 0.45
+    quiet_act = np.zeros(w_a.act_dim)
+    quiet_act[-1] = 0.45
     for _ in range(10):
+        c_idle.observe(quiet_obs, quiet_act, quiet_obs, delta=0.0, entity_feature=quiet_obs, learn=True)
         c_idle.idle_tick(do_replay=False)
 
     # Real runtime state vectors (distinct per world seed, NOT hand-coded constants!)
@@ -143,7 +149,7 @@ def _forward_steered(
     strength: float = 1.0,
 ) -> torch.Tensor:
     handles = []
-    if not bool(torch.all(s == 0).item()) and strength > 0.0:
+    if (bridge.training or not bool(torch.all(s == 0).item())) and strength > 0.0:
         for l_idx in bridge.layers:
             d = bridge.delta(l_idx, s, cap_norm=cap_norm) * float(strength)
 
