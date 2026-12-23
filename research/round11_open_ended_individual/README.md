@@ -2,7 +2,7 @@
 
 本目录保存 ZeroBot-02 第十一轮完整研究协议、统一认知核心 `CognitiveCoreV2`、来源隔离记忆 `EpistemicMemoryStore`、简单替代基线、真实语言模型与只读委派适配器、Ubuntu 常驻运行个体源码、6 项正式留出实验及原始数据、自动化测试与独立审计复现工具。
 
-> **基线与隔离**：基于第十轮最终提交 `8f487acdb0fa13114e13a94c6c1959c0ff58aca7` 开展于独立分支 `round11/open-ended-individual`，对第九轮、第十轮历史档案及既有生产系统 `/workspace/zerobot-02` 零改动。
+> **基线与隔离**：基于第十轮最终提交 `8f487acdb0fa13114e13a94c6c1959c0ff58aca7` 同步于仓库默认分支 `main`，对第九轮、第十轮历史档案及既有生产系统 `/workspace/zerobot-02` 零改动。
 
 ---
 

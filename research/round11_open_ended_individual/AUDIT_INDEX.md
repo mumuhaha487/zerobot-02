@@ -8,13 +8,14 @@
 
 - **Repository**: `https://github.com/mumuhaha487/zerobot-02`
 - **Round 10 Starting Baseline (`main`)**: `8f487acdb0fa13114e13a94c6c1959c0ff58aca7`
-- **Round 11 Dedicated Branch**: `round11/open-ended-individual`
+- **Branch**: `main` (staged Round 11 commits fast-forwarded directly onto `main`)
 - **Staged Pre-Execution Commits**:
   1. Protocol & Hypotheses Freeze: `718011b81a6f2429ae9ac4d39ef0f9f6f6edc9e6`
   2. Core, Epistemic Memory, Baselines & Runtime Freeze: `39c27c99cf7f7656c3f23331c40b9e2d63504189`
   3. Post-Core-Freeze Held-Out Environments & Experiments A–F: `1f79dcd68bb96945e9fb236e5bf297c5b6d17564`
   4. Pre-Execution `expE` Hook Training Fix: `96513dc4d15f9d28f775ef070cdee3f241134d47`
-  5. Post-Audit Determinism Fixes (`expA` sys.path isolation, `expB` `blake2b` replacing `hash()`), `RESULTS.json`, `raw_results/`, and Final Reports: recorded in the final commits on `round11/open-ended-individual`.
+  5. Post-Audit Determinism Fixes (`expA` sys.path isolation, `expB` `blake2b` replacing `hash()`), `RESULTS.json`, `raw_results/`: `c456d049aa4a23fef43d78da4408a825093f05b2`
+  6. Final Round 11 Reports, `AUDIT_INDEX.md`, and live Ubuntu runtime observations: `4d430b8e0b004f7abecd1fbc0f01608327bff006` (followed by branch-reference alignment on `main`).
 
 ---
 

@@ -1,6 +1,6 @@
 # ZeroBot-02 第十一轮正式实验方案与真实结果（EXPERIMENTS）
 
-> **协议与执行摘要**：全部 6 项正式实验在 `RESEARCH_PROTOCOL.md`、`HYPOTHESES.md`、统一认知核心 `CognitiveCoreV2` 与运行时冻结后执行（独立分支 `round11/open-ended-individual` 阶段提交 `718011b` → `39c27c9` → `1f79dcd` → `96513dc`）。全部正式留出种子位于 **`30100..30661`**，与第十一轮开发种子（`400..499`）、第十轮种子及第九轮种子零重叠。`expB` 曾于复现校验中发现 `hash(name)` 跨进程非确定性并修复为 `hashlib.blake2b` 后单跑重算（其余 5 项原始 JSON 与 SHA-256 逐字节未变）；最终 `verify_repro.py` **6/6 PASS**，单元测试 **8/8 OK**。
+> **协议与执行摘要**：全部 6 项正式实验在 `RESEARCH_PROTOCOL.md`、`HYPOTHESES.md`、统一认知核心 `CognitiveCoreV2` 与运行时冻结后执行（阶段提交 `718011b` → `39c27c9` → `1f79dcd` → `96513dc`，现已直接同步至 `main`）。全部正式留出种子位于 **`30100..30661`**，与第十一轮开发种子（`400..499`）、第十轮种子及第九轮种子零重叠。`expB` 曾于复现校验中发现 `hash(name)` 跨进程非确定性并修复为 `hashlib.blake2b` 后单跑重算（其余 5 项原始 JSON 与 SHA-256 逐字节未变）；最终 `verify_repro.py` **6/6 PASS**，单元测试 **8/8 OK**。
 
 ---
 
