@@ -27,9 +27,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 R10_ROOT = ROOT.parent / "round10_autonomous_cognition"
-for p in (str(ROOT), str(R10_ROOT)):
-    if p not in sys.path:
-        sys.path.insert(0, p)
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 from baselines.simple_baselines import (
     FeatureMeanBaseline,

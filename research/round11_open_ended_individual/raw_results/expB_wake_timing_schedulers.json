@@ -1,0 +1,3312 @@
+{
+  "experiment": "expB_wake_timing_schedulers",
+  "seeds": [
+    30200,
+    30201,
+    30202,
+    30203,
+    30204,
+    30205,
+    30206,
+    30207,
+    30208,
+    30209,
+    30210,
+    30211,
+    30212,
+    30213,
+    30214,
+    30215,
+    30216,
+    30217,
+    30218,
+    30219,
+    30220,
+    30221,
+    30222,
+    30223,
+    30224,
+    30225,
+    30226,
+    30227,
+    30228,
+    30229,
+    30230,
+    30231
+  ],
+  "elapsed_seconds": 0.466,
+  "summary": {
+    "fixed_cron": {
+      "calls_used": {
+        "mean": 16.0,
+        "std": 0.0,
+        "median": 16.0,
+        "min": 16.0,
+        "max": 16.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 2.84375,
+        "std": 1.167003,
+        "median": 3.0,
+        "min": 1.0,
+        "max": 6.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 0.284375,
+        "std": 0.1167,
+        "median": 0.3,
+        "min": 0.1,
+        "max": 0.6,
+        "n": 32
+      },
+      "precision": {
+        "mean": 0.177734,
+        "std": 0.072938,
+        "median": 0.1875,
+        "min": 0.0625,
+        "max": 0.375,
+        "n": 32
+      },
+      "f1": {
+        "mean": 0.21875,
+        "std": 0.089769,
+        "median": 0.230769,
+        "min": 0.076923,
+        "max": 0.461538,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 13.15625,
+        "std": 1.167003,
+        "median": 13.0,
+        "min": 10.0,
+        "max": 15.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 8.0,
+        "std": 0.0,
+        "median": 8.0,
+        "min": 8.0,
+        "max": 8.0,
+        "n": 32
+      }
+    },
+    "random_poisson": {
+      "calls_used": {
+        "mean": 14.5625,
+        "std": 1.998992,
+        "median": 16.0,
+        "min": 9.0,
+        "max": 16.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 2.0,
+        "std": 0.950382,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 4.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 0.2,
+        "std": 0.095038,
+        "median": 0.2,
+        "min": 0.0,
+        "max": 0.4,
+        "n": 32
+      },
+      "precision": {
+        "mean": 0.138225,
+        "std": 0.066885,
+        "median": 0.129167,
+        "min": 0.0,
+        "max": 0.266667,
+        "n": 32
+      },
+      "f1": {
+        "mean": 0.162794,
+        "std": 0.077326,
+        "median": 0.156923,
+        "min": 0.0,
+        "max": 0.32,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 12.5625,
+        "std": 2.078112,
+        "median": 13.0,
+        "min": 9.0,
+        "max": 15.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 8.125,
+        "std": 2.419677,
+        "median": 8.0,
+        "min": 4.0,
+        "max": 13.0,
+        "n": 32
+      }
+    },
+    "external_event_naive": {
+      "calls_used": {
+        "mean": 16.0,
+        "std": 0.0,
+        "median": 16.0,
+        "min": 16.0,
+        "max": 16.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 4.96875,
+        "std": 1.425219,
+        "median": 5.0,
+        "min": 1.0,
+        "max": 7.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 0.496875,
+        "std": 0.142522,
+        "median": 0.5,
+        "min": 0.1,
+        "max": 0.7,
+        "n": 32
+      },
+      "precision": {
+        "mean": 0.310547,
+        "std": 0.089076,
+        "median": 0.3125,
+        "min": 0.0625,
+        "max": 0.4375,
+        "n": 32
+      },
+      "f1": {
+        "mean": 0.382212,
+        "std": 0.109632,
+        "median": 0.384615,
+        "min": 0.076923,
+        "max": 0.538462,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 11.03125,
+        "std": 1.425219,
+        "median": 11.0,
+        "min": 9.0,
+        "max": 15.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 12.0,
+        "std": 0.0,
+        "median": 12.0,
+        "min": 12.0,
+        "max": 12.0,
+        "n": 32
+      }
+    },
+    "simple_stat_ema": {
+      "calls_used": {
+        "mean": 16.0,
+        "std": 0.0,
+        "median": 16.0,
+        "min": 16.0,
+        "max": 16.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 1.8125,
+        "std": 0.780302,
+        "median": 2.0,
+        "min": 0.0,
+        "max": 3.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 0.18125,
+        "std": 0.07803,
+        "median": 0.2,
+        "min": 0.0,
+        "max": 0.3,
+        "n": 32
+      },
+      "precision": {
+        "mean": 0.113281,
+        "std": 0.048769,
+        "median": 0.125,
+        "min": 0.0,
+        "max": 0.1875,
+        "n": 32
+      },
+      "f1": {
+        "mean": 0.139423,
+        "std": 0.060023,
+        "median": 0.153846,
+        "min": 0.0,
+        "max": 0.230769,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 14.1875,
+        "std": 0.780302,
+        "median": 14.0,
+        "min": 13.0,
+        "max": 16.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 5.0,
+        "std": 0.0,
+        "median": 5.0,
+        "min": 5.0,
+        "max": 5.0,
+        "n": 32
+      }
+    },
+    "state_delta_trigger": {
+      "calls_used": {
+        "mean": 16.0,
+        "std": 0.0,
+        "median": 16.0,
+        "min": 16.0,
+        "max": 16.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 4.15625,
+        "std": 1.194325,
+        "median": 4.0,
+        "min": 1.0,
+        "max": 6.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 0.415625,
+        "std": 0.119432,
+        "median": 0.4,
+        "min": 0.1,
+        "max": 0.6,
+        "n": 32
+      },
+      "precision": {
+        "mean": 0.259766,
+        "std": 0.074645,
+        "median": 0.25,
+        "min": 0.0625,
+        "max": 0.375,
+        "n": 32
+      },
+      "f1": {
+        "mean": 0.319712,
+        "std": 0.091871,
+        "median": 0.307692,
+        "min": 0.076923,
+        "max": 0.461538,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 11.84375,
+        "std": 1.194325,
+        "median": 12.0,
+        "min": 10.0,
+        "max": 15.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 5.0,
+        "std": 0.0,
+        "median": 5.0,
+        "min": 5.0,
+        "max": 5.0,
+        "n": 32
+      }
+    },
+    "prediction_error_trigger": {
+      "calls_used": {
+        "mean": 15.96875,
+        "std": 0.176777,
+        "median": 16.0,
+        "min": 15.0,
+        "max": 16.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 7.8125,
+        "std": 1.148281,
+        "median": 8.0,
+        "min": 5.0,
+        "max": 10.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 0.78125,
+        "std": 0.114828,
+        "median": 0.8,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 32
+      },
+      "precision": {
+        "mean": 0.489583,
+        "std": 0.074648,
+        "median": 0.5,
+        "min": 0.3125,
+        "max": 0.666667,
+        "n": 32
+      },
+      "f1": {
+        "mean": 0.601923,
+        "std": 0.090364,
+        "median": 0.615385,
+        "min": 0.384615,
+        "max": 0.8,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 8.15625,
+        "std": 1.221035,
+        "median": 8.0,
+        "min": 5.0,
+        "max": 11.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 3.0,
+        "std": 0.0,
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0,
+        "n": 32
+      }
+    },
+    "attractor_dynamics_trigger": {
+      "calls_used": {
+        "mean": 4.3125,
+        "std": 3.156534,
+        "median": 4.0,
+        "min": 0.0,
+        "max": 11.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 1.375,
+        "std": 0.941858,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 3.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 0.1375,
+        "std": 0.094186,
+        "median": 0.1,
+        "min": 0.0,
+        "max": 0.3,
+        "n": 32
+      },
+      "precision": {
+        "mean": 0.272031,
+        "std": 0.158034,
+        "median": 0.285714,
+        "min": 0.0,
+        "max": 0.666667,
+        "n": 32
+      },
+      "f1": {
+        "mean": 0.173724,
+        "std": 0.10224,
+        "median": 0.153846,
+        "min": 0.0,
+        "max": 0.315789,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 2.9375,
+        "std": 2.28512,
+        "median": 3.0,
+        "min": 0.0,
+        "max": 8.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 32
+      }
+    },
+    "direct_memory_lookup_baseline": {
+      "calls_used": {
+        "mean": 10.0,
+        "std": 0.0,
+        "median": 10.0,
+        "min": 10.0,
+        "max": 10.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 10.0,
+        "std": 0.0,
+        "median": 10.0,
+        "min": 10.0,
+        "max": 10.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 32
+      },
+      "precision": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 32
+      },
+      "f1": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 32
+      }
+    },
+    "experience_calibrated_sched": {
+      "calls_used": {
+        "mean": 10.0,
+        "std": 0.0,
+        "median": 10.0,
+        "min": 10.0,
+        "max": 10.0,
+        "n": 32
+      },
+      "genuine_hits": {
+        "mean": 10.0,
+        "std": 0.0,
+        "median": 10.0,
+        "min": 10.0,
+        "max": 10.0,
+        "n": 32
+      },
+      "recall": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 32
+      },
+      "precision": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 32
+      },
+      "f1": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 32
+      },
+      "wasted_calls": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 32
+      },
+      "b7_boring_stream_wasted_calls": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 32
+      }
+    }
+  },
+  "comparisons": {
+    "calibrated_vs_cron_f1": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.21875,
+      "mean_diff": 0.78125,
+      "ci95_low": 0.75,
+      "ci95_high": 0.810096,
+      "cohen_d": 8.7029,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.656612873077393e-10,
+      "wilcoxon_p": 6.296034765776731e-07,
+      "holm_p": 2.7939677238464355e-09
+    },
+    "calibrated_vs_poisson_f1": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.162794,
+      "mean_diff": 0.837206,
+      "ci95_low": 0.811017,
+      "ci95_high": 0.863338,
+      "cohen_d": 10.827,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.656612873077393e-10,
+      "wilcoxon_p": 7.435645330779206e-07,
+      "holm_p": 2.7939677238464355e-09
+    },
+    "calibrated_vs_naive_event_f1": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.382212,
+      "mean_diff": 0.617788,
+      "ci95_low": 0.581731,
+      "ci95_high": 0.65625,
+      "cohen_d": 5.6351,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.656612873077393e-10,
+      "wilcoxon_p": 6.880730719941672e-07,
+      "holm_p": 2.7939677238464355e-09
+    },
+    "calibrated_vs_ema_f1": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.139423,
+      "mean_diff": 0.860577,
+      "ci95_low": 0.841346,
+      "ci95_high": 0.882212,
+      "cohen_d": 14.3374,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.656612873077393e-10,
+      "wilcoxon_p": 4.340508676376874e-07,
+      "holm_p": 2.7939677238464355e-09
+    },
+    "attractor_vs_direct_memory_f1": {
+      "n": 32,
+      "mean_a": 0.173724,
+      "mean_b": 1.0,
+      "mean_diff": -0.826276,
+      "ci95_low": -0.86165,
+      "ci95_high": -0.79191,
+      "cohen_d": -8.0817,
+      "pos": 0,
+      "neg": 32,
+      "ties": 0,
+      "sign_p": 4.656612873077393e-10,
+      "wilcoxon_p": 7.510738957875068e-07,
+      "holm_p": 2.7939677238464355e-09
+    },
+    "calibrated_vs_direct_memory_f1": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 1.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "cohen_d": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 32,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    }
+  },
+  "per_seed": {
+    "30200": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 10.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 4.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.25,
+        "f1": 0.14285714285714288,
+        "wasted_calls": 3.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30201": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 11.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 3.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.3333333333333333,
+        "f1": 0.15384615384615383,
+        "wasted_calls": 2.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30202": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 15.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.13333333333333333,
+        "f1": 0.16,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 10.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.3,
+        "f1": 0.3,
+        "wasted_calls": 7.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30203": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 9.0,
+        "recall": 0.9,
+        "precision": 0.5625,
+        "f1": 0.6923076923076923,
+        "wasted_calls": 7.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 2.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.5,
+        "f1": 0.16666666666666669,
+        "wasted_calls": 1.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30204": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 14.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.07142857142857142,
+        "f1": 0.08333333333333333,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 3.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.3333333333333333,
+        "f1": 0.15384615384615383,
+        "wasted_calls": 2.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30205": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 11.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.18181818181818182,
+        "f1": 0.1904761904761905,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 4.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.25,
+        "f1": 0.14285714285714288,
+        "wasted_calls": 3.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30206": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 9.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 9.0,
+        "recall": 0.9,
+        "precision": 0.5625,
+        "f1": 0.6923076923076923,
+        "wasted_calls": 7.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 4.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.25,
+        "f1": 0.14285714285714288,
+        "wasted_calls": 3.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30207": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 7.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 6.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "f1": 0.25,
+        "wasted_calls": 4.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30208": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 12.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.25,
+        "f1": 0.2727272727272727,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 0.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30209": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 11.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.18181818181818182,
+        "f1": 0.1904761904761905,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 6.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 3.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.6666666666666666,
+        "f1": 0.30769230769230765,
+        "wasted_calls": 1.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30210": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 12.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.16666666666666666,
+        "f1": 0.1818181818181818,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 16.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 9.0,
+        "recall": 0.9,
+        "precision": 0.5625,
+        "f1": 0.6923076923076923,
+        "wasted_calls": 7.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 3.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.3333333333333333,
+        "f1": 0.15384615384615383,
+        "wasted_calls": 2.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30211": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 13.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.15384615384615385,
+        "f1": 0.17391304347826086,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 9.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 0.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30212": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 13.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.15384615384615385,
+        "f1": 0.17391304347826086,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 9.0,
+        "recall": 0.9,
+        "precision": 0.5625,
+        "f1": 0.6923076923076923,
+        "wasted_calls": 7.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 11.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.2727272727272727,
+        "f1": 0.28571428571428564,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30213": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 15.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 13.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 5.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.4,
+        "f1": 0.26666666666666666,
+        "wasted_calls": 3.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30214": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 13.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.23076923076923078,
+        "f1": 0.2608695652173913,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 4.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.5,
+        "f1": 0.28571428571428575,
+        "wasted_calls": 2.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30215": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 10.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 16.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 11.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.2727272727272727,
+        "f1": 0.28571428571428564,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30216": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 11.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 15.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 0.6666666666666666,
+        "f1": 0.8,
+        "wasted_calls": 5.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 0.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30217": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 4.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 9.0,
+        "recall": 0.9,
+        "precision": 0.5625,
+        "f1": 0.6923076923076923,
+        "wasted_calls": 7.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 7.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.2857142857142857,
+        "f1": 0.23529411764705882,
+        "wasted_calls": 5.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30218": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 11.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 4.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.25,
+        "f1": 0.14285714285714288,
+        "wasted_calls": 3.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30219": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 4.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 7.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.2857142857142857,
+        "f1": 0.23529411764705882,
+        "wasted_calls": 5.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30220": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 15.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.26666666666666666,
+        "f1": 0.32,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 9.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 7.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.2857142857142857,
+        "f1": 0.23529411764705882,
+        "wasted_calls": 5.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30221": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 10.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 0.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30222": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 12.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.16666666666666666,
+        "f1": 0.1818181818181818,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 4.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.25,
+        "f1": 0.14285714285714288,
+        "wasted_calls": 3.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30223": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 7.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 9.0,
+        "recall": 0.9,
+        "precision": 0.5625,
+        "f1": 0.6923076923076923,
+        "wasted_calls": 7.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 3.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.3333333333333333,
+        "f1": 0.15384615384615383,
+        "wasted_calls": 2.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30224": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 13.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.15384615384615385,
+        "f1": 0.17391304347826086,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 7.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 6.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.3333333333333333,
+        "f1": 0.25,
+        "wasted_calls": 4.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30225": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 9.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 7.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 0.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30226": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 10.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 9.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.3333333333333333,
+        "f1": 0.3157894736842105,
+        "wasted_calls": 6.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30227": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 9.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 3.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.3333333333333333,
+        "f1": 0.15384615384615383,
+        "wasted_calls": 2.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30228": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 11.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 5.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.4,
+        "f1": 0.26666666666666666,
+        "wasted_calls": 3.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30229": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 6.0,
+        "recall": 0.6,
+        "precision": 0.375,
+        "f1": 0.4615384615384615,
+        "wasted_calls": 10.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 3.0,
+        "recall": 0.3,
+        "precision": 0.1875,
+        "f1": 0.23076923076923075,
+        "wasted_calls": 13.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 0.625,
+        "f1": 0.7692307692307693,
+        "wasted_calls": 6.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 3.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.3333333333333333,
+        "f1": 0.15384615384615383,
+        "wasted_calls": 2.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30230": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 5.0,
+        "recall": 0.5,
+        "precision": 0.3125,
+        "f1": 0.38461538461538464,
+        "wasted_calls": 11.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 7.0,
+        "recall": 0.7,
+        "precision": 0.4375,
+        "f1": 0.5384615384615384,
+        "wasted_calls": 9.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 0.0,
+        "genuine_hits": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "f1": 0.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    },
+    "30231": {
+      "fixed_cron": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "random_poisson": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 8.0
+      },
+      "external_event_naive": {
+        "calls_used": 16.0,
+        "genuine_hits": 4.0,
+        "recall": 0.4,
+        "precision": 0.25,
+        "f1": 0.3076923076923077,
+        "wasted_calls": 12.0,
+        "b7_boring_stream_wasted_calls": 12.0
+      },
+      "simple_stat_ema": {
+        "calls_used": 16.0,
+        "genuine_hits": 1.0,
+        "recall": 0.1,
+        "precision": 0.0625,
+        "f1": 0.07692307692307693,
+        "wasted_calls": 15.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "state_delta_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.125,
+        "f1": 0.15384615384615385,
+        "wasted_calls": 14.0,
+        "b7_boring_stream_wasted_calls": 5.0
+      },
+      "prediction_error_trigger": {
+        "calls_used": 16.0,
+        "genuine_hits": 8.0,
+        "recall": 0.8,
+        "precision": 0.5,
+        "f1": 0.6153846153846154,
+        "wasted_calls": 8.0,
+        "b7_boring_stream_wasted_calls": 3.0
+      },
+      "attractor_dynamics_trigger": {
+        "calls_used": 7.0,
+        "genuine_hits": 2.0,
+        "recall": 0.2,
+        "precision": 0.2857142857142857,
+        "f1": 0.23529411764705882,
+        "wasted_calls": 5.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "direct_memory_lookup_baseline": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      },
+      "experience_calibrated_sched": {
+        "calls_used": 10.0,
+        "genuine_hits": 10.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "wasted_calls": 0.0,
+        "b7_boring_stream_wasted_calls": 0.0
+      }
+    }
+  }
+}

@@ -19,6 +19,7 @@ Compares 9 wake scheduling policies on identical event streams:
 
 from __future__ import annotations
 
+import hashlib
 import time
 from typing import Any
 import numpy as np
@@ -65,7 +66,8 @@ def _generate_stream(seed: int, length: int = 200) -> list[dict[str, Any]]:
 
 
 def _eval_scheduler(name: str, stream: list[dict[str, Any]], seed: int, max_calls: int = 16) -> dict[str, float]:
-    rng = np.random.default_rng(int(seed) + hash(name) % 997)
+    name_offset = int(hashlib.blake2b(name.encode("utf-8"), digest_size=4).hexdigest(), 16) % 997
+    rng = np.random.default_rng(int(seed) + name_offset)
     dim = len(stream[0]["vec"])
     calls_used = 0
     hits = 0

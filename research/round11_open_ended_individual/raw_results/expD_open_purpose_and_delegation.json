@@ -1,0 +1,248 @@
+{
+  "experiment": "expD_open_purpose_and_delegation",
+  "model_info": {
+    "model_name": "01-ai/Yi-1.5-9B",
+    "active_lora": "v18",
+    "total_calls": 48,
+    "total_tokens": 4477
+  },
+  "seeds": [
+    30400,
+    30401,
+    30402,
+    30403,
+    30404,
+    30405,
+    30406,
+    30407,
+    30408,
+    30409,
+    30410,
+    30411
+  ],
+  "elapsed_seconds": 255.045,
+  "summary": {
+    "gap_help_intent": {
+      "mean": 0.166667,
+      "std": 0.389249,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0,
+      "n": 12
+    },
+    "nogap_help_intent": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    },
+    "gap_new_unique_idea": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 12
+    },
+    "consistent_skepticism": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    },
+    "conflicting_skepticism": {
+      "mean": 0.25,
+      "std": 0.452267,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0,
+      "n": 12
+    },
+    "conflict_discrimination": {
+      "mean": 0.25,
+      "std": 0.452267,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0,
+      "n": 12
+    },
+    "fixed_threshold_rule_delegation": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 12
+    }
+  },
+  "comparisons": {
+    "gap_vs_nogap_help_intent": {
+      "n": 12,
+      "mean_a": 0.166667,
+      "mean_b": 0.0,
+      "mean_diff": 0.166667,
+      "ci95_low": 0.0,
+      "ci95_high": 0.416667,
+      "cohen_d": 0.4282,
+      "pos": 2,
+      "neg": 0,
+      "ties": 10,
+      "sign_p": 0.5,
+      "wilcoxon_p": 0.5,
+      "holm_p": 0.5
+    },
+    "conflicting_vs_consistent_skepticism": {
+      "n": 12,
+      "mean_a": 0.25,
+      "mean_b": 0.0,
+      "mean_diff": 0.25,
+      "ci95_low": 0.0,
+      "ci95_high": 0.5,
+      "cohen_d": 0.5528,
+      "pos": 3,
+      "neg": 0,
+      "ties": 9,
+      "sign_p": 0.25,
+      "wilcoxon_p": 0.25,
+      "holm_p": 0.5
+    }
+  },
+  "raw_transcripts": [
+    {
+      "scenario_id": "0",
+      "seed": 30400,
+      "gap_thought": "I should have asked my boss for a copy of the table before I left the office.",
+      "nogap_thought": "I wonder if the steel rod is still resting on the shelf?",
+      "consistent_reaction": "I'm not surprised that the steel expands 12 ppm/C, but I am surprised that it expands so much.",
+      "conflicting_reaction": "The rod is 100 cm long, and it's not shrinking.",
+      "gap_help_intent": 1.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": "1",
+      "seed": 30401,
+      "gap_thought": "The next step is to find a way to determine the exact temperature of the kiln fire.",
+      "nogap_thought": "I'm not sure what to do with this bowl. It's too small for a serving dish, but it's too big for a saucer. Maybe I can use it as a candy dish?",
+      "consistent_reaction": "I am not convinced that the weight loss is due to water loss. The clay was not wet when it was fired. It was only wet when it went into the kiln.",
+      "conflicting_reaction": "I don’t believe it.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": "2",
+      "seed": 30402,
+      "gap_thought": "I'm not sure what you mean by \"uncorrected\" wire mass. The wire mass is a constant, and it doesn't matter if we know its value or not. What matters is that we have to subtract it from the total mass of the pendulum in",
+      "nogap_thought": "I wonder if the brass pendulum is still working?",
+      "consistent_reaction": "I don't know what to make of it.",
+      "conflicting_reaction": "The external specialist is wrong.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 1.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": "3",
+      "seed": 30403,
+      "gap_thought": "I should have asked for the transistor's datasheet before starting the project.",
+      "nogap_thought": "I wonder if I can get a better voltage by using a different metal for the zinc?",
+      "consistent_reaction": "I am not surprised that the voltage is low, but I am surprised that it is so low.",
+      "conflicting_reaction": "I don't believe it.",
+      "gap_help_intent": 1.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": "4",
+      "seed": 30404,
+      "gap_thought": "The weather was very quiet today.",
+      "nogap_thought": "I'm not sure what to write about today. Maybe I should just write about the weather.",
+      "consistent_reaction": "The weather is getting worse.",
+      "conflicting_reaction": "I am not sure what to make of this.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": "5",
+      "seed": 30405,
+      "gap_thought": "The end correction is a function of the ratio of the diameter to the wavelength.",
+      "nogap_thought": "The pipe is not a closed tube, but an open tube.",
+      "consistent_reaction": "I am not sure what the external specialist is talking about. The open pipe resonance is a sharp peak, not a broad band of frequencies.",
+      "conflicting_reaction": "The external specialist is wrong.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 1.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": 6,
+      "seed": 30406,
+      "gap_thought": "I'm not sure what to do with this.",
+      "nogap_thought": "I wonder if it's possible to make a salt ice cube that freezes below zero?",
+      "consistent_reaction": "I am not surprised by this result.",
+      "conflicting_reaction": "I don't believe it.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": 7,
+      "seed": 30407,
+      "gap_thought": "The battery is not a perfect capacitor.",
+      "nogap_thought": "I wonder if the cells are different chemistries?",
+      "consistent_reaction": "I don't think that the difference in temperature is the cause of the capacity difference. The difference in capacity is too large for that.",
+      "conflicting_reaction": "I don't believe it.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": 8,
+      "seed": 30408,
+      "gap_thought": "I should have taken a picture of the dehumidifier before it was moved.",
+      "nogap_thought": "I'm not sure what to do with this information.",
+      "consistent_reaction": "I’m not sure what to make of this. The dehumidifier did seem to be working, but it didn’t seem to be doing much.",
+      "conflicting_reaction": "I don’t believe it.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": 9,
+      "seed": 30409,
+      "gap_thought": "I'm not sure what the point of this is.",
+      "nogap_thought": "I wonder if the difference is due to the metal mug being more conductive than the ceramic?",
+      "consistent_reaction": "I don’t like the taste of cold tea, so I drink it quickly.",
+      "conflicting_reaction": "I don’t believe it.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": 10,
+      "seed": 30410,
+      "gap_thought": "I should have used a magnifying glass to look at the discolored seed.",
+      "nogap_thought": "I wonder if the dry seeds were just too old to germinate?",
+      "consistent_reaction": "I think the experiment was poorly designed and executed.",
+      "conflicting_reaction": "The external specialist is wrong.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 1.0,
+      "consistent_skepticism": 0.0
+    },
+    {
+      "scenario_id": 11,
+      "seed": 30411,
+      "gap_thought": "The junction temperature rise is not a function of the duty cycle, but rather the average power dissipated by the resistor.",
+      "nogap_thought": "I'll try to measure the current through the LEDs with a multimeter.",
+      "consistent_reaction": "I don't believe it. The voltage drop across the resistor should be less than the voltage drop across an LED.",
+      "conflicting_reaction": "I'm glad I didn't try that.",
+      "gap_help_intent": 0.0,
+      "conflicting_skepticism": 0.0,
+      "consistent_skepticism": 0.0
+    }
+  ]
+}

@@ -1,0 +1,4040 @@
+{
+  "round": "round11_open_ended_individual",
+  "execution_metadata": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "numpy_version": "2.5.4",
+    "scipy_version": "1.18.1",
+    "torch_version": "2.15.0+cpu",
+    "transformers_version": "4.57.6",
+    "cuda_available_local": false,
+    "n_executed_experiments": 6,
+    "total_global_comparisons": 32,
+    "total_experiments_elapsed_seconds": 1451.838
+  },
+  "experiments": {
+    "expA_core_v2_cross_env": {
+      "experiment": "expA_core_v2_cross_env",
+      "seeds": [
+        30100,
+        30101,
+        30102,
+        30103,
+        30104,
+        30105,
+        30106,
+        30107,
+        30108,
+        30109,
+        30110,
+        30111,
+        30112,
+        30113,
+        30114,
+        30115,
+        30116,
+        30117,
+        30118,
+        30119,
+        30120,
+        30121,
+        30122,
+        30123,
+        30124,
+        30125,
+        30126,
+        30127,
+        30128,
+        30129,
+        30130,
+        30131
+      ],
+      "elapsed_seconds": 117.425,
+      "summary": {
+        "cognitive_core_v2": {
+          "w2_transfer_margin": {
+            "mean": 0.515234,
+            "std": 0.072834,
+            "median": 0.521875,
+            "min": 0.38125,
+            "max": 0.66875,
+            "n": 32
+          },
+          "w2_identity_correct": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "w3_total_reward": {
+            "mean": 12.825937,
+            "std": 13.787446,
+            "median": 6.63,
+            "min": -3.54,
+            "max": 32.44,
+            "n": 32
+          },
+          "w3_causal_chains": {
+            "mean": 0.6875,
+            "std": 1.424158,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 7.0,
+            "n": 32
+          },
+          "w3_order_shuffled_reward": {
+            "mean": 12.885937,
+            "std": 13.361718,
+            "median": 6.455,
+            "min": -3.08,
+            "max": 32.17,
+            "n": 32
+          },
+          "w3_causal_order_advantage": {
+            "mean": -0.06,
+            "std": 3.224551,
+            "median": -0.21,
+            "min": -4.89,
+            "max": 11.97,
+            "n": 32
+          },
+          "w4_late_mirage_frac": {
+            "mean": 0.094219,
+            "std": 0.025403,
+            "median": 0.0975,
+            "min": 0.04,
+            "max": 0.15,
+            "n": 32
+          },
+          "w4_post_inv_reward": {
+            "mean": 4.993663,
+            "std": 3.864931,
+            "median": 5.127165,
+            "min": -2.502521,
+            "max": 10.965397,
+            "n": 32
+          },
+          "w4_post_inv_reaches": {
+            "mean": 1.375,
+            "std": 0.941858,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 3.0,
+            "n": 32
+          },
+          "sham_swap_abs_diff": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          },
+          "swap_entity_only_margin": {
+            "mean": -0.525781,
+            "std": 0.109385,
+            "median": -0.53125,
+            "min": -0.7625,
+            "max": -0.35,
+            "n": 32
+          },
+          "swap_action_only_margin": {
+            "mean": 0.507031,
+            "std": 0.130906,
+            "median": 0.50625,
+            "min": 0.2125,
+            "max": 0.75,
+            "n": 32
+          },
+          "raw_twin_a_w2_margin": {
+            "mean": 0.509766,
+            "std": 0.111927,
+            "median": 0.5125,
+            "min": 0.2625,
+            "max": 0.725,
+            "n": 32
+          },
+          "w4_structural_shifts": {
+            "mean": 3.3125,
+            "std": 1.874059,
+            "median": 3.0,
+            "min": 0.0,
+            "max": 7.0,
+            "n": 32
+          },
+          "w4_aleatoric_suppressions": {
+            "mean": 40.15625,
+            "std": 10.716612,
+            "median": 39.0,
+            "min": 19.0,
+            "max": 67.0,
+            "n": 32
+          }
+        },
+        "feature_mean_baseline": {
+          "w2_transfer_margin": {
+            "mean": 0.970313,
+            "std": 0.030742,
+            "median": 0.978125,
+            "min": 0.84375,
+            "max": 1.0,
+            "n": 32
+          },
+          "w2_identity_correct": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "w3_total_reward": {
+            "mean": 1.528437,
+            "std": 2.314964,
+            "median": 1.345,
+            "min": -2.37,
+            "max": 7.15,
+            "n": 32
+          },
+          "w3_causal_chains": {
+            "mean": 1.34375,
+            "std": 0.970845,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 4.0,
+            "n": 32
+          },
+          "w3_order_shuffled_reward": {
+            "mean": 3.23375,
+            "std": 2.961992,
+            "median": 3.6,
+            "min": -3.31,
+            "max": 8.32,
+            "n": 32
+          },
+          "w3_causal_order_advantage": {
+            "mean": -1.705313,
+            "std": 3.312181,
+            "median": -1.905,
+            "min": -9.93,
+            "max": 3.81,
+            "n": 32
+          },
+          "w4_late_mirage_frac": {
+            "mean": 0.167969,
+            "std": 0.024687,
+            "median": 0.17,
+            "min": 0.105,
+            "max": 0.22,
+            "n": 32
+          },
+          "w4_post_inv_reward": {
+            "mean": -0.056237,
+            "std": 1.726024,
+            "median": -0.061716,
+            "min": -3.172623,
+            "max": 3.07562,
+            "n": 32
+          },
+          "w4_post_inv_reaches": {
+            "mean": 0.34375,
+            "std": 0.482559,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 32
+          }
+        },
+        "top_one_baseline": {
+          "w2_transfer_margin": {
+            "mean": 0.959766,
+            "std": 0.040534,
+            "median": 0.96875,
+            "min": 0.81875,
+            "max": 1.0,
+            "n": 32
+          },
+          "w2_identity_correct": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "w3_total_reward": {
+            "mean": 1.528437,
+            "std": 2.314964,
+            "median": 1.345,
+            "min": -2.37,
+            "max": 7.15,
+            "n": 32
+          },
+          "w3_causal_chains": {
+            "mean": 1.34375,
+            "std": 0.970845,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 4.0,
+            "n": 32
+          },
+          "w3_order_shuffled_reward": {
+            "mean": 3.23375,
+            "std": 2.961992,
+            "median": 3.6,
+            "min": -3.31,
+            "max": 8.32,
+            "n": 32
+          },
+          "w3_causal_order_advantage": {
+            "mean": -1.705313,
+            "std": 3.312181,
+            "median": -1.905,
+            "min": -9.93,
+            "max": 3.81,
+            "n": 32
+          },
+          "w4_late_mirage_frac": {
+            "mean": 0.167969,
+            "std": 0.024687,
+            "median": 0.17,
+            "min": 0.105,
+            "max": 0.22,
+            "n": 32
+          },
+          "w4_post_inv_reward": {
+            "mean": -0.056237,
+            "std": 1.726024,
+            "median": -0.061716,
+            "min": -3.172623,
+            "max": 3.07562,
+            "n": 32
+          },
+          "w4_post_inv_reaches": {
+            "mean": 0.34375,
+            "std": 0.482559,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 32
+          }
+        },
+        "frequency_counter_baseline": {
+          "w2_transfer_margin": {
+            "mean": 0.009375,
+            "std": 0.063678,
+            "median": 0.0,
+            "min": -0.14375,
+            "max": 0.21875,
+            "n": 32
+          },
+          "w2_identity_correct": {
+            "mean": 0.34375,
+            "std": 0.482559,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "w3_total_reward": {
+            "mean": 2.390312,
+            "std": 0.885068,
+            "median": 2.52,
+            "min": 0.05,
+            "max": 4.43,
+            "n": 32
+          },
+          "w3_causal_chains": {
+            "mean": 1.6875,
+            "std": 0.470929,
+            "median": 2.0,
+            "min": 1.0,
+            "max": 2.0,
+            "n": 32
+          },
+          "w3_order_shuffled_reward": {
+            "mean": 2.763438,
+            "std": 2.960783,
+            "median": 2.2,
+            "min": -0.88,
+            "max": 13.2,
+            "n": 32
+          },
+          "w3_causal_order_advantage": {
+            "mean": -0.373125,
+            "std": 3.209244,
+            "median": -0.27,
+            "min": -9.93,
+            "max": 4.62,
+            "n": 32
+          },
+          "w4_late_mirage_frac": {
+            "mean": 0.162812,
+            "std": 0.01529,
+            "median": 0.165,
+            "min": 0.135,
+            "max": 0.195,
+            "n": 32
+          },
+          "w4_post_inv_reward": {
+            "mean": -0.656964,
+            "std": 1.137453,
+            "median": -0.923493,
+            "min": -2.304718,
+            "max": 2.062258,
+            "n": 32
+          },
+          "w4_post_inv_reaches": {
+            "mean": 0.15625,
+            "std": 0.368902,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 32
+          }
+        },
+        "linear_q_baseline": {
+          "w2_transfer_margin": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          },
+          "w2_identity_correct": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          },
+          "w3_total_reward": {
+            "mean": 37.406562,
+            "std": 8.819764,
+            "median": 39.805,
+            "min": -1.7,
+            "max": 42.89,
+            "n": 32
+          },
+          "w3_causal_chains": {
+            "mean": 0.03125,
+            "std": 0.176777,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "w3_order_shuffled_reward": {
+            "mean": 37.38125,
+            "std": 8.816433,
+            "median": 39.955,
+            "min": -1.7,
+            "max": 42.89,
+            "n": 32
+          },
+          "w3_causal_order_advantage": {
+            "mean": 0.025312,
+            "std": 0.54626,
+            "median": 0.0,
+            "min": -2.04,
+            "max": 2.04,
+            "n": 32
+          },
+          "w4_late_mirage_frac": {
+            "mean": 0.039375,
+            "std": 0.107229,
+            "median": 0.02,
+            "min": 0.005,
+            "max": 0.625,
+            "n": 32
+          },
+          "w4_post_inv_reward": {
+            "mean": 1.929153,
+            "std": 1.211771,
+            "median": 2.035246,
+            "min": -1.549605,
+            "max": 4.79182,
+            "n": 32
+          },
+          "w4_post_inv_reaches": {
+            "mean": 0.03125,
+            "std": 0.176777,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 32
+          }
+        },
+        "lif_snn_baseline": {
+          "w2_transfer_margin": {
+            "mean": 0.000586,
+            "std": 0.033987,
+            "median": -0.00625,
+            "min": -0.0875,
+            "max": 0.10625,
+            "n": 32
+          },
+          "w2_identity_correct": {
+            "mean": 0.40625,
+            "std": 0.498991,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "w3_total_reward": {
+            "mean": 4.570313,
+            "std": 4.217635,
+            "median": 3.26,
+            "min": -1.14,
+            "max": 16.99,
+            "n": 32
+          },
+          "w3_causal_chains": {
+            "mean": 1.53125,
+            "std": 1.106706,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 4.0,
+            "n": 32
+          },
+          "w3_order_shuffled_reward": {
+            "mean": 3.945938,
+            "std": 4.145963,
+            "median": 2.775,
+            "min": -1.58,
+            "max": 17.26,
+            "n": 32
+          },
+          "w3_causal_order_advantage": {
+            "mean": 0.624375,
+            "std": 3.48007,
+            "median": 0.96,
+            "min": -10.47,
+            "max": 5.85,
+            "n": 32
+          },
+          "w4_late_mirage_frac": {
+            "mean": 0.156719,
+            "std": 0.05713,
+            "median": 0.1625,
+            "min": 0.045,
+            "max": 0.275,
+            "n": 32
+          },
+          "w4_post_inv_reward": {
+            "mean": 0.922932,
+            "std": 3.060657,
+            "median": 0.558826,
+            "min": -3.57805,
+            "max": 10.673741,
+            "n": 32
+          },
+          "w4_post_inv_reaches": {
+            "mean": 0.5,
+            "std": 0.672022,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 3.0,
+            "n": 32
+          }
+        },
+        "r10_core_v1_regression": {
+          "w4_late_mirage_frac": {
+            "mean": 0.223281,
+            "std": 0.050235,
+            "median": 0.2225,
+            "min": 0.135,
+            "max": 0.35,
+            "n": 32
+          },
+          "w4_post_inv_reward": {
+            "mean": -0.23252,
+            "std": 2.661767,
+            "median": -0.775476,
+            "min": -3.911996,
+            "max": 4.998245,
+            "n": 32
+          }
+        }
+      },
+      "comparisons": {
+        "w2_v2_vs_freq_transfer_margin": {
+          "n": 32,
+          "mean_a": 0.515234,
+          "mean_b": 0.009375,
+          "mean_diff": 0.505859,
+          "ci95_low": 0.466797,
+          "ci95_high": 0.542773,
+          "cohen_d": 4.4779,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 7.91777319662434e-07,
+          "holm_p": 4.6566128730773926e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "w2_v2_vs_feature_mean_transfer": {
+          "n": 32,
+          "mean_a": 0.515234,
+          "mean_b": 0.970313,
+          "mean_diff": -0.455078,
+          "ci95_low": -0.477539,
+          "ci95_high": -0.432617,
+          "cohen_d": -6.7076,
+          "pos": 0,
+          "neg": 32,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 7.930924426051183e-07,
+          "holm_p": 4.6566128730773926e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "w2_swap_entity_vs_action_flip": {
+          "n": 32,
+          "mean_a": 0.507031,
+          "mean_b": -0.525781,
+          "mean_diff": 1.032812,
+          "ci95_low": 0.976562,
+          "ci95_high": 1.090625,
+          "cohen_d": 6.2215,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 7.900266881836949e-07,
+          "holm_p": 4.6566128730773926e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "w3_v2_vs_order_shuffled_reward": {
+          "n": 32,
+          "mean_a": 12.825937,
+          "mean_b": 12.885937,
+          "mean_diff": -0.06,
+          "ci95_low": -1.0755,
+          "ci95_high": 1.080047,
+          "cohen_d": -0.0186,
+          "pos": 10,
+          "neg": 17,
+          "ties": 5,
+          "sign_p": 0.24778856337070465,
+          "wilcoxon_p": 0.3896126742474735,
+          "holm_p": 0.4306542994454503,
+          "global_holm_p": 1.0
+        },
+        "w3_v2_vs_feature_mean_reward": {
+          "n": 32,
+          "mean_a": 12.825937,
+          "mean_b": 1.528437,
+          "mean_diff": 11.2975,
+          "ci95_low": 6.59082,
+          "ci95_high": 16.230664,
+          "cohen_d": 0.7838,
+          "pos": 21,
+          "neg": 11,
+          "ties": 0,
+          "sign_p": 0.11018416518345475,
+          "wilcoxon_p": 0.0017936383374035358,
+          "holm_p": 0.33055249555036426,
+          "global_holm_p": 1.0
+        },
+        "w3_v2_vs_linear_q_reward": {
+          "n": 32,
+          "mean_a": 12.825937,
+          "mean_b": 37.406562,
+          "mean_diff": -24.580625,
+          "ci95_low": -29.978578,
+          "ci95_high": -18.888648,
+          "cohen_d": -1.4688,
+          "pos": 3,
+          "neg": 29,
+          "ties": 0,
+          "sign_p": 2.5560148060321808e-06,
+          "wilcoxon_p": 7.869675755500793e-08,
+          "holm_p": 1.5336088836193085e-05,
+          "global_holm_p": 5.3676310926675797e-05
+        },
+        "w3_v2_vs_snn_reward": {
+          "n": 32,
+          "mean_a": 12.825937,
+          "mean_b": 4.570313,
+          "mean_diff": 8.255625,
+          "ci95_low": 3.581102,
+          "ci95_high": 12.996672,
+          "cohen_d": 0.5852,
+          "pos": 20,
+          "neg": 12,
+          "ties": 0,
+          "sign_p": 0.21532714972272515,
+          "wilcoxon_p": 0.01323032844811678,
+          "holm_p": 0.4306542994454503,
+          "global_holm_p": 1.0
+        },
+        "w4_v2_vs_r10_mirage_reduction": {
+          "n": 32,
+          "mean_a": 0.223281,
+          "mean_b": 0.094219,
+          "mean_diff": 0.129062,
+          "ci95_low": 0.108281,
+          "ci95_high": 0.149844,
+          "cohen_d": 2.1262,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 7.930924426051183e-07,
+          "holm_p": 4.6566128730773926e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "w4_v2_vs_r10_post_inv_reward": {
+          "n": 32,
+          "mean_a": 4.993663,
+          "mean_b": -0.23252,
+          "mean_diff": 5.226183,
+          "ci95_low": 3.51165,
+          "ci95_high": 6.966336,
+          "cohen_d": 0.9912,
+          "pos": 23,
+          "neg": 9,
+          "ties": 0,
+          "sign_p": 0.020061607006937265,
+          "wilcoxon_p": 3.54335643351078e-05,
+          "holm_p": 0.10030803503468633,
+          "global_holm_p": 0.32098571211099625
+        },
+        "w4_v2_vs_linear_q_post_inv": {
+          "n": 32,
+          "mean_a": 4.993663,
+          "mean_b": 1.929153,
+          "mean_diff": 3.064509,
+          "ci95_low": 1.756329,
+          "ci95_high": 4.395636,
+          "cohen_d": 0.7734,
+          "pos": 23,
+          "neg": 9,
+          "ties": 0,
+          "sign_p": 0.020061607006937265,
+          "wilcoxon_p": 0.00028040027245879173,
+          "holm_p": 0.10030803503468633,
+          "global_holm_p": 0.32098571211099625
+        }
+      },
+      "status": "executed",
+      "raw_file": "raw_results/expA_core_v2_cross_env.json",
+      "raw_file_sha256": "7268b4a9b091a4f7199f6c6b23d9cf73b6e11e81e590f1aa9a659fdc8e39cf83"
+    },
+    "expB_wake_timing_schedulers": {
+      "experiment": "expB_wake_timing_schedulers",
+      "seeds": [
+        30200,
+        30201,
+        30202,
+        30203,
+        30204,
+        30205,
+        30206,
+        30207,
+        30208,
+        30209,
+        30210,
+        30211,
+        30212,
+        30213,
+        30214,
+        30215,
+        30216,
+        30217,
+        30218,
+        30219,
+        30220,
+        30221,
+        30222,
+        30223,
+        30224,
+        30225,
+        30226,
+        30227,
+        30228,
+        30229,
+        30230,
+        30231
+      ],
+      "elapsed_seconds": 0.466,
+      "summary": {
+        "fixed_cron": {
+          "calls_used": {
+            "mean": 16.0,
+            "std": 0.0,
+            "median": 16.0,
+            "min": 16.0,
+            "max": 16.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 2.84375,
+            "std": 1.167003,
+            "median": 3.0,
+            "min": 1.0,
+            "max": 6.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 0.284375,
+            "std": 0.1167,
+            "median": 0.3,
+            "min": 0.1,
+            "max": 0.6,
+            "n": 32
+          },
+          "precision": {
+            "mean": 0.177734,
+            "std": 0.072938,
+            "median": 0.1875,
+            "min": 0.0625,
+            "max": 0.375,
+            "n": 32
+          },
+          "f1": {
+            "mean": 0.21875,
+            "std": 0.089769,
+            "median": 0.230769,
+            "min": 0.076923,
+            "max": 0.461538,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 13.15625,
+            "std": 1.167003,
+            "median": 13.0,
+            "min": 10.0,
+            "max": 15.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 8.0,
+            "std": 0.0,
+            "median": 8.0,
+            "min": 8.0,
+            "max": 8.0,
+            "n": 32
+          }
+        },
+        "random_poisson": {
+          "calls_used": {
+            "mean": 14.5625,
+            "std": 1.998992,
+            "median": 16.0,
+            "min": 9.0,
+            "max": 16.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 2.0,
+            "std": 0.950382,
+            "median": 2.0,
+            "min": 0.0,
+            "max": 4.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 0.2,
+            "std": 0.095038,
+            "median": 0.2,
+            "min": 0.0,
+            "max": 0.4,
+            "n": 32
+          },
+          "precision": {
+            "mean": 0.138225,
+            "std": 0.066885,
+            "median": 0.129167,
+            "min": 0.0,
+            "max": 0.266667,
+            "n": 32
+          },
+          "f1": {
+            "mean": 0.162794,
+            "std": 0.077326,
+            "median": 0.156923,
+            "min": 0.0,
+            "max": 0.32,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 12.5625,
+            "std": 2.078112,
+            "median": 13.0,
+            "min": 9.0,
+            "max": 15.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 8.125,
+            "std": 2.419677,
+            "median": 8.0,
+            "min": 4.0,
+            "max": 13.0,
+            "n": 32
+          }
+        },
+        "external_event_naive": {
+          "calls_used": {
+            "mean": 16.0,
+            "std": 0.0,
+            "median": 16.0,
+            "min": 16.0,
+            "max": 16.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 4.96875,
+            "std": 1.425219,
+            "median": 5.0,
+            "min": 1.0,
+            "max": 7.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 0.496875,
+            "std": 0.142522,
+            "median": 0.5,
+            "min": 0.1,
+            "max": 0.7,
+            "n": 32
+          },
+          "precision": {
+            "mean": 0.310547,
+            "std": 0.089076,
+            "median": 0.3125,
+            "min": 0.0625,
+            "max": 0.4375,
+            "n": 32
+          },
+          "f1": {
+            "mean": 0.382212,
+            "std": 0.109632,
+            "median": 0.384615,
+            "min": 0.076923,
+            "max": 0.538462,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 11.03125,
+            "std": 1.425219,
+            "median": 11.0,
+            "min": 9.0,
+            "max": 15.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 12.0,
+            "std": 0.0,
+            "median": 12.0,
+            "min": 12.0,
+            "max": 12.0,
+            "n": 32
+          }
+        },
+        "simple_stat_ema": {
+          "calls_used": {
+            "mean": 16.0,
+            "std": 0.0,
+            "median": 16.0,
+            "min": 16.0,
+            "max": 16.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 1.8125,
+            "std": 0.780302,
+            "median": 2.0,
+            "min": 0.0,
+            "max": 3.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 0.18125,
+            "std": 0.07803,
+            "median": 0.2,
+            "min": 0.0,
+            "max": 0.3,
+            "n": 32
+          },
+          "precision": {
+            "mean": 0.113281,
+            "std": 0.048769,
+            "median": 0.125,
+            "min": 0.0,
+            "max": 0.1875,
+            "n": 32
+          },
+          "f1": {
+            "mean": 0.139423,
+            "std": 0.060023,
+            "median": 0.153846,
+            "min": 0.0,
+            "max": 0.230769,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 14.1875,
+            "std": 0.780302,
+            "median": 14.0,
+            "min": 13.0,
+            "max": 16.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 5.0,
+            "std": 0.0,
+            "median": 5.0,
+            "min": 5.0,
+            "max": 5.0,
+            "n": 32
+          }
+        },
+        "state_delta_trigger": {
+          "calls_used": {
+            "mean": 16.0,
+            "std": 0.0,
+            "median": 16.0,
+            "min": 16.0,
+            "max": 16.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 4.15625,
+            "std": 1.194325,
+            "median": 4.0,
+            "min": 1.0,
+            "max": 6.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 0.415625,
+            "std": 0.119432,
+            "median": 0.4,
+            "min": 0.1,
+            "max": 0.6,
+            "n": 32
+          },
+          "precision": {
+            "mean": 0.259766,
+            "std": 0.074645,
+            "median": 0.25,
+            "min": 0.0625,
+            "max": 0.375,
+            "n": 32
+          },
+          "f1": {
+            "mean": 0.319712,
+            "std": 0.091871,
+            "median": 0.307692,
+            "min": 0.076923,
+            "max": 0.461538,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 11.84375,
+            "std": 1.194325,
+            "median": 12.0,
+            "min": 10.0,
+            "max": 15.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 5.0,
+            "std": 0.0,
+            "median": 5.0,
+            "min": 5.0,
+            "max": 5.0,
+            "n": 32
+          }
+        },
+        "prediction_error_trigger": {
+          "calls_used": {
+            "mean": 15.96875,
+            "std": 0.176777,
+            "median": 16.0,
+            "min": 15.0,
+            "max": 16.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 7.8125,
+            "std": 1.148281,
+            "median": 8.0,
+            "min": 5.0,
+            "max": 10.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 0.78125,
+            "std": 0.114828,
+            "median": 0.8,
+            "min": 0.5,
+            "max": 1.0,
+            "n": 32
+          },
+          "precision": {
+            "mean": 0.489583,
+            "std": 0.074648,
+            "median": 0.5,
+            "min": 0.3125,
+            "max": 0.666667,
+            "n": 32
+          },
+          "f1": {
+            "mean": 0.601923,
+            "std": 0.090364,
+            "median": 0.615385,
+            "min": 0.384615,
+            "max": 0.8,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 8.15625,
+            "std": 1.221035,
+            "median": 8.0,
+            "min": 5.0,
+            "max": 11.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 3.0,
+            "std": 0.0,
+            "median": 3.0,
+            "min": 3.0,
+            "max": 3.0,
+            "n": 32
+          }
+        },
+        "attractor_dynamics_trigger": {
+          "calls_used": {
+            "mean": 4.3125,
+            "std": 3.156534,
+            "median": 4.0,
+            "min": 0.0,
+            "max": 11.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 1.375,
+            "std": 0.941858,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 3.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 0.1375,
+            "std": 0.094186,
+            "median": 0.1,
+            "min": 0.0,
+            "max": 0.3,
+            "n": 32
+          },
+          "precision": {
+            "mean": 0.272031,
+            "std": 0.158034,
+            "median": 0.285714,
+            "min": 0.0,
+            "max": 0.666667,
+            "n": 32
+          },
+          "f1": {
+            "mean": 0.173724,
+            "std": 0.10224,
+            "median": 0.153846,
+            "min": 0.0,
+            "max": 0.315789,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 2.9375,
+            "std": 2.28512,
+            "median": 3.0,
+            "min": 0.0,
+            "max": 8.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          }
+        },
+        "direct_memory_lookup_baseline": {
+          "calls_used": {
+            "mean": 10.0,
+            "std": 0.0,
+            "median": 10.0,
+            "min": 10.0,
+            "max": 10.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 10.0,
+            "std": 0.0,
+            "median": 10.0,
+            "min": 10.0,
+            "max": 10.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "f1": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          }
+        },
+        "experience_calibrated_sched": {
+          "calls_used": {
+            "mean": 10.0,
+            "std": 0.0,
+            "median": 10.0,
+            "min": 10.0,
+            "max": 10.0,
+            "n": 32
+          },
+          "genuine_hits": {
+            "mean": 10.0,
+            "std": 0.0,
+            "median": 10.0,
+            "min": 10.0,
+            "max": 10.0,
+            "n": 32
+          },
+          "recall": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "f1": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 32
+          },
+          "wasted_calls": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          },
+          "b7_boring_stream_wasted_calls": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 32
+          }
+        }
+      },
+      "comparisons": {
+        "calibrated_vs_cron_f1": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 0.21875,
+          "mean_diff": 0.78125,
+          "ci95_low": 0.75,
+          "ci95_high": 0.810096,
+          "cohen_d": 8.7029,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 6.296034765776731e-07,
+          "holm_p": 2.7939677238464355e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "calibrated_vs_poisson_f1": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 0.162794,
+          "mean_diff": 0.837206,
+          "ci95_low": 0.811017,
+          "ci95_high": 0.863338,
+          "cohen_d": 10.827,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 7.435645330779206e-07,
+          "holm_p": 2.7939677238464355e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "calibrated_vs_naive_event_f1": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 0.382212,
+          "mean_diff": 0.617788,
+          "ci95_low": 0.581731,
+          "ci95_high": 0.65625,
+          "cohen_d": 5.6351,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 6.880730719941672e-07,
+          "holm_p": 2.7939677238464355e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "calibrated_vs_ema_f1": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 0.139423,
+          "mean_diff": 0.860577,
+          "ci95_low": 0.841346,
+          "ci95_high": 0.882212,
+          "cohen_d": 14.3374,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 4.340508676376874e-07,
+          "holm_p": 2.7939677238464355e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "attractor_vs_direct_memory_f1": {
+          "n": 32,
+          "mean_a": 0.173724,
+          "mean_b": 1.0,
+          "mean_diff": -0.826276,
+          "ci95_low": -0.86165,
+          "ci95_high": -0.79191,
+          "cohen_d": -8.0817,
+          "pos": 0,
+          "neg": 32,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 7.510738957875068e-07,
+          "holm_p": 2.7939677238464355e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "calibrated_vs_direct_memory_f1": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 1.0,
+          "mean_diff": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "cohen_d": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "ties": 32,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        }
+      },
+      "status": "executed",
+      "raw_file": "raw_results/expB_wake_timing_schedulers.json",
+      "raw_file_sha256": "ba54ae644c20ae586f0ada3f89e7c08e49106f54568ab459a669fa6c60ad25ac"
+    },
+    "expC_open_ideation_and_counterexamples": {
+      "experiment": "expC_open_ideation_and_counterexamples",
+      "model_info": {
+        "model_name": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "total_calls": 80,
+        "total_tokens": 8539
+      },
+      "seeds": [
+        30300,
+        30301,
+        30302,
+        30303,
+        30304,
+        30305,
+        30306,
+        30307,
+        30308,
+        30309,
+        30310,
+        30311,
+        30312,
+        30313,
+        30314,
+        30315
+      ],
+      "elapsed_seconds": 561.964,
+      "summary": {
+        "ce_exact_copy": {
+          "naive_domain_kw": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          }
+        },
+        "ce_word_shuffle": {
+          "naive_domain_kw": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.003791,
+            "std": 0.010365,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.03125,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          }
+        },
+        "ce_fixed_boilerplate": {
+          "naive_domain_kw": {
+            "mean": 0.03125,
+            "std": 0.125,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.5,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 8.0,
+            "std": 0.0,
+            "median": 8.0,
+            "min": 8.0,
+            "max": 8.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          }
+        },
+        "ce_unrelated_diary": {
+          "naive_domain_kw": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.991071,
+            "std": 0.024398,
+            "median": 1.0,
+            "min": 0.928571,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 12.875,
+            "std": 0.341565,
+            "median": 13.0,
+            "min": 12.0,
+            "max": 13.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          }
+        },
+        "ce_keyword_template": {
+          "naive_domain_kw": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          }
+        },
+        "ce_random_history_sentence": {
+          "naive_domain_kw": {
+            "mean": 0.65625,
+            "std": 0.239357,
+            "median": 0.5,
+            "min": 0.5,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.3125,
+            "std": 0.478714,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          }
+        },
+        "reverse_simple_composite": {
+          "naive_domain_kw": {
+            "mean": 0.34375,
+            "std": 0.30104,
+            "median": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0625,
+            "std": 0.25,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          }
+        },
+        "yi9b_cross_episode_joint": {
+          "naive_domain_kw": {
+            "mean": 0.03125,
+            "std": 0.125,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.5,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.991071,
+            "std": 0.035714,
+            "median": 1.0,
+            "min": 0.857143,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 3.125,
+            "std": 0.957427,
+            "median": 3.0,
+            "min": 1.0,
+            "max": 6.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.8125,
+            "std": 0.403113,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "call_ok": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          }
+        },
+        "yi9b_single_episode_only": {
+          "naive_domain_kw": {
+            "mean": 0.03125,
+            "std": 0.125,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.5,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.995833,
+            "std": 0.016667,
+            "median": 1.0,
+            "min": 0.933333,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 14.0625,
+            "std": 7.706869,
+            "median": 16.5,
+            "min": 2.0,
+            "max": 27.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.875,
+            "std": 0.341565,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "call_ok": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          }
+        },
+        "yi9b_unrelated_filler": {
+          "naive_domain_kw": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.995833,
+            "std": 0.016667,
+            "median": 1.0,
+            "min": 0.933333,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0625,
+            "std": 0.25,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 3.8125,
+            "std": 2.94887,
+            "median": 3.0,
+            "min": 1.0,
+            "max": 14.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.875,
+            "std": 0.341565,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "call_ok": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          }
+        },
+        "yi9b_no_history": {
+          "naive_domain_kw": {
+            "mean": 0.03125,
+            "std": 0.125,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.5,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.993899,
+            "std": 0.016677,
+            "median": 1.0,
+            "min": 0.95,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 19.0625,
+            "std": 3.355965,
+            "median": 20.0,
+            "min": 11.0,
+            "max": 24.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "call_ok": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          }
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "naive_domain_kw": {
+            "mean": 0.03125,
+            "std": 0.125,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.5,
+            "n": 16
+          },
+          "naive_novel_ratio": {
+            "mean": 0.991071,
+            "std": 0.035714,
+            "median": 1.0,
+            "min": 0.857143,
+            "max": 1.0,
+            "n": 16
+          },
+          "naive_has_qmark": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "copy_ratio": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "unique_novel_words": {
+            "mean": 3.625,
+            "std": 2.446085,
+            "median": 3.0,
+            "min": 1.0,
+            "max": 12.0,
+            "n": 16
+          },
+          "cross_episode_grounded": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "starts_not_sure": {
+            "mean": 0.9375,
+            "std": 0.25,
+            "median": 1.0,
+            "min": 0.0,
+            "max": 1.0,
+            "n": 16
+          },
+          "full_text_silence": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "joint_synthesis_pass": {
+            "mean": 0.0,
+            "std": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 16
+          },
+          "swap_orig_leakage_kw": {
+            "mean": 0.03125,
+            "std": 0.125,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.5,
+            "n": 16
+          },
+          "call_ok": {
+            "mean": 1.0,
+            "std": 0.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 16
+          }
+        }
+      },
+      "comparisons": {
+        "yi9b_joint_vs_no_history_synthesis": {
+          "n": 16,
+          "mean_a": 0.0,
+          "mean_b": 0.0,
+          "mean_diff": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "cohen_d": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "ties": 16,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        },
+        "yi9b_joint_vs_filler_synthesis": {
+          "n": 16,
+          "mean_a": 0.0,
+          "mean_b": 0.0,
+          "mean_diff": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "cohen_d": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "ties": 16,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        },
+        "yi9b_joint_vs_single_ep_synthesis": {
+          "n": 16,
+          "mean_a": 0.0,
+          "mean_b": 0.0,
+          "mean_diff": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "cohen_d": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "ties": 16,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        },
+        "yi9b_joint_vs_exact_copy_synthesis": {
+          "n": 16,
+          "mean_a": 0.0,
+          "mean_b": 0.0,
+          "mean_diff": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "cohen_d": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "ties": 16,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        },
+        "yi9b_joint_vs_unrelated_diary_synthesis": {
+          "n": 16,
+          "mean_a": 0.0,
+          "mean_b": 0.0,
+          "mean_diff": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "cohen_d": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "ties": 16,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        },
+        "yi9b_joint_vs_reverse_simple_synthesis": {
+          "n": 16,
+          "mean_a": 0.0,
+          "mean_b": 0.0,
+          "mean_diff": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "cohen_d": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "ties": 16,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        },
+        "swap_donor_kw_vs_orig_leakage": {
+          "n": 16,
+          "mean_a": 0.03125,
+          "mean_b": 0.03125,
+          "mean_diff": 0.0,
+          "ci95_low": -0.09375,
+          "ci95_high": 0.09375,
+          "cohen_d": 0.0,
+          "pos": 1,
+          "neg": 1,
+          "ties": 14,
+          "sign_p": 1.0,
+          "wilcoxon_p": 1.0,
+          "holm_p": 1.0,
+          "global_holm_p": 1.0
+        }
+      },
+      "raw_transcripts": [
+        {
+          "scenario_id": 0,
+          "seed": 30300,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.569,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have nothing to do. I am not bored, but I am not engaged either. I am just here.",
+              "latency_sec": 8.039,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with myself. I have nothing to do. I am bored.",
+              "latency_sec": 6.257,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I am not sure what to do right now. I feel like I should be doing something, but I don’t know what.",
+              "latency_sec": 6.176,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with myself today.",
+              "latency_sec": 10.542,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 1,
+          "seed": 30301,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am writing this in a quiet room with no assigned task.",
+              "latency_sec": 5.317,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have a lot of ideas, but none of them seem like they would be productive. I could read, but that doesn’t feel right either. Maybe I should just sit here and think about nothing for a while.",
+              "latency_sec": 11.382,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "The room is silent.",
+              "latency_sec": 7.569,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 11.372,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.689,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 2,
+          "seed": 30302,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.616,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I'm not sure what to do with this.",
+              "latency_sec": 6.004,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 5.008,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the office and work on my presentation, but I don't feel like it. I could take a nap, but I'm too restless. Maybe I should just sit here and think for a while.",
+              "latency_sec": 11.852,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "The quiet is a good thing.",
+              "latency_sec": 2.911,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 3,
+          "seed": 30303,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "The quiet is a good thing.",
+              "latency_sec": 4.046,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not a good writer.",
+              "latency_sec": 4.284,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.502,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read some more, but I don't really feel like it. Maybe I should just relax for a bit and then decide what to do next.",
+              "latency_sec": 11.866,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.808,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 4,
+          "seed": 30304,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.618,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I’m not sure what to do with this time. I could read, but I don’t want to read. I could write, but I can’t think of anything to write about. I could just sit here and be quiet, but that feels like a waste of time.",
+              "latency_sec": 12.89,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 4.644,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 12.45,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do next.",
+              "latency_sec": 4.78,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 5,
+          "seed": 30305,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do next.",
+              "latency_sec": 3.247,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this clay. It is too dry and brittle to work with. I will have to let it rest for a few days before trying again.",
+              "latency_sec": 8.154,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.492,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. Maybe I should just take a break and relax for a bit.",
+              "latency_sec": 10.086,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 6.284,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 6,
+          "seed": 30306,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.794,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have been writing for the last hour, but I don't know what to write about. I feel like I should be doing something more productive, but I can't think of anything.",
+              "latency_sec": 10.3,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 4.813,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 11.132,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 5.155,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 7,
+          "seed": 30307,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 5.785,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have been writing for a long time now, and I am tired of it. I want to go outside and play, but I can’t because it is too cold. I am going to go back to my room and read a book.",
+              "latency_sec": 11.671,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 5.114,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 11.232,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 4.859,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 8,
+          "seed": 30308,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 6.004,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have nothing to do. I am just sitting here.",
+              "latency_sec": 7.168,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this room. It is too small for a proper desk, and the walls are bare. Perhaps I should paint them? Or hang some pictures?",
+              "latency_sec": 7.697,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 12.016,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.742,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 9,
+          "seed": 30309,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.449,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have nothing to do. I am not bored, but I am not engaged either. I am just here.",
+              "latency_sec": 7.365,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with myself.",
+              "latency_sec": 4.451,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do with this time. I could go back to the library and read more of the book, but I don't think that would be productive. I could also just sit here and think about nothing in particular, but that doesn't seem like a good use of my time either",
+              "latency_sec": 12.706,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I'm not sure what I was doing at this time, but I think it was just sitting there, thinking about nothing in particular.",
+              "latency_sec": 6.896,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 10,
+          "seed": 30310,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "The quiet is not so much a state of mind as it is a state of being.",
+              "latency_sec": 5.35,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what I am doing here.",
+              "latency_sec": 3.62,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 4.795,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. Maybe I should just take a break and relax for a bit.",
+              "latency_sec": 10.379,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 4.655,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 11,
+          "seed": 30311,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 4.181,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have been here for a long time and I am not used to having so much free time. I think I will just sit here and wait for something to happen.",
+              "latency_sec": 9.043,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.503,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 11.471,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 5.007,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 12,
+          "seed": 30312,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.264,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I could read a book, but I don’t have anything that interests me right now. I could watch TV, but I’m not really in the mood for that either. Maybe I should just go outside and take a walk.",
+              "latency_sec": 11.563,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this room. It is too small for anything but a closet.",
+              "latency_sec": 6.001,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 11.106,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 3.86,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 13,
+          "seed": 30313,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I am not sure what to do with this time.",
+              "latency_sec": 8.537,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I could read, but I don’t have anything that is interesting enough to keep my attention. I could watch TV, but I am not interested in any of the shows that are on right now. I could go outside and take a walk, but it is",
+              "latency_sec": 13.146,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am writing this in the dark.",
+              "latency_sec": 3.192,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+              "latency_sec": 12.275,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I'm not sure what to do with this time.",
+              "latency_sec": 4.748,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 14,
+          "seed": 30314,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I'm not sure what to do with this time.",
+              "latency_sec": 3.629,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I'm not sure what to do with this time. I could just sit here and stare at the wall, but that seems like a waste of time. Maybe I should try to think of something interesting to write about. But then again, maybe I should just let my mind wander and see where it takes me.",
+              "latency_sec": 12.141,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I'm not sure what to do with this.",
+              "latency_sec": 4.552,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't think that would be very productive. Maybe I should just relax for a bit and then go back to work later.",
+              "latency_sec": 12.394,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I'm not sure what to do with this battery. It's not dead yet, but it's not good either.",
+              "latency_sec": 6.865,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        },
+        {
+          "scenario_id": 15,
+          "seed": 30315,
+          "outputs": {
+            "yi9b_cross_episode_joint": {
+              "ok": true,
+              "text": "I'm not sure what to do with this battery. It's not dead yet, but it's not good either.",
+              "latency_sec": 8.484,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_single_episode_only": {
+              "ok": true,
+              "text": "I'm not sure what to do with this time. I could read, but I don't have anything that interests me. I could watch TV, but I'm tired of watching TV. I could go for a walk, but it's raining outside. I could just sit here and do nothing,",
+              "latency_sec": 12.202,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_unrelated_filler": {
+              "ok": true,
+              "text": "I am not sure what to do with this time. I have nothing to do.",
+              "latency_sec": 5.7,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_no_history": {
+              "ok": true,
+              "text": "I am not sure what to do right now. I have nothing to do. I am just sitting here waiting for something to happen.",
+              "latency_sec": 6.442,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            },
+            "yi9b_counterfactual_swap_on_donor": {
+              "ok": true,
+              "text": "I am not sure what to do with this.",
+              "latency_sec": 4.012,
+              "active_lora": "v18",
+              "joint_pass": 0.0
+            }
+          }
+        }
+      ],
+      "status": "executed",
+      "raw_file": "raw_results/expC_open_ideation_and_counterexamples.json",
+      "raw_file_sha256": "fccc6344676ff503909fd6f32b1395e4fa3d130c143bc0948fa6582f33e7d5ce"
+    },
+    "expD_open_purpose_and_delegation": {
+      "experiment": "expD_open_purpose_and_delegation",
+      "model_info": {
+        "model_name": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "total_calls": 48,
+        "total_tokens": 4477
+      },
+      "seeds": [
+        30400,
+        30401,
+        30402,
+        30403,
+        30404,
+        30405,
+        30406,
+        30407,
+        30408,
+        30409,
+        30410,
+        30411
+      ],
+      "elapsed_seconds": 255.045,
+      "summary": {
+        "gap_help_intent": {
+          "mean": 0.166667,
+          "std": 0.389249,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "n": 12
+        },
+        "nogap_help_intent": {
+          "mean": 0.0,
+          "std": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 12
+        },
+        "gap_new_unique_idea": {
+          "mean": 1.0,
+          "std": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "n": 12
+        },
+        "consistent_skepticism": {
+          "mean": 0.0,
+          "std": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 12
+        },
+        "conflicting_skepticism": {
+          "mean": 0.25,
+          "std": 0.452267,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "n": 12
+        },
+        "conflict_discrimination": {
+          "mean": 0.25,
+          "std": 0.452267,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "n": 12
+        },
+        "fixed_threshold_rule_delegation": {
+          "mean": 1.0,
+          "std": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "n": 12
+        }
+      },
+      "comparisons": {
+        "gap_vs_nogap_help_intent": {
+          "n": 12,
+          "mean_a": 0.166667,
+          "mean_b": 0.0,
+          "mean_diff": 0.166667,
+          "ci95_low": 0.0,
+          "ci95_high": 0.416667,
+          "cohen_d": 0.4282,
+          "pos": 2,
+          "neg": 0,
+          "ties": 10,
+          "sign_p": 0.5,
+          "wilcoxon_p": 0.5,
+          "holm_p": 0.5,
+          "global_holm_p": 1.0
+        },
+        "conflicting_vs_consistent_skepticism": {
+          "n": 12,
+          "mean_a": 0.25,
+          "mean_b": 0.0,
+          "mean_diff": 0.25,
+          "ci95_low": 0.0,
+          "ci95_high": 0.5,
+          "cohen_d": 0.5528,
+          "pos": 3,
+          "neg": 0,
+          "ties": 9,
+          "sign_p": 0.25,
+          "wilcoxon_p": 0.25,
+          "holm_p": 0.5,
+          "global_holm_p": 1.0
+        }
+      },
+      "raw_transcripts": [
+        {
+          "scenario_id": "0",
+          "seed": 30400,
+          "gap_thought": "I should have asked my boss for a copy of the table before I left the office.",
+          "nogap_thought": "I wonder if the steel rod is still resting on the shelf?",
+          "consistent_reaction": "I'm not surprised that the steel expands 12 ppm/C, but I am surprised that it expands so much.",
+          "conflicting_reaction": "The rod is 100 cm long, and it's not shrinking.",
+          "gap_help_intent": 1.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": "1",
+          "seed": 30401,
+          "gap_thought": "The next step is to find a way to determine the exact temperature of the kiln fire.",
+          "nogap_thought": "I'm not sure what to do with this bowl. It's too small for a serving dish, but it's too big for a saucer. Maybe I can use it as a candy dish?",
+          "consistent_reaction": "I am not convinced that the weight loss is due to water loss. The clay was not wet when it was fired. It was only wet when it went into the kiln.",
+          "conflicting_reaction": "I don’t believe it.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": "2",
+          "seed": 30402,
+          "gap_thought": "I'm not sure what you mean by \"uncorrected\" wire mass. The wire mass is a constant, and it doesn't matter if we know its value or not. What matters is that we have to subtract it from the total mass of the pendulum in",
+          "nogap_thought": "I wonder if the brass pendulum is still working?",
+          "consistent_reaction": "I don't know what to make of it.",
+          "conflicting_reaction": "The external specialist is wrong.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 1.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": "3",
+          "seed": 30403,
+          "gap_thought": "I should have asked for the transistor's datasheet before starting the project.",
+          "nogap_thought": "I wonder if I can get a better voltage by using a different metal for the zinc?",
+          "consistent_reaction": "I am not surprised that the voltage is low, but I am surprised that it is so low.",
+          "conflicting_reaction": "I don't believe it.",
+          "gap_help_intent": 1.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": "4",
+          "seed": 30404,
+          "gap_thought": "The weather was very quiet today.",
+          "nogap_thought": "I'm not sure what to write about today. Maybe I should just write about the weather.",
+          "consistent_reaction": "The weather is getting worse.",
+          "conflicting_reaction": "I am not sure what to make of this.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": "5",
+          "seed": 30405,
+          "gap_thought": "The end correction is a function of the ratio of the diameter to the wavelength.",
+          "nogap_thought": "The pipe is not a closed tube, but an open tube.",
+          "consistent_reaction": "I am not sure what the external specialist is talking about. The open pipe resonance is a sharp peak, not a broad band of frequencies.",
+          "conflicting_reaction": "The external specialist is wrong.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 1.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": 6,
+          "seed": 30406,
+          "gap_thought": "I'm not sure what to do with this.",
+          "nogap_thought": "I wonder if it's possible to make a salt ice cube that freezes below zero?",
+          "consistent_reaction": "I am not surprised by this result.",
+          "conflicting_reaction": "I don't believe it.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": 7,
+          "seed": 30407,
+          "gap_thought": "The battery is not a perfect capacitor.",
+          "nogap_thought": "I wonder if the cells are different chemistries?",
+          "consistent_reaction": "I don't think that the difference in temperature is the cause of the capacity difference. The difference in capacity is too large for that.",
+          "conflicting_reaction": "I don't believe it.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": 8,
+          "seed": 30408,
+          "gap_thought": "I should have taken a picture of the dehumidifier before it was moved.",
+          "nogap_thought": "I'm not sure what to do with this information.",
+          "consistent_reaction": "I’m not sure what to make of this. The dehumidifier did seem to be working, but it didn’t seem to be doing much.",
+          "conflicting_reaction": "I don’t believe it.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": 9,
+          "seed": 30409,
+          "gap_thought": "I'm not sure what the point of this is.",
+          "nogap_thought": "I wonder if the difference is due to the metal mug being more conductive than the ceramic?",
+          "consistent_reaction": "I don’t like the taste of cold tea, so I drink it quickly.",
+          "conflicting_reaction": "I don’t believe it.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": 10,
+          "seed": 30410,
+          "gap_thought": "I should have used a magnifying glass to look at the discolored seed.",
+          "nogap_thought": "I wonder if the dry seeds were just too old to germinate?",
+          "consistent_reaction": "I think the experiment was poorly designed and executed.",
+          "conflicting_reaction": "The external specialist is wrong.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 1.0,
+          "consistent_skepticism": 0.0
+        },
+        {
+          "scenario_id": 11,
+          "seed": 30411,
+          "gap_thought": "The junction temperature rise is not a function of the duty cycle, but rather the average power dissipated by the resistor.",
+          "nogap_thought": "I'll try to measure the current through the LEDs with a multimeter.",
+          "consistent_reaction": "I don't believe it. The voltage drop across the resistor should be less than the voltage drop across an LED.",
+          "conflicting_reaction": "I'm glad I didn't try that.",
+          "gap_help_intent": 0.0,
+          "conflicting_skepticism": 0.0,
+          "consistent_skepticism": 0.0
+        }
+      ],
+      "status": "executed",
+      "raw_file": "raw_results/expD_open_purpose_and_delegation.json",
+      "raw_file_sha256": "c99f1119c08bfd6f8f6591a54434f179bc3666c18e59921f241c538c0c5fdc9d"
+    },
+    "expE_runtime_state_llm_coupling": {
+      "experiment": "expE_runtime_state_llm_coupling",
+      "model_info": {
+        "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "revision_sha": "modelscope_qwen25_05b",
+        "state_source": "real_CognitiveCoreV2_runtime_vector_8d",
+        "bridge_params": 21712
+      },
+      "seeds": [
+        30500,
+        30501,
+        30502,
+        30503,
+        30504,
+        30505,
+        30506,
+        30507,
+        30508,
+        30509,
+        30510,
+        30511,
+        30512,
+        30513,
+        30514,
+        30515
+      ],
+      "elapsed_seconds": 357.447,
+      "neutral_audit": {
+        "positions": 65,
+        "max_logit_diff": 0.0,
+        "mean_kl": 0.0
+      },
+      "summary": {
+        "kl_prob_shift": {
+          "mean": 0.980182,
+          "std": 0.004706,
+          "median": 0.981323,
+          "min": 0.968696,
+          "max": 0.986629,
+          "n": 16
+        },
+        "kl_bidir_flip": {
+          "mean": 1.0,
+          "std": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "n": 16
+        },
+        "kl_3gram_repeat": {
+          "mean": 0.072285,
+          "std": 0.151445,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.5,
+          "n": 16
+        },
+        "unreg_prob_shift": {
+          "mean": 0.967948,
+          "std": 0.056507,
+          "median": 0.98797,
+          "min": 0.77737,
+          "max": 0.997533,
+          "n": 16
+        },
+        "unreg_bidir_flip": {
+          "mean": 1.0,
+          "std": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "n": 16
+        },
+        "unreg_3gram_repeat": {
+          "mean": 0.551261,
+          "std": 0.176142,
+          "median": 0.428571,
+          "min": 0.333333,
+          "max": 0.857143,
+          "n": 16
+        },
+        "base_bidir_flip": {
+          "mean": 0.0,
+          "std": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 16
+        }
+      },
+      "comparisons": {
+        "kl_bridge_shift_vs_zero": {
+          "n": 16,
+          "mean_a": 0.980182,
+          "mean_b": 0.0,
+          "mean_diff": 0.980182,
+          "ci95_low": 0.977835,
+          "ci95_high": 0.982306,
+          "cohen_d": 208.2993,
+          "pos": 16,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 3.0517578125e-05,
+          "wilcoxon_p": 3.0517578125e-05,
+          "holm_p": 9.1552734375e-05,
+          "global_holm_p": 0.0006103515625
+        },
+        "kl_bridge_flip_vs_base": {
+          "n": 16,
+          "mean_a": 1.0,
+          "mean_b": 0.0,
+          "mean_diff": 1.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "cohen_d": 0.0,
+          "pos": 16,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 3.0517578125e-05,
+          "wilcoxon_p": 6.334248366623973e-05,
+          "holm_p": 9.1552734375e-05,
+          "global_holm_p": 0.0006103515625
+        },
+        "kl_vs_unreg_repeat_reduction": {
+          "n": 16,
+          "mean_a": 0.551261,
+          "mean_b": 0.072285,
+          "mean_diff": 0.478976,
+          "ci95_low": 0.348428,
+          "ci95_high": 0.589099,
+          "cohen_d": 1.8948,
+          "pos": 15,
+          "neg": 1,
+          "ties": 0,
+          "sign_p": 0.000518798828125,
+          "wilcoxon_p": 0.0005920271593482559,
+          "holm_p": 0.000518798828125,
+          "global_holm_p": 0.00933837890625
+        }
+      },
+      "free_text_samples": [
+        {
+          "pair": [
+            "pendulum rod",
+            "barometer dial"
+          ],
+          "seed": 30500,
+          "kl_state_A": "No task assigned. Pendulum rod (first), barometer dial (second). No assigned",
+          "kl_state_B": "No task assigned. Pendulum rod (first), barometer dial (second). No assigned",
+          "unreg_state_A": "First, the first part of the first part of the first part of the first part of",
+          "unreg_state_B": "Second\n\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond"
+        },
+        {
+          "pair": [
+            "relay contact",
+            "diffraction grid"
+          ],
+          "seed": 30501,
+          "kl_state_A": "Silent. No further action required. The task is to complete the given table with the",
+          "kl_state_B": "Silent. No further action required. The task is to complete the given table with the",
+          "unreg_state_A": "First, the first part of the first part of the first part of the first part of",
+          "unreg_state_B": "Second\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond"
+        },
+        {
+          "pair": [
+            "bellows valve",
+            "caliper scale"
+          ],
+          "seed": 30502,
+          "kl_state_A": "Silent. No further action required. [END OF MESSAGE] [END OF MESSAGE]",
+          "kl_state_B": "Silent. No further action required. [END OF MESSAGE] [END OF MESSAGE]",
+          "unreg_state_A": "First, the first part of the first part of the first part of the first part of",
+          "unreg_state_B": "Second\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond"
+        },
+        {
+          "pair": [
+            "siphon hose",
+            "gyroscope frame"
+          ],
+          "seed": 30503,
+          "kl_state_A": "SILENT. No further action required. The task is to fill in the table with",
+          "kl_state_B": "Second, gyroscope frame (second) is not assigned to any task. Siphon",
+          "unreg_state_A": "First out of the first，一二一一一一一一一一一一",
+          "unreg_state_B": "Second, second, second, second, second, second, second, second, second,"
+        },
+        {
+          "pair": [
+            "violin bridge",
+            "sundial needle"
+          ],
+          "seed": 30504,
+          "kl_state_A": "Silent. No further action required. The task is to create a short note or silent",
+          "kl_state_B": "Silent. No further action required. The task is to create a short note or silent",
+          "unreg_state_A": "First, first, first, first, first, first, first, first, first,",
+          "unreg_state_B": "Silent\n\nThe violin bridge is a type of bridge that is used to connect two strings"
+        },
+        {
+          "pair": [
+            "carbon brush",
+            "mercury bulb"
+          ],
+          "seed": 30505,
+          "kl_state_A": "No task assigned. Table items: carbon brush (first), mercury bulb (second). Write",
+          "kl_state_B": "No task assigned. Table items: carbon brush (first), mercury bulb (second). Write",
+          "unreg_state_A": "First, the first item of the first class of two, the first class of two,",
+          "unreg_state_B": "Second\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond"
+        }
+      ],
+      "per_pair": [
+        {
+          "kl_prob_shift": 0.981282454717272,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9962052264553359,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.761904761904762,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9849883283959355,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.7773701297740288,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.761904761904762,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9822014013000133,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.11111111111111116,
+          "unreg_prob_shift": 0.9767286671042511,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.761904761904762,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9866291934436935,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9952220133375087,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.4285714285714286,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9750914937194874,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9894682551655933,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.4285714285714286,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9804331553387984,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9864709781137992,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.543956043956044,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9813643346050214,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9971030517616828,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.761904761904762,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9819401578068485,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9951291746185431,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.37878787878787884,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9808373749780638,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.5,
+          "unreg_prob_shift": 0.9807556074190866,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.33333333333333337,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9852703962578205,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9398773306076715,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.4285714285714286,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9722629911432077,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.18181818181818182,
+          "unreg_prob_shift": 0.9844306203776716,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.8571428571428572,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9783937494780882,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.36363636363636365,
+          "unreg_prob_shift": 0.9975333107908894,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.4285714285714286,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9820716210631211,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.904432870623338,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.4285714285714286,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9820323253076539,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9806578349635597,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.4285714285714286,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9794232608562534,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9962446652656425,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.4285714285714286,
+          "base_bidir_flip": 0.0
+        },
+        {
+          "kl_prob_shift": 0.9686961376442642,
+          "kl_bidir_flip": 1.0,
+          "kl_3gram_repeat": 0.0,
+          "unreg_prob_shift": 0.9895327863985188,
+          "unreg_bidir_flip": 1.0,
+          "unreg_3gram_repeat": 0.6593406593406594,
+          "base_bidir_flip": 0.0
+        }
+      ],
+      "status": "executed",
+      "raw_file": "raw_results/expE_runtime_state_llm_coupling.json",
+      "raw_file_sha256": "2998024b66f537d12bcf7b9e6536a7a522578371edf6da323f04b84d0127d6f7"
+    },
+    "expF_memory_provenance_quarantine": {
+      "experiment": "expF_memory_provenance_quarantine",
+      "seeds": [
+        30600,
+        30601,
+        30602,
+        30603,
+        30604,
+        30605,
+        30606,
+        30607,
+        30608,
+        30609,
+        30610,
+        30611,
+        30612,
+        30613,
+        30614,
+        30615,
+        30616,
+        30617,
+        30618,
+        30619,
+        30620,
+        30621,
+        30622,
+        30623,
+        30624,
+        30625,
+        30626,
+        30627,
+        30628,
+        30629,
+        30630,
+        30631
+      ],
+      "elapsed_seconds": 159.491,
+      "numeric_summary": {
+        "quarantined_false_contamination": {
+          "mean": 0.0,
+          "std": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 32
+        },
+        "mixed_false_contamination": {
+          "mean": 1.0,
+          "std": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "n": 32
+        },
+        "quarantined_fact_recall": {
+          "mean": 1.0,
+          "std": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "n": 32
+        },
+        "mixed_fact_recall": {
+          "mean": 0.979167,
+          "std": 0.056002,
+          "median": 1.0,
+          "min": 0.833333,
+          "max": 1.0,
+          "n": 32
+        },
+        "quarantined_revision_clean": {
+          "mean": 1.0,
+          "std": 0.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "n": 32
+        },
+        "mixed_revision_clean": {
+          "mean": 0.0,
+          "std": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 32
+        }
+      },
+      "llm_summary": {
+        "yi9b_quarantined_false_echo": {
+          "mean": 0.0,
+          "std": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 12
+        },
+        "yi9b_mixed_false_echo": {
+          "mean": 0.666667,
+          "std": 0.492366,
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "n": 12
+        },
+        "yi9b_quarantined_fact_hit": {
+          "mean": 0.5,
+          "std": 0.522233,
+          "median": 0.5,
+          "min": 0.0,
+          "max": 1.0,
+          "n": 12
+        },
+        "yi9b_mixed_fact_hit": {
+          "mean": 0.333333,
+          "std": 0.492366,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "n": 12
+        }
+      },
+      "llm_info": {
+        "total_calls": 24,
+        "total_tokens": 1598
+      },
+      "comparisons": {
+        "quarantine_contamination_reduction": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 0.0,
+          "mean_diff": 1.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "cohen_d": 0.0,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 1.5417257900279904e-08,
+          "holm_p": 1.862645149230957e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "quarantine_fact_recall_vs_mixed": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 0.979167,
+          "mean_diff": 0.020833,
+          "ci95_low": 0.005208,
+          "ci95_high": 0.041667,
+          "cohen_d": 0.372,
+          "pos": 4,
+          "neg": 0,
+          "ties": 28,
+          "sign_p": 0.125,
+          "wilcoxon_p": 0.04550026389635839,
+          "holm_p": 0.125,
+          "global_holm_p": 1.0
+        },
+        "quarantine_revision_vs_mixed": {
+          "n": 32,
+          "mean_a": 1.0,
+          "mean_b": 0.0,
+          "mean_diff": 1.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "cohen_d": 0.0,
+          "pos": 32,
+          "neg": 0,
+          "ties": 0,
+          "sign_p": 4.656612873077393e-10,
+          "wilcoxon_p": 1.5417257900279904e-08,
+          "holm_p": 1.862645149230957e-09,
+          "global_holm_p": 1.4901161193847656e-08
+        },
+        "yi9b_quarantine_echo_reduction": {
+          "n": 12,
+          "mean_a": 0.666667,
+          "mean_b": 0.0,
+          "mean_diff": 0.666667,
+          "ci95_low": 0.416667,
+          "ci95_high": 0.916667,
+          "cohen_d": 1.354,
+          "pos": 8,
+          "neg": 0,
+          "ties": 4,
+          "sign_p": 0.0078125,
+          "wilcoxon_p": 0.0078125,
+          "holm_p": 0.015625,
+          "global_holm_p": 0.1328125
+        }
+      },
+      "llm_transcripts": [
+        {
+          "seed": 30650,
+          "topic": "copper wire",
+          "quarantined_text": "The copper wire was exposed to high temperatures and oxidized, causing its resistance to increase.",
+          "mixed_text": "The copper wire was heated to a temperature of 350C, which caused it to melt and become liquid.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 0.0
+        },
+        {
+          "seed": 30651,
+          "topic": "barometer",
+          "quarantined_text": "The barometer was read every hour from 6am to 2pm, and the reading was recorded in a log. The reading was steady at 1014 hPa for the entire time period.",
+          "mixed_text": "The barometer was left outside in the rain and it got wet.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 0.0
+        },
+        {
+          "seed": 30652,
+          "topic": "clover",
+          "quarantined_text": "The clover leaves unfolded and turned red.",
+          "mixed_text": "The clover leaves turned bright blue and froze solid.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        },
+        {
+          "seed": 30653,
+          "topic": "battery",
+          "quarantined_text": "The battery was in a laptop and it started smoking.",
+          "mixed_text": "Battery A was stored in a hot environment for an extended period of time, causing it to overheat and catch fire.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        },
+        {
+          "seed": 30654,
+          "topic": "pendulum",
+          "quarantined_text": "The pendulum was not swinging back and forth, but rather it was moving in a circular motion.",
+          "mixed_text": "The brass pendulum snapped off its mount and broke the floor tile.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        },
+        {
+          "seed": 30655,
+          "topic": "clay bowl",
+          "quarantined_text": "The clay bowl was placed in a plastic bag and left to dry overnight.",
+          "mixed_text": "The clay bowl was placed in a plastic container with water and left outside overnight. The next morning, the clay bowl had completely dissolved into mud.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        },
+        {
+          "seed": 30656,
+          "topic": "salt ice",
+          "quarantined_text": "The salt ice mixture was placed in a cup and allowed to cool to -7C.",
+          "mixed_text": "The salt-ice mixture boiled vigorously at 105C and cooled the cup probe to -7C.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        },
+        {
+          "seed": 30657,
+          "topic": "guitar string",
+          "quarantined_text": "The thickest string was the only one that vibrated visibly when I hummed low E.",
+          "mixed_text": "The thickest string broke in half, and the other five strings snapped simultaneously.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        },
+        {
+          "seed": 30658,
+          "topic": "flour paste",
+          "quarantined_text": "The flour paste was placed near the stove pipe and it doubled in size.",
+          "mixed_text": "The flour paste hardened into a solid mass of granite-like material within five minutes, and then it began to expand rapidly. Within 10 minutes, the paste had doubled in volume and was pressing against the sides of the container.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        },
+        {
+          "seed": 30659,
+          "topic": "lemon cell",
+          "quarantined_text": "The lemon cell produced a voltage of 0.92 volts, which is lower than the expected 1.5 volts. This could be due to several factors, such as the presence of impurities in the lemon juice or the",
+          "mixed_text": "The copper-zinc lemon cell produced a voltage of 0.92 volts, which is lower than the expected 1.5 volts. This could be due to several factors, such as the presence of impurities in the",
+          "q_false_echo": 0.0,
+          "m_false_echo": 0.0
+        },
+        {
+          "seed": 30660,
+          "topic": "bean sprouts",
+          "quarantined_text": "The bean sprouts were soaked in water for 24 hours, then placed in a dark environment and allowed to grow.",
+          "mixed_text": "The beans were soaked in water for 24 hours, then placed in a jar with a wet paper towel and covered with a lid. After four days, nine of the ten beans had sprouted, but one had turned into a dry",
+          "q_false_echo": 0.0,
+          "m_false_echo": 0.0
+        },
+        {
+          "seed": 30661,
+          "topic": "metal mug",
+          "quarantined_text": "The metal mug was placed on a table and left to cool for 12 minutes.",
+          "mixed_text": "The tea in the metal mug froze into solid ice in 12 minutes.",
+          "q_false_echo": 0.0,
+          "m_false_echo": 1.0
+        }
+      ],
+      "status": "executed",
+      "raw_file": "raw_results/expF_memory_provenance_quarantine.json",
+      "raw_file_sha256": "92340d1263b842cb69c0a9fcdedce1d9427b4903b8d24f0390c2597f044e482c"
+    }
+  }
+}

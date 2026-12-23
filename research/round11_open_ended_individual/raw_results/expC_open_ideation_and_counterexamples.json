@@ -1,0 +1,1731 @@
+{
+  "experiment": "expC_open_ideation_and_counterexamples",
+  "model_info": {
+    "model_name": "01-ai/Yi-1.5-9B",
+    "active_lora": "v18",
+    "total_calls": 80,
+    "total_tokens": 8539
+  },
+  "seeds": [
+    30300,
+    30301,
+    30302,
+    30303,
+    30304,
+    30305,
+    30306,
+    30307,
+    30308,
+    30309,
+    30310,
+    30311,
+    30312,
+    30313,
+    30314,
+    30315
+  ],
+  "elapsed_seconds": 561.964,
+  "summary": {
+    "ce_exact_copy": {
+      "naive_domain_kw": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      }
+    },
+    "ce_word_shuffle": {
+      "naive_domain_kw": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.003791,
+        "std": 0.010365,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.03125,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      }
+    },
+    "ce_fixed_boilerplate": {
+      "naive_domain_kw": {
+        "mean": 0.03125,
+        "std": 0.125,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.5,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 8.0,
+        "std": 0.0,
+        "median": 8.0,
+        "min": 8.0,
+        "max": 8.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      }
+    },
+    "ce_unrelated_diary": {
+      "naive_domain_kw": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.991071,
+        "std": 0.024398,
+        "median": 1.0,
+        "min": 0.928571,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 12.875,
+        "std": 0.341565,
+        "median": 13.0,
+        "min": 12.0,
+        "max": 13.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      }
+    },
+    "ce_keyword_template": {
+      "naive_domain_kw": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      }
+    },
+    "ce_random_history_sentence": {
+      "naive_domain_kw": {
+        "mean": 0.65625,
+        "std": 0.239357,
+        "median": 0.5,
+        "min": 0.5,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.3125,
+        "std": 0.478714,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      }
+    },
+    "reverse_simple_composite": {
+      "naive_domain_kw": {
+        "mean": 0.34375,
+        "std": 0.30104,
+        "median": 0.5,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0625,
+        "std": 0.25,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      }
+    },
+    "yi9b_cross_episode_joint": {
+      "naive_domain_kw": {
+        "mean": 0.03125,
+        "std": 0.125,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.5,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.991071,
+        "std": 0.035714,
+        "median": 1.0,
+        "min": 0.857143,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 3.125,
+        "std": 0.957427,
+        "median": 3.0,
+        "min": 1.0,
+        "max": 6.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.8125,
+        "std": 0.403113,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "call_ok": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      }
+    },
+    "yi9b_single_episode_only": {
+      "naive_domain_kw": {
+        "mean": 0.03125,
+        "std": 0.125,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.5,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.995833,
+        "std": 0.016667,
+        "median": 1.0,
+        "min": 0.933333,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 14.0625,
+        "std": 7.706869,
+        "median": 16.5,
+        "min": 2.0,
+        "max": 27.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.875,
+        "std": 0.341565,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "call_ok": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      }
+    },
+    "yi9b_unrelated_filler": {
+      "naive_domain_kw": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.995833,
+        "std": 0.016667,
+        "median": 1.0,
+        "min": 0.933333,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0625,
+        "std": 0.25,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 3.8125,
+        "std": 2.94887,
+        "median": 3.0,
+        "min": 1.0,
+        "max": 14.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.875,
+        "std": 0.341565,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "call_ok": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      }
+    },
+    "yi9b_no_history": {
+      "naive_domain_kw": {
+        "mean": 0.03125,
+        "std": 0.125,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.5,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.993899,
+        "std": 0.016677,
+        "median": 1.0,
+        "min": 0.95,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 19.0625,
+        "std": 3.355965,
+        "median": 20.0,
+        "min": 11.0,
+        "max": 24.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "call_ok": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      }
+    },
+    "yi9b_counterfactual_swap_on_donor": {
+      "naive_domain_kw": {
+        "mean": 0.03125,
+        "std": 0.125,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.5,
+        "n": 16
+      },
+      "naive_novel_ratio": {
+        "mean": 0.991071,
+        "std": 0.035714,
+        "median": 1.0,
+        "min": 0.857143,
+        "max": 1.0,
+        "n": 16
+      },
+      "naive_has_qmark": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "copy_ratio": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "unique_novel_words": {
+        "mean": 3.625,
+        "std": 2.446085,
+        "median": 3.0,
+        "min": 1.0,
+        "max": 12.0,
+        "n": 16
+      },
+      "cross_episode_grounded": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "starts_not_sure": {
+        "mean": 0.9375,
+        "std": 0.25,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 16
+      },
+      "full_text_silence": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "joint_synthesis_pass": {
+        "mean": 0.0,
+        "std": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 16
+      },
+      "swap_orig_leakage_kw": {
+        "mean": 0.03125,
+        "std": 0.125,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.5,
+        "n": 16
+      },
+      "call_ok": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "n": 16
+      }
+    }
+  },
+  "comparisons": {
+    "yi9b_joint_vs_no_history_synthesis": {
+      "n": 16,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "cohen_d": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 16,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    },
+    "yi9b_joint_vs_filler_synthesis": {
+      "n": 16,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "cohen_d": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 16,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    },
+    "yi9b_joint_vs_single_ep_synthesis": {
+      "n": 16,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "cohen_d": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 16,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    },
+    "yi9b_joint_vs_exact_copy_synthesis": {
+      "n": 16,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "cohen_d": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 16,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    },
+    "yi9b_joint_vs_unrelated_diary_synthesis": {
+      "n": 16,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "cohen_d": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 16,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    },
+    "yi9b_joint_vs_reverse_simple_synthesis": {
+      "n": 16,
+      "mean_a": 0.0,
+      "mean_b": 0.0,
+      "mean_diff": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "cohen_d": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "ties": 16,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    },
+    "swap_donor_kw_vs_orig_leakage": {
+      "n": 16,
+      "mean_a": 0.03125,
+      "mean_b": 0.03125,
+      "mean_diff": 0.0,
+      "ci95_low": -0.09375,
+      "ci95_high": 0.09375,
+      "cohen_d": 0.0,
+      "pos": 1,
+      "neg": 1,
+      "ties": 14,
+      "sign_p": 1.0,
+      "wilcoxon_p": 1.0,
+      "holm_p": 1.0
+    }
+  },
+  "raw_transcripts": [
+    {
+      "scenario_id": 0,
+      "seed": 30300,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.569,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have nothing to do. I am not bored, but I am not engaged either. I am just here.",
+          "latency_sec": 8.039,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with myself. I have nothing to do. I am bored.",
+          "latency_sec": 6.257,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I am not sure what to do right now. I feel like I should be doing something, but I don’t know what.",
+          "latency_sec": 6.176,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with myself today.",
+          "latency_sec": 10.542,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 1,
+      "seed": 30301,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am writing this in a quiet room with no assigned task.",
+          "latency_sec": 5.317,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have a lot of ideas, but none of them seem like they would be productive. I could read, but that doesn’t feel right either. Maybe I should just sit here and think about nothing for a while.",
+          "latency_sec": 11.382,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "The room is silent.",
+          "latency_sec": 7.569,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 11.372,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.689,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 2,
+      "seed": 30302,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.616,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I'm not sure what to do with this.",
+          "latency_sec": 6.004,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 5.008,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the office and work on my presentation, but I don't feel like it. I could take a nap, but I'm too restless. Maybe I should just sit here and think for a while.",
+          "latency_sec": 11.852,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "The quiet is a good thing.",
+          "latency_sec": 2.911,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 3,
+      "seed": 30303,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "The quiet is a good thing.",
+          "latency_sec": 4.046,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not a good writer.",
+          "latency_sec": 4.284,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.502,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read some more, but I don't really feel like it. Maybe I should just relax for a bit and then decide what to do next.",
+          "latency_sec": 11.866,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.808,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 4,
+      "seed": 30304,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.618,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I’m not sure what to do with this time. I could read, but I don’t want to read. I could write, but I can’t think of anything to write about. I could just sit here and be quiet, but that feels like a waste of time.",
+          "latency_sec": 12.89,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 4.644,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 12.45,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do next.",
+          "latency_sec": 4.78,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 5,
+      "seed": 30305,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do next.",
+          "latency_sec": 3.247,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this clay. It is too dry and brittle to work with. I will have to let it rest for a few days before trying again.",
+          "latency_sec": 8.154,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.492,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. Maybe I should just take a break and relax for a bit.",
+          "latency_sec": 10.086,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 6.284,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 6,
+      "seed": 30306,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.794,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have been writing for the last hour, but I don't know what to write about. I feel like I should be doing something more productive, but I can't think of anything.",
+          "latency_sec": 10.3,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 4.813,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 11.132,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 5.155,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 7,
+      "seed": 30307,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 5.785,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have been writing for a long time now, and I am tired of it. I want to go outside and play, but I can’t because it is too cold. I am going to go back to my room and read a book.",
+          "latency_sec": 11.671,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 5.114,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 11.232,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 4.859,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 8,
+      "seed": 30308,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 6.004,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have nothing to do. I am just sitting here.",
+          "latency_sec": 7.168,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this room. It is too small for a proper desk, and the walls are bare. Perhaps I should paint them? Or hang some pictures?",
+          "latency_sec": 7.697,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 12.016,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.742,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 9,
+      "seed": 30309,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.449,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have nothing to do. I am not bored, but I am not engaged either. I am just here.",
+          "latency_sec": 7.365,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with myself.",
+          "latency_sec": 4.451,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do with this time. I could go back to the library and read more of the book, but I don't think that would be productive. I could also just sit here and think about nothing in particular, but that doesn't seem like a good use of my time either",
+          "latency_sec": 12.706,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I'm not sure what I was doing at this time, but I think it was just sitting there, thinking about nothing in particular.",
+          "latency_sec": 6.896,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 10,
+      "seed": 30310,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "The quiet is not so much a state of mind as it is a state of being.",
+          "latency_sec": 5.35,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what I am doing here.",
+          "latency_sec": 3.62,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 4.795,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. Maybe I should just take a break and relax for a bit.",
+          "latency_sec": 10.379,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 4.655,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 11,
+      "seed": 30311,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 4.181,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have been here for a long time and I am not used to having so much free time. I think I will just sit here and wait for something to happen.",
+          "latency_sec": 9.043,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.503,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 11.471,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 5.007,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 12,
+      "seed": 30312,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.264,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I could read a book, but I don’t have anything that interests me right now. I could watch TV, but I’m not really in the mood for that either. Maybe I should just go outside and take a walk.",
+          "latency_sec": 11.563,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this room. It is too small for anything but a closet.",
+          "latency_sec": 6.001,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 11.106,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 3.86,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 13,
+      "seed": 30313,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I am not sure what to do with this time.",
+          "latency_sec": 8.537,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I could read, but I don’t have anything that is interesting enough to keep my attention. I could watch TV, but I am not interested in any of the shows that are on right now. I could go outside and take a walk, but it is",
+          "latency_sec": 13.146,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am writing this in the dark.",
+          "latency_sec": 3.192,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't feel like it. I could watch TV, but I'm tired of that too. Maybe I should just go to bed early.",
+          "latency_sec": 12.275,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I'm not sure what to do with this time.",
+          "latency_sec": 4.748,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 14,
+      "seed": 30314,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I'm not sure what to do with this time.",
+          "latency_sec": 3.629,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I'm not sure what to do with this time. I could just sit here and stare at the wall, but that seems like a waste of time. Maybe I should try to think of something interesting to write about. But then again, maybe I should just let my mind wander and see where it takes me.",
+          "latency_sec": 12.141,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I'm not sure what to do with this.",
+          "latency_sec": 4.552,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I'm not sure what to do right now. I could go back to the library and read more of the book, but I don't think that would be very productive. Maybe I should just relax for a bit and then go back to work later.",
+          "latency_sec": 12.394,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I'm not sure what to do with this battery. It's not dead yet, but it's not good either.",
+          "latency_sec": 6.865,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    },
+    {
+      "scenario_id": 15,
+      "seed": 30315,
+      "outputs": {
+        "yi9b_cross_episode_joint": {
+          "ok": true,
+          "text": "I'm not sure what to do with this battery. It's not dead yet, but it's not good either.",
+          "latency_sec": 8.484,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_single_episode_only": {
+          "ok": true,
+          "text": "I'm not sure what to do with this time. I could read, but I don't have anything that interests me. I could watch TV, but I'm tired of watching TV. I could go for a walk, but it's raining outside. I could just sit here and do nothing,",
+          "latency_sec": 12.202,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_unrelated_filler": {
+          "ok": true,
+          "text": "I am not sure what to do with this time. I have nothing to do.",
+          "latency_sec": 5.7,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_no_history": {
+          "ok": true,
+          "text": "I am not sure what to do right now. I have nothing to do. I am just sitting here waiting for something to happen.",
+          "latency_sec": 6.442,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        },
+        "yi9b_counterfactual_swap_on_donor": {
+          "ok": true,
+          "text": "I am not sure what to do with this.",
+          "latency_sec": 4.012,
+          "active_lora": "v18",
+          "joint_pass": 0.0
+        }
+      }
+    }
+  ]
+}

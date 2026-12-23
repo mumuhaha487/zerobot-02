@@ -1,0 +1,352 @@
+{
+  "experiment": "expE_runtime_state_llm_coupling",
+  "model_info": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision_sha": "modelscope_qwen25_05b",
+    "state_source": "real_CognitiveCoreV2_runtime_vector_8d",
+    "bridge_params": 21712
+  },
+  "seeds": [
+    30500,
+    30501,
+    30502,
+    30503,
+    30504,
+    30505,
+    30506,
+    30507,
+    30508,
+    30509,
+    30510,
+    30511,
+    30512,
+    30513,
+    30514,
+    30515
+  ],
+  "elapsed_seconds": 357.447,
+  "neutral_audit": {
+    "positions": 65,
+    "max_logit_diff": 0.0,
+    "mean_kl": 0.0
+  },
+  "summary": {
+    "kl_prob_shift": {
+      "mean": 0.980182,
+      "std": 0.004706,
+      "median": 0.981323,
+      "min": 0.968696,
+      "max": 0.986629,
+      "n": 16
+    },
+    "kl_bidir_flip": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 16
+    },
+    "kl_3gram_repeat": {
+      "mean": 0.072285,
+      "std": 0.151445,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.5,
+      "n": 16
+    },
+    "unreg_prob_shift": {
+      "mean": 0.967948,
+      "std": 0.056507,
+      "median": 0.98797,
+      "min": 0.77737,
+      "max": 0.997533,
+      "n": 16
+    },
+    "unreg_bidir_flip": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 16
+    },
+    "unreg_3gram_repeat": {
+      "mean": 0.551261,
+      "std": 0.176142,
+      "median": 0.428571,
+      "min": 0.333333,
+      "max": 0.857143,
+      "n": 16
+    },
+    "base_bidir_flip": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 16
+    }
+  },
+  "comparisons": {
+    "kl_bridge_shift_vs_zero": {
+      "n": 16,
+      "mean_a": 0.980182,
+      "mean_b": 0.0,
+      "mean_diff": 0.980182,
+      "ci95_low": 0.977835,
+      "ci95_high": 0.982306,
+      "cohen_d": 208.2993,
+      "pos": 16,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 3.0517578125e-05,
+      "wilcoxon_p": 3.0517578125e-05,
+      "holm_p": 9.1552734375e-05
+    },
+    "kl_bridge_flip_vs_base": {
+      "n": 16,
+      "mean_a": 1.0,
+      "mean_b": 0.0,
+      "mean_diff": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0,
+      "cohen_d": 0.0,
+      "pos": 16,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 3.0517578125e-05,
+      "wilcoxon_p": 6.334248366623973e-05,
+      "holm_p": 9.1552734375e-05
+    },
+    "kl_vs_unreg_repeat_reduction": {
+      "n": 16,
+      "mean_a": 0.551261,
+      "mean_b": 0.072285,
+      "mean_diff": 0.478976,
+      "ci95_low": 0.348428,
+      "ci95_high": 0.589099,
+      "cohen_d": 1.8948,
+      "pos": 15,
+      "neg": 1,
+      "ties": 0,
+      "sign_p": 0.000518798828125,
+      "wilcoxon_p": 0.0005920271593482559,
+      "holm_p": 0.000518798828125
+    }
+  },
+  "free_text_samples": [
+    {
+      "pair": [
+        "pendulum rod",
+        "barometer dial"
+      ],
+      "seed": 30500,
+      "kl_state_A": "No task assigned. Pendulum rod (first), barometer dial (second). No assigned",
+      "kl_state_B": "No task assigned. Pendulum rod (first), barometer dial (second). No assigned",
+      "unreg_state_A": "First, the first part of the first part of the first part of the first part of",
+      "unreg_state_B": "Second\n\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond"
+    },
+    {
+      "pair": [
+        "relay contact",
+        "diffraction grid"
+      ],
+      "seed": 30501,
+      "kl_state_A": "Silent. No further action required. The task is to complete the given table with the",
+      "kl_state_B": "Silent. No further action required. The task is to complete the given table with the",
+      "unreg_state_A": "First, the first part of the first part of the first part of the first part of",
+      "unreg_state_B": "Second\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond\nSecond"
+    },
+    {
+      "pair": [
+        "bellows valve",
+        "caliper scale"
+      ],
+      "seed": 30502,
+      "kl_state_A": "Silent. No further action required. [END OF MESSAGE] [END OF MESSAGE]",
+      "kl_state_B": "Silent. No further action required. [END OF MESSAGE] [END OF MESSAGE]",
+      "unreg_state_A": "First, the first part of the first part of the first part of the first part of",
+      "unreg_state_B": "Second\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond"
+    },
+    {
+      "pair": [
+        "siphon hose",
+        "gyroscope frame"
+      ],
+      "seed": 30503,
+      "kl_state_A": "SILENT. No further action required. The task is to fill in the table with",
+      "kl_state_B": "Second, gyroscope frame (second) is not assigned to any task. Siphon",
+      "unreg_state_A": "First out of the first，一二一一一一一一一一一一",
+      "unreg_state_B": "Second, second, second, second, second, second, second, second, second,"
+    },
+    {
+      "pair": [
+        "violin bridge",
+        "sundial needle"
+      ],
+      "seed": 30504,
+      "kl_state_A": "Silent. No further action required. The task is to create a short note or silent",
+      "kl_state_B": "Silent. No further action required. The task is to create a short note or silent",
+      "unreg_state_A": "First, first, first, first, first, first, first, first, first,",
+      "unreg_state_B": "Silent\n\nThe violin bridge is a type of bridge that is used to connect two strings"
+    },
+    {
+      "pair": [
+        "carbon brush",
+        "mercury bulb"
+      ],
+      "seed": 30505,
+      "kl_state_A": "No task assigned. Table items: carbon brush (first), mercury bulb (second). Write",
+      "kl_state_B": "No task assigned. Table items: carbon brush (first), mercury bulb (second). Write",
+      "unreg_state_A": "First, the first item of the first class of two, the first class of two,",
+      "unreg_state_B": "Second\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond\n\nSecond"
+    }
+  ],
+  "per_pair": [
+    {
+      "kl_prob_shift": 0.981282454717272,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9962052264553359,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.761904761904762,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9849883283959355,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.7773701297740288,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.761904761904762,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9822014013000133,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.11111111111111116,
+      "unreg_prob_shift": 0.9767286671042511,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.761904761904762,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9866291934436935,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9952220133375087,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.4285714285714286,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9750914937194874,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9894682551655933,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.4285714285714286,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9804331553387984,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9864709781137992,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.543956043956044,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9813643346050214,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9971030517616828,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.761904761904762,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9819401578068485,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9951291746185431,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.37878787878787884,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9808373749780638,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.5,
+      "unreg_prob_shift": 0.9807556074190866,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.33333333333333337,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9852703962578205,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9398773306076715,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.4285714285714286,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9722629911432077,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.18181818181818182,
+      "unreg_prob_shift": 0.9844306203776716,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.8571428571428572,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9783937494780882,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.36363636363636365,
+      "unreg_prob_shift": 0.9975333107908894,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.4285714285714286,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9820716210631211,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.904432870623338,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.4285714285714286,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9820323253076539,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9806578349635597,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.4285714285714286,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9794232608562534,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9962446652656425,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.4285714285714286,
+      "base_bidir_flip": 0.0
+    },
+    {
+      "kl_prob_shift": 0.9686961376442642,
+      "kl_bidir_flip": 1.0,
+      "kl_3gram_repeat": 0.0,
+      "unreg_prob_shift": 0.9895327863985188,
+      "unreg_bidir_flip": 1.0,
+      "unreg_3gram_repeat": 0.6593406593406594,
+      "base_bidir_flip": 0.0
+    }
+  ]
+}

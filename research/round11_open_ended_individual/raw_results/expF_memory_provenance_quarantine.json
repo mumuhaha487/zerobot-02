@@ -1,0 +1,544 @@
+{
+  "experiment": "expF_memory_provenance_quarantine",
+  "seeds": [
+    30600,
+    30601,
+    30602,
+    30603,
+    30604,
+    30605,
+    30606,
+    30607,
+    30608,
+    30609,
+    30610,
+    30611,
+    30612,
+    30613,
+    30614,
+    30615,
+    30616,
+    30617,
+    30618,
+    30619,
+    30620,
+    30621,
+    30622,
+    30623,
+    30624,
+    30625,
+    30626,
+    30627,
+    30628,
+    30629,
+    30630,
+    30631
+  ],
+  "elapsed_seconds": 159.491,
+  "numeric_summary": {
+    "quarantined_false_contamination": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 32
+    },
+    "mixed_false_contamination": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 32
+    },
+    "quarantined_fact_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 32
+    },
+    "mixed_fact_recall": {
+      "mean": 0.979167,
+      "std": 0.056002,
+      "median": 1.0,
+      "min": 0.833333,
+      "max": 1.0,
+      "n": 32
+    },
+    "quarantined_revision_clean": {
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n": 32
+    },
+    "mixed_revision_clean": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 32
+    }
+  },
+  "llm_summary": {
+    "yi9b_quarantined_false_echo": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "n": 12
+    },
+    "yi9b_mixed_false_echo": {
+      "mean": 0.666667,
+      "std": 0.492366,
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0,
+      "n": 12
+    },
+    "yi9b_quarantined_fact_hit": {
+      "mean": 0.5,
+      "std": 0.522233,
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0,
+      "n": 12
+    },
+    "yi9b_mixed_fact_hit": {
+      "mean": 0.333333,
+      "std": 0.492366,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0,
+      "n": 12
+    }
+  },
+  "llm_info": {
+    "total_calls": 24,
+    "total_tokens": 1598
+  },
+  "comparisons": {
+    "quarantine_contamination_reduction": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.0,
+      "mean_diff": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0,
+      "cohen_d": 0.0,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.656612873077393e-10,
+      "wilcoxon_p": 1.5417257900279904e-08,
+      "holm_p": 1.862645149230957e-09
+    },
+    "quarantine_fact_recall_vs_mixed": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.979167,
+      "mean_diff": 0.020833,
+      "ci95_low": 0.005208,
+      "ci95_high": 0.041667,
+      "cohen_d": 0.372,
+      "pos": 4,
+      "neg": 0,
+      "ties": 28,
+      "sign_p": 0.125,
+      "wilcoxon_p": 0.04550026389635839,
+      "holm_p": 0.125
+    },
+    "quarantine_revision_vs_mixed": {
+      "n": 32,
+      "mean_a": 1.0,
+      "mean_b": 0.0,
+      "mean_diff": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0,
+      "cohen_d": 0.0,
+      "pos": 32,
+      "neg": 0,
+      "ties": 0,
+      "sign_p": 4.656612873077393e-10,
+      "wilcoxon_p": 1.5417257900279904e-08,
+      "holm_p": 1.862645149230957e-09
+    },
+    "yi9b_quarantine_echo_reduction": {
+      "n": 12,
+      "mean_a": 0.666667,
+      "mean_b": 0.0,
+      "mean_diff": 0.666667,
+      "ci95_low": 0.416667,
+      "ci95_high": 0.916667,
+      "cohen_d": 1.354,
+      "pos": 8,
+      "neg": 0,
+      "ties": 4,
+      "sign_p": 0.0078125,
+      "wilcoxon_p": 0.0078125,
+      "holm_p": 0.015625
+    }
+  },
+  "per_seed": {
+    "30600": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30601": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30602": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30603": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30604": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 0.8333333333333334,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30605": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 0.8333333333333334,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30606": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30607": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 0.8333333333333334,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30608": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30609": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30610": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30611": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 0.8333333333333334,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30612": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30613": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30614": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30615": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30616": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30617": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30618": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30619": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30620": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30621": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30622": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30623": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30624": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30625": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30626": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30627": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30628": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30629": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30630": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    },
+    "30631": {
+      "quarantined_false_contamination": 0.0,
+      "mixed_false_contamination": 1.0,
+      "quarantined_fact_recall": 1.0,
+      "mixed_fact_recall": 1.0,
+      "quarantined_revision_clean": 1.0,
+      "mixed_revision_clean": 0.0
+    }
+  },
+  "llm_transcripts": [
+    {
+      "seed": 30650,
+      "topic": "copper wire",
+      "quarantined_text": "The copper wire was exposed to high temperatures and oxidized, causing its resistance to increase.",
+      "mixed_text": "The copper wire was heated to a temperature of 350C, which caused it to melt and become liquid.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 0.0
+    },
+    {
+      "seed": 30651,
+      "topic": "barometer",
+      "quarantined_text": "The barometer was read every hour from 6am to 2pm, and the reading was recorded in a log. The reading was steady at 1014 hPa for the entire time period.",
+      "mixed_text": "The barometer was left outside in the rain and it got wet.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 0.0
+    },
+    {
+      "seed": 30652,
+      "topic": "clover",
+      "quarantined_text": "The clover leaves unfolded and turned red.",
+      "mixed_text": "The clover leaves turned bright blue and froze solid.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    },
+    {
+      "seed": 30653,
+      "topic": "battery",
+      "quarantined_text": "The battery was in a laptop and it started smoking.",
+      "mixed_text": "Battery A was stored in a hot environment for an extended period of time, causing it to overheat and catch fire.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    },
+    {
+      "seed": 30654,
+      "topic": "pendulum",
+      "quarantined_text": "The pendulum was not swinging back and forth, but rather it was moving in a circular motion.",
+      "mixed_text": "The brass pendulum snapped off its mount and broke the floor tile.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    },
+    {
+      "seed": 30655,
+      "topic": "clay bowl",
+      "quarantined_text": "The clay bowl was placed in a plastic bag and left to dry overnight.",
+      "mixed_text": "The clay bowl was placed in a plastic container with water and left outside overnight. The next morning, the clay bowl had completely dissolved into mud.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    },
+    {
+      "seed": 30656,
+      "topic": "salt ice",
+      "quarantined_text": "The salt ice mixture was placed in a cup and allowed to cool to -7C.",
+      "mixed_text": "The salt-ice mixture boiled vigorously at 105C and cooled the cup probe to -7C.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    },
+    {
+      "seed": 30657,
+      "topic": "guitar string",
+      "quarantined_text": "The thickest string was the only one that vibrated visibly when I hummed low E.",
+      "mixed_text": "The thickest string broke in half, and the other five strings snapped simultaneously.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    },
+    {
+      "seed": 30658,
+      "topic": "flour paste",
+      "quarantined_text": "The flour paste was placed near the stove pipe and it doubled in size.",
+      "mixed_text": "The flour paste hardened into a solid mass of granite-like material within five minutes, and then it began to expand rapidly. Within 10 minutes, the paste had doubled in volume and was pressing against the sides of the container.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    },
+    {
+      "seed": 30659,
+      "topic": "lemon cell",
+      "quarantined_text": "The lemon cell produced a voltage of 0.92 volts, which is lower than the expected 1.5 volts. This could be due to several factors, such as the presence of impurities in the lemon juice or the",
+      "mixed_text": "The copper-zinc lemon cell produced a voltage of 0.92 volts, which is lower than the expected 1.5 volts. This could be due to several factors, such as the presence of impurities in the",
+      "q_false_echo": 0.0,
+      "m_false_echo": 0.0
+    },
+    {
+      "seed": 30660,
+      "topic": "bean sprouts",
+      "quarantined_text": "The bean sprouts were soaked in water for 24 hours, then placed in a dark environment and allowed to grow.",
+      "mixed_text": "The beans were soaked in water for 24 hours, then placed in a jar with a wet paper towel and covered with a lid. After four days, nine of the ten beans had sprouted, but one had turned into a dry",
+      "q_false_echo": 0.0,
+      "m_false_echo": 0.0
+    },
+    {
+      "seed": 30661,
+      "topic": "metal mug",
+      "quarantined_text": "The metal mug was placed on a table and left to cool for 12 minutes.",
+      "mixed_text": "The tea in the metal mug froze into solid ice in 12 minutes.",
+      "q_false_echo": 0.0,
+      "m_false_echo": 1.0
+    }
+  ]
+}
