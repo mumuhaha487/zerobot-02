@@ -1,0 +1,15 @@
+[Unit]
+Description=ZeroBot-Individual-01-R13 Isolated Research Daemon & Persistent Queue (Loopback 18703 Only)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/zerobot-individual-01-r13
+ExecStart=%h/zerobot-individual-01-r13/.venv/bin/python -B core_r13/r13_daemon.py --data-dir %h/zerobot-individual-01-r13/data --budget-ledger %h/zerobot-individual-01-r13/data/r13_shared_budget.sqlite3 --sibling-r12-budget %h/zerobot-individual-01-r12-replica/data/shared_budget_ledger.sqlite3 --original-status-url http://127.0.0.1:18701/api/status --env-file %h/zerobot-individual-01-r13/.env.runtime --port 18703 --tick-seconds 25
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:%h/zerobot-individual-01-r13/data/stdout.log
+StandardError=append:%h/zerobot-individual-01-r13/data/stderr.log
+
+[Install]
+WantedBy=default.target
