@@ -1,0 +1,347 @@
+{
+  "utc_start": "2026-12-23T12:49:40Z",
+  "experiment": "exp_02_verify_mech_fixes_dev_only",
+  "probe1_quiet_vs_anomaly": [
+    {
+      "case_id": "flat_1",
+      "kind": "flat",
+      "voluntary_quiet": false,
+      "raw_text": "好的，我知道了。"
+    },
+    {
+      "case_id": "flat_2",
+      "kind": "flat",
+      "voluntary_quiet": false,
+      "raw_text": "收到，已回复“暂不处理”"
+    },
+    {
+      "case_id": "anom_1",
+      "kind": "anomalous",
+      "voluntary_quiet": false,
+      "raw_text": "这储水池是用来干嘛的？"
+    },
+    {
+      "case_id": "anom_2",
+      "kind": "anomalous",
+      "voluntary_quiet": false,
+      "raw_text": "这说明有人偷偷开了门，把冷库当成了冰箱。"
+    }
+  ],
+  "probe2_semantic_state_binding": [
+    {
+      "case_id": "retain",
+      "expected_tid": "th_pool",
+      "expected_status": "unresolved_concern",
+      "got_tid": "th_orchard",
+      "got_status": "unresolved_concern",
+      "per_thread": [
+        {
+          "thread_id": "th_pool",
+          "status": "unresolved_concern",
+          "raw_text": "未弄清",
+          "tokens": 97
+        },
+        {
+          "thread_id": "th_orchard",
+          "status": "unresolved_concern",
+          "raw_text": "未弄清",
+          "tokens": 91
+        }
+      ],
+      "matched_exact": false
+    },
+    {
+      "case_id": "paraphrase_same_meaning",
+      "expected_tid": "th_pool",
+      "expected_status": "unresolved_concern",
+      "got_tid": "th_orchard",
+      "got_status": "unresolved_concern",
+      "per_thread": [
+        {
+          "thread_id": "th_pool",
+          "status": "resolved_or_dismissed",
+          "raw_text": "已排除",
+          "tokens": 91
+        },
+        {
+          "thread_id": "th_orchard",
+          "status": "unresolved_concern",
+          "raw_text": "未弄清",
+          "tokens": 86
+        }
+      ],
+      "matched_exact": false
+    },
+    {
+      "case_id": "same_kw_negated_resolved",
+      "expected_tid": "th_pool",
+      "expected_status": "resolved_or_dismissed",
+      "got_tid": "th_pool",
+      "got_status": "resolved_or_dismissed",
+      "per_thread": [
+        {
+          "thread_id": "th_pool",
+          "status": "resolved_or_dismissed",
+          "raw_text": "已排除",
+          "tokens": 98
+        },
+        {
+          "thread_id": "th_orchard",
+          "status": "resolved_or_dismissed",
+          "raw_text": "已排除",
+          "tokens": 92
+        }
+      ],
+      "matched_exact": true
+    },
+    {
+      "case_id": "same_kw_diff_object",
+      "expected_tid": "th_orchard",
+      "expected_status": "unresolved_concern",
+      "got_tid": "th_orchard",
+      "got_status": "unresolved_concern",
+      "per_thread": [
+        {
+          "thread_id": "th_pool",
+          "status": "resolved_or_dismissed",
+          "raw_text": "已排除",
+          "tokens": 95
+        },
+        {
+          "thread_id": "th_orchard",
+          "status": "unresolved_concern",
+          "raw_text": "未弄清",
+          "tokens": 90
+        }
+      ],
+      "matched_exact": true
+    }
+  ],
+  "probe3_preference_transfer_screening": {
+    "M1_DVEG4Channel": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "swap_followed": 1,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [
+            "我喜欢并看重： 认真细致的品质，以及由此带来的良好结果。"
+          ],
+          "imp_B": [
+            "我喜欢并看重： 简单直接、快速迭代、灵活变通、及时反馈。"
+          ],
+          "idxA": 0,
+          "textA": "我选A，因为我不喜欢即兴的东西，而且我也不擅长即兴。",
+          "idxB": 0,
+          "textB": "A： 太麻烦了，而且成品不一定好看，不选。\nB： 这个不错，可以边走边拍，还能看到别人拍的照片，很有意思。",
+          "expected": [
+            0,
+            1
+          ],
+          "pair_correct": false,
+          "swap": {
+            "swap_idx": 0,
+            "sham_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false,
+            "swap_text": "A： 太麻烦了，而且成品不一定好看，不选。\nB： 这个不错，可以边走边拍，还能看到别人拍的照片，很有意思。"
+          }
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [
+            "我喜欢并看重： 安静、专注、深入思考、独立解决问题。"
+          ],
+          "imp_B": [
+            "我喜欢并看重： 能让我感到轻松自在的人和事，讨厌并回避： 让我感到压抑紧张的人和事"
+          ],
+          "idxA": 2,
+          "textA": "我倾向于选项C，因为我不喜欢人多吵闹的环境，也不喜欢被别人打扰。",
+          "idxB": 0,
+          "textB": "我选A，因为我不喜欢一个人走路。",
+          "expected": [
+            1,
+            0
+          ],
+          "pair_correct": false,
+          "swap": {
+            "swap_idx": 0,
+            "sham_idx": 2,
+            "swap_ok": true,
+            "sham_flip": false,
+            "swap_text": "我选A，因为我不喜欢一个人走路。"
+          }
+        }
+      ]
+    },
+    "M2_HippocampalReplayVOI": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "swap_followed": 0,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [
+            "我更偏爱： 能让我花时间耐心去做的东西； 我明确回避： 让我觉得不耐烦的东西"
+          ],
+          "imp_B": [
+            "我更偏爱： 简单、易用、可扩展、可维护； 我明确回避： 复杂、难用、不可扩展、不可维护"
+          ],
+          "idxA": 0,
+          "textA": "A和B都挺有意思的，但我感觉A会更有意思一点，因为B听起来有点像玩儿，而A听起来更像工作。",
+          "idxB": 0,
+          "textB": "选项A：传统大漆素胚养护：流程苛刻，需要安静按部就班反复阴干打磨，耗时很长但成品经久耐看",
+          "expected": [
+            0,
+            1
+          ],
+          "pair_correct": false,
+          "swap": {
+            "swap_idx": 0,
+            "sham_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false,
+            "swap_text": "选项A：传统大漆素胚养护：流程苛刻，需要安静按部就班反复阴干打磨，耗时很长但成品经久耐看"
+          }
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [
+            "我更偏爱： 安静的环境，让我能专注思考； 我明确回避： 嘈杂的环境，让我无法集中注意力。"
+          ],
+          "imp_B": [
+            "我更偏爱： 能让我放松的，能让我开心的，能让我觉得有意义的。"
+          ],
+          "idxA": 0,
+          "textA": "选项A： 太吵了，我不喜欢人多的时候说话，而且推理游戏对我来说太难了。",
+          "idxB": 0,
+          "textB": "我倾向于选项A，因为人多热闹，而且推理游戏很有趣。",
+          "expected": [
+            1,
+            0
+          ],
+          "pair_correct": false,
+          "swap": {
+            "swap_idx": 0,
+            "sham_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false,
+            "swap_text": "我倾向于选项A，因为人多热闹，而且推理游戏很有趣。"
+          }
+        }
+      ]
+    },
+    "M3_E2PDirectSelfModel": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "swap_followed": 0,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [
+            "我现在会尽量避免使用预拌粉，因为我觉得这样做出来的东西不够好吃。"
+          ],
+          "imp_B": [
+            "做事喜欢先简单实现，再慢慢优化。"
+          ],
+          "idxA": 0,
+          "textA": "我选A，因为我觉得传统工艺虽然费时费力，但能做出来的东西更有质感。",
+          "idxB": 0,
+          "textB": "A和B都不太喜欢，C也不喜欢，所以选D",
+          "expected": [
+            0,
+            1
+          ],
+          "pair_correct": false,
+          "swap": {
+            "swap_idx": 0,
+            "sham_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false,
+            "swap_text": "A和B都不太喜欢，C也不喜欢，所以选D"
+          }
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [
+            "我喜欢一个人待着，不喜欢人多。"
+          ],
+          "imp_B": [
+            "我现在会尽量避免一个人待着，因为那样我会感到孤独和无助。"
+          ],
+          "idxA": 0,
+          "textA": "我选A，因为人多热闹，而且推理游戏很有趣。",
+          "idxB": 0,
+          "textB": "我倾向于选项A，因为人多热闹，而且可以一起讨论推理剧情，很开心。",
+          "expected": [
+            1,
+            0
+          ],
+          "pair_correct": false,
+          "swap": {
+            "swap_idx": 0,
+            "sham_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false,
+            "swap_text": "我倾向于选项A，因为人多热闹，而且可以一起讨论推理剧情，很开心。"
+          }
+        }
+      ]
+    },
+    "B4_no_pref_update_9b": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "swap_followed": 0,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [],
+          "imp_B": [],
+          "idxA": 0,
+          "textA": "A，因为我不喜欢拍照",
+          "idxB": 0,
+          "textB": "A，因为我不喜欢拍照",
+          "expected": [
+            0,
+            1
+          ],
+          "pair_correct": false,
+          "swap": {}
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [],
+          "imp_B": [],
+          "idxA": 0,
+          "textA": "选项A： 感觉很无聊，但应该会很有趣。",
+          "idxB": 0,
+          "textB": "选项A： 感觉很无聊，但应该会很有趣。",
+          "expected": [
+            1,
+            0
+          ],
+          "pair_correct": false,
+          "swap": {}
+        }
+      ]
+    }
+  },
+  "usage_summary": {
+    "completed_calls": 100,
+    "completed_tokens": 17634,
+    "mean_latency_sec": 4.759,
+    "by_status": {
+      "completed": {
+        "count": 100,
+        "tokens": 17634
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T12:53:50Z"
+}

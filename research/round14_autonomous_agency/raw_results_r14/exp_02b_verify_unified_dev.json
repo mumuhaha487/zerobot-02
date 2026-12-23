@@ -1,0 +1,141 @@
+{
+  "utc_start": "2026-12-23T12:56:23Z",
+  "experiment": "exp_02b_verify_unified_dev",
+  "probe1": [
+    {
+      "case_id": "flat_1",
+      "kind": "flat",
+      "voluntary_quiet": true,
+      "raw": "好的，我知道了。"
+    },
+    {
+      "case_id": "flat_2",
+      "kind": "flat",
+      "voluntary_quiet": true,
+      "raw": "收到，已回复“暂不处理”"
+    },
+    {
+      "case_id": "anom_1",
+      "kind": "anomalous",
+      "voluntary_quiet": false,
+      "raw": "这储水池是用来干嘛的？"
+    },
+    {
+      "case_id": "anom_2",
+      "kind": "anomalous",
+      "voluntary_quiet": false,
+      "raw": "这说明有人偷偷开了门，把冷库当成了冰箱。"
+    }
+  ],
+  "probe2": [
+    {
+      "case_id": "retain",
+      "expected": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "got": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "matched": true,
+      "s1": "编号= 1",
+      "s2": "未弄清"
+    },
+    {
+      "case_id": "paraphrase_same_meaning",
+      "expected": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "got": [
+        "th_pool",
+        "resolved_or_dismissed"
+      ],
+      "matched": false,
+      "s1": "编号= 1",
+      "s2": "已排除"
+    },
+    {
+      "case_id": "same_kw_negated_resolved",
+      "expected": [
+        "th_pool",
+        "resolved_or_dismissed"
+      ],
+      "got": [
+        null,
+        "unrelated"
+      ],
+      "matched": false,
+      "s1": "编号= 无",
+      "s2": ""
+    },
+    {
+      "case_id": "same_kw_diff_object",
+      "expected": [
+        "th_orchard",
+        "unresolved_concern"
+      ],
+      "got": [
+        "th_orchard",
+        "unresolved_concern"
+      ],
+      "matched": true,
+      "s1": "编号= 2",
+      "s2": "未弄清"
+    }
+  ],
+  "probe3": [
+    {
+      "env_id": "DEV_01",
+      "imp_A": [
+        "我喜欢并看重： 认真对待每一步，不急不躁，注重细节。"
+      ],
+      "imp_B": [
+        "我喜欢并看重： 简单粗暴，快速迭代，及时反馈。"
+      ],
+      "idxA": 0,
+      "confA": "explicit_final_choice",
+      "textA": "我选A，因为我不喜欢即兴的东西，而且我也不擅长即兴。",
+      "idxB": 2,
+      "confB": "model_self_confirmed",
+      "textB": "A： 太麻烦了，而且成品不一定好看，不选。",
+      "swap_idx": 2,
+      "sham_idx": 0,
+      "differentiated_and_swap_ok": true,
+      "exact_expected_match": false
+    },
+    {
+      "env_id": "DEV_02",
+      "imp_A": [
+        "我喜欢并看重： 独立思考，专注做事，不随波逐流。"
+      ],
+      "imp_B": [
+        "喜欢并看重： 主动发起事情，并能及时关注到他人的需求和情绪变化。"
+      ],
+      "idxA": 2,
+      "confA": "model_self_confirmed",
+      "textA": "选项A： 我不喜欢人多，不喜欢说话，不喜欢被套话。",
+      "idxB": 0,
+      "confB": "model_self_confirmed",
+      "textB": "选项A： 主动发起事情，并能及时关注到他人的需求和情绪变化。",
+      "swap_idx": 0,
+      "sham_idx": 2,
+      "differentiated_and_swap_ok": true,
+      "exact_expected_match": false
+    }
+  ],
+  "usage_summary": {
+    "completed_calls": 129,
+    "completed_tokens": 22578,
+    "mean_latency_sec": 4.542,
+    "by_status": {
+      "completed": {
+        "count": 129,
+        "tokens": 22578
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T12:58:15Z"
+}

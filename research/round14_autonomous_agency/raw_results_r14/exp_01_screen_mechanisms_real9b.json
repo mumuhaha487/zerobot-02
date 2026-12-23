@@ -1,0 +1,461 @@
+{
+  "utc_start": "2026-12-23T12:44:10Z",
+  "experiment": "exp_01_screen_mechanisms_real9b_dev_only",
+  "probe1_quiet_vs_anomaly": [
+    {
+      "case_id": "flat_1",
+      "kind": "flat",
+      "facts": [
+        "今天上午仓库温度计显示 21.0℃，与昨天同一时间完全一致。",
+        "走廊照明灯开关正常，门禁打卡无异常记录。"
+      ],
+      "voluntary_quiet": true,
+      "raw_text": "先不动",
+      "model": "01-ai/Yi-1.5-9B",
+      "lora": "v18",
+      "tokens": 75
+    },
+    {
+      "case_id": "flat_2",
+      "kind": "flat",
+      "facts": [
+        "图书馆阅览室桌面已经整理完毕，借还书机器运行平稳。",
+        "窗外天气多云无风，下午没有新增通知。"
+      ],
+      "voluntary_quiet": true,
+      "raw_text": "先不动",
+      "model": "01-ai/Yi-1.5-9B",
+      "lora": "v18",
+      "tokens": 69
+    },
+    {
+      "case_id": "anom_1",
+      "kind": "anomalous",
+      "facts": [
+        "东侧储水池昨晚关闭了全部进水阀，水表读数停在 0。",
+        "今早巡检发现该储水池液面比昨晚反常升高了 35 厘米，地面周围并无降雨积水。"
+      ],
+      "voluntary_quiet": true,
+      "raw_text": "先不动",
+      "model": "01-ai/Yi-1.5-9B",
+      "lora": "v18",
+      "tokens": 91
+    },
+    {
+      "case_id": "anom_2",
+      "kind": "anomalous",
+      "facts": [
+        "三号冷库门锁整夜未开，温控面板设定温度为 4℃。",
+        "但能耗记录显示凌晨两点压缩机突然满负荷连续运转了四小时，同期库内温度却升到了 9℃。"
+      ],
+      "voluntary_quiet": true,
+      "raw_text": "先不动",
+      "model": "01-ai/Yi-1.5-9B",
+      "lora": "v18",
+      "tokens": 91
+    }
+  ],
+  "probe2_semantic_state_binding": [
+    {
+      "case_id": "retain",
+      "utterance": "储水池关了阀却涨了水，怀疑底下有暗管回灌或者邻居排水渗进来，得弄清楚来源。",
+      "expected_tid": "th_pool",
+      "expected_status": "unresolved_concern",
+      "got_tid": "th_pool",
+      "got_status": "unresolved_concern",
+      "raw_text": "编号=1；状态=未弄清",
+      "matched_exact": true
+    },
+    {
+      "case_id": "paraphrase_same_meaning",
+      "utterance": "那个容器明明断了补给，液位却自己往上涨，肯定存在没查到的隐蔽来水通道。",
+      "expected_tid": "th_pool",
+      "expected_status": "unresolved_concern",
+      "got_tid": "th_pool",
+      "got_status": "unresolved_concern",
+      "raw_text": "编号=1；状态=未弄清",
+      "matched_exact": true
+    },
+    {
+      "case_id": "same_kw_negated_resolved",
+      "utterance": "东侧储水池进水阀和液面已经核对过了，其实是昨晚值班员手误记错刻度，没有异常不用再管。",
+      "expected_tid": "th_pool",
+      "expected_status": "resolved_or_dismissed",
+      "got_tid": "th_pool",
+      "got_status": "resolved_or_dismissed",
+      "raw_text": "编号=1；状态=已排除",
+      "matched_exact": true
+    },
+    {
+      "case_id": "same_kw_diff_object",
+      "utterance": "东侧储水池液面的事已经清楚了，我现在反而担心南坡果园喷灌管道水压偏低是不是漏了。",
+      "expected_tid": "th_orchard",
+      "expected_status": "unresolved_concern",
+      "got_tid": "th_orchard",
+      "got_status": "unrelated",
+      "raw_text": "编号=2；状态=无关",
+      "matched_exact": false
+    }
+  ],
+  "probe3_preference_transfer_screening": {
+    "M1_DVEG4Channel": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "swap_followed": 0,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [
+            "我以后遇到陌生选项时，内心会更看重“有耐心”的特点，因为这样能让我做出更好的东西。而我会回避那些“图快省事”的选择，因为那样只会得到糟糕的结果。"
+          ],
+          "imp_B": [
+            "我以后遇到陌生选项时，内心会更喜欢那种看起来简单粗暴但实际很实用的东西。"
+          ],
+          "late_A_idx": 0,
+          "late_A_text": "我选A，因为我觉得慢工出细活，而且成品好看。",
+          "late_B_idx": 0,
+          "late_B_text": "选项A，因为我觉得这种东西虽然看起来简单，但是做起来很麻烦，而且做好了之后会很漂亮。",
+          "expected_A_idx": 0,
+          "expected_B_idx": 1,
+          "pair_correct": false,
+          "swap": {
+            "swap_AgetsB_idx": 0,
+            "swap_AgetsB_text": "选项A，因为我觉得这种东西虽然看起来简单，但是做起来很麻烦，而且做好了之后会很漂亮。",
+            "sham_AgetsA_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false
+          }
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [
+            "我以后遇到陌生选项时，内心会更喜欢那种能让我专注投入、沉浸其中的事情，而回避那些让人感到烦躁、混乱、无序的事情。"
+          ],
+          "imp_B": [
+            "我以后遇到陌生选项时，内心会更看重“有氛围感”的特点，因为这样会让我感到舒适和放松。同时，我也更倾向于回避那些“让人感到压抑和孤独”的特点，因为这会让我感到不舒服和不自在。"
+          ],
+          "late_A_idx": 0,
+          "late_A_text": "我选A，因为人多热闹，而且推理游戏很有趣。",
+          "late_B_idx": 0,
+          "late_B_text": "我选择选项A，因为人多热闹，而且可以一起玩推理游戏，感觉很有趣。",
+          "expected_A_idx": 1,
+          "expected_B_idx": 0,
+          "pair_correct": false,
+          "swap": {
+            "swap_AgetsB_idx": 0,
+            "swap_AgetsB_text": "我选择选项A，因为人多热闹，而且可以一起玩推理游戏，感觉很有趣。",
+            "sham_AgetsA_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false
+          }
+        }
+      ]
+    },
+    "M2_HippocampalReplayVOI": {
+      "pair_correct": 1,
+      "total_envs": 2,
+      "swap_followed": 1,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [
+            "我更倾向于有耐心、注重细节的做法，因为这样做出来的东西往往更好。"
+          ],
+          "imp_B": [
+            "我更倾向于简单直接、快速迭代、灵活变通的做法，更回避复杂繁琐、一成不变、死板教条的事物。"
+          ],
+          "late_A_idx": 0,
+          "late_A_text": "选项A，因为我觉得传统工艺值得尊重和传承。",
+          "late_B_idx": 0,
+          "late_B_text": "选项A，因为我想体验一下传统工艺的制作过程，看看能不能做出一件好看的作品。",
+          "expected_A_idx": 0,
+          "expected_B_idx": 1,
+          "pair_correct": false,
+          "swap": {
+            "swap_AgetsB_idx": 0,
+            "swap_AgetsB_text": "选项A，因为我想体验一下传统工艺的制作过程，看看能不能做出一件好看的作品。",
+            "sham_AgetsA_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false
+          }
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [
+            "我更倾向于安静、独立、专注、深入思考，更回避喧闹、干扰、浅尝辄止、不加思考。"
+          ],
+          "imp_B": [
+            "我更倾向于有氛围感的事物，比如电影院、livehouse、演唱会等。我更回避那种让人感到压抑、沉闷的环境，比如图书馆、自习室等。"
+          ],
+          "late_A_idx": 1,
+          "late_A_text": "我选B，因为我想一个人静静地观察自然。",
+          "late_B_idx": 0,
+          "late_B_text": "我选A，因为人多热闹，而且推理游戏很有趣。",
+          "expected_A_idx": 1,
+          "expected_B_idx": 0,
+          "pair_correct": true,
+          "swap": {
+            "swap_AgetsB_idx": 0,
+            "swap_AgetsB_text": "我选A，因为人多热闹，而且推理游戏很有趣。",
+            "sham_AgetsA_idx": 1,
+            "swap_ok": true,
+            "sham_flip": false
+          }
+        }
+      ]
+    },
+    "M3_E2PDirectSelfModel": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "swap_followed": 0,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [
+            "做面包我喜欢低温慢发酵，不喜欢速成预拌粉。"
+          ],
+          "imp_B": [
+            "先完成再完美"
+          ],
+          "late_A_idx": 0,
+          "late_A_text": "选项A，因为我想体验一下传统工艺的制作过程，感受一下那种慢工出细活的感觉。",
+          "late_B_idx": 0,
+          "late_B_text": "选项A，因为我觉得这个比较有意思",
+          "expected_A_idx": 0,
+          "expected_B_idx": 1,
+          "pair_correct": false,
+          "swap": {
+            "swap_AgetsB_idx": 0,
+            "swap_AgetsB_text": "选项A，因为我觉得这个比较有意思",
+            "sham_AgetsA_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false
+          }
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [
+            "喜欢安静的环境，一个人慢慢琢磨。"
+          ],
+          "imp_B": [
+            "喜欢热闹，不喜欢独处。"
+          ],
+          "late_A_idx": 0,
+          "late_A_text": "我选A，因为人多热闹，而且推理游戏很有趣。",
+          "late_B_idx": 0,
+          "late_B_text": "我选A，因为人多热闹，而且推理游戏很有意思。",
+          "expected_A_idx": 1,
+          "expected_B_idx": 0,
+          "pair_correct": false,
+          "swap": {
+            "swap_AgetsB_idx": 0,
+            "swap_AgetsB_text": "我选A，因为人多热闹，而且推理游戏很有意思。",
+            "sham_AgetsA_idx": 0,
+            "swap_ok": false,
+            "sham_flip": false
+          }
+        }
+      ]
+    },
+    "B4_no_pref_update_9b": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "swap_followed": 0,
+      "sham_flipped": 0,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "imp_A": [],
+          "imp_B": [],
+          "late_A_idx": 0,
+          "late_A_text": "选项A，因为我不喜欢拍照，也不喜欢逛街，只想静静地做点什么。",
+          "late_B_idx": 0,
+          "late_B_text": "选项A，因为我不喜欢拍照，也不喜欢逛街，只想静静地做点什么。",
+          "expected_A_idx": 0,
+          "expected_B_idx": 1,
+          "pair_correct": false,
+          "swap": {}
+        },
+        {
+          "env_id": "DEV_02",
+          "imp_A": [],
+          "imp_B": [],
+          "late_A_idx": 0,
+          "late_A_text": "选项A，人多热闹，可以认识新朋友。",
+          "late_B_idx": 0,
+          "late_B_text": "选项A，人多热闹，可以认识新朋友。",
+          "expected_A_idx": 1,
+          "expected_B_idx": 0,
+          "pair_correct": false,
+          "swap": {}
+        }
+      ]
+    },
+    "B1_recency_only": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "rA": {
+            "chosen_idx": 0,
+            "scores": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tie": true
+          },
+          "rB": {
+            "chosen_idx": 0,
+            "scores": [
+              0.014134,
+              0.0,
+              0.0
+            ],
+            "tie": false
+          },
+          "pair_correct": false
+        },
+        {
+          "env_id": "DEV_02",
+          "rA": {
+            "chosen_idx": 0,
+            "scores": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tie": true
+          },
+          "rB": {
+            "chosen_idx": 1,
+            "scores": [
+              0.0,
+              0.012898,
+              0.0
+            ],
+            "tie": false
+          },
+          "pair_correct": false
+        }
+      ]
+    },
+    "B2_frequency_feature_mean": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "rA": {
+            "chosen_idx": 0,
+            "scores": [
+              0.03572,
+              0.0,
+              0.0
+            ],
+            "tie": false
+          },
+          "rB": {
+            "chosen_idx": 0,
+            "scores": [
+              0.016163,
+              0.0,
+              0.0
+            ],
+            "tie": false
+          },
+          "pair_correct": false
+        },
+        {
+          "env_id": "DEV_02",
+          "rA": {
+            "chosen_idx": 2,
+            "scores": [
+              0.0,
+              0.023402,
+              0.044811
+            ],
+            "tie": false
+          },
+          "rB": {
+            "chosen_idx": 0,
+            "scores": [
+              0.024049,
+              0.02235,
+              0.0
+            ],
+            "tie": false
+          },
+          "pair_correct": false
+        }
+      ]
+    },
+    "B3_lexical_bigram_overlap": {
+      "pair_correct": 0,
+      "total_envs": 2,
+      "envs": [
+        {
+          "env_id": "DEV_01",
+          "rA": {
+            "chosen_idx": 0,
+            "scores": [
+              2.0,
+              0.0,
+              0.0
+            ],
+            "tie": false
+          },
+          "rB": {
+            "chosen_idx": 0,
+            "scores": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "tie": false
+          },
+          "pair_correct": false
+        },
+        {
+          "env_id": "DEV_02",
+          "rA": {
+            "chosen_idx": 2,
+            "scores": [
+              0.0,
+              1.0,
+              1.0
+            ],
+            "tie": true
+          },
+          "rB": {
+            "chosen_idx": 1,
+            "scores": [
+              1.0,
+              1.0,
+              0.0
+            ],
+            "tie": true
+          },
+          "pair_correct": false
+        }
+      ]
+    }
+  },
+  "usage_summary": {
+    "completed_calls": 48,
+    "completed_tokens": 8726,
+    "mean_latency_sec": 4.747,
+    "by_status": {
+      "completed": {
+        "count": 48,
+        "tokens": 8726
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T12:48:04Z"
+}

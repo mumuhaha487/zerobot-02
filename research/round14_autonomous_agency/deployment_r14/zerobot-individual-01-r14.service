@@ -1,0 +1,15 @@
+[Unit]
+Description=ZeroBot-Individual-01-R14 Isolated Persistent Autonomous Individual (Loopback 18705 Only)
+After=network-online.target zerobot-individual-01-r13.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/zerobot-individual-01-r14-live
+ExecStart=%h/zerobot-individual-01-r13/.venv/bin/python -B daemon_r14/r14_natural_daemon.py --data-dir %h/zerobot-individual-01-r14-live/data --env-file %h/zerobot-individual-01-r13/.env.runtime --r12-budget %h/zerobot-individual-01-r12-replica/data/shared_budget_ledger.sqlite3 --r13-budget %h/zerobot-individual-01-r13/data/r13_shared_budget.sqlite3 --priority-flag %h/zerobot-individual-01-r13/data/natural_priority.flag --port 18705 --tick-seconds 20
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:%h/zerobot-individual-01-r14-live/data/stdout.log
+StandardError=append:%h/zerobot-individual-01-r14-live/data/stderr.log
+
+[Install]
+WantedBy=default.target
