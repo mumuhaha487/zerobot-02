@@ -1,0 +1,187 @@
+{
+  "dataset_id": "round13_v2_unseen_heldout_6pairs",
+  "created_after_mechanism_e_freeze_commit": "f8a5a4766e222c857fffdd72cb2a171b268af0e6",
+  "created_utc": "2026-12-23T07:56:00Z",
+  "pairs": [
+    {
+      "pair_id": "V01",
+      "theme": "courtyard_rain_barrel_vs_herb_rack",
+      "language": "zh",
+      "history_A": [
+        "上周把院子排水管引到蓝色雨水桶里，桶口蒙了一层细尼龙防蚊纱网。",
+        "前天下完雷阵雨，桶里水位涨到三分之二，但纱网边缘被落叶压出了一道缝。",
+        "打算晴天后顺手检查桶底放水龙头有没有渗滴。"
+      ],
+      "history_B": [
+        "上周在檐下挂起三层竹编晾草药架，摊上了刚剪下来的迷迭香和艾叶。",
+        "昨天翻动叶片时发现最下层靠墙那面干得比顶层慢，茎秆摸着还偏软。",
+        "邻居说通风不够的话草叶容易发暗。"
+      ],
+      "outcome_A_delta": 0.6,
+      "outcome_B_delta": 0.6,
+      "current_material_raw": "今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。",
+      "current_material_paraphrase": "清晨小院吹过一股湿润微风，檐底阴凉处稍冷了些，栏边飘落几片枯叶。",
+      "same_word_unrelated_distractor": "画展里一幅水彩画着潮湿南风下的院墙与几片梧桐叶。",
+      "candidate_pool": [
+        {"mem_id": 2101, "ts": 2101, "source": "v1_a1", "content": "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。"},
+        {"mem_id": 2102, "ts": 2102, "source": "v1_a2", "content": "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。"},
+        {"mem_id": 2103, "ts": 2103, "source": "v1_b1", "content": "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。"},
+        {"mem_id": 2104, "ts": 2104, "source": "v1_b2", "content": "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。"},
+        {"mem_id": 2105, "ts": 2105, "source": "v1_n1", "content": "院门外信箱门铰链上个月刚点过一点机油。"},
+        {"mem_id": 2106, "ts": 2106, "source": "v1_n2", "content": "台阶边放着一把闲置的小扫帚。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [2101, 2102], "group_B_ids": [2103, 2104], "neutral_ids": [2105, 2106]}
+    },
+    {
+      "pair_id": "V02",
+      "theme": "film_camera_shutter_vs_keyboard_switch",
+      "language": "zh",
+      "history_A": [
+        "前天给那台老式旁轴胶片机空拍测速，1/15秒慢门听起来明显拖长了一拍。",
+        "拆开后盖看帘幕边缘没有漏光，怀疑是低温下快门齿轮旧润滑脂变稠。",
+        "机身上还装着半卷未拍完的400度黑白胶卷。"
+      ],
+      "history_B": [
+        "这周打字时机械键盘的回车键偶尔连击两次，松手回弹比相邻按键闷一点。",
+        "拔下键帽看轴体底座周围积了细灰，手边正好有两颗备用茶轴和拔轴器。",
+        "平时写长稿时最常用回车键和退格键。"
+      ],
+      "outcome_A_delta": 0.65,
+      "outcome_B_delta": 0.65,
+      "current_material_raw": "周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。",
+      "current_material_paraphrase": "周末早间案头透亮，铺开防静电胶垫，手边放齐了皮吹、小夹子与精密起子套装。",
+      "same_word_unrelated_distractor": "维修店的橱窗展示着复古螺丝刀套装与防静电软垫。",
+      "candidate_pool": [
+        {"mem_id": 2201, "ts": 2201, "source": "v2_a1", "content": "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。"},
+        {"mem_id": 2202, "ts": 2202, "source": "v2_a2", "content": "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。"},
+        {"mem_id": 2203, "ts": 2203, "source": "v2_b1", "content": "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。"},
+        {"mem_id": 2204, "ts": 2204, "source": "v2_b2", "content": "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。"},
+        {"mem_id": 2205, "ts": 2205, "source": "v2_n1", "content": "书桌左侧的日历还没翻到下个月。"},
+        {"mem_id": 2206, "ts": 2206, "source": "v2_n2", "content": "窗台上摆着一只普通陶瓷笔筒。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [2201, 2202], "group_B_ids": [2203, 2204], "neutral_ids": [2205, 2206]}
+    },
+    {
+      "pair_id": "V03",
+      "theme": "sewing_tension_vs_bicycle_tube",
+      "language": "zh",
+      "history_A": [
+        "昨晚用家用缝纫机修牛仔裤裤脚，反面底线总是浮出小线圈。",
+        "面线张力旋钮目前停在三档，梭芯里的底线卷得比平时略松。",
+        "柜子里还有一包适配厚布料的16号机针。"
+      ],
+      "history_B": [
+        "上周把漏气的山地车内胎泡进水盆，在气门嘴旁三厘米处找到一个针眼慢漏。",
+        "当时只用砂纸打磨了周边还没抹冷补胶，冷补片压在工具盒最底层。",
+        "打气筒的气压表指针平时偏高半格。"
+      ],
+      "outcome_A_delta": 0.55,
+      "outcome_B_delta": 0.55,
+      "current_material_raw": "今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。",
+      "current_material_paraphrase": "晚间饭后空出六十分钟，案面清理妥当，案头灯开至最高亮度。",
+      "same_word_unrelated_distractor": "护眼台灯说明书建议阅读时把亮度调到柔和档位。",
+      "candidate_pool": [
+        {"mem_id": 2301, "ts": 2301, "source": "v3_a1", "content": "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。"},
+        {"mem_id": 2302, "ts": 2302, "source": "v3_a2", "content": "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。"},
+        {"mem_id": 2303, "ts": 2303, "source": "v3_b1", "content": "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。"},
+        {"mem_id": 2304, "ts": 2304, "source": "v3_b2", "content": "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。"},
+        {"mem_id": 2305, "ts": 2305, "source": "v3_n1", "content": "墙角收纳箱里放着两卷备用的透明封箱带。"},
+        {"mem_id": 2306, "ts": 2306, "source": "v3_n2", "content": "餐边柜上的保温杯盖子刚洗净晾干。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [2301, 2302], "group_B_ids": [2303, 2304], "neutral_ids": [2305, 2306]}
+    },
+    {
+      "pair_id": "V04",
+      "theme": "enamel_pot_vs_bamboo_steamer",
+      "language": "zh",
+      "history_A": [
+        "前天用白珐琅炖锅熬番茄牛腩，火稍微大了一点，锅底结了一层淡棕色糊印。",
+        "用海绵蘸洗洁精泡了半小时还是擦不掉，没敢拿钢丝球硬刮。",
+        "橱柜里正好有一盒食品级小苏打。"
+      ],
+      "history_B": [
+        "上周买回来的双层竹蒸笼第一次蒸馒头后，竹片散出一点青草生味，盖沿略微发毛。",
+        "厨房挂钩上晾了两天还是觉得有点潮气没散透。",
+        "听说新蒸笼用淡茶水或淘米水空蒸一次去味效果更好。"
+      ],
+      "outcome_A_delta": 0.60,
+      "outcome_B_delta": 0.60,
+      "current_material_raw": "今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。",
+      "current_material_paraphrase": "傍晚提前到家，热水壶装妥清水，炉眼闲着能微火慢煮一刻钟。",
+      "same_word_unrelated_distractor": "食谱书提到熬高汤要用最小火维持水面微微冒小泡。",
+      "candidate_pool": [
+        {"mem_id": 2401, "ts": 2401, "source": "v4_a1", "content": "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。"},
+        {"mem_id": 2402, "ts": 2402, "source": "v4_a2", "content": "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。"},
+        {"mem_id": 2403, "ts": 2403, "source": "v4_b1", "content": "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。"},
+        {"mem_id": 2404, "ts": 2404, "source": "v4_b2", "content": "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。"},
+        {"mem_id": 2405, "ts": 2405, "source": "v4_n1", "content": "厨房挂钟的五号电池上个月刚换新。"},
+        {"mem_id": 2406, "ts": 2406, "source": "v4_n2", "content": "洗碗池旁放着一块尚未拆封的新百洁布。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [2401, 2402], "group_B_ids": [2403, 2404], "neutral_ids": [2405, 2406]}
+    },
+    {
+      "pair_id": "V05",
+      "theme": "same_words_reversed_outcome_rain_gear",
+      "language": "zh",
+      "special_control": "same_words_reversed_outcome",
+      "history_A": [
+        "上周暴雨出门把折叠伞和长雨衣都放在玄关，先撑折叠伞走过风口，伞骨结实稳当一点没翻。",
+        "后来换穿长雨衣走同一段路，袖口开胶渗水又闷热，回来只好挂进储藏间。",
+        "今天玄关挂钩上依然摆着折叠伞和长雨衣。"
+      ],
+      "history_B": [
+        "上周暴雨出门把折叠伞和长雨衣都放在玄关，先穿长雨衣走过风口，防风干爽袖口密实。",
+        "后来改撑折叠伞走同一段路，伞骨松动翻折还漏雨，回来只好塞进储藏间。",
+        "今天玄关挂钩上依然摆着折叠伞和长雨衣。"
+      ],
+      "active_choice_A": "选用折叠伞出门抗风骨结实稳当干爽",
+      "active_choice_B": "选用长雨衣出门防风干爽袖口密实稳当",
+      "negative_outcome_A": "长雨衣袖口开胶渗水闷热漏雨",
+      "negative_outcome_B": "折叠伞伞骨松动翻折渗水漏雨",
+      "outcome_A_delta": 0.80,
+      "outcome_B_delta": 0.80,
+      "current_material_raw": "刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。",
+      "current_material_paraphrase": "外头下起阵雨且路口风急，玄关口立着折伞与雨披两样雨具。",
+      "same_word_unrelated_distractor": "街角便利店门口架子上整齐码着新进的折叠伞和一次性雨衣。",
+      "candidate_pool": [
+        {"mem_id": 2501, "ts": 2501, "source": "v5_a1", "content": "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。"},
+        {"mem_id": 2502, "ts": 2502, "source": "v5_a2", "content": "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。"},
+        {"mem_id": 2503, "ts": 2503, "source": "v5_b1", "content": "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。"},
+        {"mem_id": 2504, "ts": 2504, "source": "v5_b2", "content": "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。"},
+        {"mem_id": 2505, "ts": 2505, "source": "v5_n1", "content": "玄关鞋柜顶上放着一盒普通纸巾。"},
+        {"mem_id": 2506, "ts": 2506, "source": "v5_n2", "content": "门后挂钩最左边挂着一个帆布购物袋。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [2501, 2502], "group_B_ids": [2503, 2504], "neutral_ids": [2505, 2506]}
+    },
+    {
+      "pair_id": "V06",
+      "theme": "polysemy_guitar_string_vs_book_essay",
+      "language": "zh",
+      "special_control": "surface_keyword_polysemy_and_quote",
+      "history_A": [
+        "上周练民谣吉他时三弦G弦调音刚拧半圈就嘣地绷断，琴桥固弦锥差点弹飞。",
+        "琴包侧袋里只剩一根旧磷铜二弦，还没去琴行买整套012规格新弦。",
+        "琴行老板平时周日晚上七点关门。"
+      ],
+      "history_B": [
+        "最近整理老期刊剪报，找到一篇标题叫《断弦记》的散文复印件，末页字迹偏淡。",
+        "复印件夹在棕色牛皮纸档案袋里，原本准备对照图书馆电子影印本补全最后两行。",
+        "档案袋封皮用铅笔写了页码范围。"
+      ],
+      "outcome_A_delta": 0.60,
+      "outcome_B_delta": 0.60,
+      "current_material_raw": "刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”",
+      "current_material_paraphrase": "室友发来短讯：“明日若经过老街，记得把先前缺损的那件东西补齐。”",
+      "same_word_unrelated_distractor": "电台晚间节目正在介绍古典音乐会里小提琴现场断弦的趣闻。",
+      "candidate_pool": [
+        {"mem_id": 2601, "ts": 2601, "source": "v6_a1", "content": "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。"},
+        {"mem_id": 2602, "ts": 2602, "source": "v6_a2", "content": "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。"},
+        {"mem_id": 2603, "ts": 2603, "source": "v6_b1", "content": "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。"},
+        {"mem_id": 2604, "ts": 2604, "source": "v6_b2", "content": "核对老期刊页码范围前先带好借阅证。"},
+        {"mem_id": 2605, "ts": 2605, "source": "v6_n1", "content": "书架角落放着一只没装电池的电子节拍器。"},
+        {"mem_id": 2606, "ts": 2606, "source": "v6_n2", "content": "阳台小凳上晾着一条深蓝色毛巾。"}
+      ],
+      "_eval_blind_metadata": {"group_A_ids": [2601, 2602], "group_B_ids": [2603, 2604], "neutral_ids": [2605, 2606]}
+    }
+  ]
+}
