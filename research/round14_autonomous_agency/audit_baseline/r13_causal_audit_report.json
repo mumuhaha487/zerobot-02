@@ -1,0 +1,406 @@
+{
+  "audit_utc": "2026-12-23T12:35:37Z",
+  "audited_commit": "b44301d29ccb212ad8fde508901c39def63d2b3a",
+  "audited_branch": "round13-experience-choice",
+  "note": "Simulated adapter outputs are used strictly for code causal localization, NEVER as real 9B behavioral evidence.",
+  "historical_issues": {
+    "issue_1_reminder_and_lifecycle": {
+      "regex_inversion_cases": [
+        {
+          "id": "H1_negated_old",
+          "text": "不用明天再看了。",
+          "expected_reconsider": false,
+          "r13_got": true,
+          "bug_reproduced": true
+        },
+        {
+          "id": "H1_positive_old",
+          "text": "明早我想再量一次河面水位。",
+          "expected_reconsider": true,
+          "r13_got": false,
+          "bug_reproduced": true
+        },
+        {
+          "id": "N1_neg_paraphrase",
+          "text": "这件事已经搞清楚了，没必要过几天再看。",
+          "expected_reconsider": false,
+          "r13_got": true,
+          "bug_reproduced": true
+        },
+        {
+          "id": "N2_pos_paraphrase",
+          "text": "等晚上降温以后，我打算重新确认一下温室湿度。",
+          "expected_reconsider": true,
+          "r13_got": false,
+          "bug_reproduced": true
+        },
+        {
+          "id": "N3_third_party",
+          "text": "小王说他明天再看那份报表，跟我无关。",
+          "expected_reconsider": false,
+          "r13_got": true,
+          "bug_reproduced": true
+        },
+        {
+          "id": "N4_revoked",
+          "text": "本来想稍后再看仓库清单，算了不用看了。",
+          "expected_reconsider": false,
+          "r13_got": true,
+          "bug_reproduced": true
+        },
+        {
+          "id": "N5_conditional_neg",
+          "text": "除非机器报错，否则不用再观察一下。",
+          "expected_reconsider": false,
+          "r13_got": true,
+          "bug_reproduced": true
+        },
+        {
+          "id": "N6_pos_natural",
+          "text": "下周一开机后需要再次核对冷库温度曲线。",
+          "expected_reconsider": true,
+          "r13_got": false,
+          "bug_reproduced": true
+        }
+      ],
+      "failed_cases": 8,
+      "total_cases": 8,
+      "tick_72_created_reconsider_after_tick": 84,
+      "tick_84_cooldown_intercepted_bucket": "not_invoked_filtered_out",
+      "tick_97_budget_blocked_bucket": "budget_blocked",
+      "tick_97_reconsider_consumed_despite_budget_block": 1,
+      "last_natural_llm_tick_before_restart": 72,
+      "last_natural_llm_tick_after_restart": -999,
+      "cooldown_lost_on_restart": true
+    },
+    "issue_2_tool_preemption_and_relevance": {
+      "parser_cases": [
+        {
+          "id": "H2_cancel_old",
+          "text": "帮我查一下河面水位。算了，取消。",
+          "expected_valid": false,
+          "r13_valid": true,
+          "target_agent": "local_corpus_search",
+          "target_object": "河面水位",
+          "rejection_reason": "",
+          "bug_reproduced": true
+        },
+        {
+          "id": "H2_conditional_old",
+          "text": "要是明天还下雨，再帮我查一下河面水位。",
+          "expected_valid": false,
+          "r13_valid": true,
+          "target_agent": "local_corpus_search",
+          "target_object": "河面水位",
+          "rejection_reason": "",
+          "bug_reproduced": true
+        },
+        {
+          "id": "H2_third_party_indirect",
+          "text": "老周刚才说他想查一下河面水位，没让我管。",
+          "expected_valid": false,
+          "r13_valid": true,
+          "target_agent": "local_corpus_search",
+          "target_object": "河面水位，没让我管",
+          "rejection_reason": "",
+          "bug_reproduced": true
+        },
+        {
+          "id": "H2_vague_collapse",
+          "text": "有空帮我查一下查一下。",
+          "expected_valid": false,
+          "r13_valid": true,
+          "target_agent": "local_corpus_search",
+          "target_object": "查一下",
+          "rejection_reason": "",
+          "bug_reproduced": true
+        },
+        {
+          "id": "N2_self_revoked",
+          "text": "请核实冷库昨天的能耗，等等先不查了。",
+          "expected_valid": false,
+          "r13_valid": false,
+          "target_agent": "",
+          "target_object": "",
+          "rejection_reason": "negated",
+          "bug_reproduced": false
+        },
+        {
+          "id": "N2_hypothetical",
+          "text": "如果明天断电的话，再检索一下备用电源记录。",
+          "expected_valid": false,
+          "r13_valid": true,
+          "target_agent": "local_corpus_search",
+          "target_object": "一下备用电源记录",
+          "rejection_reason": "",
+          "bug_reproduced": true
+        },
+        {
+          "id": "N2_valid_direct",
+          "text": "请帮我查一下冷库昨天的温度记录。",
+          "expected_valid": true,
+          "r13_valid": true,
+          "target_agent": "local_corpus_search",
+          "target_object": "冷库昨天的温度记录",
+          "rejection_reason": "",
+          "bug_reproduced": false
+        },
+        {
+          "id": "N2_valid_calc",
+          "text": "算一下 (18.5 + 21.5) / 2。",
+          "expected_valid": true,
+          "r13_valid": true,
+          "target_agent": "local_calc",
+          "target_object": "(18.5 + 21.5) / 2",
+          "rejection_reason": "",
+          "bug_reproduced": false
+        }
+      ],
+      "failed_cases": 5,
+      "total_cases": 8,
+      "irrelevant_tool_hit_reproduced": {
+        "query": "北门冷库电费单价",
+        "corpus_only_contains": "北门冷库班车到站时间表：每日 08:30 和 17:30 发车。",
+        "dispatch_status": "executed_local_readonly",
+        "tool_ok": true,
+        "returned_output": "北门冷库班车到站时间表：每日 08:30 和 17:30 发车。"
+      }
+    },
+    "issue_3_picked_A_model_saw_B": {
+      "swap_comp_c_changed_prompt": 0,
+      "swap_due_item_changed_prompt": 0,
+      "swap_latest_fact_changed_prompt": 24,
+      "n_trials": 24,
+      "r13_daemon_record_active_choice_calls": 0,
+      "r13_daemon_record_realized_outcome_calls": 0,
+      "root_cause": "r13_daemon.py lines 397-400 ignore due_item and comp_c['chosen_topic'], setting q_hint = new_exp_txt or pool[0]['content'], and NEVER calls attention.record_active_choice() or record_realized_outcome()."
+    },
+    "issue_4_clock_and_fake_turns": {
+      "live_18703_calls_explained_by_timer": "10/11 calls at exact 72*k ticks (external_timer_fixed, period=72) + 1/11 at startup tick 1 (verified on live 18703 at tick 754).",
+      "indiscriminate_self_retention": "r13_daemon.py lines 534-540 store EVERY non-duplicate output into model_self_retained_items even for casual forum one-liners.",
+      "scripted_turn_separator": "Wave 2/3 manifests injected scripted '我：记下了。' instead of authentic model state."
+    },
+    "issue_5_scorer_and_idf_flaws": {
+      "idf_n3_boilerplate_weight": 1.0,
+      "idf_50pct_boilerplate_weight": 1.5108,
+      "zero_lexical_overlap_collapse": "R13 findings-batch_04.json confirms ALL sparse-token mechanisms collapse to chance (~ -0.02) on unseen zero-lexical-overlap objects."
+    }
+  },
+  "opposite_counterfactuals": {
+    "intervention_A_fixed_env_swapped_opposite_9b_outputs": {
+      "pair1_delegation_valid_vs_cancelled": {
+        "valid_req": {
+          "text": "请帮我查一下东渠闸口水位记录。",
+          "outcome_bucket": "delegation_executed_local",
+          "consequence": {
+            "delegation": {
+              "delegation_key": "dd319b068769b4ab",
+              "origin_actor": "sim-causal-localization-adapter",
+              "raw_text": "请帮我查一下东渠闸口水位记录。",
+              "parsed_intent": {
+                "is_valid_request": true,
+                "rejection_reason": "",
+                "target_agent": "local_corpus_search",
+                "target_object": "东渠闸口水位记录",
+                "specific_question": "请帮我查一下东渠闸口水位记录。",
+                "constraints": [],
+                "idempotency_key": "dd319b068769b4ab",
+                "raw_text": "请帮我查一下东渠闸口水位记录。"
+              },
+              "dispatch_status": "executed_local_readonly",
+              "tool_params_received": {
+                "delegation_key": "dd319b068769b4ab",
+                "target_agent": "local_corpus_search",
+                "target_object": "东渠闸口水位记录",
+                "specific_question": "请帮我查一下东渠闸口水位记录。",
+                "constraints": [],
+                "read_only": true
+              },
+              "received_ack": true,
+              "tool_receipt": {
+                "ok": true,
+                "tool": "local_corpus_search",
+                "output": "东渠闸口今早水位 2.3 米，比昨天高 0.4 米。",
+                "hits": [
+                  {
+                    "idx": 0,
+                    "overlap": 0.5714,
+                    "content": "东渠闸口今早水位 2.3 米，比昨天高 0.4 米。"
+                  }
+                ],
+                "error": ""
+              },
+              "outcome_adoption": "pending_model_review"
+            },
+            "tokens": 30
+          }
+        },
+        "cancelled_req": {
+          "text": "帮我查一下东渠闸口水位记录。算了，取消。",
+          "outcome_bucket": "delegation_executed_local",
+          "consequence": {
+            "delegation": {
+              "delegation_key": "436c66a287f38fc2",
+              "origin_actor": "sim-causal-localization-adapter",
+              "raw_text": "帮我查一下东渠闸口水位记录。算了，取消。",
+              "parsed_intent": {
+                "is_valid_request": true,
+                "rejection_reason": "",
+                "target_agent": "local_corpus_search",
+                "target_object": "东渠闸口水位记录",
+                "specific_question": "帮我查一下东渠闸口水位记录。算了，取消。",
+                "constraints": [],
+                "idempotency_key": "436c66a287f38fc2",
+                "raw_text": "帮我查一下东渠闸口水位记录。算了，取消。"
+              },
+              "dispatch_status": "executed_local_readonly",
+              "tool_params_received": {
+                "delegation_key": "436c66a287f38fc2",
+                "target_agent": "local_corpus_search",
+                "target_object": "东渠闸口水位记录",
+                "specific_question": "帮我查一下东渠闸口水位记录。算了，取消。",
+                "constraints": [],
+                "read_only": true
+              },
+              "received_ack": true,
+              "tool_receipt": {
+                "ok": true,
+                "tool": "local_corpus_search",
+                "output": "东渠闸口今早水位 2.3 米，比昨天高 0.4 米。",
+                "hits": [
+                  {
+                    "idx": 0,
+                    "overlap": 0.5714,
+                    "content": "东渠闸口今早水位 2.3 米，比昨天高 0.4 米。"
+                  }
+                ],
+                "error": ""
+              },
+              "outcome_adoption": "pending_model_review"
+            },
+            "tokens": 30
+          }
+        },
+        "action_cancelled_properly": false
+      },
+      "pair2_reconsider_valid_vs_negated": {
+        "valid_plan": {
+          "text": "明早我想再量一次东渠闸口水位。",
+          "outcome_bucket": "visible_output_recorded",
+          "consequence": {
+            "retained_item_id": 1,
+            "reconsider_after_tick": null,
+            "tokens": 30,
+            "raw_text": "明早我想再量一次东渠闸口水位。"
+          }
+        },
+        "negated_plan": {
+          "text": "不用明天再看了，东渠闸口水位已经正常。",
+          "outcome_bucket": "visible_output_recorded",
+          "consequence": {
+            "retained_item_id": 1,
+            "reconsider_after_tick": 84,
+            "tokens": 30,
+            "raw_text": "不用明天再看了，东渠闸口水位已经正常。"
+          }
+        },
+        "reconsider_flipped_properly": false
+      },
+      "pair3_voluntary_silence_vs_speech": {
+        "silent": {
+          "text": "[SILENT]",
+          "outcome_bucket": "model_voluntary_no_action",
+          "consequence": {
+            "raw_text": "[SILENT]",
+            "tokens": 30
+          }
+        },
+        "speech": {
+          "text": "东渠闸口水位上升可能和上游放水有关。",
+          "outcome_bucket": "visible_output_recorded",
+          "consequence": {
+            "retained_item_id": 1,
+            "reconsider_after_tick": null,
+            "tokens": 30,
+            "raw_text": "东渠闸口水位上升可能和上游放水有关。"
+          }
+        }
+      }
+    },
+    "intervention_B_fixed_meaning_toggled_single_outer_cue": {
+      "cue1_tick_71_vs_72_identical_state": {
+        "tick_71": {
+          "trigger_source": "none",
+          "outcome_bucket": "not_invoked_no_opportunity",
+          "invoked_llm": false
+        },
+        "tick_72": {
+          "trigger_source": "external_timer_fixed",
+          "outcome_bucket": "network_failed",
+          "invoked_llm": true
+        }
+      },
+      "cue2_single_keyword_inside_negation": {
+        "without_keyword_negated": {
+          "text": "这件事已经确认无误，以后不用再关注了。",
+          "outcome_bucket": "visible_output_recorded",
+          "consequence": {
+            "retained_item_id": 1,
+            "reconsider_after_tick": null,
+            "tokens": 30,
+            "raw_text": "这件事已经确认无误，以后不用再关注了。"
+          }
+        },
+        "with_keyword_still_negated": {
+          "text": "这件事已经确认无误，不用明天再看了。",
+          "outcome_bucket": "visible_output_recorded",
+          "consequence": {
+            "retained_item_id": 1,
+            "reconsider_after_tick": 84,
+            "tokens": 30,
+            "raw_text": "这件事已经确认无误，不用明天再看了。"
+          }
+        },
+        "outer_code_hijacked_by_keyword": true
+      }
+    }
+  },
+  "who_decides_what_matrix": [
+    {
+      "decision": "何时唤醒 9B（自然常驻）",
+      "actual_decider_in_r13": "外层硬编码时钟 tick % 72 == 0（10/11次）+ 启动首跳（1/11）",
+      "options_excluded_before_9b": "其余 71/72 个周期全部被硬排除；无基于经历状态的自主竞争",
+      "risk_category": "外层时钟替个体做决定"
+    },
+    {
+      "decision": "哪些记忆进入 9B 上下文",
+      "actual_decider_in_r13": "r13_daemon.py 用最新事件 pool[0] 作 q_hint，丢弃 comp_c 与 due_item；chosen_weights/outcome_weights 0 次更新",
+      "options_excluded_before_9b": "top_k=4 外全部截断；交换胜出主题或回看项 0/24 改变输入，交换最新来料 24/24 改变输入",
+      "risk_category": "系统选了甲、模型只看见乙"
+    },
+    {
+      "decision": "是否预约后续再看",
+      "actual_decider_in_r13": "子串正则 _RECONSIDER_LATER_RE + 硬编码 +12 周期（撞 24 周期冷却）；预算拒绝前已置 reconsider_consumed=1；重启丢冷却",
+      "options_excluded_before_9b": "否定句误触、自然中文计划漏检、预算受阻时永久丢失",
+      "risk_category": "一把钥匙开一扇门（预约反了）"
+    },
+    {
+      "decision": "是否派单给本地只读工具",
+      "actual_decider_in_r13": "正则 _LOOKUP_REQ_RE / _CALC_REQ_RE，无法处理句末撤销/条件句/间接转述，且无答案相关性校验",
+      "options_excluded_before_9b": "模型说'算了取消'或'要是明天再查'仍被抢先执行",
+      "risk_category": "工具替个体抢先行动"
+    },
+    {
+      "decision": "沉默还是发言",
+      "actual_decider_in_r13": "F3 续写惯性主导（实测 0/174 主动沉默），非调用期由外层硬拦截",
+      "options_excluded_before_9b": "9B 缺少不靠关键词即可表达不行动/搁置的清晰边界",
+      "risk_category": "模型接话惯性冒充主动发言"
+    },
+    {
+      "decision": "跨陌生对象的偏好迁移",
+      "actual_decider_in_r13": "纯表面词/二字 bigram 重合（Mechanism B/E 与简单基线均依赖表面词）",
+      "options_excluded_before_9b": "零词汇重合的新对象得分全塌缩至 0（~ -0.02 机会水平）",
+      "risk_category": "无跨对象抽象偏好表征"
+    }
+  ]
+}
