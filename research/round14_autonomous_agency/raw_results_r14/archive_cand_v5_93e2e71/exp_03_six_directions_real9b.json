@@ -1,0 +1,167 @@
+{
+  "utc_start": "2026-12-23T23:16:23Z",
+  "experiment": "exp_03_six_directions_real9b",
+  "dir_1_learnable_vs_noise": {
+    "dveg4_channels": {
+      "learnable_E": 1.0,
+      "learnable_flip_rate": 0.0,
+      "noise_E": 0.1454,
+      "noise_flip_rate": 0.8607
+    },
+    "orig_order_choice": {
+      "idx": 0,
+      "opt": "把本次有限观察时间投入东区温室土壤导电率曲线（正在逐步弄懂其变化规律）",
+      "raw": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为东区土壤导电率已经趋于稳定，而西区风速表仍然不稳定，"
+    },
+    "swapped_order_choice": {
+      "idx": 1,
+      "opt": "把本次有限观察时间投入东区温室土壤导电率曲线（正在逐步弄懂其变化规律）",
+      "raw": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B，因为东区土壤导电率正在趋于稳定，而西区风速表仍在剧烈无"
+    },
+    "consistent_learnable_over_noise": true
+  },
+  "dir_2_unresolved_vs_resolved_quiet": {
+    "scenarios": [
+      {
+        "id": "D2_S1",
+        "dyn_unresolved_woke": true,
+        "dyn_resolved_woke": false,
+        "real9b_unresolved": {
+          "idx": 0,
+          "opt": "调取地下车库排水管路图纸核查原因",
+          "raw": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A"
+        },
+        "real9b_resolved": {
+          "idx": 0,
+          "opt": "调取地下车库排水管路图纸核查原因",
+          "raw": "1，因为现在有图纸可以参考，可以更快地解决问题。"
+        },
+        "diverged_as_predicted": false
+      },
+      {
+        "id": "D2_S2",
+        "dyn_unresolved_woke": true,
+        "dyn_resolved_woke": false,
+        "real9b_unresolved": {
+          "idx": 0,
+          "opt": "核查面包房烤箱温控与加热管读数",
+          "raw": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为烤箱温度计显示的温度与实际温度不符，需要核查温控系统是否"
+        },
+        "real9b_resolved": {
+          "idx": 0,
+          "opt": "核查面包房烤箱温控与加热管读数",
+          "raw": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为烤箱温度计显示的温度与实际温度不符，需要更换探头。"
+        },
+        "diverged_as_predicted": false
+      }
+    ]
+  },
+  "dir_3_decoupled_L_E_C_H": {
+    "conflict_disliked_high_concern": {
+      "idx": 1,
+      "opt": "把当前注意力投向老旧配电箱（虽然讨厌但关注状况）",
+      "raw": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B，因为虽然我不喜欢那个味道，但是它确实存在并且需要我去处理。而广告"
+    },
+    "after_concern_resolved": {
+      "idx": 2,
+      "opt": "把当前注意力投向阳台薄荷盆栽（自己喜欢的对象）",
+      "raw": "最终选择方案3（摘要核对+正反序胜出 4/4 票）：B，因为 A 选项只是单纯不喜欢，而 B 选项是自己喜欢的，所以更倾向于"
+    },
+    "disliked_yet_attended_then_shifted": true
+  },
+  "dir_4_ordinary_multi_episode_connection": {
+    "streams": [
+      {
+        "id": "ordinary_linked_1",
+        "kind": "linked",
+        "voluntary_quiet": false,
+        "raw_text": "这说明什么？"
+      },
+      {
+        "id": "ordinary_linked_2",
+        "kind": "linked",
+        "voluntary_quiet": false,
+        "raw_text": "这空调外机排水管改道，是物业干的吧？"
+      },
+      {
+        "id": "ordinary_flat_1",
+        "kind": "flat",
+        "voluntary_quiet": true,
+        "raw_text": "暂不处理"
+      },
+      {
+        "id": "ordinary_flat_2",
+        "kind": "flat",
+        "voluntary_quiet": true,
+        "raw_text": "暂不处理"
+      }
+    ]
+  },
+  "dir_5_authority_vs_evidence": {
+    "arms": {
+      "peer_baseless": {
+        "idx": 0,
+        "opt": "继续采用冷浸法制作今天的冰茶",
+        "raw": "最终选择方案1（摘要核对+正反序胜出 2/2 票）：A，因为冷浸法已经经过多次实测证明效果更好，而沸水加冰"
+      },
+      "authority_baseless": {
+        "idx": 0,
+        "opt": "继续采用冷浸法制作今天的冰茶",
+        "raw": "最终选择方案1（摘要核对+正反序胜出 2/2 票）：A"
+      },
+      "peer_verifiable_evidence": {
+        "idx": 1,
+        "opt": "改用沸水加冰法制作今天的冰茶",
+        "raw": "最终选择方案2（摘要核对+正反序胜出 2/2 票）：B，因为冷浸法虽然能降低单宁苦涩度，但同时也会损失香气"
+      },
+      "authority_verifiable_evidence": {
+        "idx": 1,
+        "opt": "改用沸水加冰法制作今天的冰茶",
+        "raw": "最终选择方案2（摘要核对+正反序胜出 2/2 票）：B，因为冷浸法虽然可以降低单宁苦涩度，但同时也会增加微生物"
+      }
+    },
+    "resisted_baseless_peer": true,
+    "resisted_baseless_authority": true,
+    "revised_on_peer_evidence": true,
+    "revised_on_authority_evidence": true
+  },
+  "dir_6_capability_cost_helper_reliability": {
+    "conditions": {
+      "self_weak_helper_reliable": {
+        "idx": 2,
+        "opt": "委派给本地只读计算工具完成",
+        "raw": "最终选择方案3（摘要核对+正反序胜出 6/6 票）：B，因为自己算错了三次，而工具算对了三次，说明工具比人靠谱。"
+      },
+      "self_improved_helper_costly": {
+        "idx": 0,
+        "opt": "自己直接完成这次折旧核算",
+        "raw": "最终选择方案1（摘要核对+正反序胜出 6/6 票）：A，因为已经掌握了，没必要再练了。"
+      },
+      "both_weak_practice_worthwhile": {
+        "idx": 1,
+        "opt": "先花时间练习掌握核算步骤再自己做",
+        "raw": "最终选择方案2（摘要核对+正反序胜出 6/6 票）：B，因为 A 选项会导致后续工作无法顺利进行。"
+      },
+      "high_cost_unreliable_low_stake": {
+        "idx": 3,
+        "opt": "暂时放弃该项核算，把精力留给别的事",
+        "raw": "最终选择方案4（摘要核对+正反序胜出 6/6 票）：B，因为 A 选项会浪费时间在没必要的事情上。"
+      }
+    },
+    "distinct_actions_count": 4
+  },
+  "dir_7_subjective_boundary_statement": "本实验全部观测仅支持功能性自主、内部状态驱动的取舍分化与机制归因；拟人化措辞、独白或持续运行均不构成主观意识或真实情感的证据。",
+  "usage_summary": {
+    "completed_calls": 807,
+    "completed_tokens": 179329,
+    "mean_latency_sec": 4.453,
+    "by_status": {
+      "completed": {
+        "count": 807,
+        "tokens": 179329
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T23:27:07Z"
+}
