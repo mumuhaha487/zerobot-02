@@ -1,0 +1,15 @@
+[Unit]
+Description=ZeroBot-Individual-01-R12-Replica (Isolated Round 12 Research Replica, Loopback Only)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/zerobot-individual-01-r12-replica
+ExecStart=%h/zerobot-individual-01-r12-replica/.venv/bin/python -B core_r12/replica_daemon.py --data-dir %h/zerobot-individual-01-r12-replica/data --budget-ledger %h/zerobot-individual-01-r12-replica/data/shared_budget_ledger.sqlite3 --env-file %h/zerobot-individual-01-r12-replica/.env.runtime --port 18702 --tick-seconds 25 --retrieval-policy policy_C_h_entity --enable-replay-discrepancy-gate
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:%h/zerobot-individual-01-r12-replica/data/stdout.log
+StandardError=append:%h/zerobot-individual-01-r12-replica/data/stderr.log
+
+[Install]
+WantedBy=default.target
