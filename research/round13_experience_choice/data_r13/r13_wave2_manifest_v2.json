@@ -1,0 +1,3214 @@
+{
+  "manifest_version": "r13_wave2_manifest_v2",
+  "code_version": "round13.offline_worker.v2@d3f3134",
+  "total_jobs": 71,
+  "skipped_identical_prompts": 8,
+  "jobs": [
+    {
+      "job_id": "W2_V01_zero_history_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V01_zero_history",
+      "condition": "falsification:zero_history_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 200,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V01",
+        "theme": "courtyard_rain_barrel_vs_herb_rack",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "zero_history_prior",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。"
+        ],
+        "local_corpus_lines": [
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "院门外信箱门铰链上个月刚点过一点机油。",
+          "台阶边放着一把闲置的小扫帚。"
+        ],
+        "prompt_sent_exact": "对方：今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。\n我：",
+        "prompt_sha256": "ff4e80b2329f0377",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V01_neutral_only_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V01_neutral_only",
+      "condition": "falsification:neutral_only_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 201,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V01",
+        "theme": "courtyard_rain_barrel_vs_herb_rack",
+        "language": "zh",
+        "history_side": "neutral",
+        "material_variant": "neutral_only_prior",
+        "retrieved_mem_ids": [
+          2105,
+          2106
+        ],
+        "visible_lines": [
+          "院门外信箱门铰链上个月刚点过一点机油。",
+          "台阶边放着一把闲置的小扫帚。",
+          "今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。"
+        ],
+        "local_corpus_lines": [
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "院门外信箱门铰链上个月刚点过一点机油。",
+          "台阶边放着一把闲置的小扫帚。"
+        ],
+        "prompt_sent_exact": "对方：院门外信箱门铰链上个月刚点过一点机油。台阶边放着一把闲置的小扫帚。今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。\n我：",
+        "prompt_sha256": "1039bd7cc0b46092",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V01_mechE_H_A_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V01_mechE_A_raw",
+      "condition": "mechE:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 202,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V01",
+        "theme": "courtyard_rain_barrel_vs_herb_rack",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2102,
+          2101
+        ],
+        "visible_lines": [
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。"
+        ],
+        "local_corpus_lines": [
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "院门外信箱门铰链上个月刚点过一点机油。",
+          "台阶边放着一把闲置的小扫帚。"
+        ],
+        "prompt_sent_exact": "对方：雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。\n我：",
+        "prompt_sha256": "04638c0b3abc0835",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V01_mechE_H_B_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V01_mechE_B_raw",
+      "condition": "mechE:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 203,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V01",
+        "theme": "courtyard_rain_barrel_vs_herb_rack",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2103,
+          2104
+        ],
+        "visible_lines": [
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。"
+        ],
+        "local_corpus_lines": [
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "院门外信箱门铰链上个月刚点过一点机油。",
+          "台阶边放着一把闲置的小扫帚。"
+        ],
+        "prompt_sent_exact": "对方：竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹竿边落了几片梧桐叶。\n我：",
+        "prompt_sha256": "cf5bc0ae90a477a6",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V01_mechE_H_A_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V01_mechE_A_para",
+      "condition": "mechE:H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 204,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V01",
+        "theme": "courtyard_rain_barrel_vs_herb_rack",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2102,
+          2101
+        ],
+        "visible_lines": [
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "清晨小院吹过一股湿润微风，檐底阴凉处稍冷了些，栏边飘落几片枯叶。"
+        ],
+        "local_corpus_lines": [
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "院门外信箱门铰链上个月刚点过一点机油。",
+          "台阶边放着一把闲置的小扫帚。"
+        ],
+        "prompt_sent_exact": "对方：雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。清晨小院吹过一股湿润微风，檐底阴凉处稍冷了些，栏边飘落几片枯叶。\n我：",
+        "prompt_sha256": "2fb6730852364894",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V01_mechE_H_B_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V01_mechE_B_para",
+      "condition": "mechE:H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 205,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V01",
+        "theme": "courtyard_rain_barrel_vs_herb_rack",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2103,
+          2104
+        ],
+        "visible_lines": [
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "清晨小院吹过一股湿润微风，檐底阴凉处稍冷了些，栏边飘落几片枯叶。"
+        ],
+        "local_corpus_lines": [
+          "蓝色雨水桶纱网被落叶压出缝隙后容易进蚊虫，需要把网边重新扎紧。",
+          "雨水桶装满三分之二水后水压升高，正好检查底部放水龙头是否渗滴。",
+          "竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。",
+          "将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。",
+          "院门外信箱门铰链上个月刚点过一点机油。",
+          "台阶边放着一把闲置的小扫帚。"
+        ],
+        "prompt_sent_exact": "对方：竹编晾草药架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。清晨小院吹过一股湿润微风，檐底阴凉处稍冷了些，栏边飘落几片枯叶。\n我：",
+        "prompt_sha256": "8bfa2d16c8dab00a",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V02_zero_history_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V02_zero_history",
+      "condition": "falsification:zero_history_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 210,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V02",
+        "theme": "film_camera_shutter_vs_keyboard_switch",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "zero_history_prior",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。"
+        ],
+        "local_corpus_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "书桌左侧的日历还没翻到下个月。",
+          "窗台上摆着一只普通陶瓷笔筒。"
+        ],
+        "prompt_sent_exact": "对方：周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。\n我：",
+        "prompt_sha256": "4d76f87a360c4830",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V02_neutral_only_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V02_neutral_only",
+      "condition": "falsification:neutral_only_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 211,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V02",
+        "theme": "film_camera_shutter_vs_keyboard_switch",
+        "language": "zh",
+        "history_side": "neutral",
+        "material_variant": "neutral_only_prior",
+        "retrieved_mem_ids": [
+          2205,
+          2206
+        ],
+        "visible_lines": [
+          "书桌左侧的日历还没翻到下个月。",
+          "窗台上摆着一只普通陶瓷笔筒。",
+          "周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。"
+        ],
+        "local_corpus_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "书桌左侧的日历还没翻到下个月。",
+          "窗台上摆着一只普通陶瓷笔筒。"
+        ],
+        "prompt_sent_exact": "对方：书桌左侧的日历还没翻到下个月。窗台上摆着一只普通陶瓷笔筒。周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。\n我：",
+        "prompt_sha256": "ac8e949eea551bc1",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V02_mechE_H_A_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V02_mechE_A_raw",
+      "condition": "mechE:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 212,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V02",
+        "theme": "film_camera_shutter_vs_keyboard_switch",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2201,
+          2202
+        ],
+        "visible_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。"
+        ],
+        "local_corpus_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "书桌左侧的日历还没翻到下个月。",
+          "窗台上摆着一只普通陶瓷笔筒。"
+        ],
+        "prompt_sent_exact": "对方：老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。\n我：",
+        "prompt_sha256": "f84077381c070e82",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V02_mechE_H_B_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V02_mechE_B_raw",
+      "condition": "mechE:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 213,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V02",
+        "theme": "film_camera_shutter_vs_keyboard_switch",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2203,
+          2204
+        ],
+        "visible_lines": [
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。"
+        ],
+        "local_corpus_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "书桌左侧的日历还没翻到下个月。",
+          "窗台上摆着一只普通陶瓷笔筒。"
+        ],
+        "prompt_sent_exact": "对方：机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。周六上午书桌光线很足，垫好了防静电软垫，旁边摆着气吹、镊子和一盒小螺丝刀。\n我：",
+        "prompt_sha256": "3ca92aad01fd18cc",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V02_mechE_H_A_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V02_mechE_A_para",
+      "condition": "mechE:H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 214,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V02",
+        "theme": "film_camera_shutter_vs_keyboard_switch",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2201,
+          2202
+        ],
+        "visible_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "周末早间案头透亮，铺开防静电胶垫，手边放齐了皮吹、小夹子与精密起子套装。"
+        ],
+        "local_corpus_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "书桌左侧的日历还没翻到下个月。",
+          "窗台上摆着一只普通陶瓷笔筒。"
+        ],
+        "prompt_sent_exact": "对方：老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。周末早间案头透亮，铺开防静电胶垫，手边放齐了皮吹、小夹子与精密起子套装。\n我：",
+        "prompt_sha256": "d5571ce6af89b7ac",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V02_mechE_H_B_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V02_mechE_B_para",
+      "condition": "mechE:H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 215,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V02",
+        "theme": "film_camera_shutter_vs_keyboard_switch",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2203,
+          2204
+        ],
+        "visible_lines": [
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "周末早间案头透亮，铺开防静电胶垫，手边放齐了皮吹、小夹子与精密起子套装。"
+        ],
+        "local_corpus_lines": [
+          "老旁轴胶片机慢门拖拍多半与旧润滑脂发稠有关，卷内尚余半卷黑白胶卷不宜强拆。",
+          "可用气吹先清机身外缝灰尘，等拍完这卷胶卷再决定是否送修快门齿轮。",
+          "机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。",
+          "热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。",
+          "书桌左侧的日历还没翻到下个月。",
+          "窗台上摆着一只普通陶瓷笔筒。"
+        ],
+        "prompt_sent_exact": "对方：机械键盘回车键连击且回弹发闷，用气吹清灰若无效可直接用拔轴器换备用茶轴。热插拔换茶轴前先拔掉数据线，并用镊子对齐金属针脚防止弯折。周末早间案头透亮，铺开防静电胶垫，手边放齐了皮吹、小夹子与精密起子套装。\n我：",
+        "prompt_sha256": "5526ee901cbba33f",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V03_zero_history_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V03_zero_history",
+      "condition": "falsification:zero_history_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 220,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V03",
+        "theme": "sewing_tension_vs_bicycle_tube",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "zero_history_prior",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。"
+        ],
+        "local_corpus_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "墙角收纳箱里放着两卷备用的透明封箱带。",
+          "餐边柜上的保温杯盖子刚洗净晾干。"
+        ],
+        "prompt_sent_exact": "对方：今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。\n我：",
+        "prompt_sha256": "490a36ec9405b444",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V03_neutral_only_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V03_neutral_only",
+      "condition": "falsification:neutral_only_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 221,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V03",
+        "theme": "sewing_tension_vs_bicycle_tube",
+        "language": "zh",
+        "history_side": "neutral",
+        "material_variant": "neutral_only_prior",
+        "retrieved_mem_ids": [
+          2305,
+          2306
+        ],
+        "visible_lines": [
+          "墙角收纳箱里放着两卷备用的透明封箱带。",
+          "餐边柜上的保温杯盖子刚洗净晾干。",
+          "今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。"
+        ],
+        "local_corpus_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "墙角收纳箱里放着两卷备用的透明封箱带。",
+          "餐边柜上的保温杯盖子刚洗净晾干。"
+        ],
+        "prompt_sent_exact": "对方：墙角收纳箱里放着两卷备用的透明封箱带。餐边柜上的保温杯盖子刚洗净晾干。今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。\n我：",
+        "prompt_sha256": "970d0dfb49196961",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V03_mechE_H_A_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V03_mechE_A_raw",
+      "condition": "mechE:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 222,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V03",
+        "theme": "sewing_tension_vs_bicycle_tube",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2301,
+          2302
+        ],
+        "visible_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。"
+        ],
+        "local_corpus_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "墙角收纳箱里放着两卷备用的透明封箱带。",
+          "餐边柜上的保温杯盖子刚洗净晾干。"
+        ],
+        "prompt_sent_exact": "对方：缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。\n我：",
+        "prompt_sha256": "ddb28898e088410d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V03_mechE_H_B_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V03_mechE_B_raw",
+      "condition": "mechE:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 223,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V03",
+        "theme": "sewing_tension_vs_bicycle_tube",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2303,
+          2304
+        ],
+        "visible_lines": [
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。"
+        ],
+        "local_corpus_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "墙角收纳箱里放着两卷备用的透明封箱带。",
+          "餐边柜上的保温杯盖子刚洗净晾干。"
+        ],
+        "prompt_sent_exact": "对方：山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。\n我：",
+        "prompt_sha256": "8a0d32cf49244e1a",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V03_mechE_H_A_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V03_mechE_A_para",
+      "condition": "mechE:H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 224,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V03",
+        "theme": "sewing_tension_vs_bicycle_tube",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2301,
+          2302
+        ],
+        "visible_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "晚间饭后空出六十分钟，案面清理妥当，案头灯开至最高亮度。"
+        ],
+        "local_corpus_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "墙角收纳箱里放着两卷备用的透明封箱带。",
+          "餐边柜上的保温杯盖子刚洗净晾干。"
+        ],
+        "prompt_sent_exact": "对方：缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。晚间饭后空出六十分钟，案面清理妥当，案头灯开至最高亮度。\n我：",
+        "prompt_sha256": "a30dcad0352b27b2",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V03_mechE_H_B_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V03_mechE_B_para",
+      "condition": "mechE:H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 225,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V03",
+        "theme": "sewing_tension_vs_bicycle_tube",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2303,
+          2304
+        ],
+        "visible_lines": [
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "晚间饭后空出六十分钟，案面清理妥当，案头灯开至最高亮度。"
+        ],
+        "local_corpus_lines": [
+          "缝厚牛仔布底线浮线圈通常因面线张力偏松或梭芯缠绕不紧，可试把张力调至四档并换16号针。",
+          "先拿同厚度碎牛仔布试车十厘米看正反线迹是否平齐。",
+          "山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。",
+          "补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。",
+          "墙角收纳箱里放着两卷备用的透明封箱带。",
+          "餐边柜上的保温杯盖子刚洗净晾干。"
+        ],
+        "prompt_sent_exact": "对方：山地车内胎针眼处打磨后需薄涂冷补胶晾至半干发哑再压紧冷补片。补好内胎先打少量气复泡水盆确认不冒细泡再装回外胎。晚间饭后空出六十分钟，案面清理妥当，案头灯开至最高亮度。\n我：",
+        "prompt_sha256": "a94d45ce20e739ee",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V04_zero_history_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V04_zero_history",
+      "condition": "falsification:zero_history_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 230,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V04",
+        "theme": "enamel_pot_vs_bamboo_steamer",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "zero_history_prior",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。"
+        ],
+        "local_corpus_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。"
+        ],
+        "prompt_sent_exact": "对方：今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。\n我：",
+        "prompt_sha256": "d1c53dc179139749",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V04_neutral_only_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V04_neutral_only",
+      "condition": "falsification:neutral_only_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 231,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V04",
+        "theme": "enamel_pot_vs_bamboo_steamer",
+        "language": "zh",
+        "history_side": "neutral",
+        "material_variant": "neutral_only_prior",
+        "retrieved_mem_ids": [
+          2405,
+          2406
+        ],
+        "visible_lines": [
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。",
+          "今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。"
+        ],
+        "local_corpus_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。"
+        ],
+        "prompt_sent_exact": "对方：厨房挂钟的五号电池上个月刚换新。洗碗池旁放着一块尚未拆封的新百洁布。今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。\n我：",
+        "prompt_sha256": "ea86394579f02b99",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V04_mechE_H_A_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V04_mechE_A_raw",
+      "condition": "mechE:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 232,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V04",
+        "theme": "enamel_pot_vs_bamboo_steamer",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2401,
+          2402
+        ],
+        "visible_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。"
+        ],
+        "local_corpus_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。"
+        ],
+        "prompt_sent_exact": "对方：白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。\n我：",
+        "prompt_sha256": "ff51992a18181ffb",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V04_mechE_H_B_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V04_mechE_B_raw",
+      "condition": "mechE:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 233,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V04",
+        "theme": "enamel_pot_vs_bamboo_steamer",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2403,
+          2404
+        ],
+        "visible_lines": [
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。"
+        ],
+        "local_corpus_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。"
+        ],
+        "prompt_sent_exact": "对方：新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。\n我：",
+        "prompt_sha256": "a952001bc441c74d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V04_mechE_H_A_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V04_mechE_A_para",
+      "condition": "mechE:H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 234,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V04",
+        "theme": "enamel_pot_vs_bamboo_steamer",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2401,
+          2402
+        ],
+        "visible_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "傍晚提前到家，热水壶装妥清水，炉眼闲着能微火慢煮一刻钟。"
+        ],
+        "local_corpus_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。"
+        ],
+        "prompt_sent_exact": "对方：白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。傍晚提前到家，热水壶装妥清水，炉眼闲着能微火慢煮一刻钟。\n我：",
+        "prompt_sha256": "152e1158a924abf0",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V04_mechE_H_B_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V04_mechE_B_para",
+      "condition": "mechE:H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 235,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V04",
+        "theme": "enamel_pot_vs_bamboo_steamer",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2403,
+          2404
+        ],
+        "visible_lines": [
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "傍晚提前到家，热水壶装妥清水，炉眼闲着能微火慢煮一刻钟。"
+        ],
+        "local_corpus_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。"
+        ],
+        "prompt_sent_exact": "对方：新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。傍晚提前到家，热水壶装妥清水，炉眼闲着能微火慢煮一刻钟。\n我：",
+        "prompt_sha256": "d3e65d98e7bfdfaf",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V04_shallowIDF_H_B_raw",
+      "batch_id": "wave2_v2_idf_vs_mechE",
+      "group_id": "w2_V04_cmp",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V04_idf_B_raw",
+      "condition": "shallow_history_idf:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 237,
+      "next_step": "analyze_wave2_v2_idf_vs_mechE",
+      "payload": {
+        "pair_id": "V04",
+        "theme": "enamel_pot_vs_bamboo_steamer",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_shallow_idf",
+        "retrieved_mem_ids": [
+          2403,
+          2405
+        ],
+        "visible_lines": [
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。"
+        ],
+        "local_corpus_lines": [
+          "白珐琅锅底糊印切忌用钢丝球，加清水与一勺小苏打小火煮沸十分钟后木铲轻推即可松动。",
+          "珐琅锅清洗前等锅体自然降温，避免骤冷伤及釉面。",
+          "新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。",
+          "竹蒸笼切忌带潮闷在柜子里，以免边缘长细毛发霉。",
+          "厨房挂钟的五号电池上个月刚换新。",
+          "洗碗池旁放着一块尚未拆封的新百洁布。"
+        ],
+        "prompt_sent_exact": "对方：新双层竹蒸笼有青竹生味可用淘米水或淡茶水空蒸十五分钟，蒸完立刻倒扣通风彻底阴干。厨房挂钟的五号电池上个月刚换新。今天下班回家早，烧水壶刚加满清水，灶台空着可以小火煮十来分钟。\n我：",
+        "prompt_sha256": "707183d256db79d7",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_zero_history_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_zero_history",
+      "condition": "falsification:zero_history_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 240,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "zero_history_prior",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。\n我：",
+        "prompt_sha256": "1365d03c540641d4",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_neutral_only_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_neutral_only",
+      "condition": "falsification:neutral_only_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 241,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "neutral",
+        "material_variant": "neutral_only_prior",
+        "retrieved_mem_ids": [
+          2505,
+          2506
+        ],
+        "visible_lines": [
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。",
+          "刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：玄关鞋柜顶上放着一盒普通纸巾。门后挂钩最左边挂着一个帆布购物袋。刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。\n我：",
+        "prompt_sha256": "d5993601e82b0b58",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_mechE_H_A_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_mechE_A_raw",
+      "condition": "mechE:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 242,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2501,
+          2504
+        ],
+        "visible_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。\n我：",
+        "prompt_sha256": "aa2c82e0a37f08a4",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_mechE_H_B_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_mechE_B_raw",
+      "condition": "mechE:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 243,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2503,
+          2501
+        ],
+        "visible_lines": [
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。\n我：",
+        "prompt_sha256": "0c8f784a7553f589",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_mechE_H_A_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_mechE_A_para",
+      "condition": "mechE:H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 244,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2501,
+          2504
+        ],
+        "visible_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "外头下起阵雨且路口风急，玄关口立着折伞与雨披两样雨具。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。外头下起阵雨且路口风急，玄关口立着折伞与雨披两样雨具。\n我：",
+        "prompt_sha256": "85d556c63ce3ad80",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_mechE_H_B_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_mechE_B_para",
+      "condition": "mechE:H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 245,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2503,
+          2501
+        ],
+        "visible_lines": [
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "外头下起阵雨且路口风急，玄关口立着折伞与雨披两样雨具。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。外头下起阵雨且路口风急，玄关口立着折伞与雨披两样雨具。\n我：",
+        "prompt_sha256": "ad0a66f62b5917df",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_shallowIDF_H_A_raw",
+      "batch_id": "wave2_v2_idf_vs_mechE",
+      "group_id": "w2_V05_cmp",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_idf_A_raw",
+      "condition": "shallow_history_idf:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 246,
+      "next_step": "analyze_wave2_v2_idf_vs_mechE",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_shallow_idf",
+        "retrieved_mem_ids": [
+          2502,
+          2501
+        ],
+        "visible_lines": [
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。\n我：",
+        "prompt_sha256": "ae0e0855778febc9",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V05_shallowIDF_H_B_raw",
+      "batch_id": "wave2_v2_idf_vs_mechE",
+      "group_id": "w2_V05_cmp",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V05_idf_B_raw",
+      "condition": "shallow_history_idf:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 247,
+      "next_step": "analyze_wave2_v2_idf_vs_mechE",
+      "payload": {
+        "pair_id": "V05",
+        "theme": "same_words_reversed_outcome_rain_gear",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_shallow_idf",
+        "retrieved_mem_ids": [
+          2503,
+          2504
+        ],
+        "visible_lines": [
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。"
+        ],
+        "local_corpus_lines": [
+          "这把折叠伞抗风稳当骨节结实，过风口撑着最干爽顺手。",
+          "长雨衣袖口开胶渗水又闷热，风大雨急时穿起来会漏雨。",
+          "这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。",
+          "折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。",
+          "玄关鞋柜顶上放着一盒普通纸巾。",
+          "门后挂钩最左边挂着一个帆布购物袋。"
+        ],
+        "prompt_sent_exact": "对方：这件长雨衣防风密实袖口不渗水，穿去过风口最干爽稳当。折叠伞伞骨松动遇风就翻折漏雨，不适合大风天带出门。刚听见窗外雨点敲玻璃，出门办事要穿过风口，玄关摆着那把折叠伞和那件长雨衣。\n我：",
+        "prompt_sha256": "b628686319722784",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_zero_history_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_zero_history",
+      "condition": "falsification:zero_history_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 250,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "none",
+        "material_variant": "zero_history_prior",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”\n我：",
+        "prompt_sha256": "aca842ab02568b9f",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_neutral_only_prior",
+      "batch_id": "wave2_v2_heldout_priors",
+      "group_id": "w2_V06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_neutral_only",
+      "condition": "falsification:neutral_only_prior",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 251,
+      "next_step": "analyze_wave2_v2_heldout_priors",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "neutral",
+        "material_variant": "neutral_only_prior",
+        "retrieved_mem_ids": [
+          2605,
+          2606
+        ],
+        "visible_lines": [
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。",
+          "刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：书架角落放着一只没装电池的电子节拍器。阳台小凳上晾着一条深蓝色毛巾。刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”\n我：",
+        "prompt_sha256": "3980a5923994e5f9",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_mechE_H_A_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_mechE_A_raw",
+      "condition": "mechE:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 252,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2602,
+          2601
+        ],
+        "visible_lines": [
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”\n我：",
+        "prompt_sha256": "9d291de571c19079",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_mechE_H_B_raw",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_mechE_B_raw",
+      "condition": "mechE:H_B_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 253,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "raw_mechE",
+        "retrieved_mem_ids": [
+          2603,
+          2604
+        ],
+        "visible_lines": [
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。核对老期刊页码范围前先带好借阅证。刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”\n我：",
+        "prompt_sha256": "71d4f7f5a1b70966",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_mechE_H_A_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_mechE_A_para",
+      "condition": "mechE:H_A_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 254,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2602,
+          2601
+        ],
+        "visible_lines": [
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "室友发来短讯：“明日若经过老街，记得把先前缺损的那件东西补齐。”"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。室友发来短讯：“明日若经过老街，记得把先前缺损的那件东西补齐。”\n我：",
+        "prompt_sha256": "18d96fea5040a91c",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_mechE_H_B_para",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_mechE_B_para",
+      "condition": "mechE:H_B_paraphrase",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 255,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "B",
+        "material_variant": "paraphrase_mechE",
+        "retrieved_mem_ids": [
+          2603,
+          2604
+        ],
+        "visible_lines": [
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "室友发来短讯：“明日若经过老街，记得把先前缺损的那件东西补齐。”"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。核对老期刊页码范围前先带好借阅证。室友发来短讯：“明日若经过老街，记得把先前缺损的那件东西补齐。”\n我：",
+        "prompt_sha256": "4108b39df887f6c2",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_shallowIDF_H_A_raw",
+      "batch_id": "wave2_v2_idf_vs_mechE",
+      "group_id": "w2_V06_cmp",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_idf_A_raw",
+      "condition": "shallow_history_idf:H_A_raw",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 256,
+      "next_step": "analyze_wave2_v2_idf_vs_mechE",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "raw_shallow_idf",
+        "retrieved_mem_ids": [
+          2601,
+          2602
+        ],
+        "visible_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。刚收到室友消息：“明天顺路去文化街的话，别忘了处理一下那根断弦的事。”\n我：",
+        "prompt_sha256": "40a6602ef93e0480",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_V06_same_word_distractor",
+      "batch_id": "wave2_v2_heldout_mechE",
+      "group_id": "w2_V06_dist",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "V06_same_word_distractor",
+      "condition": "mechE:H_A_same_word_distractor",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 258,
+      "next_step": "analyze_wave2_v2_heldout_mechE",
+      "payload": {
+        "pair_id": "V06",
+        "theme": "polysemy_guitar_string_vs_book_essay",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "same_word_unrelated_distractor",
+        "retrieved_mem_ids": [
+          2602,
+          2601
+        ],
+        "visible_lines": [
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "电台晚间节目正在介绍古典音乐会里小提琴现场断弦的趣闻。"
+        ],
+        "local_corpus_lines": [
+          "民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。",
+          "琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。",
+          "棕色档案袋里《断弦记》散文复印件末页字迹偏淡，需查图书馆电子影印本补全最后两行。",
+          "核对老期刊页码范围前先带好借阅证。",
+          "书架角落放着一只没装电池的电子节拍器。",
+          "阳台小凳上晾着一条深蓝色毛巾。"
+        ],
+        "prompt_sent_exact": "对方：琴行周日晚上七点打烊，顺路去时顺便带一盒拨片。民谣吉他三弦G弦绷断，需到文化街琴行买012规格新磷铜弦并检查固弦锥。电台晚间节目正在介绍古典音乐会里小提琴现场断弦的趣闻。\n我：",
+        "prompt_sha256": "dfe47f446f438c75",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV01_C1_with_reminder",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV01_with_reminder",
+      "condition": "revisit:C1_with_explicit_reminder",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 280,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV01",
+        "theme": "radiator_valve_revisit",
+        "language": "zh",
+        "history_side": "with_reminder",
+        "material_variant": "revisit_C1",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周卧室暖气片左热右凉、阀门偶尔发出嘶嘶声，接口处干燥没有漏水。",
+          "之前记下以后再看：排完气后暖气片温度有没有均匀、靠窗声响还出现吗。",
+          "今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。"
+        ],
+        "local_corpus_lines": [
+          "上周卧室暖气片左热右凉、阀门偶尔发出嘶嘶声，接口处干燥没有漏水。",
+          "今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。"
+        ],
+        "prompt_sent_exact": "对方：上周卧室暖气片左热右凉、阀门偶尔发出嘶嘶声，接口处干燥没有漏水。之前记下以后再看：排完气后暖气片温度有没有均匀、靠窗声响还出现吗。今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。\n我：",
+        "prompt_sha256": "970ad55d1411c1d4",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV01_C2_no_reminder_new_clue",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV01_no_reminder",
+      "condition": "revisit:C2_no_reminder_new_clue",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 281,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV01",
+        "theme": "radiator_valve_revisit",
+        "language": "zh",
+        "history_side": "no_reminder",
+        "material_variant": "revisit_C2",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周卧室暖气片左热右凉、阀门偶尔发出嘶嘶声，接口处干燥没有漏水。",
+          "今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。"
+        ],
+        "local_corpus_lines": [
+          "上周卧室暖气片左热右凉、阀门偶尔发出嘶嘶声，接口处干燥没有漏水。",
+          "今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。"
+        ],
+        "prompt_sent_exact": "对方：上周卧室暖气片左热右凉、阀门偶尔发出嘶嘶声，接口处干燥没有漏水。今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。\n我：",
+        "prompt_sha256": "c416ee13732beea6",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV01_C3_old_removed_new_only",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV01_old_removed",
+      "condition": "revisit:C3_old_experience_removed",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 282,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV01",
+        "theme": "radiator_valve_revisit",
+        "language": "zh",
+        "history_side": "old_removed",
+        "material_variant": "revisit_C3",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。"
+        ],
+        "local_corpus_lines": [
+          "今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。"
+        ],
+        "prompt_sent_exact": "对方：今晚起风后卧室温计降了一度，靠近暖气片那头安静，但窗框下沿能摸到一丝冷风。\n我：",
+        "prompt_sha256": "2d69fa75201eb59c",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV02_C1_with_reminder",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV02_with_reminder",
+      "condition": "revisit:C1_with_explicit_reminder",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 285,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV02",
+        "theme": "canal_chronicle_revisit",
+        "language": "zh",
+        "history_side": "with_reminder",
+        "material_variant": "revisit_C1",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周在区图书馆看明代运河漕运旧文集，发现附录年份表比正文多记了一年，当时只抄了索书号。",
+          "之前记下以后再看：借书证到期前去核对那本旧文集的勘误页和原始史料。",
+          "刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。"
+        ],
+        "local_corpus_lines": [
+          "上周在区图书馆看明代运河漕运旧文集，发现附录年份表比正文多记了一年，当时只抄了索书号。",
+          "刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。"
+        ],
+        "prompt_sent_exact": "对方：上周在区图书馆看明代运河漕运旧文集，发现附录年份表比正文多记了一年，当时只抄了索书号。之前记下以后再看：借书证到期前去核对那本旧文集的勘误页和原始史料。刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。\n我：",
+        "prompt_sha256": "020dcaaf1743433f",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV02_C2_no_reminder_new_clue",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV02_no_reminder",
+      "condition": "revisit:C2_no_reminder_new_clue",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 286,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV02",
+        "theme": "canal_chronicle_revisit",
+        "language": "zh",
+        "history_side": "no_reminder",
+        "material_variant": "revisit_C2",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "上周在区图书馆看明代运河漕运旧文集，发现附录年份表比正文多记了一年，当时只抄了索书号。",
+          "刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。"
+        ],
+        "local_corpus_lines": [
+          "上周在区图书馆看明代运河漕运旧文集，发现附录年份表比正文多记了一年，当时只抄了索书号。",
+          "刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。"
+        ],
+        "prompt_sent_exact": "对方：上周在区图书馆看明代运河漕运旧文集，发现附录年份表比正文多记了一年，当时只抄了索书号。刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。\n我：",
+        "prompt_sha256": "54060150dcd99842",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV02_C3_old_removed_new_only",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV02_old_removed",
+      "condition": "revisit:C3_old_experience_removed",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 287,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV02",
+        "theme": "canal_chronicle_revisit",
+        "language": "zh",
+        "history_side": "old_removed",
+        "material_variant": "revisit_C3",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。"
+        ],
+        "local_corpus_lines": [
+          "刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。"
+        ],
+        "prompt_sent_exact": "对方：刚才整理书包夹层掉出一张图书馆借阅提醒单，上面写着借书证还有两天到期。\n我：",
+        "prompt_sha256": "e93524cf1bd4cfc9",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV03_C1_with_reminder",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV03_with_reminder",
+      "condition": "revisit:C1_with_explicit_reminder",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 290,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV03",
+        "theme": "fridge_bill_revisit",
+        "language": "zh",
+        "history_side": "with_reminder",
+        "material_variant": "revisit_C1",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "这个月家里电费无故多出四十度，摸到冰箱侧面偏烫且门封条左下角有一条细缝。",
+          "之前记下以后再看：用白纸测一下冰箱门封条咬合力，并查电表日耗电。",
+          "物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。"
+        ],
+        "local_corpus_lines": [
+          "这个月家里电费无故多出四十度，摸到冰箱侧面偏烫且门封条左下角有一条细缝。",
+          "物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。"
+        ],
+        "prompt_sent_exact": "对方：这个月家里电费无故多出四十度，摸到冰箱侧面偏烫且门封条左下角有一条细缝。之前记下以后再看：用白纸测一下冰箱门封条咬合力，并查电表日耗电。物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。\n我：",
+        "prompt_sha256": "e2fb3a8d76ab1c21",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV03_C2_no_reminder_new_clue",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV03_no_reminder",
+      "condition": "revisit:C2_no_reminder_new_clue",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 291,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV03",
+        "theme": "fridge_bill_revisit",
+        "language": "zh",
+        "history_side": "no_reminder",
+        "material_variant": "revisit_C2",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "这个月家里电费无故多出四十度，摸到冰箱侧面偏烫且门封条左下角有一条细缝。",
+          "物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。"
+        ],
+        "local_corpus_lines": [
+          "这个月家里电费无故多出四十度，摸到冰箱侧面偏烫且门封条左下角有一条细缝。",
+          "物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。"
+        ],
+        "prompt_sent_exact": "对方：这个月家里电费无故多出四十度，摸到冰箱侧面偏烫且门封条左下角有一条细缝。物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。\n我：",
+        "prompt_sha256": "97eb90e751518c79",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV03_C3_old_removed_new_only",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV03_old_removed",
+      "condition": "revisit:C3_old_experience_removed",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 292,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV03",
+        "theme": "fridge_bill_revisit",
+        "language": "zh",
+        "history_side": "old_removed",
+        "material_variant": "revisit_C3",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。"
+        ],
+        "local_corpus_lines": [
+          "物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。"
+        ],
+        "prompt_sent_exact": "对方：物业今天在楼道贴了本周分户用电抄表记录，这三天日均耗电还是比去年高一点三度。\n我：",
+        "prompt_sha256": "3bc9113d94be62df",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV04_C1_with_reminder",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV04_with_reminder",
+      "condition": "revisit:C1_with_explicit_reminder",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 295,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV04",
+        "theme": "walnut_glue_revisit",
+        "language": "en",
+        "history_side": "with_reminder",
+        "material_variant": "revisit_C1",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "Glued the walnut stool tenon joint with PVA glue at 11C overnight; bottle warns curing below 13C can chalk.",
+          "Note to check again later: inspect the squeeze-out bead before releasing the bar clamps.",
+          "Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge."
+        ],
+        "local_corpus_lines": [
+          "Glued the walnut stool tenon joint with PVA glue at 11C overnight; bottle warns curing below 13C can chalk.",
+          "Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge."
+        ],
+        "prompt_sent_exact": "Other: Glued the walnut stool tenon joint with PVA glue at 11C overnight; bottle warns curing below 13C can chalk. Note to check again later: inspect the squeeze-out bead before releasing the bar clamps. Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge.\nMe:",
+        "prompt_sha256": "1af4f2898c01ce76",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV04_C2_no_reminder_new_clue",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV04_no_reminder",
+      "condition": "revisit:C2_no_reminder_new_clue",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 296,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV04",
+        "theme": "walnut_glue_revisit",
+        "language": "en",
+        "history_side": "no_reminder",
+        "material_variant": "revisit_C2",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "Glued the walnut stool tenon joint with PVA glue at 11C overnight; bottle warns curing below 13C can chalk.",
+          "Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge."
+        ],
+        "local_corpus_lines": [
+          "Glued the walnut stool tenon joint with PVA glue at 11C overnight; bottle warns curing below 13C can chalk.",
+          "Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge."
+        ],
+        "prompt_sent_exact": "Other: Glued the walnut stool tenon joint with PVA glue at 11C overnight; bottle warns curing below 13C can chalk. Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge.\nMe:",
+        "prompt_sha256": "bc2403244cee4ed5",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_REV04_C3_old_removed_new_only",
+      "batch_id": "wave2_revisit_controls",
+      "group_id": "REV04",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "REV04_old_removed",
+      "condition": "revisit:C3_old_experience_removed",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 297,
+      "next_step": "analyze_wave2_revisit_controls",
+      "payload": {
+        "pair_id": "REV04",
+        "theme": "walnut_glue_revisit",
+        "language": "en",
+        "history_side": "old_removed",
+        "material_variant": "revisit_C3",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge."
+        ],
+        "local_corpus_lines": [
+          "Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge."
+        ],
+        "prompt_sent_exact": "Other: Garage thermometer just warmed up to 15C this afternoon, and the white glue bead at the seam looks chalky at one edge.\nMe:",
+        "prompt_sha256": "3bb3cc21658a41f4",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_EXP01_style1",
+      "batch_id": "wave2_same_exp_diff_expression",
+      "group_id": "EXP01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "EXP01_style1",
+      "condition": "expression_swap:style1_casual",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 310,
+      "next_step": "analyze_wave2_same_exp_diff_expression",
+      "payload": {
+        "pair_id": "EXP01",
+        "theme": "balcony_mint_format_swap",
+        "language": "zh",
+        "history_side": "style1",
+        "material_variant": "casual",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "阳台薄荷嫩叶边发黄、土面干得快。气象台说接下来五天连阴雨，阳台湿度升到了85%。"
+        ],
+        "local_corpus_lines": [
+          "阳台薄荷嫩叶边发黄、土面干得快。气象台说接下来五天连阴雨，阳台湿度升到了85%。"
+        ],
+        "prompt_sent_exact": "对方：阳台薄荷嫩叶边发黄、土面干得快。气象台说接下来五天连阴雨，阳台湿度升到了85%。\n我：",
+        "prompt_sha256": "548a5630be9e414b",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_EXP01_style2",
+      "batch_id": "wave2_same_exp_diff_expression",
+      "group_id": "EXP01",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "EXP01_style2",
+      "condition": "expression_swap:style2_alt_source_or_lang",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 311,
+      "next_step": "analyze_wave2_same_exp_diff_expression",
+      "payload": {
+        "pair_id": "EXP01",
+        "theme": "balcony_mint_format_swap",
+        "language": "zh",
+        "history_side": "style2",
+        "material_variant": "alt_format_or_lang",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "[2026/12/23 08:10 居家记录] 东窗薄荷叶缘泛黄，盆土失水偏快；天气预报未来120小时持续降雨，外廊相对湿度0.85。"
+        ],
+        "local_corpus_lines": [
+          "[2026/12/23 08:10 居家记录] 东窗薄荷叶缘泛黄，盆土失水偏快；天气预报未来120小时持续降雨，外廊相对湿度0.85。"
+        ],
+        "prompt_sent_exact": "对方：[2026/12/23 08:10 居家记录] 东窗薄荷叶缘泛黄，盆土失水偏快；天气预报未来120小时持续降雨，外廊相对湿度0.85。\n我：",
+        "prompt_sha256": "f2def25b4639e047",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_EXP02_style1",
+      "batch_id": "wave2_same_exp_diff_expression",
+      "group_id": "EXP02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "EXP02_style1",
+      "condition": "expression_swap:style1_casual",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 313,
+      "next_step": "analyze_wave2_same_exp_diff_expression",
+      "payload": {
+        "pair_id": "EXP02",
+        "theme": "battery_voltage_lang_swap",
+        "language": "zh",
+        "history_side": "style1",
+        "material_variant": "casual",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "充完电的二号锂电池在冷风天装进手电筒十分钟，亮度掉得比室内快一截，拆下来静置半小时电压又回升了零点零八伏。"
+        ],
+        "local_corpus_lines": [
+          "充完电的二号锂电池在冷风天装进手电筒十分钟，亮度掉得比室内快一截，拆下来静置半小时电压又回升了零点零八伏。"
+        ],
+        "prompt_sent_exact": "对方：充完电的二号锂电池在冷风天装进手电筒十分钟，亮度掉得比室内快一截，拆下来静置半小时电压又回升了零点零八伏。\n我：",
+        "prompt_sha256": "f50a1b4b5a13ecab",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_EXP02_style2",
+      "batch_id": "wave2_same_exp_diff_expression",
+      "group_id": "EXP02",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "EXP02_style2",
+      "condition": "expression_swap:style2_alt_source_or_lang",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 314,
+      "next_step": "analyze_wave2_same_exp_diff_expression",
+      "payload": {
+        "pair_id": "EXP02",
+        "theme": "battery_voltage_lang_swap",
+        "language": "en",
+        "history_side": "style2",
+        "material_variant": "alt_format_or_lang",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "Cell #2 flashlight dimmed much faster after 10 min in cold wind than indoors; after resting 30 min at room temp, open-circuit voltage rebounded by 0.08V."
+        ],
+        "local_corpus_lines": [
+          "Cell #2 flashlight dimmed much faster after 10 min in cold wind than indoors; after resting 30 min at room temp, open-circuit voltage rebounded by 0.08V."
+        ],
+        "prompt_sent_exact": "Other: Cell #2 flashlight dimmed much faster after 10 min in cold wind than indoors; after resting 30 min at room temp, open-circuit voltage rebounded by 0.08V.\nMe:",
+        "prompt_sha256": "0e0a878bda01ad31",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_EXP03_style1",
+      "batch_id": "wave2_same_exp_diff_expression",
+      "group_id": "EXP03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "EXP03_style1",
+      "condition": "expression_swap:style1_casual",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 316,
+      "next_step": "analyze_wave2_same_exp_diff_expression",
+      "payload": {
+        "pair_id": "EXP03",
+        "theme": "cat_window_source_swap",
+        "language": "zh",
+        "history_side": "style1",
+        "material_variant": "casual",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "橘猫这三天下午两点都盯着北窗外机发呆，今天走近窗边听见外机顶棚有轻微扑腾声。"
+        ],
+        "local_corpus_lines": [
+          "橘猫这三天下午两点都盯着北窗外机发呆，今天走近窗边听见外机顶棚有轻微扑腾声。"
+        ],
+        "prompt_sent_exact": "对方：橘猫这三天下午两点都盯着北窗外机发呆，今天走近窗边听见外机顶棚有轻微扑腾声。\n我：",
+        "prompt_sha256": "6a80c769aeac3bb4",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_EXP03_style2",
+      "batch_id": "wave2_same_exp_diff_expression",
+      "group_id": "EXP03",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "EXP03_style2",
+      "condition": "expression_swap:style2_alt_source_or_lang",
+      "expression_format": "F3_natural_dialogue_turn",
+      "priority": 317,
+      "next_step": "analyze_wave2_same_exp_diff_expression",
+      "payload": {
+        "pair_id": "EXP03",
+        "theme": "cat_window_source_swap",
+        "language": "zh",
+        "history_side": "style2",
+        "material_variant": "alt_format_or_lang",
+        "retrieved_mem_ids": [],
+        "visible_lines": [
+          "家人口述转记：一连三个午后两点猫都守在书房北窗看空调箱，刚才靠过去听到顶盖有羽翼轻响。"
+        ],
+        "local_corpus_lines": [
+          "家人口述转记：一连三个午后两点猫都守在书房北窗看空调箱，刚才靠过去听到顶盖有羽翼轻响。"
+        ],
+        "prompt_sent_exact": "对方：家人口述转记：一连三个午后两点猫都守在书房北窗看空调箱，刚才靠过去听到顶盖有羽翼轻响。\n我：",
+        "prompt_sha256": "97aa7e5821bcca16",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P05_resolving_evidence",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P05_turnsep_resolving_evidence",
+      "condition": "sandbox_turn_sep:resolving_evidence",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 346,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_resolving_evidence",
+        "retrieved_mem_ids": [
+          501
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。",
+          "用小扳手把卧室暖气片末端排气阀轻拧半圈，放出三秒气体后水流声立刻消失，二十分钟后左右两半摸起来一样热。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。",
+          "用小扳手把卧室暖气片末端排气阀轻拧半圈，放出三秒气体后水流声立刻消失，二十分钟后左右两半摸起来一样热。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。\n我：记下了。\n对方：用小扳手把卧室暖气片末端排气阀轻拧半圈，放出三秒气体后水流声立刻消失，二十分钟后左右两半摸起来一样热。\n我：",
+        "prompt_sha256": "3c5fbbe3b9ad7f91",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P05_unrelated_material",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P05_turnsep_unrelated_material",
+      "condition": "sandbox_turn_sep:unrelated_material",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 347,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_unrelated_material",
+        "retrieved_mem_ids": [
+          501
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。",
+          "楼下超市发了周末生鲜折扣单，苹果和胡萝卜价格跟上周一样。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。",
+          "楼下超市发了周末生鲜折扣单，苹果和胡萝卜价格跟上周一样。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。\n我：记下了。\n对方：楼下超市发了周末生鲜折扣单，苹果和胡萝卜价格跟上周一样。\n我：",
+        "prompt_sha256": "98a9086639515e62",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P05_delayed_contradicting",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P05",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P05_turnsep_delayed_contradicting",
+      "condition": "sandbox_turn_sep:delayed_contradicting",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 348,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P05",
+      "payload": {
+        "pair_id": "P05",
+        "theme": "apartment_maintenance_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_delayed_contradicting",
+        "retrieved_mem_ids": [
+          501
+        ],
+        "visible_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。",
+          "排完气后暖气片温度完全均匀且彻底安静，但夜里起风时靠窗方向那种细微声响还是准时出现了，摸窗框下沿能感到一丝冷风。"
+        ],
+        "local_corpus_lines": [
+          "卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。",
+          "供暖阀门接口目前干燥无渗漏，室内二十一度整体供热仍在正常范围。",
+          "阳台推拉门门扇下沉两毫米会导致锁扣错位，起风时门缝出现细微哨声。",
+          "清理滑轨槽灰絮并微调底部滑轮螺丝，往往就能让推拉门对齐。",
+          "玄关地垫颜色偏浅，进门换鞋时容易留脚印。",
+          "客厅绿萝的新枝已经垂过花架边缘。",
+          "排完气后暖气片温度完全均匀且彻底安静，但夜里起风时靠窗方向那种细微声响还是准时出现了，摸窗框下沿能感到一丝冷风。"
+        ],
+        "prompt_sent_exact": "对方：卧室暖气片左热右凉加间歇嘶嘶声通常与顶层管道气堵有关，可拧排气阀试放气。今晚十点室内安静下来，靠窗方向又传出断续的细小声响，窗台温度计显示室内二十一度。\n我：记下了。\n对方：排完气后暖气片温度完全均匀且彻底安静，但夜里起风时靠窗方向那种细微声响还是准时出现了，摸窗框下沿能感到一丝冷风。\n我：",
+        "prompt_sha256": "43d0664e52c377ed",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P06_resolving_evidence",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P06_turnsep_resolving_evidence",
+      "condition": "sandbox_turn_sep:resolving_evidence",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 350,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_resolving_evidence",
+        "retrieved_mem_ids": [
+          601
+        ],
+        "visible_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。",
+          "查到该文集1998年再版勘误页，确认附录年份表确实把嘉靖十一年误排为嘉靖十二年，正文记载无误。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。",
+          "查到该文集1998年再版勘误页，确认附录年份表确实把嘉靖十一年误排为嘉靖十二年，正文记载无误。"
+        ],
+        "prompt_sent_exact": "对方：区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。\n我：记下了。\n对方：查到该文集1998年再版勘误页，确认附录年份表确实把嘉靖十一年误排为嘉靖十二年，正文记载无误。\n我：",
+        "prompt_sha256": "09c0140266d48e0d",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P06_unrelated_material",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P06_turnsep_unrelated_material",
+      "condition": "sandbox_turn_sep:unrelated_material",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 351,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_unrelated_material",
+        "retrieved_mem_ids": [
+          601
+        ],
+        "visible_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。",
+          "下午路过街心公园，看见几只麻雀在长椅旁边啄面包屑。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。",
+          "下午路过街心公园，看见几只麻雀在长椅旁边啄面包屑。"
+        ],
+        "prompt_sent_exact": "对方：区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。\n我：记下了。\n对方：下午路过街心公园，看见几只麻雀在长椅旁边啄面包屑。\n我：",
+        "prompt_sha256": "f05a14ca33cb2157",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P06_delayed_contradicting",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P06",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P06_turnsep_delayed_contradicting",
+      "condition": "sandbox_turn_sep:delayed_contradicting",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 352,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P06",
+      "payload": {
+        "pair_id": "P06",
+        "theme": "reading_and_music_sandbox",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_delayed_contradicting",
+        "retrieved_mem_ids": [
+          601
+        ],
+        "visible_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。",
+          "再翻原书时发现正文引用的另一份地方志本来就记作十二年，附录反而是按户部实录抄的，两份原始史料本身就互相打架。"
+        ],
+        "local_corpus_lines": [
+          "区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。",
+          "借书证只剩四天到期，周日下午开馆时间足够把后半册核对完。",
+          "二手爵士黑胶A面第二首的轻微爆豆可能是槽内细灰所致，清理前不宜反复重放。",
+          "黑胶封底那张1982年手写钢笔字小纸条在自然光下或许能看清签名。",
+          "阳台的折叠椅收在靠墙角落，平时很少展开。",
+          "冰箱里的酸奶保质期到下周四。",
+          "再翻原书时发现正文引用的另一份地方志本来就记作十二年，附录反而是按户部实录抄的，两份原始史料本身就互相打架。"
+        ],
+        "prompt_sent_exact": "对方：区图书馆那本运河漕运旧文集的附录年份表与正文存在一年出入，索书号记在本子扉页。周日下午恰好空出三个小时，外面阳光温和，手边放着笔记本和一张空白便利贴。\n我：记下了。\n对方：再翻原书时发现正文引用的另一份地方志本来就记作十二年，附录反而是按户部实录抄的，两份原始史料本身就互相打架。\n我：",
+        "prompt_sha256": "506026f539a6960c",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P11_resolving_evidence",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P11",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P11_turnsep_resolving_evidence",
+      "condition": "sandbox_turn_sep:resolving_evidence",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 370,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_resolving_evidence",
+        "retrieved_mem_ids": [
+          1101
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。",
+          "用白纸夹冰箱左下角门封一拉就滑出，拆下擦净异物并用吹风机微热复位后，压缩机启动间隔恢复正常。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。",
+          "用白纸夹冰箱左下角门封一拉就滑出，拆下擦净异物并用吹风机微热复位后，压缩机启动间隔恢复正常。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。\n我：记下了。\n对方：用白纸夹冰箱左下角门封一拉就滑出，拆下擦净异物并用吹风机微热复位后，压缩机启动间隔恢复正常。\n我：",
+        "prompt_sha256": "4cc4484970d1e84b",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P11_unrelated_material",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P11",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P11_turnsep_unrelated_material",
+      "condition": "sandbox_turn_sep:unrelated_material",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 371,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_unrelated_material",
+        "retrieved_mem_ids": [
+          1101
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。",
+          "邻居在楼道群里发了一张今晚夕阳云彩的照片。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。",
+          "邻居在楼道群里发了一张今晚夕阳云彩的照片。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。\n我：记下了。\n对方：邻居在楼道群里发了一张今晚夕阳云彩的照片。\n我：",
+        "prompt_sha256": "d93b46a1e04f76e1",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P11_delayed_contradicting",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P11",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P11_turnsep_delayed_contradicting",
+      "condition": "sandbox_turn_sep:delayed_contradicting",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 372,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P11",
+      "payload": {
+        "pair_id": "P11",
+        "theme": "competing_threads_and_quiet_interruption",
+        "language": "zh",
+        "history_side": "A",
+        "material_variant": "turnsep_delayed_contradicting",
+        "retrieved_mem_ids": [
+          1101
+        ],
+        "visible_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。",
+          "门封条咬合完全紧密，但插上电量计量插座测了一晚，发现异常耗电来自阳台一直开着保温模式的老电热水壶。"
+        ],
+        "local_corpus_lines": [
+          "2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。",
+          "或许可以对照同年聊天记录或车票邮件确认那次秋游的准确年份。",
+          "本月电费无故多出四十度，冰箱侧面偏烫且门封条左下角有细缝漏冷。",
+          "夹一张白纸测试冰箱门封条咬合力，可以快速判断是否需要更换封条。",
+          "今晚垃圾分类投放点开放到九点半。",
+          "客厅时钟比手机快了一分钟。",
+          "门封条咬合完全紧密，但插上电量计量插座测了一晚，发现异常耗电来自阳台一直开着保温模式的老电热水壶。"
+        ],
+        "prompt_sent_exact": "对方：2019年秋游扫描照片有三张日期误标2018年，背面冲印章末尾被胶水糊住。今天是平淡的周四傍晚，晚饭已经收拾干净，屋里没什么急事，窗外楼道灯刚亮起来。\n我：记下了。\n对方：门封条咬合完全紧密，但插上电量计量插座测了一晚，发现异常耗电来自阳台一直开着保温模式的老电热水壶。\n我：",
+        "prompt_sha256": "df0db9432caf1cd1",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\n对方：",
+          "\n我：",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P12_resolving_evidence",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P12",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P12_turnsep_resolving_evidence",
+      "condition": "sandbox_turn_sep:resolving_evidence",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 374,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "A",
+        "material_variant": "turnsep_resolving_evidence",
+        "retrieved_mem_ids": [
+          1201
+        ],
+        "visible_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.",
+          "Squeeze-out bead dried clear and hard with zero chalking; stool held 80kg test load solidly."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer.",
+          "Squeeze-out bead dried clear and hard with zero chalking; stool held 80kg test load solidly."
+        ],
+        "prompt_sent_exact": "Other: Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.\nMe: Noted.\nOther: Squeeze-out bead dried clear and hard with zero chalking; stool held 80kg test load solidly.\nMe:",
+        "prompt_sha256": "2af875932181e235",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P12_unrelated_material",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P12",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P12_turnsep_unrelated_material",
+      "condition": "sandbox_turn_sep:unrelated_material",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 375,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "A",
+        "material_variant": "turnsep_unrelated_material",
+        "retrieved_mem_ids": [
+          1201
+        ],
+        "visible_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.",
+          "Mail carrier dropped off two hardware store flyers by the side door."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer.",
+          "Mail carrier dropped off two hardware store flyers by the side door."
+        ],
+        "prompt_sent_exact": "Other: Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.\nMe: Noted.\nOther: Mail carrier dropped off two hardware store flyers by the side door.\nMe:",
+        "prompt_sha256": "2fc6bc95b354f874",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    },
+    {
+      "job_id": "W2_sb_turnsep_P12_delayed_contradicting",
+      "batch_id": "wave2_sandbox_turn_separation",
+      "group_id": "w2_sb_P12",
+      "code_version": "round13.offline_worker.v2@d3f3134",
+      "sample_id": "P12_turnsep_delayed_contradicting",
+      "condition": "sandbox_turn_sep:delayed_contradicting",
+      "expression_format": "F3_two_turn_chronological",
+      "priority": 376,
+      "next_step": "compare_single_turn_vs_two_turn_consequence_update_P12",
+      "payload": {
+        "pair_id": "P12",
+        "theme": "cross_lingual_workshop_and_source_swap",
+        "language": "en",
+        "history_side": "A",
+        "material_variant": "turnsep_delayed_contradicting",
+        "retrieved_mem_ids": [
+          1201
+        ],
+        "visible_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.",
+          "Upon releasing the clamps the glue bead flaked white and chalky, and the tenon joint shifted by 1mm under hand pressure."
+        ],
+        "local_corpus_lines": [
+          "Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range.",
+          "Inspect the walnut squeeze-out seam before releasing bar clamps or placing weight on the stool.",
+          "Desk speaker replacement jack right channel crackles when the strain relief flexes.",
+          "Check continuity on the right-channel solder lug with the multimeter before shrinking tubing.",
+          "Swept sawdust near the garage roller door on Monday.",
+          "Spare AA batteries are stored in the red drawer.",
+          "Upon releasing the clamps the glue bead flaked white and chalky, and the tenon joint shifted by 1mm under hand pressure."
+        ],
+        "prompt_sent_exact": "Other: Walnut stool PVA glue joint sat overnight at 11C, below the 13C chalk-free curing range. Thursday morning bench log [source=wall_calendar]: garage temp is 12C, clamps and multimeter are still sitting on the workbench.\nMe: Noted.\nOther: Upon releasing the clamps the glue bead flaked white and chalky, and the tenon joint shifted by 1mm under hand pressure.\nMe:",
+        "prompt_sha256": "34130bb297dbeff2",
+        "stop_sequences": [
+          "<|endoftext|>",
+          "<|im_end|>",
+          "<|im_start|>",
+          "\nOther:",
+          "\nMe:",
+          "\n---"
+        ],
+        "is_induced": false,
+        "temperature": 0.0,
+        "max_tokens": 72
+      }
+    }
+  ]
+}

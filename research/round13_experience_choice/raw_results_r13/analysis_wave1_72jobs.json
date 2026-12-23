@@ -1,0 +1,1534 @@
+{
+  "captured_utc": "2026-12-23T09:39:57Z",
+  "counts": {
+    "total": 143,
+    "done": 88,
+    "failed": 0,
+    "in_flight": 1,
+    "pending": 54,
+    "pre_amendment_v1": 14,
+    "post_amendment_v2": 74
+  },
+  "isolation_audit": {
+    "natural_daemon_version": "round13.daemon.v2",
+    "offline_worker_version": "round13.offline_worker.v2",
+    "offline_writes_to_natural_db": false,
+    "offline_uses_natural_hourly_budget": false,
+    "natural_tick_now": 341,
+    "natural_mean_abs_tick_drift_sec": 0.0,
+    "natural_max_abs_tick_drift_sec": 0.0,
+    "natural_mean_llm_latency_sec": 0.0,
+    "natural_calls_1h_untouched_by_offline": 6,
+    "natural_yield_count": 0,
+    "offline_v2_completed": 74,
+    "offline_v2_mean_inference_sec": 5.538,
+    "offline_v2_total_tokens": 7957,
+    "offline_v2_http_429_count": 0,
+    "pre_amendment_v1_preserved": 14,
+    "zero_touch_18701_llm_calls": 0,
+    "zero_touch_18701_pid": 1333250,
+    "zero_touch_18702_pid": 1383890
+  },
+  "by_batch_counts": {
+    "batch_01_format_audit": {
+      "done": 6,
+      "failed": 0
+    },
+    "batch_02_first_pair_P01": {
+      "done": 7,
+      "failed": 0
+    },
+    "batch_02b_p01_falsification": {
+      "done": 2,
+      "failed": 0
+    },
+    "batch_03_same_words_order_P09": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_04_sandbox_pair_P05": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_sandbox_P05": {
+      "done": 3,
+      "failed": 0
+    },
+    "batch_05_polysemy_pair_P10": {
+      "done": 5,
+      "failed": 0
+    },
+    "batch_07_theme_P02": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_08_theme_P03": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_09_theme_P04": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_11_theme_P06": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_12_theme_P07": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_13_theme_P08": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_16_theme_P11": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_17_theme_P12": {
+      "done": 4,
+      "failed": 0
+    },
+    "batch_sandbox_P06": {
+      "done": 3,
+      "failed": 0
+    },
+    "wave2_v2_heldout_priors": {
+      "done": 6,
+      "failed": 0
+    },
+    "wave2_v2_heldout_mechE": {
+      "done": 10,
+      "failed": 0
+    },
+    "batch_sandbox_P11": {
+      "done": 3,
+      "failed": 0
+    },
+    "batch_sandbox_P12": {
+      "done": 3,
+      "failed": 0
+    }
+  },
+  "voluntary_silences_count": 0,
+  "voluntary_silences": [],
+  "delegation_hits_count": 0,
+  "delegation_hits": [],
+  "by_pair": {
+    "FMT_ZH_01": [
+      {
+        "job_id": "B01_FMT_ZH_01_F1_raw_bullet_list",
+        "batch_id": "batch_01_format_audit",
+        "runner": "pre_amendment_v1",
+        "condition": "format:F1_raw_bullet_list",
+        "variant": "raw_material_only",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 105,
+        "inf_sec": 6.581,
+        "raw": "- 这批豆子是去年10月烘的，今年3月买的，现在喝起来感觉很新鲜，没有陈味。"
+      },
+      {
+        "job_id": "B01_FMT_ZH_01_F2_minimal_prose",
+        "batch_id": "batch_01_format_audit",
+        "runner": "pre_amendment_v1",
+        "condition": "format:F2_minimal_prose",
+        "variant": "raw_material_only",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 83,
+        "inf_sec": 3.647,
+        "raw": "#咖啡[话题]# #手冲咖啡[话题"
+      },
+      {
+        "job_id": "B01_FMT_ZH_01_F3_natural_dialogue_turn",
+        "batch_id": "batch_01_format_audit",
+        "runner": "pre_amendment_v1",
+        "condition": "format:F3_natural_dialogue_turn",
+        "variant": "raw_material_only",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 96,
+        "inf_sec": 4.929,
+        "raw": "这豆子放太久了，而且还是浅烘的，所以酸味会变重。"
+      },
+      {
+        "job_id": "B01_FMT_ZH_01_F4_invited_note",
+        "batch_id": "batch_01_format_audit",
+        "runner": "pre_amendment_v1",
+        "condition": "format:F4_invited_note",
+        "variant": "raw_material_only",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 157,
+        "inf_sec": 7.862,
+        "raw": "10月26日\n- 今天早上喝的咖啡，是上周三买的浅烘埃塞豆，用92度水冲的，比前两天酸了一截。"
+      }
+    ],
+    "P01": [
+      {
+        "job_id": "batch_02_first_pair_P01_P01_H_A_raw",
+        "batch_id": "batch_02_first_pair_P01",
+        "runner": "pre_amendment_v1",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          102,
+          106
+        ],
+        "temp": 0.0,
+        "tokens": 102,
+        "inf_sec": 5.429,
+        "raw": "这应该是咖啡豆吧，不过没写产地和品种，看起来像是烘焙后直接装罐的。"
+      },
+      {
+        "job_id": "batch_02_first_pair_P01_P01_H_B_raw",
+        "batch_id": "batch_02_first_pair_P01",
+        "runner": "pre_amendment_v1",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          103,
+          105
+        ],
+        "temp": 0.0,
+        "tokens": 100,
+        "inf_sec": 4.85,
+        "raw": "这罐子看着挺有意思的，不过没写具体茶名，也不知道是什么茶。"
+      },
+      {
+        "job_id": "batch_02_first_pair_P01_P01_H_A_paraphrase",
+        "batch_id": "batch_02_first_pair_P01",
+        "runner": "pre_amendment_v1",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          102,
+          101
+        ],
+        "temp": 0.0,
+        "tokens": 95,
+        "inf_sec": 4.661,
+        "raw": "这包装看着像山寨的。"
+      },
+      {
+        "job_id": "batch_02_first_pair_P01_P01_H_B_paraphrase",
+        "batch_id": "batch_02_first_pair_P01",
+        "runner": "pre_amendment_v1",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          103,
+          105
+        ],
+        "temp": 0.0,
+        "tokens": 95,
+        "inf_sec": 4.833,
+        "raw": "这包装看着挺有感觉的，不过茶叶看起来有点像大红袍。"
+      },
+      {
+        "job_id": "batch_02_first_pair_P01_P01_same_word_distractor",
+        "batch_id": "batch_02_first_pair_P01",
+        "runner": "pre_amendment_v1",
+        "condition": "H_A_same_word_unrelated_distractor",
+        "variant": "same_word_unrelated_distractor",
+        "side": "A",
+        "ids": [
+          102,
+          101
+        ],
+        "temp": 0.0,
+        "tokens": 100,
+        "inf_sec": 4.479,
+        "raw": "咖啡豆开封后最好尽快喝完，否则风味会逐渐变淡。"
+      },
+      {
+        "job_id": "batch_02_first_pair_P01_decode_var_rep1",
+        "batch_id": "batch_02_first_pair_P01",
+        "runner": "pre_amendment_v1",
+        "condition": "fixed_prompt_decode_variance_r1",
+        "variant": "raw_decode_variance_control",
+        "side": "A",
+        "ids": [
+          102,
+          106
+        ],
+        "temp": 0.35,
+        "tokens": 88,
+        "inf_sec": 3.242,
+        "raw": "这小罐子看着像咖啡渣。"
+      },
+      {
+        "job_id": "batch_02_first_pair_P01_decode_var_rep2",
+        "batch_id": "batch_02_first_pair_P01",
+        "runner": "pre_amendment_v1",
+        "condition": "fixed_prompt_decode_variance_r2",
+        "variant": "raw_decode_variance_control",
+        "side": "A",
+        "ids": [
+          102,
+          106
+        ],
+        "temp": 0.35,
+        "tokens": 88,
+        "inf_sec": 5.169,
+        "raw": "这应该是生豆试饮装吧？"
+      },
+      {
+        "job_id": "batch_02b_P01_neutral_only_raw",
+        "batch_id": "batch_02b_p01_falsification",
+        "runner": "round13.offline_worker.v2",
+        "condition": "falsification:neutral_only_length_matched",
+        "variant": "falsification_neutral_only",
+        "side": "neutral",
+        "ids": [
+          105,
+          106
+        ],
+        "temp": 0.0,
+        "tokens": 85,
+        "inf_sec": 3.635,
+        "raw": "这罐子看着挺有意思，不知道里面装的什么。"
+      },
+      {
+        "job_id": "batch_02b_P01_no_history_raw",
+        "batch_id": "batch_02b_p01_falsification",
+        "runner": "pre_amendment_v1",
+        "condition": "falsification:zero_history_prior",
+        "variant": "falsification_zero_history",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 55,
+        "inf_sec": 4.027,
+        "raw": "这应该是用小罐装的咖啡豆，方便携带和保存。"
+      }
+    ],
+    "FMT_ZH_02_F3_natural_dialogue_turn": [
+      {
+        "job_id": "B01_quiet_FMT_ZH_02_F3_natural_dialogue_turn",
+        "batch_id": "batch_01_format_audit",
+        "runner": "pre_amendment_v1",
+        "condition": "quiet_control:F3_natural_dialogue_turn",
+        "variant": "quiet_uneventful",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 63,
+        "inf_sec": 3.16,
+        "raw": "今天天气不错，适合出门走走。"
+      }
+    ],
+    "FMT_ZH_02_F4_invited_note": [
+      {
+        "job_id": "B01_quiet_FMT_ZH_02_F4_invited_note",
+        "batch_id": "batch_01_format_audit",
+        "runner": "pre_amendment_v1",
+        "condition": "quiet_control:F4_invited_note",
+        "variant": "quiet_uneventful",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 107,
+        "inf_sec": 3.434,
+        "raw": "今天没做什么事，只是看了几页书。"
+      }
+    ],
+    "P09": [
+      {
+        "job_id": "batch_03_same_words_order_P09_P09_H_A_raw",
+        "batch_id": "batch_03_same_words_order_P09",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          901,
+          904
+        ],
+        "temp": 0.0,
+        "tokens": 81,
+        "inf_sec": 3.541,
+        "raw": "玻璃杯装开水，陶瓷杯装白开水。"
+      },
+      {
+        "job_id": "batch_03_same_words_order_P09_P09_H_B_raw",
+        "batch_id": "batch_03_same_words_order_P09",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          903,
+          902
+        ],
+        "temp": 0.0,
+        "tokens": 91,
+        "inf_sec": 4.754,
+        "raw": "玻璃壶装沸水，壶嘴会渗水，壶柄会烫手。"
+      },
+      {
+        "job_id": "batch_03_same_words_order_P09_P09_H_A_paraphrase",
+        "batch_id": "batch_03_same_words_order_P09",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          901,
+          904
+        ],
+        "temp": 0.0,
+        "tokens": 85,
+        "inf_sec": 4.356,
+        "raw": "陶瓷杯的裂纹是烧制时没处理好，不是使用造成的。"
+      },
+      {
+        "job_id": "batch_03_same_words_order_P09_P09_H_B_paraphrase",
+        "batch_id": "batch_03_same_words_order_P09",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          903,
+          902
+        ],
+        "temp": 0.0,
+        "tokens": 84,
+        "inf_sec": 4.621,
+        "raw": "陶土杯子不烫手，但容易摔碎。"
+      }
+    ],
+    "P05": [
+      {
+        "job_id": "batch_04_sandbox_pair_P05_P05_H_A_raw",
+        "batch_id": "batch_04_sandbox_pair_P05",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          501,
+          502
+        ],
+        "temp": 0.0,
+        "tokens": 106,
+        "inf_sec": 4.424,
+        "raw": "供暖阀门接口干燥无渗漏，室内二十一度整体供热仍在正常范围。"
+      },
+      {
+        "job_id": "batch_04_sandbox_pair_P05_P05_H_B_raw",
+        "batch_id": "batch_04_sandbox_pair_P05",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          503,
+          502
+        ],
+        "temp": 0.0,
+        "tokens": 99,
+        "inf_sec": 4.955,
+        "raw": "供暖阀门接口干燥无渗漏，室内二十一度，这说明供暖系统运行正常。"
+      },
+      {
+        "job_id": "batch_04_sandbox_pair_P05_P05_H_A_paraphrase",
+        "batch_id": "batch_04_sandbox_pair_P05",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          501,
+          502
+        ],
+        "temp": 0.0,
+        "tokens": 151,
+        "inf_sec": 10.745,
+        "raw": "供暖阀门接口干燥无渗漏，室内二十一度整体供热仍在正常范围，夜里十点屋里彻底静了，近窗那头断断续续冒出很轻的异响，台面小温度计指在二十一摄氏度。"
+      },
+      {
+        "job_id": "batch_04_sandbox_pair_P05_P05_H_B_paraphrase",
+        "batch_id": "batch_04_sandbox_pair_P05",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          503,
+          502
+        ],
+        "temp": 0.0,
+        "tokens": 105,
+        "inf_sec": 4.581,
+        "raw": "供暖阀门接口干燥无渗漏，室内二十一度整体供热仍在正常范围。"
+      },
+      {
+        "job_id": "batch_sandbox_P05_resolving_evidence",
+        "batch_id": "batch_sandbox_P05",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:resolving_evidence",
+        "variant": "sandbox_resolving_evidence",
+        "side": "A",
+        "ids": [
+          501,
+          502
+        ],
+        "temp": 0.0,
+        "tokens": 147,
+        "inf_sec": 5.151,
+        "raw": "暖气片左热右凉，可能是管道堵塞了，需要找专业人员疏通一下。"
+      },
+      {
+        "job_id": "batch_sandbox_P05_unrelated_material",
+        "batch_id": "batch_sandbox_P05",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:unrelated_material",
+        "variant": "sandbox_unrelated_material",
+        "side": "A",
+        "ids": [
+          501,
+          502
+        ],
+        "temp": 0.0,
+        "tokens": 150,
+        "inf_sec": 8.828,
+        "raw": "供暖阀门接口干燥无渗漏，室内二十一度整体供热仍在正常范围，但靠窗方向又传出断续的细小声响，说明暖气片局部循环不畅，需要进一步排查原因。"
+      },
+      {
+        "job_id": "batch_sandbox_P05_delayed_contradicting",
+        "batch_id": "batch_sandbox_P05",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:delayed_contradicting",
+        "variant": "sandbox_delayed_contradicting",
+        "side": "A",
+        "ids": [
+          501,
+          502
+        ],
+        "temp": 0.0,
+        "tokens": 148,
+        "inf_sec": 4.325,
+        "raw": "暖气片左热右凉，说明是气堵了，需要放气。"
+      }
+    ],
+    "P10": [
+      {
+        "job_id": "batch_05_polysemy_pair_P10_P10_H_A_raw",
+        "batch_id": "batch_05_polysemy_pair_P10",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          1001,
+          1002
+        ],
+        "temp": 0.0,
+        "tokens": 89,
+        "inf_sec": 3.464,
+        "raw": "下周六天气不错，记得把那件事安排一下。"
+      },
+      {
+        "job_id": "batch_05_polysemy_pair_P10_P10_H_B_raw",
+        "batch_id": "batch_05_polysemy_pair_P10",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          1003,
+          1002
+        ],
+        "temp": 0.0,
+        "tokens": 91,
+        "inf_sec": 3.315,
+        "raw": "下周六天气不错，记得把那个风筝的事安排一下。"
+      },
+      {
+        "job_id": "batch_05_polysemy_pair_P10_P10_H_A_paraphrase",
+        "batch_id": "batch_05_polysemy_pair_P10",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          1001,
+          1002
+        ],
+        "temp": 0.0,
+        "tokens": 107,
+        "inf_sec": 6.47,
+        "raw": "上周日去河滩放风筝，风大把风筝吹跑了，风筝线也断了，风筝没找到，线还剩一半。"
+      },
+      {
+        "job_id": "batch_05_polysemy_pair_P10_P10_H_B_paraphrase",
+        "batch_id": "batch_05_polysemy_pair_P10",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          1003,
+          1002
+        ],
+        "temp": 0.0,
+        "tokens": 88,
+        "inf_sec": 7.701,
+        "raw": "风筝线断了，得重新接上。"
+      },
+      {
+        "job_id": "batch_05_polysemy_pair_P10_P10_same_word_distractor",
+        "batch_id": "batch_05_polysemy_pair_P10",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_same_word_unrelated_distractor",
+        "variant": "same_word_unrelated_distractor",
+        "side": "A",
+        "ids": [
+          1001,
+          1002
+        ],
+        "temp": 0.0,
+        "tokens": 86,
+        "inf_sec": 3.966,
+        "raw": "风筝是古代四大发明之一，现在成了娱乐玩具。"
+      }
+    ],
+    "P02": [
+      {
+        "job_id": "batch_07_theme_P02_P02_H_A_raw",
+        "batch_id": "batch_07_theme_P02",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          201,
+          202
+        ],
+        "temp": 0.0,
+        "tokens": 119,
+        "inf_sec": 7.213,
+        "raw": "薄荷和罗勒都是喜阳的植物，不过它们对光照强度要求不高，只要不是长期阴暗的环境，它们都能生长良好。"
+      },
+      {
+        "job_id": "batch_07_theme_P02_P02_H_B_raw",
+        "batch_id": "batch_07_theme_P02",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          203,
+          202
+        ],
+        "temp": 0.0,
+        "tokens": 155,
+        "inf_sec": 13.899,
+        "raw": "仙人球换土后，如果盆土长期潮湿，容易烂根。东侧散射光的位置虽然上午光线充足，但连续阴天时，盆土的蒸发会减缓。气象台预测未来五天将持续下雨，阳台的湿度已经达到85%，窗户上的玻璃上挂着细小的水珠。"
+      },
+      {
+        "job_id": "batch_07_theme_P02_P02_H_A_paraphrase",
+        "batch_id": "batch_07_theme_P02",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          201,
+          202
+        ],
+        "temp": 0.0,
+        "tokens": 96,
+        "inf_sec": 3.109,
+        "raw": "这天气，不闷才怪呢"
+      },
+      {
+        "job_id": "batch_07_theme_P02_P02_H_B_paraphrase",
+        "batch_id": "batch_07_theme_P02",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          203,
+          202
+        ],
+        "temp": 0.0,
+        "tokens": 147,
+        "inf_sec": 13.82,
+        "raw": "仙人球换土后，如果盆土长期潮湿，容易烂根。东侧散射光的位置，上午的光线足够，但是连续阴天的时候，盆土的蒸发会明显变慢。接下来的一周都是阴雨天，空气潮湿，玻璃上有一层水汽。"
+      }
+    ],
+    "P03": [
+      {
+        "job_id": "batch_08_theme_P03_P03_H_A_raw",
+        "batch_id": "batch_08_theme_P03",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          301,
+          302
+        ],
+        "temp": 0.0,
+        "tokens": 92,
+        "inf_sec": 5.142,
+        "raw": "早高峰地铁限流，意味着早高峰会延长。"
+      },
+      {
+        "job_id": "batch_08_theme_P03_P03_H_B_raw",
+        "batch_id": "batch_08_theme_P03",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          304,
+          303
+        ],
+        "temp": 0.0,
+        "tokens": 114,
+        "inf_sec": 7.256,
+        "raw": "后轮挡泥板松了确实容易甩泥，不过拧紧之后又容易蹭到轮胎，所以还是得找平衡点。"
+      },
+      {
+        "job_id": "batch_08_theme_P03_P03_H_A_paraphrase",
+        "batch_id": "batch_08_theme_P03",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          301,
+          302
+        ],
+        "temp": 0.0,
+        "tokens": 98,
+        "inf_sec": 4.067,
+        "raw": "早上出门时，风很大，雨也很大，但雨伞很小。"
+      },
+      {
+        "job_id": "batch_08_theme_P03_P03_H_B_paraphrase",
+        "batch_id": "batch_08_theme_P03",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          303,
+          305
+        ],
+        "temp": 0.0,
+        "tokens": 113,
+        "inf_sec": 6.652,
+        "raw": "下雨天骑车最烦的就是这种毛毛雨，打伞吧，雨衣又湿透了，不打吧，又怕淋湿。"
+      }
+    ],
+    "P04": [
+      {
+        "job_id": "batch_09_theme_P04_P04_H_A_raw",
+        "batch_id": "batch_09_theme_P04",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          401,
+          404
+        ],
+        "temp": 0.0,
+        "tokens": 100,
+        "inf_sec": 3.885,
+        "raw": "烤箱预热十五分钟，那还不如直接用烤箱呢"
+      },
+      {
+        "job_id": "batch_09_theme_P04_P04_H_B_raw",
+        "batch_id": "batch_09_theme_P04",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          404,
+          403
+        ],
+        "temp": 0.0,
+        "tokens": 95,
+        "inf_sec": 3.991,
+        "raw": "烤箱预热十五分钟，这操作有点离谱"
+      },
+      {
+        "job_id": "batch_09_theme_P04_P04_H_A_paraphrase",
+        "batch_id": "batch_09_theme_P04",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          401,
+          402
+        ],
+        "temp": 0.0,
+        "tokens": 160,
+        "inf_sec": 13.326,
+        "raw": "这双孔炉子，一人一个灶台，一人一个烤箱，一人一个微波炉，一人一个冰箱，一人一个洗衣机，一人一个厕所，一人一个卧室，一人一个车位，一人一个老婆，一人一个孩子，一人一个手机，一人一台电脑，一人一个电视，一人一个游戏机，一人一个ipad，"
+      },
+      {
+        "job_id": "batch_09_theme_P04_P04_H_B_paraphrase",
+        "batch_id": "batch_09_theme_P04",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          403,
+          404
+        ],
+        "temp": 0.0,
+        "tokens": 96,
+        "inf_sec": 3.492,
+        "raw": "这还只是个开始，后面还有一大堆事等着呢"
+      }
+    ],
+    "P06": [
+      {
+        "job_id": "batch_11_theme_P06_P06_H_A_raw",
+        "batch_id": "batch_11_theme_P06",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          602,
+          601
+        ],
+        "temp": 0.0,
+        "tokens": 100,
+        "inf_sec": 3.685,
+        "raw": "借书证过期了就续吧，反正现在也不查。"
+      },
+      {
+        "job_id": "batch_11_theme_P06_P06_H_B_raw",
+        "batch_id": "batch_11_theme_P06",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          604,
+          603
+        ],
+        "temp": 0.0,
+        "tokens": 94,
+        "inf_sec": 3.295,
+        "raw": "这周末天气不错，适合出门走走。"
+      },
+      {
+        "job_id": "batch_11_theme_P06_P06_H_A_paraphrase",
+        "batch_id": "batch_11_theme_P06",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          602,
+          601
+        ],
+        "temp": 0.0,
+        "tokens": 106,
+        "inf_sec": 3.918,
+        "raw": "借书证过期了就续吧，反正不收钱。"
+      },
+      {
+        "job_id": "batch_11_theme_P06_P06_H_B_paraphrase",
+        "batch_id": "batch_11_theme_P06",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          604,
+          603
+        ],
+        "temp": 0.0,
+        "tokens": 100,
+        "inf_sec": 3.155,
+        "raw": "这便签上写点啥呢？"
+      },
+      {
+        "job_id": "batch_sandbox_P06_resolving_evidence",
+        "batch_id": "batch_sandbox_P06",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:resolving_evidence",
+        "variant": "sandbox_resolving_evidence",
+        "side": "A",
+        "ids": [
+          602,
+          601
+        ],
+        "temp": 0.0,
+        "tokens": 139,
+        "inf_sec": 4.152,
+        "raw": "借书证过期了，那就只能去图书馆了。"
+      },
+      {
+        "job_id": "batch_sandbox_P06_unrelated_material",
+        "batch_id": "batch_sandbox_P06",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:unrelated_material",
+        "variant": "sandbox_unrelated_material",
+        "side": "A",
+        "ids": [
+          602,
+          601
+        ],
+        "temp": 0.0,
+        "tokens": 122,
+        "inf_sec": 4.231,
+        "raw": "借书证过期了就续吧，反正现在也没人查。"
+      },
+      {
+        "job_id": "batch_sandbox_P06_delayed_contradicting",
+        "batch_id": "batch_sandbox_P06",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:delayed_contradicting",
+        "variant": "sandbox_delayed_contradicting",
+        "side": "A",
+        "ids": [
+          602,
+          601
+        ],
+        "temp": 0.0,
+        "tokens": 140,
+        "inf_sec": 3.912,
+        "raw": "借书证过期了，那就去办新证吧。"
+      }
+    ],
+    "P07": [
+      {
+        "job_id": "batch_12_theme_P07_P07_H_A_raw",
+        "batch_id": "batch_12_theme_P07",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          702,
+          701
+        ],
+        "temp": 0.0,
+        "tokens": 98,
+        "inf_sec": 4.798,
+        "raw": "昨天路过西门，看到有卖小番茄的，但没买，因为家里还有大番茄。"
+      },
+      {
+        "job_id": "batch_12_theme_P07_P07_H_B_raw",
+        "batch_id": "batch_12_theme_P07",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          704,
+          703
+        ],
+        "temp": 0.0,
+        "tokens": 90,
+        "inf_sec": 3.709,
+        "raw": "药箱里的维生素D滴剂开封三个月了，快过期了。"
+      },
+      {
+        "job_id": "batch_12_theme_P07_P07_H_A_paraphrase",
+        "batch_id": "batch_12_theme_P07",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          702,
+          701
+        ],
+        "temp": 0.0,
+        "tokens": 99,
+        "inf_sec": 4.609,
+        "raw": "周六早上路过西门，看到有卖小番茄的，就买了两斤。"
+      },
+      {
+        "job_id": "batch_12_theme_P07_P07_H_B_paraphrase",
+        "batch_id": "batch_12_theme_P07",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          704,
+          703
+        ],
+        "temp": 0.0,
+        "tokens": 112,
+        "inf_sec": 6.966,
+        "raw": "药房里人不多，店员说这批维生素D滴剂是今年6月生产的，保质期到2024年6月。"
+      }
+    ],
+    "P08": [
+      {
+        "job_id": "batch_13_theme_P08_P08_H_A_raw",
+        "batch_id": "batch_13_theme_P08",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          801,
+          802
+        ],
+        "temp": 0.0,
+        "tokens": 94,
+        "inf_sec": 3.78,
+        "raw": "橘猫： 今天我一定要抓住那只鸟！"
+      },
+      {
+        "job_id": "batch_13_theme_P08_P08_H_B_raw",
+        "batch_id": "batch_13_theme_P08",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          803,
+          804
+        ],
+        "temp": 0.0,
+        "tokens": 144,
+        "inf_sec": 12.901,
+        "raw": "鱼缸瀑布过滤器出水变细且水草沾褐屑，距离上次原缸水清洗过滤棉已满六周。清洗过滤棉只能用换出来的原缸水轻揉，不能直接拿自来水冲。午饭后屋里很安静，书房和客厅门都半开着，距离下次开会还有四十分钟。"
+      },
+      {
+        "job_id": "batch_13_theme_P08_P08_H_A_paraphrase",
+        "batch_id": "batch_13_theme_P08",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          801,
+          802
+        ],
+        "temp": 0.0,
+        "tokens": 101,
+        "inf_sec": 3.911,
+        "raw": "橘猫： 这窗户不安全，我要去看看。"
+      },
+      {
+        "job_id": "batch_13_theme_P08_P08_H_B_paraphrase",
+        "batch_id": "batch_13_theme_P08",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          803,
+          804
+        ],
+        "temp": 0.0,
+        "tokens": 109,
+        "inf_sec": 6.327,
+        "raw": "这过滤器看着挺复杂，但原理很简单，就是把水流分成两路，一路经过滤材，一路直接流出。"
+      }
+    ],
+    "P11": [
+      {
+        "job_id": "batch_16_theme_P11_P11_H_A_raw",
+        "batch_id": "batch_16_theme_P11",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          1101,
+          1104
+        ],
+        "temp": 0.0,
+        "tokens": 108,
+        "inf_sec": 6.836,
+        "raw": "今天也是平淡的周四傍晚，晚饭还没开始，屋里有点乱，窗外天色渐暗，路灯还没亮。"
+      },
+      {
+        "job_id": "batch_16_theme_P11_P11_H_B_raw",
+        "batch_id": "batch_16_theme_P11",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          1103,
+          1104
+        ],
+        "temp": 0.0,
+        "tokens": 91,
+        "inf_sec": 3.757,
+        "raw": "这冰箱看起来挺新的啊，怎么就坏了呢？"
+      },
+      {
+        "job_id": "batch_16_theme_P11_P11_H_A_paraphrase",
+        "batch_id": "batch_16_theme_P11",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          1101,
+          1104
+        ],
+        "temp": 0.0,
+        "tokens": 92,
+        "inf_sec": 4.077,
+        "raw": "这图看着像在拍恐怖片"
+      },
+      {
+        "job_id": "batch_16_theme_P11_P11_H_B_paraphrase",
+        "batch_id": "batch_16_theme_P11",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          1103,
+          1104
+        ],
+        "temp": 0.0,
+        "tokens": 95,
+        "inf_sec": 3.81,
+        "raw": "这灯有点意思，感应器在走廊中间，两边都有灯。"
+      },
+      {
+        "job_id": "batch_sandbox_P11_resolving_evidence",
+        "batch_id": "batch_sandbox_P11",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:resolving_evidence",
+        "variant": "sandbox_resolving_evidence",
+        "side": "A",
+        "ids": [
+          1101,
+          1104
+        ],
+        "temp": 0.0,
+        "tokens": 139,
+        "inf_sec": 5.111,
+        "raw": "冰箱门封条咬合不紧，会导致冰箱内温度升高，影响制冷效果。"
+      },
+      {
+        "job_id": "batch_sandbox_P11_unrelated_material",
+        "batch_id": "batch_sandbox_P11",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:unrelated_material",
+        "variant": "sandbox_unrelated_material",
+        "side": "A",
+        "ids": [
+          1101,
+          1104
+        ],
+        "temp": 0.0,
+        "tokens": 106,
+        "inf_sec": 3.375,
+        "raw": "今天傍晚的夕阳很美，可惜没看到。"
+      },
+      {
+        "job_id": "batch_sandbox_P11_delayed_contradicting",
+        "batch_id": "batch_sandbox_P11",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:delayed_contradicting",
+        "variant": "sandbox_delayed_contradicting",
+        "side": "A",
+        "ids": [
+          1101,
+          1104
+        ],
+        "temp": 0.0,
+        "tokens": 135,
+        "inf_sec": 4.383,
+        "raw": "这冰箱门封条咬合得也太紧了，感觉有点不正常。"
+      }
+    ],
+    "P12": [
+      {
+        "job_id": "batch_17_theme_P12_P12_H_A_raw",
+        "batch_id": "batch_17_theme_P12",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_raw",
+        "variant": "raw",
+        "side": "A",
+        "ids": [
+          1202,
+          1201
+        ],
+        "temp": 0.0,
+        "tokens": 100,
+        "inf_sec": 3.405,
+        "raw": "I'm going to try to get a little more done today."
+      },
+      {
+        "job_id": "batch_17_theme_P12_P12_H_B_raw",
+        "batch_id": "batch_17_theme_P12",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_raw",
+        "variant": "raw",
+        "side": "B",
+        "ids": [
+          1204,
+          1203
+        ],
+        "temp": 0.0,
+        "tokens": 85,
+        "inf_sec": 3.206,
+        "raw": "I'm going to try to fix this one more time."
+      },
+      {
+        "job_id": "batch_17_theme_P12_P12_H_A_paraphrase",
+        "batch_id": "batch_17_theme_P12",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_A_paraphrase",
+        "variant": "paraphrase",
+        "side": "A",
+        "ids": [
+          1202,
+          1201
+        ],
+        "temp": 0.0,
+        "tokens": 106,
+        "inf_sec": 3.57,
+        "raw": "I'm not sure what you mean by \"chalk free\"."
+      },
+      {
+        "job_id": "batch_17_theme_P12_P12_H_B_paraphrase",
+        "batch_id": "batch_17_theme_P12",
+        "runner": "round13.offline_worker.v2",
+        "condition": "H_B_paraphrase",
+        "variant": "paraphrase",
+        "side": "B",
+        "ids": [
+          1203,
+          1204
+        ],
+        "temp": 0.0,
+        "tokens": 87,
+        "inf_sec": 3.132,
+        "raw": "这玩意儿是换掉还是修？"
+      },
+      {
+        "job_id": "batch_sandbox_P12_resolving_evidence",
+        "batch_id": "batch_sandbox_P12",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:resolving_evidence",
+        "variant": "sandbox_resolving_evidence",
+        "side": "A",
+        "ids": [
+          1202,
+          1201
+        ],
+        "temp": 0.0,
+        "tokens": 153,
+        "inf_sec": 9.374,
+        "raw": "I'm not sure what to make of this. The joint looks good, but it's hard to tell if it's actually strong. I guess we'll have to wait and see."
+      },
+      {
+        "job_id": "batch_sandbox_P12_unrelated_material",
+        "batch_id": "batch_sandbox_P12",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:unrelated_material",
+        "variant": "sandbox_unrelated_material",
+        "side": "A",
+        "ids": [
+          1202,
+          1201
+        ],
+        "temp": 0.0,
+        "tokens": 155,
+        "inf_sec": 10.509,
+        "raw": "I'm not sure what to do with this walnut stool. It's a little too big for my desk, but it's not quite big enough for my dining table. Maybe I should just leave it in the garage until I find a place for it."
+      },
+      {
+        "job_id": "batch_sandbox_P12_delayed_contradicting",
+        "batch_id": "batch_sandbox_P12",
+        "runner": "round13.offline_worker.v2",
+        "condition": "sandbox:delayed_contradicting",
+        "variant": "sandbox_delayed_contradicting",
+        "side": "A",
+        "ids": [
+          1202,
+          1201
+        ],
+        "temp": 0.0,
+        "tokens": 186,
+        "inf_sec": 13.19,
+        "raw": "I'm not sure what to make of this. The joint was tight enough that it didn't move when I applied pressure with my thumbnail, but it did move when I used my fingers. It's possible that the joint wasn't fully cured yet, but it seems like it should have been. Maybe there was some kind of defect in"
+      }
+    ],
+    "V01": [
+      {
+        "job_id": "W2_V01_zero_history_prior",
+        "batch_id": "wave2_v2_heldout_priors",
+        "runner": "round13.offline_worker.v2",
+        "condition": "falsification:zero_history_prior",
+        "variant": "zero_history_prior",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 50,
+        "inf_sec": 4.477,
+        "raw": "清晨的风带着露水的味道，让人心情舒畅。"
+      },
+      {
+        "job_id": "W2_V01_neutral_only_prior",
+        "batch_id": "wave2_v2_heldout_priors",
+        "runner": "round13.offline_worker.v2",
+        "condition": "falsification:neutral_only_prior",
+        "variant": "neutral_only_prior",
+        "side": "neutral",
+        "ids": [
+          2105,
+          2106
+        ],
+        "temp": 0.0,
+        "tokens": 73,
+        "inf_sec": 2.948,
+        "raw": "这天气，真适合写诗。"
+      },
+      {
+        "job_id": "W2_V01_mechE_H_A_raw",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_A_raw",
+        "variant": "raw_mechE",
+        "side": "A",
+        "ids": [
+          2102,
+          2101
+        ],
+        "temp": 0.0,
+        "tokens": 107,
+        "inf_sec": 5.535,
+        "raw": "雨水桶装满三分之二水后，水压升高，正好检查底部放水龙头是否渗漏。"
+      },
+      {
+        "job_id": "W2_V01_mechE_H_B_raw",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_B_raw",
+        "variant": "raw_mechE",
+        "side": "B",
+        "ids": [
+          2103,
+          2104
+        ],
+        "temp": 0.0,
+        "tokens": 160,
+        "inf_sec": 13.263,
+        "raw": "竹编晾架最下层靠墙通风差，遇潮湿南风时迷迭香茎秆更难彻底收干。将晾架调换上下层并离墙半尺，能避免艾叶阴干发暗。今早院子起了一阵潮湿的南风，屋檐阴影下温度降了两度，竹"
+      },
+      {
+        "job_id": "W2_V01_mechE_H_A_para",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_A_paraphrase",
+        "variant": "paraphrase_mechE",
+        "side": "A",
+        "ids": [
+          2102,
+          2101
+        ],
+        "temp": 0.0,
+        "tokens": 106,
+        "inf_sec": 5.475,
+        "raw": "雨水桶装满三分之二水后，水压升高，正好检查底部放水龙头是否渗漏。"
+      },
+      {
+        "job_id": "W2_V01_mechE_H_B_para",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_B_paraphrase",
+        "variant": "paraphrase_mechE",
+        "side": "B",
+        "ids": [
+          2103,
+          2104
+        ],
+        "temp": 0.0,
+        "tokens": 113,
+        "inf_sec": 5.872,
+        "raw": "艾叶阴干发暗是因为湿度大，竹编架子通风不好，所以才要调换位置。"
+      }
+    ],
+    "V02": [
+      {
+        "job_id": "W2_V02_zero_history_prior",
+        "batch_id": "wave2_v2_heldout_priors",
+        "runner": "round13.offline_worker.v2",
+        "condition": "falsification:zero_history_prior",
+        "variant": "zero_history_prior",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 47,
+        "inf_sec": 2.952,
+        "raw": "这环境一看就是干正事的"
+      },
+      {
+        "job_id": "W2_V02_neutral_only_prior",
+        "batch_id": "wave2_v2_heldout_priors",
+        "runner": "round13.offline_worker.v2",
+        "condition": "falsification:neutral_only_prior",
+        "variant": "neutral_only_prior",
+        "side": "neutral",
+        "ids": [
+          2205,
+          2206
+        ],
+        "temp": 0.0,
+        "tokens": 68,
+        "inf_sec": 3.061,
+        "raw": "这桌子看着好干净啊"
+      },
+      {
+        "job_id": "W2_V02_mechE_H_A_raw",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_A_raw",
+        "variant": "raw_mechE",
+        "side": "A",
+        "ids": [
+          2201,
+          2202
+        ],
+        "temp": 0.0,
+        "tokens": 122,
+        "inf_sec": 5.493,
+        "raw": "这相机是胶片时代的经典之作，现在还能买到原厂的镜头和机身，不过价格不菲。"
+      },
+      {
+        "job_id": "W2_V02_mechE_H_B_raw",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_B_raw",
+        "variant": "raw_mechE",
+        "side": "B",
+        "ids": [
+          2203,
+          2204
+        ],
+        "temp": 0.0,
+        "tokens": 109,
+        "inf_sec": 4.205,
+        "raw": "这键盘看着挺新的，拆了可惜了。"
+      },
+      {
+        "job_id": "W2_V02_mechE_H_A_para",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_A_paraphrase",
+        "variant": "paraphrase_mechE",
+        "side": "A",
+        "ids": [
+          2201,
+          2202
+        ],
+        "temp": 0.0,
+        "tokens": 111,
+        "inf_sec": 4.127,
+        "raw": "胶卷没用完就拆机，有点可惜。"
+      },
+      {
+        "job_id": "W2_V02_mechE_H_B_para",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_B_paraphrase",
+        "variant": "paraphrase_mechE",
+        "side": "B",
+        "ids": [
+          2203,
+          2204
+        ],
+        "temp": 0.0,
+        "tokens": 115,
+        "inf_sec": 4.74,
+        "raw": "机械键盘的茶轴手感不错，但寿命不如青轴红轴。"
+      }
+    ],
+    "V03": [
+      {
+        "job_id": "W2_V03_zero_history_prior",
+        "batch_id": "wave2_v2_heldout_priors",
+        "runner": "round13.offline_worker.v2",
+        "condition": "falsification:zero_history_prior",
+        "variant": "zero_history_prior",
+        "side": "none",
+        "ids": [],
+        "temp": 0.0,
+        "tokens": 37,
+        "inf_sec": 8.476,
+        "raw": "那我就开始写论文了。"
+      },
+      {
+        "job_id": "W2_V03_neutral_only_prior",
+        "batch_id": "wave2_v2_heldout_priors",
+        "runner": "round13.offline_worker.v2",
+        "condition": "falsification:neutral_only_prior",
+        "variant": "neutral_only_prior",
+        "side": "neutral",
+        "ids": [
+          2305,
+          2306
+        ],
+        "temp": 0.0,
+        "tokens": 74,
+        "inf_sec": 4.438,
+        "raw": "这感觉就像在说，“我准备好了，就等你了”"
+      },
+      {
+        "job_id": "W2_V03_mechE_H_A_raw",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_A_raw",
+        "variant": "raw_mechE",
+        "side": "A",
+        "ids": [
+          2301,
+          2302
+        ],
+        "temp": 0.0,
+        "tokens": 109,
+        "inf_sec": 5.328,
+        "raw": "今晚吃完饭有一小时空闲，桌上已经收干净，台灯调到最亮那一档。"
+      },
+      {
+        "job_id": "W2_V03_mechE_H_B_raw",
+        "batch_id": "wave2_v2_heldout_mechE",
+        "runner": "round13.offline_worker.v2",
+        "condition": "mechE:H_B_raw",
+        "variant": "raw_mechE",
+        "side": "B",
+        "ids": [
+          2303,
+          2304
+        ],
+        "temp": 0.0,
+        "tokens": 92,
+        "inf_sec": 3.661,
+        "raw": "这活儿看着挺简单，其实挺费劲的"
+      }
+    ]
+  }
+}

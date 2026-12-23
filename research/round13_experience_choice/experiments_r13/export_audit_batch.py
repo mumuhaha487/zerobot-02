@@ -63,7 +63,9 @@ def fetch_ubuntu_readonly_snapshot(env_txt: Path) -> dict[str, Any]:
         endpoints = {
             "r13_status": "http://127.0.0.1:18703/api/status",
             "r13_budget": "http://127.0.0.1:18703/api/budget",
-            "r13_jobs": "http://127.0.0.1:18703/api/jobs",
+            "r13_jobs": "http://127.0.0.1:18704/api/jobs",
+            "r13_offline_status": "http://127.0.0.1:18704/api/status",
+            "r13_offline_usage": "http://127.0.0.1:18704/api/usage",
             "r13_decisions": "http://127.0.0.1:18703/api/decisions",
             "r13_retained": "http://127.0.0.1:18703/api/retained",
             "r13_milestones": "http://127.0.0.1:18703/api/milestones",
@@ -95,7 +97,7 @@ def fetch_ubuntu_readonly_snapshot(env_txt: Path) -> dict[str, Any]:
         # Zero-touch service PID verification
         _, ps_raw, _ = _exec(
             cl,
-            "systemctl --user show zerobot-individual-01.service zerobot-individual-01-r12-replica.service zerobot-individual-01-r13.service -p Id,MainPID,ActiveState,ActiveEnterTimestamp",
+            "systemctl --user show zerobot-individual-01.service zerobot-individual-01-r12-replica.service zerobot-individual-01-r13.service zerobot-r13-offline-worker.service -p Id,MainPID,ActiveState,ActiveEnterTimestamp",
             timeout=10,
         )
         out["systemd_units"] = ps_raw.strip()
@@ -149,6 +151,17 @@ def export_batch_audit(
             "batch_id": str(j.get("batch_id", "")),
             "group_id": str(j.get("group_id", "")),
             "code_version": str(j.get("code_version", "")),
+            "runner_version": str(j.get("runner_version") or rec_wrap.get("runner_version") or "pre_amendment_v1"),
+            "worker_id": str(j.get("worker_id") or rec_wrap.get("worker_id") or ""),
+            "attempt_id": str(j.get("attempt_id") or rec_wrap.get("attempt_id") or ""),
+            "enqueued_at": j.get("created_at"),
+            "claimed_at": j.get("claimed_at"),
+            "sent_at": j.get("sent_at"),
+            "completed_at": j.get("completed_at"),
+            "flushed_at": j.get("flushed_at"),
+            "queue_wait_sec": j.get("queue_wait_sec"),
+            "inference_sec": j.get("inference_sec"),
+            "wait_reason": str(j.get("wait_reason") or ""),
             "git_commit": git_commit,
             "condition": str(j.get("condition", "")),
             "expression_format": str(j.get("expression_format", "")),
