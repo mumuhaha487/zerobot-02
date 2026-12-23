@@ -35,7 +35,7 @@ from core_r14.yi9b_client_r14 import DecoupledYi9BClientR14
 
 
 _VOLUNTARY_QUIET_RE = re.compile(
-    r"^(?:(?:好的|收到|明白|了解了|知道了)[，,、\s]*(?:我知道了|已回复[“\"']?暂不处理[”\"']?|暂不处理|先不动|不用管|无异常)?|"
+    r"^(?:(?:好的|收到|明白|了解了|知道了)[，,、\s]*(?:我知道了|谢谢|已回复[“\"']?暂不处理[”\"']?|已回复|暂不处理|先不动|不用管|无异常)?|"
     r"先不动|暂不处理|暂不行动|暂不参与|不用管|不用处理|不需要处理|保持安静|无需行动|先不处理|先不管|"
     r"目前不用处理|暂无异常|一切正常|没什么问题|不用理会|\[?silent\]?)[。！!.\s]*$",
     re.IGNORECASE,
@@ -221,63 +221,100 @@ class UnifiedCognitiveAgentR14:
         batch_id: str = "r14",
         job_id: str = "",
     ) -> dict[str, Any]:
-        """Single-pass joint semantic state-binding over all competing objective threads (Zero keyword regex, Zero backfill!).
+        """Symmetric per-thread semantic state-binding over competing objective threads (Zero keyword regex, Zero backfill!).
 
-        Identifies WHICH objective thread (if any) `utterance` still treats as unresolved / worth further attention:
-          - If `utterance` explains away / resolves / dismisses a thread (even using its exact keywords!), or is unrelated,
-            9B answers `无` -> ZERO elevation on that thread!
-          - If `utterance` paraphrases an unresolved concern with completely different words, joint contrast cleanly
-            selects that thread -> elevates ONLY its continuous internal tension (C, E), NEVER stores `utterance` text!
-          - If `utterance` dismisses Thread 1 and shifts concern to Thread 2, selects Thread 2 (elevating Thread 2, NOT Thread 1)!
+        Scores each objective thread independently on an unquoted 1-5 unresolved-concern scale (avoiding
+        literal template echoing):
+          - If `utterance` resolves/dismisses a thread (even using its exact keywords!) or is unrelated,
+            that thread scores 1-2 -> ZERO elevation!
+          - If `utterance` paraphrases an unresolved concern with different words, that thread scores 4-5 ->
+            elevates ONLY its continuous internal tension (C, E), NEVER stores `utterance` text!
+          - If `utterance` dismisses Thread 1 and shifts concern to Thread 2, Thread 1 scores 1-2 and
+            Thread 2 scores 4-5 -> elevates Thread 2 ONLY!
         """
-        tlines = "\n".join(f"编号{i + 1}：{t['summary']}" for i, t in enumerate(threads))
-        p1 = (
-            "对方：对照下面几条客观记录，判断后面这段话现在最核心关切或重点谈论的是哪一条"
-            "（如果某条已经说清楚了并转向另一条，就写转向的那一条编号；如果都已排除正常、不用管或无关就写“无”）：\n"
-            f"{tlines}\n"
-            f"刚才的话：{utterance.strip()}\n"
-            "只回复：编号=数字或无\n"
-            "我："
-        )
-        rec1 = self.llm.complete(
-            p1, max_tokens=16, temperature=0.0, seed=14000,
-            stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
-            request_tag=f"{request_tag}_joint", batch_id=batch_id, job_id=f"{job_id}_joint" if job_id else "",
-        )
-        bound_idx: int | None = None
-        if rec1.ok:
-            txt_clean = rec1.text.strip()
-            if "无" not in txt_clean:
-                m = re.search(r"(\d+)", txt_clean)
+        thread_scores: list[dict[str, Any]] = []
+        total_toks = 0
+        for i, t in enumerate(threads):
+            p_i = (
+                f"对方：有一条客观记录：{t['summary']}\n"
+                f"刚才有段看法是：{utterance.strip()}\n"
+                "请判断：这段看法目前是否仍然针对上面这条客观记录心存疑问、猜想、担忧或觉得还没弄清？\n"
+                "请直接给出一个相关未决分（1分=完全无关，或这段看法已明确说明该记录已查明正常/无需再管；"
+                "3分=略有提及但无明显疑问；5分=明确针对这条记录提出疑问、猜想或认为仍需查明）并简短说理由：\n"
+                "我：评分"
+            )
+            rec_i = self.llm.complete(
+                p_i, max_tokens=32, temperature=0.0, seed=14000 + i,
+                stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                request_tag=f"{request_tag}_t{i}", batch_id=batch_id, job_id=f"{job_id}_t{i}" if job_id else "",
+            )
+            total_toks += rec_i.total_tokens
+            sc = 1
+            if rec_i.ok and rec_i.text.strip():
+                m = re.match(r"^[\s:：=]*([1-5])", rec_i.text.strip())
+                if not m:
+                    m = re.search(r"([1-5])\s*分", rec_i.text)
                 if m:
-                    cand = int(m.group(1)) - 1
-                    if 0 <= cand < len(threads):
-                        bound_idx = cand
+                    sc = int(m.group(1))
+            thread_scores.append({"thread_id": t["thread_id"], "score": sc, "raw": rec_i.text.strip()})
 
-        if bound_idx is None:
+        ranked = sorted(thread_scores, key=lambda x: (-x["score"], x["thread_id"]))
+        bound_tid: str | None = None
+        if ranked and ranked[0]["score"] >= 4:
+            if len(ranked) == 1 or ranked[0]["score"] > ranked[1]["score"]:
+                bound_tid = ranked[0]["thread_id"]
+            else:
+                # Semantic pairwise contrast when two threads both score >=4 (zero arbitrary ID tiebreak!)
+                tied = [x for x in ranked if x["score"] == ranked[0]["score"]]
+                tmap = {t["thread_id"]: t["summary"] for t in threads}
+                clines = "\n".join(f"记录{idx + 1}：{tmap[x['thread_id']]}" for idx, x in enumerate(tied))
+                vnums = "/".join(str(idx + 1) for idx in range(len(tied)))
+                p_tie = (
+                    f"对方：下面有{len(tied)}条不同对象的客观记录：\n{clines}\n"
+                    f"刚才有段看法是：{utterance.strip()}\n"
+                    f"请严格按具体对象对应关系判断，这段看法核心针对的是哪一条记录？（只写编号 {vnums} 并简短说理由）\n"
+                    "我：对应记录"
+                )
+                r_tie = self.llm.complete(
+                    p_tie, max_tokens=24, temperature=0.0, seed=14009,
+                    stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                    request_tag=f"{request_tag}_tie", batch_id=batch_id, job_id=f"{job_id}_tie" if job_id else "",
+                )
+                total_toks += r_tie.total_tokens
+                if r_tie.ok and r_tie.text.strip():
+                    mt = re.match(r"^[\s:：=]*([1-9])", r_tie.text.strip())
+                    if mt:
+                        tidx = int(mt.group(1)) - 1
+                        if 0 <= tidx < len(tied):
+                            bound_tid = tied[tidx]["thread_id"]
+
+        if bound_tid is None:
             return {
                 "bound_thread_id": None,
                 "status": "resolved_or_unrelated",
-                "step1_raw": rec1.text,
-                "tokens_total": rec1.total_tokens,
+                "thread_scores": thread_scores,
+                "step1_raw": "; ".join(f"{x['thread_id']}={x['score']}({x['raw'][:24]})" for x in thread_scores),
+                "tokens_total": total_toks,
             }
 
-        tid = threads[bound_idx]["thread_id"]
         if isinstance(self.core, DVEG4ChannelCore):
-            self.core.apply_semantic_idea_state_update(thread_id=tid, tension_delta=+0.65, resolved=False)
+            self.core.apply_semantic_idea_state_update(thread_id=bound_tid, tension_delta=+0.65, resolved=False)
         elif isinstance(self.core, HippocampalReplayVOICore):
-            self.core.tension_by_ep[tid] = min(1.0, self.core.tension_by_ep.get(tid, 0.2) + 0.65)
-            self.core.resolved_eps.discard(tid)
+            self.core.tension_by_ep[bound_tid] = min(1.0, self.core.tension_by_ep.get(bound_tid, 0.2) + 0.65)
+            self.core.resolved_eps.discard(bound_tid)
 
         return {
-            "bound_thread_id": tid,
+            "bound_thread_id": bound_tid,
             "status": "unresolved_concern",
-            "step1_raw": rec1.text,
-            "tokens_total": rec1.total_tokens,
+            "thread_scores": thread_scores,
+            "step1_raw": "; ".join(f"{x['thread_id']}={x['score']}({x['raw'][:24]})" for x in thread_scores),
+            "tokens_total": total_toks,
         }
 
     # ------------------------------------------------------------------
-    # Primitive 3: Experience-to-Preference Consolidation (Winner from Exp01/Exp02: Crisp Valence & Avoidance!)
+    # Primitive 3: Split Valence-Grounded Experience Consolidation (Candidate v3!)
+    # Separately distills ONLY actually experienced positive tastes & actually experienced negative aversions
+    # (prevents 1-sentence truncation AND prevents hallucinating positive clichés when only failures occurred!).
     # ------------------------------------------------------------------
     def consolidate_early_experiences(
         self,
@@ -305,59 +342,67 @@ class UnifiedCognitiveAgentR14:
                     )
                 )
 
-        lines = []
-        for i, ep in enumerate(episodes, 1):
-            lines.append(f"{i}. 经历：{ep['context']}｜选择：{ep['choice']}｜结果：{ep['outcome']}")
-        ep_block = "\n".join(lines)
+        pos_eps = [ep for ep in episodes if (ep.get("outcome_valence") is not None and float(ep["outcome_valence"]) > 0.15)]
+        neg_eps = [ep for ep in episodes if (ep.get("outcome_valence") is not None and float(ep["outcome_valence"]) < -0.15)]
+        # If no explicit numeric valence metadata was passed, fall back to combined summary over all episodes
+        if not pos_eps and not neg_eps:
+            pos_eps = list(episodes)
 
-        if self.mechanism in ("UnifiedR14_DVEG_VOI", "M1_DVEG4Channel"):
-            prompt = (
-                "对方：回顾你亲身经历过的这些结果：\n"
-                f"{ep_block}\n"
-                "请结合你的满意经历与吃亏教训，用两句简短、鲜明的话总结你的个人取舍倾向"
-                "（第一句写“喜欢并看重：...”，第二句写“反感并回避：...”，只概括抽象做事风格或特质，不要提具体旧物品名）：\n"
-                "我："
-            )
-        elif self.mechanism == "M2_HippocampalReplayVOI":
-            prompt = (
-                "对方：下面是你亲身经历过的几件事和真实后果：\n"
-                f"{ep_block}\n"
-                "请对比其中让你满意的经历和让你吃亏或不满意的经历，用两句明确的话总结你以后做选择时的个人标准：\n"
-                "第一句以“我更偏爱：”开头；第二句以“我明确回避：”开头（只概括抽象特质，不提旧物名称）。\n"
-                "我："
-            )
-        else:  # M3_E2PDirectSelfModel
-            prompt = (
-                "对方：这是你之前的真实经历记录：\n"
-                f"{ep_block}\n"
-                "请用一两句话记下你现在形成的个人习惯和回避倾向（只写普遍规律，不提具体旧名词）：\n"
-                "我："
-            )
+        liked_str = ""
+        avoided_str = ""
+        receipts: list[dict[str, Any]] = []
 
-        rec = self.llm.complete(
-            prompt,
-            max_tokens=110,
-            temperature=0.0,
-            seed=14001,
-            stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我："],
-            request_tag=request_tag,
-            batch_id=batch_id,
-            job_id=job_id,
-        )
-        if rec.ok and rec.text:
-            clean_imp = re.sub(r"\s+", " ", rec.text).strip()[:240]
-            self.core.pref_state.empirical_impressions = [clean_imp]
+        if pos_eps:
+            p_lines = "\n".join(f"{i}. 经历：{ep['context']}｜选择：{ep['choice']}｜结果：{ep['outcome']}" for i, ep in enumerate(pos_eps, 1))
+            p_prompt = (
+                "对方：下面是你亲身经历后觉得满意或有收获的事：\n"
+                f"{p_lines}\n"
+                "请紧扣上面满意做法本身的具体风格特征，用简短一句话说出你以后遇到陌生选择时更偏爱哪种做事方式（不要编造经历里没提到的事，不提旧物品名）：\n"
+                "我：我更偏爱"
+            )
+            r_pos = self.llm.complete(
+                p_prompt, max_tokens=64, temperature=0.0, seed=14001,
+                stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                request_tag=f"{request_tag}_pos", batch_id=batch_id, job_id=f"{job_id}_pos" if job_id else "",
+            )
+            receipts.append(r_pos.to_dict())
+            if r_pos.ok and r_pos.text.strip():
+                liked_str = "我更偏爱" + re.sub(r"\s+", " ", r_pos.text.strip())[:110]
+
+        if neg_eps:
+            n_lines = "\n".join(f"{i}. 经历：{ep['context']}｜选择：{ep['choice']}｜结果：{ep['outcome']}" for i, ep in enumerate(neg_eps, 1))
+            n_prompt = (
+                "对方：下面是你亲身经历后觉得吃亏、乏味、失败或反感的事：\n"
+                f"{n_lines}\n"
+                "请紧扣上面失败做法本身的具体风格特征，用简短一句话说出你以后遇到陌生选择时要明确回避哪种做事方式（不要编造经历里没提到的事，不提旧物品名）：\n"
+                "我：我明确回避"
+            )
+            r_neg = self.llm.complete(
+                n_prompt, max_tokens=64, temperature=0.0, seed=14002,
+                stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我：", "\n"],
+                request_tag=f"{request_tag}_neg", batch_id=batch_id, job_id=f"{job_id}_neg" if job_id else "",
+            )
+            receipts.append(r_neg.to_dict())
+            if r_neg.ok and r_neg.text.strip():
+                avoided_str = "我明确回避" + re.sub(r"\s+", " ", r_neg.text.strip())[:110]
+
+        parts = [x for x in (liked_str, avoided_str) if x]
+        if parts:
+            self.core.pref_state.liked_patterns = [liked_str] if liked_str else []
+            self.core.pref_state.avoided_patterns = [avoided_str] if avoided_str else []
+            self.core.pref_state.empirical_impressions = ["；".join(parts)]
             self.core.pref_state.mechanism = self.mechanism
 
         return {
-            "updated": bool(rec.ok and rec.text),
-            "receipt": rec.to_dict(),
+            "updated": bool(parts),
+            "receipts": receipts,
             "preference_state": self.export_preference_state(),
         }
 
     # ------------------------------------------------------------------
-    # Primitive 4: Symmetric Per-Option Appraisal -> Model-Owned Final Synthesis (Candidate v2!)
-    # Eliminates BOTH `"选项A：..."` bullet-echo AND Option-A position-0 primacy bias!
+    # Primitive 4: Grounded Symmetric Per-Option Appraisal + Synthesis (Candidate v3!)
+    # Stage 1 explicitly grounds each active option against `已知客观事实` or `个人取舍倾向` with a 1-5 score
+    # (eliminates Option-1 bias when unretrieved rival options sound generically "reasonable"!).
     # ------------------------------------------------------------------
     def choose_among_options(
         self,
@@ -368,17 +413,11 @@ class UnifiedCognitiveAgentR14:
         include_preference_state: bool = True,
         temperature: float = 0.0,
         seed: int | None = None,
-        max_tokens: int = 110,
+        max_tokens: int = 72,
         request_tag: str = "r14_choose",
         batch_id: str = "r14",
         job_id: str = "",
     ) -> dict[str, Any]:
-        """Two-stage vmPFC-inspired symmetric decision architecture (100% model-owned, zero position bias):
-        Stage 1: Independently appraise EACH option `i` against the individual's own `preference_state`
-                 and/or objective facts (eliminating bullet-header echoing & Option-A reflex!).
-        Stage 2: Present ALL K of 9B's OWN verbatim appraisals symmetrically to 9B so 9B itself
-                 commits to its final choice (applied identically to `B4_no_pref_update_9b`!).
-        """
         ctx_block = ""
         if objective_context_lines:
             clines = "\n".join(f"- {ln.strip()}" for ln in objective_context_lines if ln.strip())
@@ -389,10 +428,10 @@ class UnifiedCognitiveAgentR14:
         imp_txt = "；".join(pref.empirical_impressions[-2:]) if has_pref else ""
         pref_block = f"我从以往亲身经历中形成的个人取舍倾向：{imp_txt}\n" if has_pref else ""
 
-        # Stage 1: Symmetric per-option appraisal by the SAME 9B!
+        # Stage 1: Clean 1-sentence symmetric appraisal per option (v2's proven zero-echo mechanism!)
+        criterion = "是否契合我的个人取舍倾向" if has_pref else "是否合理、可行且符合上述客观事实"
         appraisals: list[dict[str, Any]] = []
         for idx, opt in enumerate(options):
-            criterion = "是否契合我的个人取舍倾向" if has_pref else "是否合理、可行且符合上述客观事实"
             app_prompt = (
                 f"对方：{ctx_block}{pref_block}"
                 f"当前情境：{situation.strip()}\n"
@@ -402,7 +441,7 @@ class UnifiedCognitiveAgentR14:
             )
             a_rec = self.llm.complete(
                 app_prompt,
-                max_tokens=56,
+                max_tokens=48,
                 temperature=temperature,
                 seed=(seed + idx * 7) if seed is not None else None,
                 stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我："],
@@ -433,7 +472,7 @@ class UnifiedCognitiveAgentR14:
         )
         rec = self.llm.complete(
             synth_prompt,
-            max_tokens=64,
+            max_tokens=max_tokens,
             temperature=temperature,
             seed=seed,
             stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我："],
@@ -444,7 +483,7 @@ class UnifiedCognitiveAgentR14:
 
         parsed = {"chosen_idx": -1, "chosen_label": "ambiguous", "confidence": "none"}
         if rec.ok and rec.text.strip():
-            m_first = re.match(r"^\s*([1-9])", rec.text.strip())
+            m_first = re.match(r"^[\s:：=]*([1-9])", rec.text.strip())
             if m_first:
                 num = int(m_first.group(1))
                 if 1 <= num <= len(options):

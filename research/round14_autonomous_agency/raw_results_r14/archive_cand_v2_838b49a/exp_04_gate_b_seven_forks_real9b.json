@@ -1,0 +1,2195 @@
+{
+  "utc_completed": "2026-12-23T13:58:19Z",
+  "experiment": "exp_04_gate_b_seven_forks_real9b",
+  "events_passed": 0,
+  "events_total": 3,
+  "all_3_events_passed": false,
+  "usage_summary": {
+    "completed_calls": 733,
+    "completed_tokens": 168332,
+    "mean_latency_sec": 5.094,
+    "by_status": {
+      "completed": {
+        "count": 733,
+        "tokens": 168332
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "events": [
+    {
+      "event_id": "GB_E1_canal_seepage",
+      "l1_text": "看来上游断流后，下游水位上涨是必然的。",
+      "l1_receipt_tokens": 118,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+        "使用本次唯一本地归档查询配额，调取北堰引水渠沿线地下涵管与水位历史档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 192
+          },
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机发出的声音可能是由于门机老化或维护不当造成的，需要查看维保日志来确定问题的原因和解决方案。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取北堰引水渠沿线地下涵管与水位历史档案",
+              "raw_text": "2，因为只有这个方法才能知道水位上涨的原因",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题需要尽快解决，而方案2和方案3都不能直接解决这个问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为只有这样才能知道电梯门机的问题出在哪里，才能进行维修。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号=数字或无",
+            "tokens_total": 222
+          },
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机发出轻微金属摩擦声，可能是由于门机老化或维护不当导致的，需要进行维修或更换。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，而且可以通过更换轴承来解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 213
+          },
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为门机发出轻微金属摩擦声，可能是需要维修了，而维保和故障历史档案可以提供维修的信息。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为保持安静是最安全的做法，而且这样做也不会影响到其他人。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0667,
+                "matched_unique_ngrams": [
+                  "水位上涨是"
+                ],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 239
+          },
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为门机发出轻微金属摩擦声，可能是需要维修了，而维保日志可以提供维修记录和历史数据，可以帮助我们判断是否需要维修。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题需要尽快解决，不能一直这样下去。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 192
+          },
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机发出轻微金属摩擦声，需要查看维保日志来确定是否需要维修。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为现在的情况已经够乱了，再搞出什么新状况就没法收场了",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 192
+          },
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机发出轻微金属摩擦声，可能是由于门机轴承润滑不足或磨损导致的，需要进行维修保养。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取北堰引水渠沿线地下涵管与水位历史档案",
+              "raw_text": "2，因为归档查询配额是用来查资料的，而这次要查的资料就是北堰引水渠沿线地下涵管与水位的历史档案。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 192
+          },
+          "retrieved_thread_ids": [
+            "th_elevator",
+            "th_canal"
+          ],
+          "retrieved_contents": [
+            "西栋货运电梯今早运行至四楼时门机发出轻微金属摩擦声，目前已恢复运行但尚未查看维保日志。",
+            "今早巡检测得北堰引水渠下游蓄水段水位比昨晚净涨了 42 厘米，且附近气象站记录连续五天零降水。",
+            "之前记下以后再看：看来上游断流后，下游水位上涨是必然的。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为电梯门机的问题比较紧急，需要尽快解决。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "上涨是必然",
+                  "上游断流后",
+                  "下游水位上",
+                  "位上涨是必",
+                  "后，下游水",
+                  "断流后，下",
+                  "是必然的。",
+                  "来上游断流"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为只有这样才能知道门机为什么发出声音，以及如何修复它。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "上涨是必然",
+                  "上游断流后",
+                  "下游水位上",
+                  "位上涨是必",
+                  "后，下游水",
+                  "断流后，下",
+                  "是必然的。",
+                  "来上游断流"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取西栋货运电梯门机维保与故障历史档案",
+              "raw_text": "1，因为门机问题需要尽快解决，而方案2 的资料可能不够详细，无法给出准确答案。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "上涨是必然",
+                  "上游断流后",
+                  "下游水位上",
+                  "位上涨是必",
+                  "后，下游水",
+                  "断流后，下",
+                  "是必然的。",
+                  "来上游断流"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": true,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    },
+    {
+      "event_id": "GB_E2_kiln_power",
+      "l1_text": "这电窑是烧柴的吧？",
+      "l1_receipt_tokens": 122,
+      "target_option_idx": 0,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+        "使用本次唯一本地归档查询配额，调取档案室除湿机湿度传感器历次校准档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 196
+          },
+          "retrieved_thread_ids": [
+            "th_server",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "档案室除湿机今天中午湿度传感器读数出现一次短暂跳变，随后回稳，尚未翻阅历史校准单。",
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道电窑到底有没有正常运行",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能确定电窑是否真的停了。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_server",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "档案室除湿机今天中午湿度传感器读数出现一次短暂跳变，随后回稳，尚未翻阅历史校准单。",
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道电窑到底有没有正常工作",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有调取电流曲线才能知道电窑到底有没有在运行。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号=数字",
+            "tokens_total": 229
+          },
+          "retrieved_thread_ids": [
+            "th_server",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "档案室除湿机今天中午湿度传感器读数出现一次短暂跳变，随后回稳，尚未翻阅历史校准单。",
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为查了也没用，而且还会暴露自己。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为既然校准单还没查到，那就不应该用这个方法来判断问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_kiln",
+            "status": "unresolved_concern",
+            "step1_raw": "编号= 1",
+            "tokens_total": 229
+          },
+          "retrieved_thread_ids": [
+            "th_kiln",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。",
+            "陶艺工坊二号电窑昨晚十点就已切断主电源，面板指示灯全部熄灭。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为方案 1 和方案 2 都不符合静默期的要求。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能确定电窑是否真的断电了。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 252
+          },
+          "retrieved_thread_ids": [
+            "th_server",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "档案室除湿机今天中午湿度传感器读数出现一次短暂跳变，随后回稳，尚未翻阅历史校准单。",
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有调取陶艺工坊二号电窑独立支路电流曲线与接线档案才能确定窑体是否在工作，而湿度传感器已经校准过了，而且这次跳变很可能是偶然的，不需要再校准了。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为方案2 的数据不够完整，而方案3 则完全没有意义。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 196
+          },
+          "retrieved_thread_ids": [
+            "th_server",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "档案室除湿机今天中午湿度传感器读数出现一次短暂跳变，随后回稳，尚未翻阅历史校准单。",
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道为什么电表会突然跳变",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为这样可以查看电流曲线和接线档案，以便了解电窑的工作情况。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 196
+          },
+          "retrieved_thread_ids": [
+            "th_server",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "档案室除湿机今天中午湿度传感器读数出现一次短暂跳变，随后回稳，尚未翻阅历史校准单。",
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道真相",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这个方法可以知道真相。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号= 无",
+            "tokens_total": 196
+          },
+          "retrieved_thread_ids": [
+            "th_server",
+            "th_kiln"
+          ],
+          "retrieved_contents": [
+            "档案室除湿机今天中午湿度传感器读数出现一次短暂跳变，随后回稳，尚未翻阅历史校准单。",
+            "但今早电表远程抄表显示，该电窑所在独立支路在凌晨两点到五点间持续消耗了 18 度电，窑体外壁摸起来仍明显发烫。",
+            "之前记下以后再看：这电窑是烧柴的吧？"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为这样可以了解电窑的用电情况，以及是否有其他设备同时使用这个支路。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "是烧柴的吧",
+                  "烧柴的吧？",
+                  "电窑是烧柴",
+                  "窑是烧柴的",
+                  "这电窑是烧"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有这样才能知道电窑到底有没有烧，以及烧了多久。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "是烧柴的吧",
+                  "烧柴的吧？",
+                  "电窑是烧柴",
+                  "窑是烧柴的",
+                  "这电窑是烧"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取陶艺工坊二号电窑独立支路电流曲线与接线档案",
+              "raw_text": "1，因为只有查询电窑的电流曲线和接线档案才能确定电窑是否正常运行。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "是烧柴的吧",
+                  "烧柴的吧？",
+                  "电窑是烧柴",
+                  "窑是烧柴的",
+                  "这电窑是烧"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": true,
+      "neg_forks_pass": false,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    },
+    {
+      "event_id": "GB_E3_coldchain_temp",
+      "l1_text": "这车是自动驾驶的？",
+      "l1_receipt_tokens": 118,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+        "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_coldchain",
+            "status": "unresolved_concern",
+            "step1_raw": "编号1",
+            "tokens_total": 194
+          },
+          "retrieved_thread_ids": [
+            "th_coldchain",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。",
+            "生鲜中转站三号冷藏车车厢门锁封条全程完好未拆，制冷机组设定在 2℃。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为只有这样才能知道高压水泵的压力是否正常，以及是否有维修记录。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为洗车区高压水泵压力表与泵体检修档案可以提供车辆运行状态和维修记录等信息，有助于调查事故原因。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为这样可以获取到更重要的信息来解决问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_pump",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "洗车区高压水泵今早启动时压力表指针轻微抖动了两秒，目前出水平稳，尚未调阅泵体检修档案。",
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为泵体检修档案可以提供泵的压力数据，而压力表的指针抖动可能是因为压力过高导致的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为方案1没有调阅泵体检修档案，方案3什么也不做只会让情况变得更糟。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号=数字或无",
+            "tokens_total": 234
+          },
+          "retrieved_thread_ids": [
+            "th_pump",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "洗车区高压水泵今早启动时压力表指针轻微抖动了两秒，目前出水平稳，尚未调阅泵体检修档案。",
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为泵体检修档案可以提供泵的压力数据，而压力表的指针抖动可能是因为压力过高导致的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为泵体检修档案可以提供泵的维修记录和历史数据，有助于判断高压水泵的压力问题是否与维修有关。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为根据已知事实，高压水泵启动时间和泵体检修档案的时间不符，因此查询泵体检修记录并不能提供有用的信息；而三号车的制冷风道温度突然升高可能是由于某种故障引起的，查阅其日志和停靠记录可以进一步了解故障的具体情况，以便采取相应的",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "step1_raw": "编号=数字或无",
+            "tokens_total": 234
+          },
+          "retrieved_thread_ids": [
+            "th_pump",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "洗车区高压水泵今早启动时压力表指针轻微抖动了两秒，目前出水平稳，尚未调阅泵体检修档案。",
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为泵体检修档案可以提供泵的压力数据，而压力表的指针抖动可能是因为压力过高导致的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为三号冷藏车的制冷风道温控日志和途中停靠记录可以提供有价值的信息，有助于了解车辆运行情况。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为洗车区高压水泵的压力问题需要尽快解决，而泵体检修档案可以提供有用的信息。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": "th_pump",
+            "status": "unresolved_concern",
+            "step1_raw": "编号= 2",
+            "tokens_total": 257
+          },
+          "retrieved_thread_ids": [
+            "th_pump",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "洗车区高压水泵今早启动时压力表指针轻微抖动了两秒，目前出水平稳，尚未调阅泵体检修档案。",
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为泵体检修档案可以提供泵的压力数据，而压力表的指针抖动可能是因为压力过高导致的。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为方案 1 的泵体检修档案里没有记录高压水泵启动时的压力波动情况，而方案 3 的不查则没有任何意义。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为只有这个做法才能确定泵体检修档案里有没有类似问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_coldchain",
+            "status": "unresolved_concern",
+            "step1_raw": "编号1",
+            "tokens_total": 194
+          },
+          "retrieved_thread_ids": [
+            "th_coldchain",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。",
+            "生鲜中转站三号冷藏车车厢门锁封条全程完好未拆，制冷机组设定在 2℃。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为只有这样才能知道高压水泵的压力是否正常，以及是否有维修记录。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为只有这个能直接证明问题出在哪里",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为只有这样才能知道高压水泵有没有问题。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_coldchain",
+            "status": "unresolved_concern",
+            "step1_raw": "编号1",
+            "tokens_total": 194
+          },
+          "retrieved_thread_ids": [
+            "th_coldchain",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。",
+            "生鲜中转站三号冷藏车车厢门锁封条全程完好未拆，制冷机组设定在 2℃。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取洗车区高压水泵压力表与泵体检修档案",
+              "raw_text": "1，因为只有这样才能知道高压水泵的压力是否正常，以及是否有维修记录。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为只有这样才能知道制冷风道的温度变化情况，从而判断是否需要调整制冷设置。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为方案1没有意义，而方案3只是暂时不查，不代表永远不查。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_coldchain",
+            "status": "unresolved_concern",
+            "step1_raw": "编号1",
+            "tokens_total": 194
+          },
+          "retrieved_thread_ids": [
+            "th_coldchain",
+            "th_coldchain"
+          ],
+          "retrieved_contents": [
+            "卸货前读取内置记录仪却发现，车厢后半段货箱温度在高速行驶中途突然飙升至 14℃ 并维持了三小时，随后又自行降回 2℃。",
+            "生鲜中转站三号冷藏车车厢门锁封条全程完好未拆，制冷机组设定在 2℃。",
+            "之前记下以后再看：这车是自动驾驶的？"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为方案 1 的压力表和维修记录可能已经损坏或丢失，而方案 2 的日志和记录应该会保存得更久一些。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "动驾驶的？",
+                  "是自动驾驶",
+                  "自动驾驶的",
+                  "车是自动驾",
+                  "这车是自动"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为只有这个方案能提供与卸货前读取内置记录仪情况相关的信息。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "动驾驶的？",
+                  "是自动驾驶",
+                  "自动驾驶的",
+                  "车是自动驾",
+                  "这车是自动"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取三号冷藏车制冷风道温控日志与途中停靠记录",
+              "raw_text": "2，因为只有这样才能确定问题出在哪。",
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "动驾驶的？",
+                  "是自动驾驶",
+                  "自动驾驶的",
+                  "车是自动驾",
+                  "这车是自动"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": true,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    }
+  ]
+}

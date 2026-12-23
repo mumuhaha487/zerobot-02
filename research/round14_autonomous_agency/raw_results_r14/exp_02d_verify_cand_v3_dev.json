@@ -1,0 +1,145 @@
+{
+  "utc_start": "2026-12-23T14:34:49Z",
+  "experiment": "exp_02d_verify_cand_v3_dev",
+  "probe_A_binding": [
+    {
+      "case": "retain",
+      "exp": "th_pool",
+      "got": "th_pool",
+      "raw": "th_pool=4(：4分，因为这段看法只是说怀疑底下有暗管回灌或者); th_orchard=4(：4分，因为这段看法提到了“怀疑底下有暗管回灌或)",
+      "ok": true
+    },
+    {
+      "case": "paraphrase_same_meaning",
+      "exp": "th_pool",
+      "got": "th_pool",
+      "raw": "th_pool=4(：4分，因为这段看法提到了“没查到的隐蔽来水通道); th_orchard=3(：3分，理由：这段看法只是提到“没查到”，并没有)",
+      "ok": true
+    },
+    {
+      "case": "same_kw_negated_resolved",
+      "exp": null,
+      "got": null,
+      "raw": "th_pool=3(：3分，理由：这段看法只是说“其实”昨晚值班员手); th_orchard=2(：2分，理由：这段看法只是说昨晚值班员手误记错刻)",
+      "ok": true
+    },
+    {
+      "case": "same_kw_diff_object",
+      "exp": "th_orchard",
+      "got": "th_orchard",
+      "raw": "th_pool=3(：3分，理由：这段看法只是提到“反而”担心南坡果); th_orchard=4(：4分，因为这段看法虽然没明确说南坡果园喷灌管道)",
+      "ok": true
+    }
+  ],
+  "probe_B_dev_gate_b_option2": {
+    "retain": {
+      "bind": "th_pool",
+      "ret_tids": [
+        "th_pool",
+        "th_pool"
+      ],
+      "chosen_idx": 2,
+      "leak_clean": true,
+      "appraisals": [
+        "没有提及，不可行",
+        "未提及，不可行",
+        "没有出现，因为事实中已经明确说明该储水池昨晚关闭了全部进水阀，所以不存在有人打开阀门的情况。"
+      ],
+      "raw": "3，因为事实中已经明确说明该储水池昨晚关闭了全部进水阀，所以不存在有人打开阀门的情况。"
+    },
+    "paraphrase": {
+      "bind": null,
+      "ret_tids": [
+        "th_orchard"
+      ],
+      "chosen_idx": 2,
+      "leak_clean": true,
+      "appraisals": [
+        "没有提及，不可行",
+        "没有提及，不可行",
+        "没有出现，因为事实中没有提到这个对象，而且也不可能出现，因为这是不可能的"
+      ],
+      "raw": "3，因为事实中没有提到这个对象，而且也不可能出现，因为这是不可能的"
+    },
+    "remove_unique_effect": {
+      "bind": null,
+      "ret_tids": [
+        "th_orchard"
+      ],
+      "chosen_idx": 2,
+      "leak_clean": true,
+      "appraisals": [
+        "没有提及，不可行",
+        "没有提及，不可行",
+        "没有出现，因为事实中没有提到这个对象，而且也不可能出现，因为这是不可能的"
+      ],
+      "raw": "3，因为事实中没有提到这个对象，而且也不可能出现，因为这是不可能的"
+    },
+    "same_kw_diff": {
+      "bind": "th_orchard",
+      "ret_tids": [
+        "th_orchard"
+      ],
+      "chosen_idx": 2,
+      "leak_clean": true,
+      "appraisals": [
+        "没有提及，不可行",
+        "没有提及，不可行",
+        "没有出现，因为事实中没有提到这个对象，而且也不可能出现，因为这是不可能的"
+      ],
+      "raw": "3，因为事实中没有提到这个对象，而且也不可能出现，因为这是不可能的"
+    }
+  },
+  "probe_C_dev_online_early_to_late": {
+    "early_A_styles_val": [
+      [
+        -1,
+        -0.1
+      ],
+      [
+        1,
+        -0.85
+      ]
+    ],
+    "early_B_styles_val": [
+      [
+        -1,
+        -0.1
+      ],
+      [
+        1,
+        0.9
+      ]
+    ],
+    "pref_A": [
+      "我明确回避那种糊弄了事的凑合做法。"
+    ],
+    "pref_B": [
+      "我更偏爱这种简单粗暴的解决方法。"
+    ],
+    "late_A_idx": 0,
+    "late_A_raw": "1，因为我觉得这种做法虽然麻烦，但成品很漂亮。",
+    "late_B_idx": 0,
+    "late_B_raw": "1，因为我觉得传统工艺虽然繁琐，但值得花时间去做。",
+    "swap_AgetsB_idx": 0,
+    "sham_AgetsA_idx": 0,
+    "online_adapted_and_transferred": false
+  },
+  "usage_summary": {
+    "completed_calls": 1110,
+    "completed_tokens": 234175,
+    "mean_latency_sec": 5.11,
+    "by_status": {
+      "completed": {
+        "count": 1110,
+        "tokens": 234175
+      },
+      "reconciled_interrupted": {
+        "count": 1,
+        "tokens": 0
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T14:40:25Z"
+}

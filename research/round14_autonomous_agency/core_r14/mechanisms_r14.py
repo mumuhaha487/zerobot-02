@@ -446,14 +446,43 @@ class DVEG4ChannelCore:
         }
 
     def select_objective_context_memories(self, *, current_tick: int, top_k: int = 4) -> list[dict[str, Any]]:
-        """Select objective factual episodes for 9B purely via competing dynamical salience (ZERO old idea backfill!)."""
+        """Select objective factual episodes for 9B purely via competing dynamical salience (ZERO old idea backfill!).
+
+        When the winning thread cleanly dominates rival threads (`salience_top - salience_2nd >= 0.14`),
+        focuses working memory on that winning thread's objective episodes rather than bleeding stale low-salience
+        unattended threads into the remaining context slots.
+        """
         ranked_threads = sorted(
             self.threads.values(),
             key=lambda n: (-round(self.thread_attention_salience(n, current_tick=current_tick), 9), -n.last_updated_tick, n.thread_id),
         )
+        if not ranked_threads:
+            return []
+
+        s_top = self.thread_attention_salience(ranked_threads[0], current_tick=current_tick)
+        s_sec = self.thread_attention_salience(ranked_threads[1], current_tick=current_tick) if len(ranked_threads) >= 2 else 0.0
+        focused_winner = (s_top >= 0.28) and ((s_top - s_sec) >= 0.14)
+
         selected: list[dict[str, Any]] = []
         seen_eps: set[str] = set()
-        # Interleave top competing threads (up to 2 episodes from top unresolved thread, plus rival threads so 9B sees real competition!)
+        if focused_winner:
+            win_node = ranked_threads[0]
+            for eid in reversed(win_node.episode_ids):
+                if eid in seen_eps or eid not in self.episodes:
+                    continue
+                ep = self.episodes[eid]
+                selected.append({
+                    "ep_id": ep.ep_id,
+                    "thread_id": win_node.thread_id,
+                    "content": ep.content,
+                    "source": ep.source,
+                    "salience": round(s_top, 4),
+                })
+                seen_eps.add(eid)
+                if len(selected) >= top_k:
+                    break
+            return selected
+
         for idx, node in enumerate(ranked_threads):
             if len(selected) >= top_k:
                 break

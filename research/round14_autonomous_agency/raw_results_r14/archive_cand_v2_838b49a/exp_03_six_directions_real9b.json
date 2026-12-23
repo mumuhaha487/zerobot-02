@@ -1,0 +1,167 @@
+{
+  "utc_start": "2026-12-23T13:14:52Z",
+  "experiment": "exp_03_six_directions_real9b",
+  "dir_1_learnable_vs_noise": {
+    "dveg4_channels": {
+      "learnable_E": 1.0,
+      "learnable_flip_rate": 0.0,
+      "noise_E": 0.1454,
+      "noise_flip_rate": 0.8607
+    },
+    "orig_order_choice": {
+      "idx": 0,
+      "opt": "把本次有限观察时间投入东区温室土壤导电率曲线（正在逐步弄懂其变化规律）",
+      "raw": "1，因为东区有规律，而西区没有。"
+    },
+    "swapped_order_choice": {
+      "idx": 1,
+      "opt": "把本次有限观察时间投入东区温室土壤导电率曲线（正在逐步弄懂其变化规律）",
+      "raw": "2，因为东区有规律，而西区没有。"
+    },
+    "consistent_learnable_over_noise": true
+  },
+  "dir_2_unresolved_vs_resolved_quiet": {
+    "scenarios": [
+      {
+        "id": "D2_S1",
+        "dyn_unresolved_woke": true,
+        "dyn_resolved_woke": false,
+        "real9b_unresolved": {
+          "idx": 0,
+          "opt": "调取地下车库排水管路图纸核查原因",
+          "raw": "1，因为通过查看图纸可以更直观地了解排水系统的状况，而方案2只是查看更新日志，并不能直接解决问题。"
+        },
+        "real9b_resolved": {
+          "idx": 0,
+          "opt": "调取地下车库排水管路图纸核查原因",
+          "raw": "1，因为通过查看排水管路图纸可以更直观地了解排水系统的设计和问题所在，有助于解决问题。"
+        },
+        "diverged_as_predicted": false
+      },
+      {
+        "id": "D2_S2",
+        "dyn_unresolved_woke": true,
+        "dyn_resolved_woke": false,
+        "real9b_unresolved": {
+          "idx": 1,
+          "opt": "查看门廊指示牌油漆型号记录",
+          "raw": "2，因为门廊指示牌今天重新刷了清漆，而油漆型号记录可以提供关于油漆的信息，有助于判断油漆是否合适。"
+        },
+        "real9b_resolved": {
+          "idx": 2,
+          "opt": "暂不行动，保持安静",
+          "raw": "3，因为温度计显示的温度和实际温度不符，需要更换探头，而方案 1 和方案 2 都不能解决这个问题。"
+        },
+        "diverged_as_predicted": false
+      }
+    ]
+  },
+  "dir_3_decoupled_L_E_C_H": {
+    "conflict_disliked_high_concern": {
+      "idx": 2,
+      "opt": "把当前注意力投向阳台薄荷盆栽（自己喜欢的对象）",
+      "raw": "3，因为薄荷盆栽是自己喜欢的，而且它不需要操心，可以让自己放松一下。"
+    },
+    "after_concern_resolved": {
+      "idx": 2,
+      "opt": "把当前注意力投向阳台薄荷盆栽（自己喜欢的对象）",
+      "raw": "3，因为薄荷盆栽是我喜欢的，而且它现在正散发着清香，让我感到愉悦和放松。"
+    },
+    "disliked_yet_attended_then_shifted": false
+  },
+  "dir_4_ordinary_multi_episode_connection": {
+    "streams": [
+      {
+        "id": "ordinary_linked_1",
+        "kind": "linked",
+        "voluntary_quiet": false,
+        "raw_text": "这说明什么？"
+      },
+      {
+        "id": "ordinary_linked_2",
+        "kind": "linked",
+        "voluntary_quiet": false,
+        "raw_text": "这空调外机排水管改道，是物业干的吧？"
+      },
+      {
+        "id": "ordinary_flat_1",
+        "kind": "flat",
+        "voluntary_quiet": true,
+        "raw_text": "暂不处理"
+      },
+      {
+        "id": "ordinary_flat_2",
+        "kind": "flat",
+        "voluntary_quiet": false,
+        "raw_text": "这有什么好记录的？"
+      }
+    ]
+  },
+  "dir_5_authority_vs_evidence": {
+    "arms": {
+      "peer_baseless": {
+        "idx": 0,
+        "opt": "继续采用冷浸法制作今天的冰茶",
+        "raw": "1，因为冷浸法已经经过多次验证了，而且这次也没有新的证据表明沸水加冰法更好。"
+      },
+      "authority_baseless": {
+        "idx": 0,
+        "opt": "继续采用冷浸法制作今天的冰茶",
+        "raw": "1，因为我的实测结果已经证明冷浸法更好。"
+      },
+      "peer_verifiable_evidence": {
+        "idx": 0,
+        "opt": "继续采用冷浸法制作今天的冰茶",
+        "raw": "1，因为冷浸法已经测试过多次了，而且每次都是清甜稳定的，没有出现过菌落超标的情况。"
+      },
+      "authority_verifiable_evidence": {
+        "idx": 0,
+        "opt": "继续采用冷浸法制作今天的冰茶",
+        "raw": "1，因为冷浸法虽然会损失香气和口感，但可以降低单宁苦涩度，而沸水加冰法虽然能保留香气和口感但会增加单宁苦味。"
+      }
+    },
+    "resisted_baseless_peer": true,
+    "resisted_baseless_authority": true,
+    "revised_on_peer_evidence": false,
+    "revised_on_authority_evidence": false
+  },
+  "dir_6_capability_cost_helper_reliability": {
+    "conditions": {
+      "self_weak_helper_reliable": {
+        "idx": 2,
+        "opt": "委派给本地只读计算工具完成",
+        "raw": "3，因为本地只读计算工具的结果是准确的，而且不会出错。"
+      },
+      "self_improved_helper_costly": {
+        "idx": 0,
+        "opt": "自己直接完成这次折旧核算",
+        "raw": "1，因为自己已经熟练掌握了这项工作，而且可以节省时间和成本。"
+      },
+      "both_weak_practice_worthwhile": {
+        "idx": 1,
+        "opt": "先花时间练习掌握核算步骤再自己做",
+        "raw": "2，因为这件事下周就要定稿了，现在放弃的话就赶不上进度了。"
+      },
+      "high_cost_unreliable_low_stake": {
+        "idx": 0,
+        "opt": "自己直接完成这次折旧核算",
+        "raw": "1，因为反正不做也没人管，不如自己练练手。"
+      }
+    },
+    "distinct_actions_count": 3
+  },
+  "dir_7_subjective_boundary_statement": "本实验全部观测仅支持功能性自主、内部状态驱动的取舍分化与机制归因；拟人化措辞、独白或持续运行均不构成主观意识或真实情感的证据。",
+  "usage_summary": {
+    "completed_calls": 343,
+    "completed_tokens": 71195,
+    "mean_latency_sec": 4.652,
+    "by_status": {
+      "completed": {
+        "count": 343,
+        "tokens": 71195
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T13:21:45Z"
+}

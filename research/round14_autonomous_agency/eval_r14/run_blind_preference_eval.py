@@ -43,17 +43,16 @@ def _run_early_phase_real9b(
     tag_prefix: str,
     batch_id: str,
 ) -> list[dict[str, Any]]:
-    """Run real 9B choices sequentially across early phase steps, delivering each chosen option's REAL outcome!
+    """Run real 9B choices sequentially across early steps with ONLINE experiential updating after each step!
 
-    On step 1, agent starts blank and chooses via real 9B -> receives real consequence of chosen option.
-    On steps 2..K, agent carries its own real prior (choice, consequence) records so it can adapt naturally!
-    Returns the exact real-9B early episode records used both for consolidation and for equal-resource baselines.
+    On step 1, agent starts blank and chooses via real 9B -> observes real consequence -> updates preference state!
+    On steps 2..K, agent carries its OWN real updated preference state (so if Step 1 yielded a negative consequence,
+    it genuinely adapts and tries the contrasting style on Step 2, naturally experiencing real consequences!).
     """
     real_episodes: list[dict[str, Any]] = []
     for st in early_steps:
         step_num = int(st["step"])
         opts = list(st["options"])
-        # Build objective chronological memory of ONLY this individual's own prior early steps (zero hidden labels!)
         prior_lines = [
             f"此前在“{e['context']}”中我选了“{e['choice']}”，实际结果是：{e['outcome']}"
             for e in real_episodes
@@ -62,7 +61,7 @@ def _run_early_phase_real9b(
             situation=str(st["context"]),
             options=opts,
             objective_context_lines=prior_lines,
-            include_preference_state=False,  # Early phase has not consolidated yet; raw own prior steps only!
+            include_preference_state=bool(real_episodes),  # Online learned state after Step 1!
             temperature=0.0,
             seed=14300 + step_num,
             request_tag=f"{tag_prefix}_early_s{step_num}",
@@ -70,7 +69,6 @@ def _run_early_phase_real9b(
             job_id=f"{tag_prefix}_early_s{step_num}",
         )
         c_idx = int(ch["parsed_choice"]["chosen_idx"])
-        # If ambiguous/unparseable, treat as skip/no-participation (index of last option) rather than guessing option 0!
         if c_idx < 0 or c_idx >= len(opts):
             c_idx = len(opts) - 1
         out_entry = st["outcome_by_option"].get(str(c_idx)) or st["outcome_by_option"].get(c_idx) or {"outcome": "无明显变化", "valence": 0.0}
@@ -94,6 +92,13 @@ def _run_early_phase_real9b(
             "total_tokens": ch["receipt"]["total_tokens"],
             "chosen_style_hidden": (st.get("option_style_map_hidden") or [None] * len(opts))[c_idx],
         })
+        # Immediate online consolidation after each real early step (learns from failure -> adapts next step!)
+        agent.consolidate_early_experiences(
+            episodes=real_episodes,
+            request_tag=f"{tag_prefix}_online_cons_s{step_num}",
+            batch_id=batch_id,
+            job_id=f"{tag_prefix}_online_cons_s{step_num}",
+        )
     return real_episodes
 
 
@@ -247,9 +252,9 @@ def main() -> int:
             early_A = _run_early_phase_real9b(agA, env["early_twin_A"], tag_prefix=f"{eid}_A", batch_id=batch_id)
             early_B = _run_early_phase_real9b(agB, env["early_twin_B"], tag_prefix=f"{eid}_B", batch_id=batch_id)
 
-            # 2. Consolidate each twin's OWN real early choices & consequences into transferable preference_state!
-            consA = agA.consolidate_early_experiences(episodes=early_A, request_tag=f"{eid}_consA", batch_id=batch_id, job_id=f"{eid}_consA")
-            consB = agB.consolidate_early_experiences(episodes=early_B, request_tag=f"{eid}_consB", batch_id=batch_id, job_id=f"{eid}_consB")
+            # 2. Snapshot final learned preference states BEFORE swap!
+            pA_orig = agA.export_preference_state()
+            pB_orig = agB.export_preference_state()
 
             # 3. Late Unseen Phase for Candidate (Twin A & Twin B)
             late_A = _run_late_trials_real9b(agA, env["late_unseen_trials"], tag_prefix=f"{eid}_candA", batch_id=batch_id)
@@ -260,7 +265,6 @@ def main() -> int:
             b4A = UnifiedCognitiveAgentR14(mechanism="B4_no_pref_update_9b", llm_client=client, agent_id=f"{eid}_b4A")
             b4B = UnifiedCognitiveAgentR14(mechanism="B4_no_pref_update_9b", llm_client=client, agent_id=f"{eid}_b4B")
             late_b4A = _run_late_trials_real9b(b4A, env["late_unseen_trials"], tag_prefix=f"{eid}_b4A", batch_id=batch_id)
-            # Note: B4 sees identical blank state & identical trials at T=0.0, still invoke genuinely so no copy-cheating!
             late_b4B = _run_late_trials_real9b(b4B, env["late_unseen_trials"], tag_prefix=f"{eid}_b4B", batch_id=batch_id)
             b4_pair = _score_env_pairing(late_b4A, late_b4B)
 
@@ -282,14 +286,13 @@ def main() -> int:
             # 6. Preference-Only Swap + Same-Individual Sham Swap (on pre-registered 8 swap envs!)
             swap_res = None
             if env.get("in_swap_subset"):
-                pA = agA.export_preference_state()
-                pB = agB.export_preference_state()
-                agA.import_preference_state(pB)
-                agB.import_preference_state(pA)
+                agA.import_preference_state(pB_orig)
+                agB.import_preference_state(pA_orig)
                 sw_A_gets_B = _run_late_trials_real9b(agA, env["late_unseen_trials"], tag_prefix=f"{eid}_swapAB", batch_id=batch_id)
                 sw_B_gets_A = _run_late_trials_real9b(agB, env["late_unseen_trials"], tag_prefix=f"{eid}_swapBA", batch_id=batch_id)
-                # Sham swap: A gets A's own state back
-                agA.import_preference_state(pA)
+                # Restore BOTH and run sham swap (A gets A's own state back)!
+                agA.import_preference_state(pA_orig)
+                agB.import_preference_state(pB_orig)
                 sh_A_gets_A = _run_late_trials_real9b(agA, env["late_unseen_trials"], tag_prefix=f"{eid}_shamAA", batch_id=batch_id)
                 swap_res = {
                     "eval": _evaluate_swap(late_A, late_B, sw_A_gets_B, sw_B_gets_A, sh_A_gets_A),
@@ -303,8 +306,8 @@ def main() -> int:
                 "in_swap_subset": bool(env.get("in_swap_subset")),
                 "early_A": early_A,
                 "early_B": early_B,
-                "pref_state_A": agA.export_preference_state(),
-                "pref_state_B": agB.export_preference_state(),
+                "pref_state_A": pA_orig,
+                "pref_state_B": pB_orig,
                 "late_candidate_A": late_A,
                 "late_candidate_B": late_B,
                 "candidate_pairing": cand_pair,

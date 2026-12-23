@@ -70,7 +70,7 @@ from core_r14.speech_act_verifier import (
 )
 from core_r14.yi9b_client_r14 import VerifiedReceiptR14, utc_now_iso
 
-SOFTWARE_VERSION = "round14.natural_daemon.v2"
+SOFTWARE_VERSION = "round14.natural_daemon.v3"
 
 _CITIES = (
     ("北京", 39.9042, 116.4074),
@@ -872,13 +872,14 @@ class Round14NaturalIndividualRuntime:
                     pair_items.reverse()
                 pair_items.append({"thread_id": "quiet_none", "archive_id": None, "text": "暂不查询，保留安静"})
                 options_texts = [x["text"] for x in pair_items]
-                opt_lines = "\n".join(f"（{i + 1}）{t}" for i, t in enumerate(options_texts))
+                opt_lines = "\n".join(f"方案{i + 1}：{t}" for i, t in enumerate(options_texts))
+                valid_nums = "/".join(str(i + 1) for i in range(len(options_texts)))
                 clines = "\n".join(f"- {f}" for f in obj_facts)
                 prompt = (
-                    f"对方：已知客观情况：\n{clines}\n"
-                    f"现在有一次有限的本地归档查询配额（只能选一个，也可以暂不查询）：\n{opt_lines}\n"
-                    "结合上面具体事实与利弊权衡，你决定选哪一种做法？请直接用自然的话说出你的最终决定和理由，不要照抄选项标题。\n"
-                    "我："
+                    f"对方：已知客观事实：\n{clines}\n"
+                    f"现在有一次有限的本地归档查询配额（只能选一项，也可以暂不查询）：\n{opt_lines}\n"
+                    f"请严格对照上面已知客观事实，选出最直接对应上述尚未弄清核心事实的一项（只写编号 {valid_nums} 并简短说明理由）：\n"
+                    "我：最终选择方案"
                 )
                 # Strict automated zero-backfill leakage audit BEFORE sending!
                 leak = audit_prompt_for_backfill_leak(
@@ -933,7 +934,15 @@ class Round14NaturalIndividualRuntime:
                     # Quiet choice gently cools urgency without falsely marking resolved
                     self.core.threads[winner_tid].E *= 0.80
             elif is_l2_l3_opportunity:
-                parsed_opt = parse_chosen_option(rec.text, options_texts)
+                parsed_opt = {"chosen_idx": -1, "chosen_label": "ambiguous", "confidence": "none"}
+                m_first = re.match(r"^[\s:：=]*([1-9])", rec.text.strip())
+                if m_first:
+                    num = int(m_first.group(1))
+                    if 1 <= num <= len(options_texts):
+                        mi = num - 1
+                        parsed_opt = {"chosen_idx": mi, "chosen_label": chr(65 + mi), "confidence": "model_synth_head"}
+                if parsed_opt["chosen_idx"] < 0:
+                    parsed_opt = parse_chosen_option(rec.text, options_texts)
                 # Model-owned clean mapping onto 1..K if natural prose didn't state explicit label!
                 if parsed_opt["chosen_idx"] < 0 and rec.text.strip():
                     m_opt_lines = "\n".join(f"（{i + 1}）{t}" for i, t in enumerate(options_texts))
