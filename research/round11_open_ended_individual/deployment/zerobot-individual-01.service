@@ -1,0 +1,16 @@
+[Unit]
+Description=ZeroBot-Individual-01 Persistent Autonomous Cognition Research Runtime (Isolated Port 18701)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/zerobot-individual-01
+ExecStart=%h/zerobot-individual-01/.venv/bin/python -B runtime/individual_daemon.py --data-dir %h/zerobot-individual-01/data --env-file %h/zerobot-individual-01/.env.runtime --host 0.0.0.0 --port 18701 --tick-seconds 25 --max-calls-hour 12 --max-tokens-hour 2400
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:%h/zerobot-individual-01/logs/stdout.log
+StandardError=append:%h/zerobot-individual-01/logs/stderr.log
+
+[Install]
+WantedBy=default.target
