@@ -1,82 +1,60 @@
-# Round 13 Resume & Reproducibility Guide (`RESUME.md`)
+# Round 13 Resume, Rollback & Reproducibility Guide (`RESUME.md`)
 
-## 1. Repository & Branch Location
+## 1. Repository, Branch & Audit Handoff Paths
 
-- **GitHub Repository**: `https://github.com/mumuhaha487/zerobot-02`
-- **Round 13 Branch**: `round13-experience-choice`
+- **Repository**: `https://github.com/mumuhaha487/zerobot-02`
+- **Branch**: `round13-experience-choice` (do NOT roll back to `main` or `round12-memory-flow-audit`)
 - **Research Directory**: `research/round13_experience_choice/`
-- **Round 11 / 12 Baselines (Untouched)**:
-  - `main`: `f251bf76fbda6665a9494d2b564520742143ca4b`
-  - `round12-memory-flow-audit`: `b2f9e0e85a7a89e9fe25fe80104668cdb28429f1`
-- **Local Audit Handoff Mirror (Outside Repo)**: `../ZeroBot-R13-audit/` (sanitized copies of `audit/<batch>/blind.jsonl` and `map.jsonl`; auditor may deposit `findings-<batch>.json` there).
+- **Protocol & Amendment**:
+  - Historical original protocol (unchanged): `RESEARCH_PROTOCOL_R13.md` (`a9b3c2b`)
+  - Decoupled scheduling amendment (v2 boundary): `PROTOCOL_AMENDMENT_01_OFFLINE_NATURAL_DECOUPLING.md` (`d3f3134`)
+- **Local Audit Mirror (Outside Repo)**: `../ZeroBot-R13-audit/` (exact mirrors of `audit/batch_01..batch_05` and `audit/natural_t30m`; execution agent reads any `findings-<batch>.json` strictly as data).
 
 ---
 
-## 2. Ubuntu Isolated Service (`zerobot-individual-01-r13.service`)
+## 2. Ubuntu Live Services (Both Loopback-Only, Zero Public Admin Ports)
 
-- **Directory**: `~/zerobot-individual-01-r13/`
-- **Loopback Read-Only Observer**: `http://127.0.0.1:18703` (ZERO public ports, ZERO admin write endpoints)
-  - `GET /health`
-  - `GET /api/status`
-  - `GET /api/budget`
-  - `GET /api/queue`
-  - `GET /api/jobs`
-  - `GET /api/decisions`
-  - `GET /api/events`
-  - `GET /api/retained`
-  - `GET /api/milestones`
-- **Databases & Logs**:
-  - `~/zerobot-individual-01-r13/data/initial_r11_hot_backup.sqlite3` (immutable online read-only hot backup of `18701`)
-  - `~/zerobot-individual-01-r13/data/r13_individual.sqlite3` (channel-separated WAL store: `ops_telemetry` vs `experience_events` vs `model_self_retained_items` vs `decision_chain_log`)
-  - `~/zerobot-individual-01-r13/data/r13_shared_budget.sqlite3` (single authoritative persistent rolling-3600s budget ledger dynamically deducting unmodified `18702` read-only)
-  - `~/zerobot-individual-01-r13/data/r13_job_queue.sqlite3` (persistent multi-hour experiment queue with per-call disk flush & in-flight reconciliation)
-  - `~/zerobot-individual-01-r13/data/r13_runtime.log` (rotating log, 2 MB × 4 backups)
-- **Control File (Pause / Resume / Safe-Stop without Editing Code)**:
-  - `~/zerobot-individual-01-r13/data/control.json`
-  - Keys: `{"paused": false, "stop_requested": false, "queue_enabled": true, "natural_llm_enabled": true}`
-- **Zero-Touch Verification**:
-  - Production `18600` (`/workspace/zerobot-02`), Original `18701` (`zerobot-individual-01.service`), and R12 Replica `18702` (`zerobot-individual-01-r12-replica.service`) are strictly untouched.
+1. **Natural Observation Daemon (`zerobot-individual-01-r13.service`)**:
+   - Version: `round13.daemon.v2` (`127.0.0.1:18703`)
+   - Scope: Natural observation ONLY (`r13_individual.sqlite3`, `r13_shared_budget.sqlite3` strictly `<= 12 calls/h & 2400 tok/h`, `18701` reserve `>= 2/400`, real wall-clock milestones `T+6h..T+7d`).
+   - Control file: `~/zerobot-individual-01-r13/data/control.json` (`paused`, `stop_requested`, `natural_llm_enabled`).
+   - Observer endpoints: `GET /health`, `/api/status`, `/api/budget`, `/api/decisions`, `/api/events`, `/api/retained`, `/api/milestones`.
+2. **Dedicated Offline Queue Worker (`zerobot-r13-offline-worker.service`)**:
+   - Version: `round13.offline_worker.v2` (`127.0.0.1:18704`)
+   - Scope: Continuous back-to-back frozen-input offline queue (`r13_job_queue.sqlite3`, `r13_offline_usage.sqlite3`, `concurrency=1`, atomic conditional claim, yields to `natural_priority.flag`, **NEVER opens or writes `r13_individual.sqlite3`**).
+   - Control file: `~/zerobot-individual-01-r13/data/offline_control.json` (`paused`, `stop_requested`).
+   - Observer endpoints: `GET /health`, `/api/status`, `/api/queue`, `/api/jobs`, `/api/usage`, `/api/attempts`.
+3. **Pre-v2 Verified Rollback Backup**:
+   - Stored on Ubuntu at `~/zerobot-individual-01-r13/data/pre_v2_rollback_backup/` (`r13_individual.sqlite3`, `r13_job_queue.sqlite3`, `r13_shared_budget.sqlite3`, all `PRAGMA integrity_check == ok`).
+4. **Zero-Touch Instances**: `18600` (production), `18701` (`ZeroBot-Individual-01`), `18702` (`R12 replica`) are strictly untouched.
 
 ---
 
-## 3. Exact Commands to Reproduce & Resume
+## 3. Exact Reproducible Commands
 
-### Run Unit Tests (Zero 9B Tokens)
 ```powershell
+# 1. Run all 12 unit & v2 concurrency/isolation tests (0 9B tokens)
 python -B -m unittest discover -s research/round13_experience_choice/tests_r13 -v
-```
 
-### Run Offline Mechanisms A–D, Prefix Generalization, Fair Overlap & Crash Recovery Suite (Zero 9B Tokens)
-```powershell
+# 2. Verify 100% blind/map reconciliation & zero privacy leaks across all frozen audit packs
+python -B research/round13_experience_choice/experiments_r13/exp_audit_reconciliation_check.py
+
+# 3. Run offline Mechanisms A-D, prefix generalization, fair overlap & crash recovery suite (0 9B tokens)
 python -B research/round13_experience_choice/experiments_r13/run_offline_r13_suite.py
+python -B research/round13_experience_choice/experiments_r13/exp_counterfactual_replay_and_ablation.py
+python -B research/round13_experience_choice/experiments_r13/eval_mechanism_e_ablation.py
+
+# 4. Enqueue any new pre-approved offline manifest onto Ubuntu (idempotent by job_id)
+python -B research/round13_experience_choice/deployment_r13/enqueue_ubuntu_manifest.py --manifest <manifest.json>
+
+# 5. Export frozen sanitized audit batch from live Ubuntu 18703/18704
+python -B research/round13_experience_choice/experiments_r13/export_audit_batch.py --batch-name <batch> --batch-ids <id1> <id2>
 ```
 
-### Rebuild Verified Multi-Hour Queue Manifest (Zero 9B Tokens)
-```powershell
-python -B research/round13_experience_choice/experiments_r13/build_queue_batches.py
-```
-
-### Enqueue Manifest Idempotently on Ubuntu (Never Duplicates Existing `job_id`)
-```powershell
-python -B research/round13_experience_choice/deployment_r13/enqueue_ubuntu_manifest.py
-```
-
-### Export Frozen Sanitized Audit Batch (`blind.jsonl` + `map.jsonl`) & Live Snapshot
-```powershell
-python -B research/round13_experience_choice/experiments_r13/export_audit_batch.py --batch-name batch_01 --batch-ids batch_01_format_audit --include-natural
-```
-
-### Inspect Live Ubuntu Service (Read-Only)
 ```bash
-systemctl --user status zerobot-individual-01-r13.service --no-pager
+# Ubuntu read-only status & safe control
+systemctl --user status zerobot-individual-01-r13.service zerobot-r13-offline-worker.service --no-pager
 curl -sS http://127.0.0.1:18703/api/status
-curl -sS http://127.0.0.1:18703/api/queue
-curl -sS http://127.0.0.1:18703/api/budget
-```
-
-### Safe Stop / Restart on Ubuntu
-```bash
-systemctl --user restart zerobot-individual-01-r13.service
-# or safe stop:
-systemctl --user stop zerobot-individual-01-r13.service
+curl -sS http://127.0.0.1:18704/api/status
+curl -sS http://127.0.0.1:18704/api/usage
 ```

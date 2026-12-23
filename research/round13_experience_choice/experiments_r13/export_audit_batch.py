@@ -40,6 +40,7 @@ def _sanitize_str(s: str) -> str:
     s = re.sub(r"/home/[A-Za-z0-9_.-]+", "<HOME>", s)
     s = re.sub(r"[A-Za-z]:\\Users\\[A-Za-z0-9_.-]+", "<USER_HOME>", s)
     s = re.sub(r"\b192\.168\.\d+\.\d+\b", "<PRIVATE_HOST>", s)
+    s = re.sub(r"(r13_offline:)[^:\s\"]+(:\d+:[0-9a-f]+)", r"\1<HOST>\2", s)
     return s
 
 
