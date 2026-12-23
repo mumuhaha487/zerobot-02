@@ -19,7 +19,7 @@ def summarize_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
     st = snap.get("r13_status") or {}
     bdg = (snap.get("r13_budget") or {}).get("usage") or {}
     jobs = (snap.get("r13_jobs") or {}).get("jobs") or []
-    decs = (snap.get("r13_decisions") or {}).get("decisions") or []
+    decs = snap.get("r13_non_idle_decisions_all") or (snap.get("r13_decisions") or {}).get("decisions") or []
 
     done_jobs = [j for j in jobs if j.get("status") == "done"]
     failed_jobs = [j for j in jobs if j.get("status") == "failed"]
@@ -87,10 +87,14 @@ def summarize_snapshot(snap: dict[str, Any]) -> dict[str, Any]:
             "verified_active_lora": st.get("verified_active_lora"),
         },
         "zero_touch_siblings": {
-            "orig_18701_tick": (snap.get("orig_18701_status") or {}).get("monotonic_tick"),
+            "orig_18701_pid": (snap.get("orig_18701_status") or {}).get("pid"),
+            "orig_18701_tick": ((snap.get("orig_18701_status") or {}).get("store_summary") or {}).get("monotonic_tick"),
             "orig_18701_llm_calls": (snap.get("orig_18701_status") or {}).get("total_llm_calls"),
-            "r12_18702_tick": (snap.get("r12_18702_status") or {}).get("monotonic_tick"),
-            "r12_18702_calls_1h": ((snap.get("r12_18702_status") or {}).get("budget_1h") or {}).get("calls_used_1h"),
+            "orig_18701_real_uptime_s": (snap.get("orig_18701_status") or {}).get("real_uptime_seconds"),
+            "r12_18702_pid": (snap.get("r12_18702_status") or {}).get("pid"),
+            "r12_18702_tick": ((snap.get("r12_18702_status") or {}).get("store_summary") or {}).get("monotonic_tick"),
+            "r12_18702_calls_1h": ((snap.get("r12_18702_status") or {}).get("shared_budget") or {}).get("calls_used_1h"),
+            "r12_18702_calendar_s": (snap.get("r12_18702_status") or {}).get("replica_calendar_seconds"),
         },
         "shared_budget": bdg,
         "queue_counts": {

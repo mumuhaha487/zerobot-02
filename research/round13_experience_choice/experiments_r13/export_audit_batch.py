@@ -21,6 +21,7 @@ import json
 from pathlib import Path
 import random
 import re
+import shlex
 import sys
 from typing import Any
 import paramiko
@@ -76,6 +77,20 @@ def fetch_ubuntu_readonly_snapshot(env_txt: Path) -> dict[str, Any]:
         # Connectivity receipt file (if present)
         rc_c, conn_raw, _ = _exec(cl, f"cat /home/{user}/zerobot-individual-01-r13/data/connectivity_test_receipt.json 2>/dev/null || true", timeout=10)
         out["r13_connectivity_receipt"] = json.loads(conn_raw) if (rc_c == 0 and conn_raw.strip().startswith("{")) else None
+
+        # Full read-only query of ALL non-idle natural-track decisions (so older calls like step_id=1 never scroll past LIMIT 50!)
+        ro_py = (
+            f"import json, sqlite3; "
+            f"c=sqlite3.connect('file:/home/{user}/zerobot-individual-01-r13/data/r13_individual.sqlite3?mode=ro', uri=True); "
+            f"c.row_factory=sqlite3.Row; "
+            f"rows=[dict(r) for r in c.execute(\"SELECT * FROM decision_chain_log WHERE outcome_bucket != 'not_invoked_no_opportunity' ORDER BY step_id ASC\").fetchall()]; "
+            f"print(json.dumps(rows, ensure_ascii=False)); c.close()"
+        )
+        rc_ro, ro_raw, _ = _exec(cl, f"/home/{user}/zerobot-individual-01-r13/.venv/bin/python -B -c {shlex.quote(ro_py)}", timeout=15)
+        if rc_ro == 0 and ro_raw.strip().startswith("["):
+            out["r13_non_idle_decisions_all"] = json.loads(ro_raw)
+        else:
+            out["r13_non_idle_decisions_all"] = []
 
         # Zero-touch service PID verification
         _, ps_raw, _ = _exec(
@@ -164,7 +179,7 @@ def export_batch_audit(
         records.append((blind_row, map_row))
 
     if include_natural_decisions:
-        decs = (snapshot.get("r13_decisions") or {}).get("decisions", [])
+        decs = snapshot.get("r13_non_idle_decisions_all") or (snapshot.get("r13_decisions") or {}).get("decisions", [])
         for d in decs:
             if d.get("outcome_bucket") not in ("visible_output_recorded", "model_voluntary_no_action", "post_filter_intercepted", "delegation_executed_local", "delegation_intent_only"):
                 continue
