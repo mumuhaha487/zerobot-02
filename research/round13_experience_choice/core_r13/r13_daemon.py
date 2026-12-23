@@ -32,6 +32,7 @@ if str(R13_ROOT) not in sys.path:
     sys.path.insert(0, str(R13_ROOT))
 
 from core_r13.budget_v13 import (
+    LocalBackendPriorityCoordinator,
     NoCallRecordingClientV13,
     SharedBudgetGovernorV13,
     VerifiedLLMReceipt,
@@ -51,7 +52,7 @@ from core_r13.selection_mechanisms import (
     rank_memories_unified,
 )
 
-SOFTWARE_VERSION = "round13.daemon.v1.1"
+SOFTWARE_VERSION = "round13.daemon.v2"
 MILESTONE_SECONDS = [
     ("T+10m", 600),
     ("T+30m", 1800),
@@ -203,6 +204,9 @@ class Round13PersistentRuntime:
         self.last_natural_llm_tick: int = -999
         self.consecutive_errors: int = 0
         self.last_error: str = ""
+        self.tick_drifts_sec: list[float] = []
+        self.natural_llm_latencies_sec: list[float] = []
+        self.offline_queue_decoupled: bool = True
 
         # Reconcile any interrupted in-flight slots & queue jobs on startup (Item 4 & Item 5!)
         self.reconciled_budget_slots = self.budget.reconcile_in_flight(stale_after_sec=90.0)
@@ -449,25 +453,32 @@ class Round13PersistentRuntime:
                 )
                 return {"tick": tick, "trigger_source": trigger_source, "outcome_bucket": bucket.value}
 
-            # Execute real 9B natural observation opportunity
+            # Prepare natural 9B call inside lock, then RELEASE lock across network HTTP I/O (Amendment 01 Item 1!)
             if due_item is not None:
                 self.store.conn.execute("UPDATE model_self_retained_items SET reconsider_consumed=1 WHERE item_id=?", (int(due_item["item_id"]),))
                 self.store.conn.commit()
+            call_args = (prompt, stops, trigger_source, mechanism_used, ranked, is_induced, tick)
 
-            receipt = self.llm.complete(
-                prompt, max_tokens=72, temperature=0.35, stop=stops,
-                request_tag=f"natural_{trigger_source}", expression_format=self.natural_expression_format,
-            )
+        # Execute real 9B natural observation opportunity OUTSIDE self._lock (zero status/observer stall!)
+        p_call, s_call, trig_call, mech_call, rnk_call, ind_call, tick_call = call_args
+        receipt = self.llm.complete(
+            p_call, max_tokens=72, temperature=0.35, stop=s_call,
+            request_tag=f"natural_{trig_call}", expression_format=self.natural_expression_format,
+        )
+        with self._lock:
             if not receipt.budget_blocked:
-                self.last_natural_llm_tick = tick
+                self.last_natural_llm_tick = tick_call
+                if receipt.latency_sec > 0:
+                    self.natural_llm_latencies_sec.append(round(float(receipt.latency_sec), 3))
+                    self.natural_llm_latencies_sec = self.natural_llm_latencies_sec[-30:]
             outcome_bucket, consequence = self._process_llm_receipt(
-                tick=tick, track="natural_observation", mechanism=mechanism_used,
-                trigger_source=trigger_source, ranked=ranked, prompt=prompt, receipt=receipt, is_induced=is_induced,
+                tick=tick_call, track="natural_observation", mechanism=mech_call,
+                trigger_source=trig_call, ranked=rnk_call, prompt=p_call, receipt=receipt, is_induced=ind_call,
             )
-            if tick % 15 == 0:
-                self.save_checkpoint(label=f"periodic_tick_{tick}")
+            if tick_call % 15 == 0:
+                self.save_checkpoint(label=f"periodic_tick_{tick_call}")
             self._check_milestones()
-            return {"tick": tick, "trigger_source": trigger_source, "outcome_bucket": outcome_bucket.value, "consequence": consequence}
+            return {"tick": tick_call, "trigger_source": trig_call, "outcome_bucket": outcome_bucket.value, "consequence": consequence}
 
     def _process_llm_receipt(
         self,
@@ -651,6 +662,15 @@ class Round13PersistentRuntime:
                 "verified_active_lora": ver_lora,
                 "natural_policy": self.natural_policy,
                 "natural_expression_format": self.natural_expression_format,
+                "offline_queue_decoupled": self.offline_queue_decoupled,
+                "natural_clock_telemetry": {
+                    "samples": len(self.tick_drifts_sec),
+                    "recent_tick_drifts_sec": self.tick_drifts_sec[-12:],
+                    "mean_abs_tick_drift_sec": round(sum(abs(x) for x in self.tick_drifts_sec) / len(self.tick_drifts_sec), 3) if self.tick_drifts_sec else 0.0,
+                    "max_abs_tick_drift_sec": round(max(abs(x) for x in self.tick_drifts_sec), 3) if self.tick_drifts_sec else 0.0,
+                    "natural_llm_latencies_sec": self.natural_llm_latencies_sec[-10:],
+                    "mean_natural_llm_latency_sec": round(sum(self.natural_llm_latencies_sec) / len(self.natural_llm_latencies_sec), 3) if self.natural_llm_latencies_sec else 0.0,
+                },
                 "control": self.read_control(),
                 "store_summary": self.store.summary(),
                 "queue_stats": self.queue.stats(),
@@ -767,11 +787,14 @@ def main() -> int:
         st.close()
         return 0
 
+    priority_coord = LocalBackendPriorityCoordinator(data_dir / "natural_priority.flag")
     llm: VerifiedYi9BClientV13 | NoCallRecordingClientV13
     if args.no_live_llm or not args.env_file or not Path(args.env_file).is_file():
         llm = NoCallRecordingClientV13()
     else:
-        llm = VerifiedYi9BClientV13.from_env_file(args.env_file, budget_governor=gov, caller_id="r13_ubuntu_daemon")
+        llm = VerifiedYi9BClientV13.from_env_file(
+            args.env_file, budget_governor=gov, priority_coordinator=priority_coord, caller_id="r13_ubuntu_natural_daemon"
+        )
 
     if args.connectivity_test:
         # Strictly isolated from natural timeline DB & checkpoints (safe even while daemon is running!)
@@ -817,21 +840,30 @@ def main() -> int:
     signal.signal(signal.SIGTERM, _on_sig)
     signal.signal(signal.SIGINT, _on_sig)
 
+    tick_interval = max(2.0, float(args.tick_seconds))
+    next_tick_at = time.time()
     try:
         while not stop_flag["stop"]:
             ctrl = rt.read_control()
             if ctrl.get("stop_requested"):
                 break
+            now_tick = time.time()
+            drift = round(now_tick - next_tick_at, 3)
+            with rt._lock:
+                rt.tick_drifts_sec.append(drift)
+                rt.tick_drifts_sec = rt.tick_drifts_sec[-60:]
             try:
+                # Amendment 01 (v2): Natural observation ONLY — offline queue runs in dedicated zerobot-r13-offline-worker.service!
                 rt.step_natural_tick(ingest_background=True)
-                rt.step_queue_once()
                 rt.consecutive_errors = 0
             except Exception as exc:
                 rt.consecutive_errors += 1
                 rt.last_error = f"{type(exc).__name__}: {str(exc)[:140]}"
-                rt.logger.exception("Tick loop exception #%d", rt.consecutive_errors)
+                rt.logger.exception("Natural tick loop exception #%d", rt.consecutive_errors)
                 time.sleep(min(120.0, 5.0 * (2 ** min(4, rt.consecutive_errors))))
-            time.sleep(max(2.0, float(args.tick_seconds)))
+            next_tick_at = max(time.time() + 0.5, next_tick_at + tick_interval)
+            while (not stop_flag["stop"]) and (time.time() < next_tick_at):
+                time.sleep(min(1.0, max(0.05, next_tick_at - time.time())))
     finally:
         srv.shutdown()
         rt.close()

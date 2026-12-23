@@ -1,0 +1,15 @@
+[Unit]
+Description=ZeroBot-Individual-01-R13 Dedicated Decoupled Offline Experiment Queue Worker (Loopback 18704 Only)
+After=network-online.target zerobot-individual-01-r13.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/zerobot-individual-01-r13
+ExecStart=%h/zerobot-individual-01-r13/.venv/bin/python -B core_r13/offline_queue_worker.py --data-dir %h/zerobot-individual-01-r13/data --env-file %h/zerobot-individual-01-r13/.env.runtime --port 18704
+Restart=on-failure
+RestartSec=8
+StandardOutput=append:%h/zerobot-individual-01-r13/data/offline_stdout.log
+StandardError=append:%h/zerobot-individual-01-r13/data/offline_stderr.log
+
+[Install]
+WantedBy=default.target

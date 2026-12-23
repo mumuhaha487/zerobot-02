@@ -544,6 +544,7 @@ class VerifiedYi9BClientV13:
         model_requested: str = "01-ai/Yi-1.5-9B",
         *,
         budget_governor: SharedBudgetGovernorV13 | None = None,
+        priority_coordinator: "LocalBackendPriorityCoordinator | None" = None,
         caller_id: str = "r13_ubuntu_queue",
         timeout_sec: float = 40.0,
         min_interval_sec: float = 2.0,
@@ -552,6 +553,7 @@ class VerifiedYi9BClientV13:
         self._api_key = api_key
         self.model_requested = model_requested
         self.budget = budget_governor
+        self.priority_coordinator = priority_coordinator
         self.caller_id = caller_id
         self.timeout_sec = float(timeout_sec)
         self.min_interval_sec = float(min_interval_sec)
@@ -578,6 +580,7 @@ class VerifiedYi9BClientV13:
         env_path: str | Path,
         *,
         budget_governor: SharedBudgetGovernorV13 | None = None,
+        priority_coordinator: "LocalBackendPriorityCoordinator | None" = None,
         caller_id: str = "r13_ubuntu_queue",
     ) -> "VerifiedYi9BClientV13":
         env: dict[str, str] = {}
@@ -594,7 +597,12 @@ class VerifiedYi9BClientV13:
         model = env.get("LLM_MODEL", "01-ai/Yi-1.5-9B")
         if not base:
             raise RuntimeError(f"Missing LLM_BASE_URL in {env_path}")
-        return cls(base, key, model, budget_governor=budget_governor, caller_id=caller_id)
+        return cls(
+            base, key, model,
+            budget_governor=budget_governor,
+            priority_coordinator=priority_coordinator,
+            caller_id=caller_id,
+        )
 
     def complete(
         self,
@@ -695,6 +703,8 @@ class VerifiedYi9BClientV13:
         )
         t0 = time.perf_counter()
         self._last_call_ts = time.time()
+        if self.priority_coordinator is not None:
+            self.priority_coordinator.signal_natural_start(self.caller_id)
         try:
             with urllib.request.urlopen(req, timeout=self.timeout_sec) as resp:
                 status = int(getattr(resp, "status", 200))
@@ -782,3 +792,442 @@ class VerifiedYi9BClientV13:
                 prompt_sent_exact=prompt, stop_sequences=stop_list, slot_id=slot_id,
                 error=err_msg, network_failed=True,
             )
+        finally:
+            if self.priority_coordinator is not None:
+                self.priority_coordinator.signal_natural_end(self.caller_id)
+
+
+# ==============================================================================
+# Amendment 01 (v2): Natural-Priority Coordinator & Decoupled Offline Usage Ledger
+# ==============================================================================
+
+def _pid_alive_local(pid: int) -> bool:
+    if pid <= 0:
+        return False
+    if pid == os.getpid():
+        return True
+    if os.name == "nt":
+        import ctypes
+        PROCESS_QUERY_LIMITED_INFORMATION = 0x1000
+        handle = ctypes.windll.kernel32.OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, False, int(pid))
+        if not handle:
+            return False
+        ctypes.windll.kernel32.CloseHandle(handle)
+        return True
+    try:
+        os.kill(pid, 0)
+        return True
+    except PermissionError:
+        return True
+    except OSError:
+        return False
+
+
+class LocalBackendPriorityCoordinator:
+    """File-based priority coordinator ensuring Natural Track preempts Offline Worker on shared backend."""
+
+    def __init__(self, flag_path: str | Path, *, stale_ttl_sec: float = 60.0) -> None:
+        self.flag_path = Path(flag_path)
+        self.flag_path.parent.mkdir(parents=True, exist_ok=True)
+        self.stale_ttl_sec = float(stale_ttl_sec)
+
+    def signal_natural_start(self, caller_id: str = "r13_natural") -> None:
+        payload = {"caller_id": caller_id, "pid": os.getpid(), "ts": time.time(), "utc": utc_now_iso()}
+        tmp = self.flag_path.with_suffix(".tmp")
+        try:
+            tmp.write_text(json.dumps(payload), encoding="utf-8")
+            os.replace(tmp, self.flag_path)
+        except Exception:
+            pass
+
+    def signal_natural_end(self, caller_id: str = "r13_natural") -> None:
+        try:
+            if self.flag_path.is_file():
+                self.flag_path.unlink(missing_ok=True)
+        except Exception:
+            pass
+
+    def is_natural_priority_active(self) -> tuple[bool, str]:
+        if not self.flag_path.is_file():
+            return False, ""
+        try:
+            data = json.loads(self.flag_path.read_text(encoding="utf-8"))
+            age = time.time() - float(data.get("ts", 0.0))
+            pid = int(data.get("pid", 0))
+            if age > self.stale_ttl_sec or (pid > 0 and not _pid_alive_local(pid)):
+                self.flag_path.unlink(missing_ok=True)
+                return False, ""
+            return True, f"natural_priority:{data.get('caller_id', 'natural')}:pid={pid}:age={age:.1f}s"
+        except Exception:
+            return False, ""
+
+
+class OfflineUsageLedgerV13:
+    """Dedicated auditable usage & latency ledger strictly for decoupled offline frozen-input experiments."""
+
+    def __init__(self, db_path: str | Path) -> None:
+        self.db_path = Path(db_path)
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        conn = self._connect()
+        try:
+            conn.executescript(
+                """
+                CREATE TABLE IF NOT EXISTS offline_usage_ledger (
+                    usage_id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    attempt_id TEXT NOT NULL UNIQUE,
+                    job_id TEXT NOT NULL,
+                    worker_id TEXT NOT NULL,
+                    batch_id TEXT NOT NULL DEFAULT '',
+                    condition TEXT NOT NULL DEFAULT '',
+                    enqueued_at REAL,
+                    claimed_at REAL,
+                    sent_at REAL NOT NULL,
+                    completed_at REAL,
+                    flushed_at REAL,
+                    queue_wait_sec REAL DEFAULT 0.0,
+                    inference_sec REAL DEFAULT 0.0,
+                    wait_reason TEXT NOT NULL DEFAULT '',
+                    status TEXT NOT NULL,
+                    http_status INTEGER DEFAULT 0,
+                    prompt_tokens INTEGER DEFAULT 0,
+                    completion_tokens INTEGER DEFAULT 0,
+                    total_tokens INTEGER DEFAULT 0,
+                    model_requested TEXT DEFAULT '',
+                    model_returned TEXT DEFAULT 'unknown',
+                    active_lora_returned TEXT DEFAULT 'unknown',
+                    error TEXT DEFAULT ''
+                );
+                CREATE INDEX IF NOT EXISTS idx_oul_sent ON offline_usage_ledger(sent_at);
+                CREATE INDEX IF NOT EXISTS idx_oul_job ON offline_usage_ledger(job_id);
+                """
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def _connect(self) -> sqlite3.Connection:
+        c = sqlite3.connect(str(self.db_path), timeout=20.0)
+        c.row_factory = sqlite3.Row
+        c.execute("PRAGMA journal_mode=WAL;")
+        c.execute("PRAGMA synchronous=FULL;")
+        return c
+
+    def record_start(
+        self,
+        *,
+        attempt_id: str,
+        job_id: str,
+        worker_id: str,
+        batch_id: str,
+        condition: str,
+        enqueued_at: float | None,
+        claimed_at: float | None,
+        sent_at: float,
+        wait_reason: str,
+        model_requested: str,
+    ) -> None:
+        q_wait = round(max(0.0, sent_at - float(enqueued_at)), 3) if enqueued_at else 0.0
+        conn = self._connect()
+        try:
+            conn.execute(
+                """
+                INSERT OR REPLACE INTO offline_usage_ledger(
+                    attempt_id, job_id, worker_id, batch_id, condition,
+                    enqueued_at, claimed_at, sent_at, queue_wait_sec,
+                    wait_reason, status, model_requested
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'in_flight', ?)
+                """,
+                (
+                    attempt_id, job_id, worker_id, batch_id, condition,
+                    enqueued_at, claimed_at, sent_at, q_wait, wait_reason[:120], model_requested,
+                ),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def record_finish(
+        self,
+        *,
+        attempt_id: str,
+        ok: bool,
+        completed_at: float,
+        flushed_at: float,
+        inference_sec: float,
+        http_status: int,
+        prompt_tokens: int,
+        completion_tokens: int,
+        total_tokens: int,
+        model_returned: str,
+        active_lora_returned: str,
+        error: str = "",
+    ) -> None:
+        conn = self._connect()
+        try:
+            conn.execute(
+                """
+                UPDATE offline_usage_ledger
+                SET completed_at=?, flushed_at=?, inference_sec=?, status=?,
+                    http_status=?, prompt_tokens=?, completion_tokens=?, total_tokens=?,
+                    model_returned=?, active_lora_returned=?, error=?
+                WHERE attempt_id=?
+                """,
+                (
+                    completed_at, flushed_at, round(inference_sec, 3),
+                    "completed" if ok else "failed",
+                    int(http_status), int(prompt_tokens), int(completion_tokens), int(total_tokens),
+                    model_returned, active_lora_returned, error[:240], attempt_id,
+                ),
+            )
+            conn.commit()
+        finally:
+            conn.close()
+
+    def summary(self) -> dict[str, Any]:
+        conn = self._connect()
+        try:
+            rows = conn.execute("SELECT status, total_tokens, inference_sec, queue_wait_sec, http_status FROM offline_usage_ledger").fetchall()
+            completed = [r for r in rows if r["status"] == "completed"]
+            failed = [r for r in rows if r["status"] == "failed"]
+            in_flight = [r for r in rows if r["status"] == "in_flight"]
+            inf_times = [float(r["inference_sec"]) for r in completed if r["inference_sec"] is not None]
+            q_waits = [float(r["queue_wait_sec"]) for r in completed if r["queue_wait_sec"] is not None]
+            return {
+                "utc_now": utc_now_iso(),
+                "total_attempts": len(rows),
+                "completed": len(completed),
+                "failed": len(failed),
+                "in_flight": len(in_flight),
+                "http_429_count": sum(1 for r in rows if int(r["http_status"] or 0) == 429),
+                "total_tokens": sum(int(r["total_tokens"] or 0) for r in completed),
+                "mean_inference_sec": round(sum(inf_times) / len(inf_times), 3) if inf_times else 0.0,
+                "max_inference_sec": round(max(inf_times), 3) if inf_times else 0.0,
+                "mean_queue_wait_sec": round(sum(q_waits) / len(q_waits), 3) if q_waits else 0.0,
+            }
+        finally:
+            conn.close()
+
+    def recent_records(self, limit: int = 30) -> list[dict[str, Any]]:
+        conn = self._connect()
+        try:
+            rows = conn.execute("SELECT * FROM offline_usage_ledger ORDER BY usage_id DESC LIMIT ?", (int(limit),)).fetchall()
+            return [dict(r) for r in rows]
+        finally:
+            conn.close()
+
+
+class DecoupledOfflineYi9BClientV13:
+    """Real local 9B client strictly for decoupled offline experiments (ZERO natural-budget coupling!)."""
+
+    def __init__(
+        self,
+        base_url: str,
+        api_key: str,
+        model: str = "01-ai/Yi-1.5-9B",
+        *,
+        usage_ledger: OfflineUsageLedgerV13,
+        priority_coordinator: LocalBackendPriorityCoordinator | None = None,
+        worker_id: str = "r13_offline_worker",
+        timeout_sec: float = 60.0,
+    ) -> None:
+        self.base_url = base_url.rstrip("/")
+        self._api_key = api_key.strip()
+        self.model_requested = model
+        self.usage_ledger = usage_ledger
+        self.priority_coordinator = priority_coordinator
+        self.worker_id = worker_id
+        self.timeout_sec = float(timeout_sec)
+        self.consecutive_errors = 0
+        self.backoff_until = 0.0
+        self.last_wait_reason = ""
+        self.natural_yield_count = 0
+
+    @classmethod
+    def from_env_file(
+        cls,
+        env_path: str | Path,
+        *,
+        usage_ledger: OfflineUsageLedgerV13,
+        priority_coordinator: LocalBackendPriorityCoordinator | None = None,
+        worker_id: str = "r13_offline_worker",
+    ) -> "DecoupledOfflineYi9BClientV13":
+        env: dict[str, str] = {}
+        p = Path(env_path)
+        if p.is_file():
+            for ln in p.read_text(encoding="utf-8", errors="replace").splitlines():
+                s = ln.strip()
+                if not s or s.startswith("#") or "=" not in s:
+                    continue
+                k, v = s.split("=", 1)
+                env[k.strip()] = v.strip().strip('"').strip("'")
+        base = env.get("LLM_BASE_URL", "")
+        key = env.get("LLM_API_KEY", "")
+        model = env.get("LLM_MODEL", "01-ai/Yi-1.5-9B")
+        if not base:
+            raise RuntimeError(f"Missing LLM_BASE_URL in {env_path}")
+        return cls(base, key, model, usage_ledger=usage_ledger, priority_coordinator=priority_coordinator, worker_id=worker_id)
+
+    def complete_offline(
+        self,
+        prompt: str,
+        *,
+        attempt_id: str,
+        job_id: str,
+        batch_id: str,
+        condition: str,
+        enqueued_at: float | None,
+        claimed_at: float | None,
+        max_tokens: int = 80,
+        temperature: float = 0.0,
+        top_p: float = 0.92,
+        repetition_penalty: float = 1.05,
+        stop: list[str] | None = None,
+        expression_format: str = "unspecified",
+        on_sent: Any = None,
+    ) -> tuple[VerifiedLLMReceipt, dict[str, Any]]:
+        stop_list = list(stop) if stop is not None else ["<|endoftext|>", "<|im_end|>", "<|im_start|>"]
+        wait_reasons: list[str] = []
+
+        if self.priority_coordinator is not None:
+            waited_nat = 0.0
+            yielded_this_call = False
+            while waited_nat < 60.0:
+                active, why = self.priority_coordinator.is_natural_priority_active()
+                if not active:
+                    break
+                if not yielded_this_call:
+                    yielded_this_call = True
+                    self.natural_yield_count += 1
+                    wait_reasons.append(f"yield_to_natural:{why}")
+                time.sleep(0.25)
+                waited_nat += 0.25
+
+        now = time.time()
+        if now < self.backoff_until:
+            rem = self.backoff_until - now
+            wait_reasons.append(f"backend_backoff:{rem:.1f}s")
+            time.sleep(rem)
+
+        wait_reason_str = ";".join(wait_reasons) if wait_reasons else "none"
+        self.last_wait_reason = wait_reason_str
+
+        sent_at = time.time()
+        self.usage_ledger.record_start(
+            attempt_id=attempt_id, job_id=job_id, worker_id=self.worker_id,
+            batch_id=batch_id, condition=condition,
+            enqueued_at=enqueued_at, claimed_at=claimed_at, sent_at=sent_at,
+            wait_reason=wait_reason_str, model_requested=self.model_requested,
+        )
+        if callable(on_sent):
+            on_sent(sent_at, wait_reason_str)
+
+        url = self.base_url + "/completions"
+        payload: dict[str, Any] = {
+            "model": self.model_requested,
+            "prompt": prompt,
+            "max_tokens": int(max_tokens),
+            "temperature": float(temperature),
+            "top_p": float(top_p),
+            "repetition_penalty": float(repetition_penalty),
+            "stop": stop_list,
+        }
+        headers = {"Content-Type": "application/json", "User-Agent": "ZeroBot-R13-OfflineWorker/2.0"}
+        if self._api_key:
+            headers["Authorization"] = f"Bearer {self._api_key}"
+
+        req = urllib.request.Request(
+            url, data=json.dumps(payload, ensure_ascii=False).encode("utf-8"), headers=headers, method="POST"
+        )
+        t0 = time.perf_counter()
+        try:
+            with urllib.request.urlopen(req, timeout=self.timeout_sec) as resp:
+                status = int(getattr(resp, "status", 200))
+                raw_body = resp.read().decode("utf-8", errors="replace")
+            latency = round(time.perf_counter() - t0, 3)
+            completed_at = time.time()
+            data = json.loads(raw_body)
+            choices = data.get("choices") or []
+            raw_text = str(choices[0].get("text", "")) if choices else ""
+            finish_reason = str(choices[0].get("finish_reason", "")) if choices else ""
+            usage = data.get("usage") or {}
+            ptok = int(usage.get("prompt_tokens", 0))
+            ctok = int(usage.get("completion_tokens", 0))
+            ttok = int(usage.get("total_tokens", ptok + ctok))
+            model_ret = str(data.get("model") or "unknown")
+            lora_ret = str(data.get("active_lora") or "unknown")
+            slot_ret = str(data.get("adapter_slot") or "unknown")
+            extra_keys = sorted(k for k in data.keys() if k not in ("id", "object", "created", "choices", "usage"))
+            self.consecutive_errors = 0
+
+            cleaned = raw_text.strip()
+            receipt = VerifiedLLMReceipt(
+                ok=True, text=cleaned, raw_text_exact=raw_text, http_status=status,
+                model_requested=self.model_requested, model_returned=model_ret,
+                active_lora_returned=lora_ret, adapter_slot_returned=slot_ret,
+                backend_extra_keys=extra_keys, prompt_tokens=ptok, completion_tokens=ctok,
+                total_tokens=ttok, latency_sec=latency, finish_reason=finish_reason,
+                request_tag=f"offline:{batch_id}:{condition}", expression_format=expression_format,
+                temperature=temperature, max_tokens=max_tokens,
+                prompt_sent_exact=prompt, stop_sequences=stop_list, slot_id=None,
+                empty_return=(len(cleaned) == 0),
+            )
+            timing = {
+                "enqueued_at": enqueued_at, "claimed_at": claimed_at,
+                "sent_at": sent_at, "completed_at": completed_at,
+                "inference_sec": latency,
+                "queue_wait_sec": round(max(0.0, sent_at - float(enqueued_at)), 3) if enqueued_at else 0.0,
+                "wait_reason": wait_reason_str,
+            }
+            return receipt, timing
+        except urllib.error.HTTPError as exc:
+            latency = round(time.perf_counter() - t0, 3)
+            completed_at = time.time()
+            code = int(exc.code)
+            err_msg = f"HTTP {code}: {exc.read().decode('utf-8', errors='replace')[:140]}"
+            self.consecutive_errors += 1
+            if code == 429 or code >= 500:
+                self.backoff_until = time.time() + min(120.0, 5.0 * (2 ** min(4, self.consecutive_errors - 1)))
+            receipt = VerifiedLLMReceipt(
+                ok=False, text="", raw_text_exact="", http_status=code,
+                model_requested=self.model_requested, model_returned="unknown",
+                active_lora_returned="unknown", adapter_slot_returned="unknown",
+                backend_extra_keys=[], prompt_tokens=0, completion_tokens=0, total_tokens=0,
+                latency_sec=latency, finish_reason="",
+                request_tag=f"offline:{batch_id}:{condition}", expression_format=expression_format,
+                temperature=temperature, max_tokens=max_tokens,
+                prompt_sent_exact=prompt, stop_sequences=stop_list, slot_id=None,
+                error=err_msg, network_failed=True,
+            )
+            timing = {
+                "enqueued_at": enqueued_at, "claimed_at": claimed_at,
+                "sent_at": sent_at, "completed_at": completed_at,
+                "inference_sec": latency,
+                "queue_wait_sec": round(max(0.0, sent_at - float(enqueued_at)), 3) if enqueued_at else 0.0,
+                "wait_reason": wait_reason_str,
+            }
+            return receipt, timing
+        except Exception as exc:
+            latency = round(time.perf_counter() - t0, 3)
+            completed_at = time.time()
+            err_msg = f"{type(exc).__name__}: {str(exc)[:140]}"
+            self.consecutive_errors += 1
+            self.backoff_until = time.time() + min(120.0, 5.0 * (2 ** min(4, self.consecutive_errors - 1)))
+            receipt = VerifiedLLMReceipt(
+                ok=False, text="", raw_text_exact="", http_status=0,
+                model_requested=self.model_requested, model_returned="unknown",
+                active_lora_returned="unknown", adapter_slot_returned="unknown",
+                backend_extra_keys=[], prompt_tokens=0, completion_tokens=0, total_tokens=0,
+                latency_sec=latency, finish_reason="",
+                request_tag=f"offline:{batch_id}:{condition}", expression_format=expression_format,
+                temperature=temperature, max_tokens=max_tokens,
+                prompt_sent_exact=prompt, stop_sequences=stop_list, slot_id=None,
+                error=err_msg, network_failed=True,
+            )
+            timing = {
+                "enqueued_at": enqueued_at, "claimed_at": claimed_at,
+                "sent_at": sent_at, "completed_at": completed_at,
+                "inference_sec": latency,
+                "queue_wait_sec": round(max(0.0, sent_at - float(enqueued_at)), 3) if enqueued_at else 0.0,
+                "wait_reason": wait_reason_str,
+            }
+            return receipt, timing
