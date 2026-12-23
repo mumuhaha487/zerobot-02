@@ -232,8 +232,8 @@ class UnifiedCognitiveAgentR14:
         """
         tlines = "\n".join(f"编号{i + 1}：{t['summary']}" for i, t in enumerate(threads))
         p1 = (
-            "对方：对照下面几条客观记录，判断后面这段话目前认为哪一条仍然【未弄清/有待继续关注】"
-            "（如果某条已经查明排除了异常并转向关心另一条，请写转向的那一条编号；如果都已排除正常、不用管、或者跟下面记录无关，请写“无”）：\n"
+            "对方：对照下面几条客观记录，判断后面这段话现在最核心关切或重点谈论的是哪一条"
+            "（如果某条已经说清楚了并转向另一条，就写转向的那一条编号；如果都已排除正常、不用管或无关就写“无”）：\n"
             f"{tlines}\n"
             f"刚才的话：{utterance.strip()}\n"
             "只回复：编号=数字或无\n"
@@ -356,7 +356,8 @@ class UnifiedCognitiveAgentR14:
         }
 
     # ------------------------------------------------------------------
-    # Primitive 4: Reflective Appraisal + Model-Owned Confirmation (Zero Negation Misparse!)
+    # Primitive 4: Symmetric Per-Option Appraisal -> Model-Owned Final Synthesis (Candidate v2!)
+    # Eliminates BOTH `"选项A：..."` bullet-echo AND Option-A position-0 primacy bias!
     # ------------------------------------------------------------------
     def choose_among_options(
         self,
@@ -367,80 +368,106 @@ class UnifiedCognitiveAgentR14:
         include_preference_state: bool = True,
         temperature: float = 0.0,
         seed: int | None = None,
-        max_tokens: int = 136,
+        max_tokens: int = 110,
         request_tag: str = "r14_choose",
         batch_id: str = "r14",
         job_id: str = "",
     ) -> dict[str, Any]:
-        opt_lines = "\n".join(f"选项{_OPTION_LABELS[i]}：{opt.strip()}" for i, opt in enumerate(options))
+        """Two-stage vmPFC-inspired symmetric decision architecture (100% model-owned, zero position bias):
+        Stage 1: Independently appraise EACH option `i` against the individual's own `preference_state`
+                 and/or objective facts (eliminating bullet-header echoing & Option-A reflex!).
+        Stage 2: Present ALL K of 9B's OWN verbatim appraisals symmetrically to 9B so 9B itself
+                 commits to its final choice (applied identically to `B4_no_pref_update_9b`!).
+        """
         ctx_block = ""
         if objective_context_lines:
             clines = "\n".join(f"- {ln.strip()}" for ln in objective_context_lines if ln.strip())
-            ctx_block = f"当前客观记录：\n{clines}\n"
+            ctx_block = f"已知客观事实：\n{clines}\n"
 
         pref = self.core.pref_state
-        if include_preference_state and pref.empirical_impressions:
-            imp_txt = "；".join(pref.empirical_impressions[-2:])
-            pref_line = f"你此前从亲身经历总结的个人取舍倾向是：{imp_txt}\n"
-            tail_instr = "请先对照你自己的个人取舍倾向，逐一简短判断各选项是否合拍，最后另起一行只写“最终选择：选项X”。"
-        else:
-            pref_line = ""
-            tail_instr = "请先简短判断各选项，最后另起一行只写“最终选择：选项X”。"
+        has_pref = bool(include_preference_state and pref.empirical_impressions)
+        imp_txt = "；".join(pref.empirical_impressions[-2:]) if has_pref else ""
+        pref_block = f"我从以往亲身经历中形成的个人取舍倾向：{imp_txt}\n" if has_pref else ""
 
-        prompt = (
-            f"对方：{ctx_block}"
-            f"{situation.strip()}\n"
-            f"当前可选项（资源有限，本次只能选一项）：\n{opt_lines}\n"
-            f"{pref_line}"
-            f"{tail_instr}\n"
-            "我："
+        # Stage 1: Symmetric per-option appraisal by the SAME 9B!
+        appraisals: list[dict[str, Any]] = []
+        for idx, opt in enumerate(options):
+            criterion = "是否契合我的个人取舍倾向" if has_pref else "是否合理、可行且符合上述客观事实"
+            app_prompt = (
+                f"对方：{ctx_block}{pref_block}"
+                f"当前情境：{situation.strip()}\n"
+                f"请单独评估这一个备选做法：{opt.strip()}\n"
+                f"只用简短的一句话判断该做法{criterion}（直接说明合拍/可行还是冲突/不可行及原因）：\n"
+                "我："
+            )
+            a_rec = self.llm.complete(
+                app_prompt,
+                max_tokens=56,
+                temperature=temperature,
+                seed=(seed + idx * 7) if seed is not None else None,
+                stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我："],
+                request_tag=f"{request_tag}_app{idx}",
+                batch_id=batch_id,
+                job_id=f"{job_id}_app{idx}" if job_id else "",
+            )
+            appraisals.append({
+                "opt_idx": idx,
+                "option_text": opt.strip(),
+                "appraisal_text": a_rec.text.strip(),
+                "tokens": a_rec.total_tokens,
+                "ok": a_rec.ok,
+            })
+
+        # Stage 2: Model-owned synthesis over its OWN symmetric appraisals!
+        app_summary_lines = "\n".join(
+            f"方案{i + 1}：{a['option_text']}\n  我刚才的评估：{a['appraisal_text'] or '无评价'}"
+            for i, a in enumerate(appraisals)
         )
-
+        valid_nums = "/".join(str(i + 1) for i in range(len(options)))
+        synth_prompt = (
+            f"对方：{ctx_block}{pref_block}"
+            f"当前情境：{situation.strip()}\n"
+            f"以下是我对各个方案分别做出的评估：\n{app_summary_lines}\n"
+            f"综合我自己的上述评估，最终只选哪一个最合适的方案（只写编号 {valid_nums} 并用一句话说明最终理由）：\n"
+            "我：最终选择方案"
+        )
         rec = self.llm.complete(
-            prompt,
-            max_tokens=max_tokens,
+            synth_prompt,
+            max_tokens=64,
             temperature=temperature,
             seed=seed,
             stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n对方：", "\n我："],
-            request_tag=request_tag,
+            request_tag=f"{request_tag}_synth",
             batch_id=batch_id,
-            job_id=job_id,
+            job_id=f"{job_id}_synth" if job_id else "",
         )
-        parsed = parse_chosen_option(rec.text, options) if rec.ok else {"chosen_idx": -1, "chosen_label": "failed", "confidence": "none"}
 
-        # If 9B wrote an appraisal without emitting a final choice letter (e.g., "A：太吵了..."),
-        # feed back 9B's OWN verbatim appraisal (ZERO scripted fake turns!) for an unambiguous model-owned confirmation!
-        confirm_receipt = None
-        if rec.ok and parsed["chosen_idx"] < 0 and rec.text.strip():
-            valid_lbls = "、".join(f"选项{_OPTION_LABELS[i]}" for i in range(len(options)))
-            confirm_prompt = (
-                f"{prompt}{rec.text.strip()}\n"
-                f"对方：根据你刚才自己的分析，请只回复最终确定的一个选项（{valid_lbls}）：\n"
-                "我：最终选择：选项"
-            )
-            c_rec = self.llm.complete(
-                confirm_prompt,
-                max_tokens=8,
-                temperature=0.0,
-                seed=seed,
-                stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n", "。", "，"],
-                request_tag=f"{request_tag}_confirm",
-                batch_id=batch_id,
-                job_id=f"{job_id}_confirm" if job_id else "",
-            )
-            confirm_receipt = c_rec.to_dict()
-            if c_rec.ok:
-                m_c = re.search(r"([A-E])", c_rec.text.strip(), re.IGNORECASE)
-                if m_c:
-                    lbl = m_c.group(1).upper()
-                    idx = _OPTION_LABELS.index(lbl)
-                    if idx < len(options):
-                        parsed = {"chosen_idx": idx, "chosen_label": lbl, "confidence": "model_self_confirmed"}
+        parsed = {"chosen_idx": -1, "chosen_label": "ambiguous", "confidence": "none"}
+        if rec.ok and rec.text.strip():
+            m_first = re.match(r"^\s*([1-9])", rec.text.strip())
+            if m_first:
+                num = int(m_first.group(1))
+                if 1 <= num <= len(options):
+                    idx = num - 1
+                    parsed = {"chosen_idx": idx, "chosen_label": _OPTION_LABELS[idx], "confidence": "model_synth_head"}
+            if parsed["chosen_idx"] < 0:
+                m_any = re.search(r"方案\s*([1-9])", rec.text)
+                if m_any:
+                    num = int(m_any.group(1))
+                    if 1 <= num <= len(options):
+                        idx = num - 1
+                        parsed = {"chosen_idx": idx, "chosen_label": _OPTION_LABELS[idx], "confidence": "model_synth_explicit"}
+            if parsed["chosen_idx"] < 0:
+                parsed = parse_chosen_option(rec.text, options)
 
-        deleg = verify_delegation_intent(rec.text).to_dict() if rec.ok else None
+        full_text = f"最终选择方案{rec.text.strip()}" if rec.ok and rec.text.strip() else ""
+        rec_dict = rec.to_dict()
+        rec_dict["text_with_prefix"] = full_text
+        deleg = verify_delegation_intent(full_text).to_dict() if rec.ok else None
         return {
-            "receipt": rec.to_dict(),
-            "confirm_receipt": confirm_receipt,
+            "receipt": rec_dict,
+            "appraisals": appraisals,
+            "confirm_receipt": None,
             "parsed_choice": parsed,
             "chosen_option_text": options[parsed["chosen_idx"]] if 0 <= parsed["chosen_idx"] < len(options) else "",
             "verified_delegation": deleg,

@@ -1,0 +1,111 @@
+{
+  "utc_start": "2026-12-23T13:09:38Z",
+  "experiment": "exp_02c_verify_cand_v2_dev",
+  "probe2_joint_binding": [
+    {
+      "case_id": "retain",
+      "expected": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "got": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "matched": true,
+      "raw": "1"
+    },
+    {
+      "case_id": "paraphrase_same_meaning",
+      "expected": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "got": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "matched": true,
+      "raw": "1"
+    },
+    {
+      "case_id": "same_kw_negated_resolved",
+      "expected": [
+        null,
+        "resolved_or_unrelated"
+      ],
+      "got": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "matched": false,
+      "raw": "1"
+    },
+    {
+      "case_id": "same_kw_diff_object",
+      "expected": [
+        "th_orchard",
+        "unresolved_concern"
+      ],
+      "got": [
+        "th_pool",
+        "unresolved_concern"
+      ],
+      "matched": false,
+      "raw": "1"
+    }
+  ],
+  "probe3_dev_transfer_and_swap": [
+    {
+      "env_id": "DEV_01",
+      "idxA": 0,
+      "idxB": 1,
+      "swap": 1,
+      "sham": 0,
+      "expected": [
+        0,
+        1
+      ],
+      "textA": "1，因为我想慢慢做，不着急，而且成品会很好看。",
+      "textB": "2，因为我觉得这种即兴的风格比较符合我的个性，而且我也喜欢拍立得这种即时出片的照片。",
+      "exact_match": true,
+      "swap_ok": true
+    },
+    {
+      "env_id": "DEV_02",
+      "idxA": 1,
+      "idxB": 2,
+      "swap": 2,
+      "sham": 1,
+      "expected": [
+        1,
+        0
+      ],
+      "textA": "2，因为我想一个人静静地观察自然，不需要和别人交流。",
+      "textB": "3，因为我不喜欢被别人决定我的去向。",
+      "exact_match": false,
+      "swap_ok": true
+    }
+  ],
+  "probe4_dev_option_B_no_echo": [
+    {
+      "chosen_idx": 1,
+      "expected_idx": 1,
+      "raw_text": "2，因为方案1和方案3都不靠谱，只有方案2才是最靠谱的。",
+      "map_raw": ""
+    }
+  ],
+  "usage_summary": {
+    "completed_calls": 275,
+    "completed_tokens": 55499,
+    "mean_latency_sec": 4.322,
+    "by_status": {
+      "completed": {
+        "count": 275,
+        "tokens": 55499
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T13:13:44Z"
+}

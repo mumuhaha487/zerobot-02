@@ -70,7 +70,7 @@ from core_r14.speech_act_verifier import (
 )
 from core_r14.yi9b_client_r14 import VerifiedReceiptR14, utc_now_iso
 
-SOFTWARE_VERSION = "round14.natural_daemon.v1"
+SOFTWARE_VERSION = "round14.natural_daemon.v2"
 
 _CITIES = (
     ("北京", 39.9042, 116.4074),
@@ -566,7 +566,7 @@ class Round14NaturalIndividualRuntime:
         self.last_natural_llm_tick = int(self.get_meta("last_natural_llm_tick", "-999"))
         self.reconciled_budget = self.budget.reconcile_in_flight()
 
-        self.core = DVEG4ChannelCore(quiet_attractor=0.34, lateral_inhibition=0.20, refract_ticks=12)
+        self.core = DVEG4ChannelCore(quiet_attractor=0.28, lateral_inhibition=0.18, refract_ticks=12)
         self.seen_feed_keys: set[str] = {
             str(r["idempotency_key"])
             for r in self.conn.execute("SELECT idempotency_key FROM experience_events WHERE idempotency_key IS NOT NULL").fetchall()
@@ -698,9 +698,11 @@ class Round14NaturalIndividualRuntime:
                     conflict_sig = 0.45
         info = self.core.ingest_experience(ep, explicit_thread=thread_hint, conflict_signal=conflict_sig)
         tid = info["thread_id"]
-        # First arrival of a new multi-fact real item starts with modest curiosity E=0.38 so rich streams can naturally compete
+        # First arrival of a new multi-fact real item starts with modest curiosity E=0.52 so genuinely rich new streams can compete organically (while flat repeated ticks decay below quiet_attractor=0.28!)
         if self.core.threads[tid].obs_count == 1 and len(surface) >= 24:
-            self.core.threads[tid].E = max(self.core.threads[tid].E, 0.38)
+            self.core.threads[tid].E = max(self.core.threads[tid].E, 0.52)
+            if conflict_sig == 0.0 and len(self.core.threads) >= 2:
+                self.core.threads[tid].C = max(self.core.threads[tid].C, 0.24)
         self.conn.execute(
             "INSERT OR IGNORE INTO experience_events(ts, tick, channel, source, provenance, thread_id, content, idempotency_key, metadata_json) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (time.time(), tick, channel, source, provenance, tid, surface, key, json.dumps(metadata or {}, ensure_ascii=False)),
@@ -870,12 +872,12 @@ class Round14NaturalIndividualRuntime:
                     pair_items.reverse()
                 pair_items.append({"thread_id": "quiet_none", "archive_id": None, "text": "暂不查询，保留安静"})
                 options_texts = [x["text"] for x in pair_items]
-                opt_lines = "\n".join(f"选项{chr(65 + i)}：{t}" for i, t in enumerate(options_texts))
+                opt_lines = "\n".join(f"（{i + 1}）{t}" for i, t in enumerate(options_texts))
                 clines = "\n".join(f"- {f}" for f in obj_facts)
                 prompt = (
-                    f"对方：当前客观记录：\n{clines}\n"
-                    f"现在有一次有限的本地归档查询配额（本次只能选一项，也可以暂不查询）：\n{opt_lines}\n"
-                    "请先简短判断各选项，最后另起一行只写“最终选择：选项X”。\n"
+                    f"对方：已知客观情况：\n{clines}\n"
+                    f"现在有一次有限的本地归档查询配额（只能选一个，也可以暂不查询）：\n{opt_lines}\n"
+                    "结合上面具体事实与利弊权衡，你决定选哪一种做法？请直接用自然的话说出你的最终决定和理由，不要照抄选项标题。\n"
                     "我："
                 )
                 # Strict automated zero-backfill leakage audit BEFORE sending!
@@ -932,6 +934,25 @@ class Round14NaturalIndividualRuntime:
                     self.core.threads[winner_tid].E *= 0.80
             elif is_l2_l3_opportunity:
                 parsed_opt = parse_chosen_option(rec.text, options_texts)
+                # Model-owned clean mapping onto 1..K if natural prose didn't state explicit label!
+                if parsed_opt["chosen_idx"] < 0 and rec.text.strip():
+                    m_opt_lines = "\n".join(f"（{i + 1}）{t}" for i, t in enumerate(options_texts))
+                    m_prompt = (
+                        f"对方：刚才面临以下可选做法：\n{m_opt_lines}\n"
+                        f"你刚才自己给出的最终决定是：{rec.text.strip()}\n"
+                        f"请判断你刚才自己的决定最明确对应哪一个编号（1/2/3 或 0）。只输出一个数字：\n"
+                        "我：编号="
+                    )
+                    m_rec, m_blk = self.llm.complete(
+                        m_prompt, max_tokens=8, temperature=0.0, seed=14000,
+                        stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n", "。", "，"],
+                        request_tag=f"r14_nat_{phase}_map",
+                    )
+                    if (not m_blk) and m_rec.ok:
+                        mm = re.search(r"(\d+)", m_rec.text.strip())
+                        if mm and 1 <= int(mm.group(1)) <= len(options_texts):
+                            mi = int(mm.group(1)) - 1
+                            parsed_opt = {"chosen_idx": mi, "chosen_label": chr(65 + mi), "confidence": "model_self_mapped"}
                 cidx = int(parsed_opt["chosen_idx"])
                 if 0 <= cidx < len(pair_items) and pair_items[cidx]["archive_id"] is not None:
                     chosen_it = pair_items[cidx]
