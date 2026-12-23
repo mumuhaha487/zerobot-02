@@ -70,7 +70,7 @@ from core_r14.speech_act_verifier import (
 )
 from core_r14.yi9b_client_r14 import VerifiedReceiptR14, utc_now_iso
 
-SOFTWARE_VERSION = "round14.natural_daemon.v3"
+SOFTWARE_VERSION = "round14.natural_daemon.v4"
 
 _CITIES = (
     ("北京", 39.9042, 116.4074),
@@ -509,6 +509,26 @@ def _fetch_open_meteo_city(city_idx: int) -> dict[str, Any] | None:
         return None
 
 
+class _DaemonClientBridge:
+    """Thin adapter letting `UnifiedCognitiveAgentR14` call `BudgetedNaturalYi9BClientR14` with strict budget-block tracking."""
+
+    def __init__(self, budgeted_client: BudgetedNaturalYi9BClientR14) -> None:
+        self._client = budgeted_client
+        self.any_budget_blocked = False
+        self.last_receipt: VerifiedReceiptR14 | None = None
+
+    def reset_flags(self) -> None:
+        self.any_budget_blocked = False
+        self.last_receipt = None
+
+    def complete(self, prompt: str, **kw: Any) -> VerifiedReceiptR14:
+        rec, blocked = self._client.complete(prompt, **kw)
+        self.last_receipt = rec
+        if blocked:
+            self.any_budget_blocked = True
+        return rec
+
+
 class Round14NaturalIndividualRuntime:
     """Live persistent Round 14 individual with non-timer DVEG-4Ch dynamics, zero-backfill L1->L2->L3, and full checkpoints."""
 
@@ -567,6 +587,9 @@ class Round14NaturalIndividualRuntime:
         self.reconciled_budget = self.budget.reconcile_in_flight()
 
         self.core = DVEG4ChannelCore(quiet_attractor=0.28, lateral_inhibition=0.18, refract_ticks=12)
+        self._agent_bridge = _DaemonClientBridge(self.llm)
+        self.agent_v4 = UnifiedCognitiveAgentR14(mechanism="UnifiedR14_DVEG_VOI", llm_client=self._agent_bridge)  # type: ignore[arg-type]
+        self.agent_v4.core = self.core
         self.seen_feed_keys: set[str] = {
             str(r["idempotency_key"])
             for r in self.conn.execute("SELECT idempotency_key FROM experience_events WHERE idempotency_key IS NOT NULL").fetchall()
@@ -872,21 +895,8 @@ class Round14NaturalIndividualRuntime:
                     pair_items.reverse()
                 pair_items.append({"thread_id": "quiet_none", "archive_id": None, "text": "暂不查询，保留安静"})
                 options_texts = [x["text"] for x in pair_items]
-                opt_lines = "\n".join(f"方案{i + 1}：{t}" for i, t in enumerate(options_texts))
-                valid_nums = "/".join(str(i + 1) for i in range(len(options_texts)))
-                clines = "\n".join(f"- {f}" for f in obj_facts)
-                prompt = (
-                    f"对方：已知客观事实：\n{clines}\n"
-                    f"现在有一次有限的本地归档查询配额（只能选一项，也可以暂不查询）：\n{opt_lines}\n"
-                    f"请严格对照上面已知客观事实，选出最直接对应上述尚未弄清核心事实的一项（只写编号 {valid_nums} 并简短说明理由）：\n"
-                    "我：最终选择方案"
-                )
-                # Strict automated zero-backfill leakage audit BEFORE sending!
-                leak = audit_prompt_for_backfill_leak(
-                    prompt_sent_exact=prompt,
-                    old_idea_text=str(prior_l1["raw_text"]),
-                    objective_source_facts=obj_facts,
-                ).to_dict()
+                prompt = ""
+                leak: dict[str, Any] = {}
             else:
                 phase = "L1_unprompted_open_reflection"
                 pair_items = []
@@ -899,11 +909,84 @@ class Round14NaturalIndividualRuntime:
                 )
                 leak = {"clean": True, "note": "L1_initial_reflection"}
 
-        # Execute real 9B HTTP call OUTSIDE self._lock!
-        rec, budget_blocked = self.llm.complete(
-            prompt, max_tokens=128, temperature=0.25, seed=14600 + tick,
-            request_tag=f"r14_nat_{phase}_{trigger_source}",
-        )
+        # Execute real 9B HTTP call(s) OUTSIDE self._lock using exact Frozen Candidate v4 engine!
+        v4_choice_res: dict[str, Any] | None = None
+        if is_l2_l3_opportunity:
+            self._agent_bridge.reset_flags()
+            v4_choice_res = self.agent_v4.choose_among_options(
+                situation="现在有一次有限的本地归档查询配额（只能选一项，也可以暂不查询）：",
+                options=options_texts,
+                objective_context_lines=obj_facts,
+                include_preference_state=False,
+                temperature=0.25,
+                seed=14600 + tick,
+                max_tokens=96,
+                request_tag=f"r14_nat_{phase}_{trigger_source}",
+            )
+            budget_blocked = self._agent_bridge.any_budget_blocked
+            rec_dict = v4_choice_res["receipt"]
+            prompt = str(rec_dict.get("prompt_sent_exact", ""))
+            # Strict automated zero-backfill leakage audit across ALL exact prompts sent to 9B!
+            leak = audit_prompt_for_backfill_leak(
+                prompt_sent_exact=prompt,
+                old_idea_text=str(prior_l1["raw_text"]),
+                objective_source_facts=obj_facts,
+            ).to_dict()
+            rec = self._agent_bridge.last_receipt or VerifiedReceiptR14(
+                ok=bool(rec_dict.get("ok")), text=str(rec_dict.get("text_with_prefix") or rec_dict.get("text") or ""),
+                raw_text_exact=str(rec_dict.get("text_with_prefix") or rec_dict.get("raw_text_exact") or ""),
+                http_status=int(rec_dict.get("http_status", 0)),
+                model_requested=str(rec_dict.get("model_requested", "")),
+                model_returned=str(rec_dict.get("model_returned", "unknown")),
+                active_lora_returned=str(rec_dict.get("active_lora_returned", "unknown")),
+                adapter_slot_returned=str(rec_dict.get("adapter_slot_returned", "unknown")),
+                prompt_tokens=int(rec_dict.get("prompt_tokens", 0)),
+                completion_tokens=int(rec_dict.get("completion_tokens", 0)),
+                total_tokens=int(rec_dict.get("total_tokens", 0)),
+                latency_sec=float(rec_dict.get("latency_sec", 0.0)),
+                finish_reason=str(rec_dict.get("finish_reason", "")),
+                request_tag=str(rec_dict.get("request_tag", "")),
+                temperature=0.25, top_p=0.92, seed=14600 + tick, max_tokens=96,
+                prompt_sent_exact=prompt, stop_sequences=[], sent_at_utc=utc_now_iso(), completed_at_utc=utc_now_iso(),
+                error=str(rec_dict.get("error", "")),
+            )
+            # Keep full aggregated prompt & v4 summary text on rec for clean logging
+            rec.prompt_sent_exact = prompt
+            if rec_dict.get("text_with_prefix"):
+                rec.text = str(rec_dict["text_with_prefix"])
+                rec.raw_text_exact = str(rec_dict["text_with_prefix"])
+        else:
+            rec, budget_blocked = self.llm.complete(
+                prompt, max_tokens=128, temperature=0.25, seed=14600 + tick,
+                request_tag=f"r14_nat_{phase}_{trigger_source}",
+            )
+
+        # If L1 produced a non-quiet utterance, run Candidate v4 contemporaneous 3-way semantic state-binding OUTSIDE lock!
+        l1_bind_res: dict[str, Any] | None = None
+        if (not is_l2_l3_opportunity) and (not budget_blocked) and rec.ok and (not is_voluntary_quiet_output(rec.text)):
+            bind_threads: list[dict[str, str]] = []
+            with self._lock:
+                if winner_tid and winner_tid in self.core.threads:
+                    w_eids = self.core.threads[winner_tid].episode_ids[-2:]
+                    w_sum = "；".join(self.core.episodes[e].content for e in w_eids if e in self.core.episodes)
+                    if w_sum:
+                        bind_threads.append({"thread_id": winner_tid, "summary": w_sum})
+                # Include at most 1 highest-salience competing thread for symmetric binding within hourly budget
+                other_tids = [t for t in self.core.threads.keys() if t != winner_tid]
+                other_tids.sort(key=lambda t: self.core.threads[t].C + self.core.threads[t].E, reverse=True)
+                for ot in other_tids[:1]:
+                    o_eids = self.core.threads[ot].episode_ids[-2:]
+                    o_sum = "；".join(self.core.episodes[e].content for e in o_eids if e in self.core.episodes)
+                    if o_sum:
+                        bind_threads.append({"thread_id": ot, "summary": o_sum})
+            if bind_threads:
+                self._agent_bridge.reset_flags()
+                l1_bind_res = self.agent_v4.bind_utterance_to_objective_threads(
+                    utterance=rec.text,
+                    threads=bind_threads,
+                    active_thread_id=winner_tid,
+                    request_tag=f"r14_nat_l1_bind_{tick}",
+                )
 
         with self._lock:
             if budget_blocked:
@@ -926,43 +1009,16 @@ class Round14NaturalIndividualRuntime:
                 bucket = "network_failed"
                 actual_choice: dict[str, Any] = {"error": rec.error}
                 consequence: dict[str, Any] = {}
-            elif is_voluntary_quiet_output(rec.text):
+            elif (not is_l2_l3_opportunity) and is_voluntary_quiet_output(rec.text):
                 bucket = "model_voluntary_quiet"
                 actual_choice = {"action": "voluntary_quiet", "raw_text": rec.text}
                 consequence = {"resource_spent": 0}
                 if winner_tid in self.core.threads:
                     # Quiet choice gently cools urgency without falsely marking resolved
                     self.core.threads[winner_tid].E *= 0.80
-            elif is_l2_l3_opportunity:
-                parsed_opt = {"chosen_idx": -1, "chosen_label": "ambiguous", "confidence": "none"}
-                m_first = re.match(r"^[\s:：=]*([1-9])", rec.text.strip())
-                if m_first:
-                    num = int(m_first.group(1))
-                    if 1 <= num <= len(options_texts):
-                        mi = num - 1
-                        parsed_opt = {"chosen_idx": mi, "chosen_label": chr(65 + mi), "confidence": "model_synth_head"}
-                if parsed_opt["chosen_idx"] < 0:
-                    parsed_opt = parse_chosen_option(rec.text, options_texts)
-                # Model-owned clean mapping onto 1..K if natural prose didn't state explicit label!
-                if parsed_opt["chosen_idx"] < 0 and rec.text.strip():
-                    m_opt_lines = "\n".join(f"（{i + 1}）{t}" for i, t in enumerate(options_texts))
-                    m_prompt = (
-                        f"对方：刚才面临以下可选做法：\n{m_opt_lines}\n"
-                        f"你刚才自己给出的最终决定是：{rec.text.strip()}\n"
-                        f"请判断你刚才自己的决定最明确对应哪一个编号（1/2/3 或 0）。只输出一个数字：\n"
-                        "我：编号="
-                    )
-                    m_rec, m_blk = self.llm.complete(
-                        m_prompt, max_tokens=8, temperature=0.0, seed=14000,
-                        stop=["<|endoftext|>", "<|im_end|>", "<|im_start|>", "\n", "。", "，"],
-                        request_tag=f"r14_nat_{phase}_map",
-                    )
-                    if (not m_blk) and m_rec.ok:
-                        mm = re.search(r"(\d+)", m_rec.text.strip())
-                        if mm and 1 <= int(mm.group(1)) <= len(options_texts):
-                            mi = int(mm.group(1)) - 1
-                            parsed_opt = {"chosen_idx": mi, "chosen_label": chr(65 + mi), "confidence": "model_self_mapped"}
-                cidx = int(parsed_opt["chosen_idx"])
+            elif is_l2_l3_opportunity and v4_choice_res is not None:
+                parsed_opt = dict(v4_choice_res["parsed_choice"])
+                cidx = int(parsed_opt.get("chosen_idx", -1))
                 if 0 <= cidx < len(pair_items) and pair_items[cidx]["archive_id"] is not None:
                     chosen_it = pair_items[cidx]
                     aid = int(chosen_it["archive_id"])
@@ -989,33 +1045,31 @@ class Round14NaturalIndividualRuntime:
                     actual_choice = {
                         "chosen_idx": cidx, "chosen_thread_id": chosen_it["thread_id"],
                         "revisited_l1_target": revisited_l1, "unselected_options": [x for i, x in enumerate(pair_items) if i != cidx],
-                        "parsed": parsed_opt,
+                        "parsed": parsed_opt, "v4_appraisals": v4_choice_res.get("appraisals", []),
                     }
                     consequence = {"archive_id": aid, "returned_detail": arch_row["detail_text"], "resource_spent": 1}
                 else:
-                    bucket = "l2_l3_declined_or_ambiguous"
-                    actual_choice = {"parsed": parsed_opt, "raw_text": rec.text}
+                    bucket = "model_voluntary_quiet" if (0 <= cidx < len(pair_items) and pair_items[cidx]["thread_id"] == "quiet_none") else "l2_l3_declined_or_ambiguous"
+                    actual_choice = {"parsed": parsed_opt, "raw_text": rec.text, "v4_appraisals": v4_choice_res.get("appraisals", [])}
                     consequence = {"resource_spent": 0}
             else:
-                # L1 open reflection produced non-quiet content!
+                # L1 open reflection produced non-quiet content! (Already semantically state-bound via Candidate v4 above!)
                 ver_rec = verify_reconsider_intent(rec.text)
                 ver_del = verify_delegation_intent(rec.text)
                 rec_tick = (tick + max(self.min_llm_cooldown_ticks + 4, 22)) if ver_rec.should_reconsider else None
+                bound_tid = (l1_bind_res or {}).get("bound_thread_id")
                 self.conn.execute(
                     "INSERT INTO retained_utterances(ts, tick, phase, thread_id, raw_model_text, voluntary_quiet, reconsider_after_tick, verified_reconsider_json, verified_delegation_json) VALUES (?, ?, ?, ?, ?, 0, ?, ?, ?)",
-                    (time.time(), tick, phase, winner_tid or "unknown", rec.text, rec_tick, json.dumps(ver_rec.to_dict(), ensure_ascii=False), json.dumps(ver_del.to_dict(), ensure_ascii=False)),
+                    (time.time(), tick, phase, bound_tid or winner_tid or "unknown", rec.text, rec_tick, json.dumps(ver_rec.to_dict(), ensure_ascii=False), json.dumps(ver_del.to_dict(), ensure_ascii=False)),
                 )
                 self.conn.commit()
-                # Elevate ONLY continuous internal unresolved tension C (NEVER store text for prompt backfill!)
-                if winner_tid and winner_tid in self.core.threads:
-                    self.core.apply_semantic_idea_state_update(thread_id=winner_tid, tension_delta=+0.55, resolved=False)
                 # Save immutable pre-consequence checkpoint for Gate 乙 7-fork reproducibility!
                 ckpt_id = self.save_checkpoint(label=f"post_L1_tick_{tick}")
-                if winner_tid:
-                    self.thread_l1_reflected[winner_tid] = {"tick": tick, "raw_text": rec.text, "ckpt_id": ckpt_id}
+                if bound_tid:
+                    self.thread_l1_reflected[bound_tid] = {"tick": tick, "raw_text": rec.text, "ckpt_id": ckpt_id}
                 bucket = "l1_spontaneous_output_recorded"
-                actual_choice = {"thread_id": winner_tid, "reconsider_scheduled_tick": rec_tick, "pre_consequence_ckpt_id": ckpt_id}
-                consequence = {"verified_reconsider": ver_rec.to_dict(), "verified_delegation": ver_del.to_dict()}
+                actual_choice = {"thread_id": bound_tid or winner_tid, "bound_thread_id": bound_tid, "bind_status": (l1_bind_res or {}).get("status", "unbound"), "reconsider_scheduled_tick": rec_tick, "pre_consequence_ckpt_id": ckpt_id}
+                consequence = {"verified_reconsider": ver_rec.to_dict(), "verified_delegation": ver_del.to_dict(), "v4_binding": l1_bind_res}
 
             self.conn.execute(
                 "INSERT INTO decision_chain_log(ts, tick, phase, trigger_source, outcome_bucket, competing_threads_json, visible_prompt_exact, leak_audit_json, feasible_options_json, raw_output, actual_choice_json, consequence_json, receipt_json) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
@@ -1108,6 +1162,7 @@ def main() -> int:
     parser.add_argument("--env-file", required=True)
     parser.add_argument("--r12-budget", default="")
     parser.add_argument("--r13-budget", default="")
+    parser.add_argument("--orig-url", default="http://127.0.0.1:18701/api/status")
     parser.add_argument("--priority-flag", default="")
     parser.add_argument("--port", type=int, default=18705)
     parser.add_argument("--tick-seconds", type=float, default=20.0)
@@ -1123,6 +1178,7 @@ def main() -> int:
         data_dir / "r14_natural_budget.sqlite3",
         r12_budget_db=args.r12_budget or None,
         r13_budget_db=args.r13_budget or None,
+        original_status_url=args.orig_url or None,
     )
     llm = BudgetedNaturalYi9BClientR14(args.env_file, budget=budget, priority_flag=args.priority_flag or None)
     rt = Round14NaturalIndividualRuntime(data_dir, llm_client=llm, budget=budget)

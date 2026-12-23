@@ -93,6 +93,7 @@ class TestR14DaemonAndParserRegressions(unittest.TestCase):
             budget = SharedNaturalBudgetR14(tdp / "nb.sqlite3", original_status_url=None)
             llm = _SimNaturalLLM([
                 {"ok": True, "text": "储水池关阀却涨水，明早我想再量一次储水池液位。"},
+                {"ok": True, "text": "1，因为仍在针对储水池异常涨水提出后续查验计划。"},
                 {"ok": False, "text": "", "budget_blocked": True, "error": "shared_natural_hourly_budget_cap"},
             ])
             rt = Round14NaturalIndividualRuntime(

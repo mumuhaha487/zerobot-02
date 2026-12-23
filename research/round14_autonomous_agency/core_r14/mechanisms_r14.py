@@ -461,13 +461,14 @@ class DVEG4ChannelCore:
 
         s_top = self.thread_attention_salience(ranked_threads[0], current_tick=current_tick)
         s_sec = self.thread_attention_salience(ranked_threads[1], current_tick=current_tick) if len(ranked_threads) >= 2 else 0.0
-        focused_winner = (s_top >= 0.28) and ((s_top - s_sec) >= 0.14)
+        focused_winner = (s_top >= 0.28) and ((s_top - s_sec) >= 0.08)
 
         selected: list[dict[str, Any]] = []
         seen_eps: set[str] = set()
         if focused_winner:
             win_node = ranked_threads[0]
-            for eid in reversed(win_node.episode_ids):
+            # Preserve chronological order among the latest `top_k` episodes of the winning thread!
+            for eid in win_node.episode_ids[-top_k:]:
                 if eid in seen_eps or eid not in self.episodes:
                     continue
                 ep = self.episodes[eid]
@@ -479,8 +480,6 @@ class DVEG4ChannelCore:
                     "salience": round(s_top, 4),
                 })
                 seen_eps.add(eid)
-                if len(selected) >= top_k:
-                    break
             return selected
 
         for idx, node in enumerate(ranked_threads):

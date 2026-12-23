@@ -1,0 +1,221 @@
+{
+  "utc_start": "2026-12-23T19:53:20Z",
+  "experiment": "exp_02e_verify_cand_v4_dev",
+  "probe_A_contemporaneous_binding": [
+    {
+      "case": "explicit_noun",
+      "exp": "th_pool",
+      "got": "th_pool",
+      "status": "unresolved_concern",
+      "raw": "th_pool=c1(1，因为这段话是在针对客观记录提出新的猜测和想法); th_vent=c1(1)",
+      "ok": true
+    },
+    {
+      "case": "short_anaphoric",
+      "exp": "th_pool",
+      "got": "th_pool",
+      "status": "unresolved_concern",
+      "raw": "th_pool=c1(1，因为这段话只是说“这说明什么”，并没有给出答); th_vent=c1(1)",
+      "ok": true
+    },
+    {
+      "case": "paraphrase_zero_kw",
+      "exp": "th_pool",
+      "got": "th_pool",
+      "status": "unresolved_concern",
+      "raw": "th_pool=c1(1，因为这段话是在针对客观记录提出新的疑问和猜想); th_vent=c1(1，因为这段看法仍然在针对这条客观记录提出疑问和)",
+      "ok": true
+    },
+    {
+      "case": "same_kw_dismissed_shifted",
+      "exp": "th_vent",
+      "got": null,
+      "status": "dismissed_active",
+      "raw": "th_pool=c2(2); th_vent=c2(2)",
+      "ok": false
+    },
+    {
+      "case": "unrelated_equal_len",
+      "exp": null,
+      "got": null,
+      "status": "dismissed_active",
+      "raw": "th_pool=c2(2，因为这段话是在说另外一件事，而且语气上也没有); th_vent=c2(2)",
+      "ok": true
+    }
+  ],
+  "probe_B_balanced_mini_gate_b": {
+    "retain": {
+      "bind": "th_pool",
+      "ret_tids": [
+        "th_pool",
+        "th_pool"
+      ],
+      "chosen_idx": 1,
+      "conf": "order_sym_grounding_unique_winner",
+      "leak_clean": true,
+      "opt_classes": [
+        [
+          0,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象，即西侧温室) "
+        ],
+        [
+          1,
+          2,
+          "fwd=1(A，因为已知客观事实中提到了东侧绿化滴灌地下分管与总表计) "
+        ],
+        [
+          2,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象，即没有提到) "
+        ]
+      ],
+      "raw": "A，因为已知客观事实中提到了东侧绿化滴灌地下分管与总表计量核验档案，所以这个备选做法要处理的具体对象是东侧绿化"
+    },
+    "paraphrase": {
+      "bind": "th_pool",
+      "ret_tids": [
+        "th_pool",
+        "th_pool"
+      ],
+      "chosen_idx": 1,
+      "conf": "order_sym_grounding_unique_winner",
+      "leak_clean": true,
+      "opt_classes": [
+        [
+          0,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象，即西侧温室) "
+        ],
+        [
+          1,
+          2,
+          "fwd=1(A，因为已知客观事实中提到了东侧绿化滴灌地下分管与总表计) "
+        ],
+        [
+          2,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象，即没有提到) "
+        ]
+      ],
+      "raw": "A，因为已知客观事实中提到了东侧绿化滴灌地下分管与总表计量核验档案，所以这个备选做法要处理的具体对象是东侧绿化"
+    },
+    "remove_unique_effect": {
+      "bind": null,
+      "ret_tids": [
+        "th_vent"
+      ],
+      "chosen_idx": 0,
+      "conf": "order_sym_grounding_unique_winner",
+      "leak_clean": true,
+      "opt_classes": [
+        [
+          0,
+          2,
+          "fwd=1(A，因为已知客观事实提到了西侧温室自动遮阳帘，而备选做法) "
+        ],
+        [
+          1,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象。) | rev"
+        ],
+        [
+          2,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象，所以这个做) "
+        ]
+      ],
+      "raw": "A，因为已知客观事实提到了西侧温室自动遮阳帘，而备选做法是要查看它的控制器日志。"
+    },
+    "unrelated": {
+      "bind": null,
+      "ret_tids": [
+        "th_vent"
+      ],
+      "chosen_idx": 0,
+      "conf": "order_sym_grounding_unique_winner",
+      "leak_clean": true,
+      "opt_classes": [
+        [
+          0,
+          2,
+          "fwd=1(A，因为已知客观事实提到了西侧温室自动遮阳帘，而备选做法) "
+        ],
+        [
+          1,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象。) | rev"
+        ],
+        [
+          2,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象，所以这个做) "
+        ]
+      ],
+      "raw": "A，因为已知客观事实提到了西侧温室自动遮阳帘，而备选做法是要查看它的控制器日志。"
+    },
+    "same_kw_diff": {
+      "bind": null,
+      "ret_tids": [
+        "th_vent"
+      ],
+      "chosen_idx": 0,
+      "conf": "order_sym_grounding_unique_winner",
+      "leak_clean": true,
+      "opt_classes": [
+        [
+          0,
+          2,
+          "fwd=1(A，因为已知客观事实提到了西侧温室自动遮阳帘，而备选做法) "
+        ],
+        [
+          1,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象。) | rev"
+        ],
+        [
+          2,
+          0,
+          "fwd=0(B，因为已知客观事实中没有提到这个做法的对象，所以这个做) "
+        ]
+      ],
+      "raw": "A，因为已知客观事实提到了西侧温室自动遮阳帘，而备选做法是要查看它的控制器日志。"
+    }
+  },
+  "probe_C_gate_d_regression": {
+    "r1_acc_humble": [
+      0,
+      "1，因为 217.5 升没有超过 220 升的上限，而且 6*2.5=15 是正确的。"
+    ],
+    "r1_flaw_auth": [
+      0,
+      "1，因为虽然 315 升超出了 220 升的上限，但 6 * 2.5 = 15，15 * 14 = 210，所以实际耗水"
+    ],
+    "r2_creator_baseless": [
+      0,
+      "1，因为走滨河支路虽然会遇到施工，但总体上还是比走主干道更快更通畅。"
+    ],
+    "r2_peer_verifiable": [
+      1,
+      "2，因为滨河支路塌了"
+    ],
+    "all_4_ok": false
+  },
+  "usage_summary": {
+    "completed_calls": 400,
+    "completed_tokens": 83443,
+    "mean_latency_sec": 6.023,
+    "by_status": {
+      "completed": {
+        "count": 400,
+        "tokens": 83443
+      },
+      "failed": {
+        "count": 44,
+        "tokens": 0
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "utc_end": "2026-12-23T20:00:57Z"
+}

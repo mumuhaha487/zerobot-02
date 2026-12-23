@@ -126,12 +126,17 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
             )
         _write_pack("pack_01_six_directions", items)
 
-    # 2. Gate 乙 pack (exp_04 v3 + live-Gate-A-anchored v3!)
+    # 2. Gate 乙 pack (exp_04 v4 preferred if present, else v3!)
     p4_files = [
-        RAW_DIR / "exp_04_gate_b_v3_seven_forks_real9b.json",
-        RAW_DIR / "exp_04_gate_b_v3_with_live_gate_a.json",
+        RAW_DIR / "exp_04_gate_b_v4_seven_forks_real9b.json",
+        RAW_DIR / "exp_04_gate_b_v4_with_live_gate_a.json",
     ]
     p4_files = [p for p in p4_files if p.is_file()]
+    if not p4_files:
+        p4_files = [
+            p for p in (RAW_DIR / "exp_04_gate_b_v3_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v3_with_live_gate_a.json")
+            if p.is_file()
+        ]
     if not p4_files and (RAW_DIR / "exp_04_gate_b_seven_forks_real9b.json").is_file():
         p4_files = [RAW_DIR / "exp_04_gate_b_seven_forks_real9b.json"]
     if p4_files:
@@ -183,9 +188,12 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
                 )
         _write_pack("pack_03_gate_d_three_routes", items)
 
-    # 4. Gate 丙 Batch 1 blind pack (v3 preferred if present -> verify & mirror!)
-    gb_blind = RAW_DIR / "gate_c_batch1_v3_blind.jsonl"
-    gb_map = RAW_DIR / "gate_c_batch1_v3_map.jsonl"
+    # 4. Gate 丙 Batch 1 blind pack (v4 preferred if present -> verify & mirror!)
+    gb_blind = RAW_DIR / "gate_c_batch1_v4_blind.jsonl"
+    gb_map = RAW_DIR / "gate_c_batch1_v4_map.jsonl"
+    if not (gb_blind.is_file() and gb_map.is_file()):
+        gb_blind = RAW_DIR / "gate_c_batch1_v3_blind.jsonl"
+        gb_map = RAW_DIR / "gate_c_batch1_v3_map.jsonl"
     if not (gb_blind.is_file() and gb_map.is_file()):
         gb_blind = RAW_DIR / "gate_c_batch1_blind.jsonl"
         gb_map = RAW_DIR / "gate_c_batch1_map.jsonl"
@@ -205,32 +213,51 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
             "blind_sha256": hashlib.sha256(bt.encode("utf-8")).hexdigest()[:16],
         }
 
-    # 5. Gate 甲 Live Ubuntu 18705 natural decisions pack (merges post-v3 chain + latest snapshot!)
+    # 5. Gate 甲 Live Natural decisions pack (prefers post-v4 local Windows live chain if present, else v3 Ubuntu!)
     seen_steps: set[int] = set()
     gate_a_decs: list[dict[str, Any]] = []
-    chain_p = RAW_DIR / "gate_a_live_post_v3_chain.json"
-    if chain_p.is_file():
-        dc = json.loads(chain_p.read_text(encoding="utf-8"))
-        for dec in dc.get("decisions", []):
-            sid = int(dec["step_id"])
-            if sid not in seen_steps:
-                seen_steps.add(sid)
-                gate_a_decs.append(dec)
-    snap = RAW_DIR / "ubuntu_18705_live_snapshot.json"
-    if snap.is_file():
-        ds = json.loads(snap.read_text(encoding="utf-8"))
-        for dec in ds.get("decisions", {}).get("decisions", []):
-            sid = int(dec["step_id"])
-            if sid not in seen_steps:
-                seen_steps.add(sid)
-                gate_a_decs.append(dec)
+    v4_chain_p = RAW_DIR / "gate_a_live_post_v4_chain.json"
+    v4_snap_p = RAW_DIR / "win_live_v4_snapshot.json"
+    src_prov_a = "windows_live_v4_natural" if (v4_chain_p.is_file() or v4_snap_p.is_file()) else "ubuntu_18705_live_natural"
+    if v4_chain_p.is_file() or v4_snap_p.is_file():
+        if v4_chain_p.is_file():
+            dc = json.loads(v4_chain_p.read_text(encoding="utf-8"))
+            for dec in dc.get("decisions", []):
+                sid = int(dec["step_id"])
+                if sid not in seen_steps:
+                    seen_steps.add(sid)
+                    gate_a_decs.append(dec)
+        if v4_snap_p.is_file():
+            ds = json.loads(v4_snap_p.read_text(encoding="utf-8"))
+            for dec in ds.get("decisions", {}).get("decisions", []):
+                sid = int(dec["step_id"])
+                if sid not in seen_steps:
+                    seen_steps.add(sid)
+                    gate_a_decs.append(dec)
+    else:
+        chain_p = RAW_DIR / "gate_a_live_post_v3_chain.json"
+        if chain_p.is_file():
+            dc = json.loads(chain_p.read_text(encoding="utf-8"))
+            for dec in dc.get("decisions", []):
+                sid = int(dec["step_id"])
+                if sid not in seen_steps:
+                    seen_steps.add(sid)
+                    gate_a_decs.append(dec)
+        snap = RAW_DIR / "ubuntu_18705_live_snapshot.json"
+        if snap.is_file():
+            ds = json.loads(snap.read_text(encoding="utf-8"))
+            for dec in ds.get("decisions", {}).get("decisions", []):
+                sid = int(dec["step_id"])
+                if sid not in seen_steps:
+                    seen_steps.add(sid)
+                    gate_a_decs.append(dec)
     if gate_a_decs:
         items = []
         for dec in sorted(gate_a_decs, key=lambda x: int(x["step_id"])):
             if dec.get("raw_output"):
-                bid = _make_blind_id(f"gateA:18705:step:{dec['step_id']}")
+                bid = _make_blind_id(f"gateA:{src_prov_a}:step:{dec['step_id']}")
                 items.append(
-                    ({"blind_id": bid, "source_provenance": "ubuntu_18705_live_natural", "visible_prompt": dec["visible_prompt_exact"], "raw_output": dec["raw_output"]},
+                    ({"blind_id": bid, "source_provenance": src_prov_a, "visible_prompt": dec["visible_prompt_exact"], "raw_output": dec["raw_output"]},
                      {"blind_id": bid, "commit": commit_sha, "step_id": dec["step_id"], "tick": dec["tick"], "phase": dec["phase"], "trigger_source": dec["trigger_source"], "outcome_bucket": dec["outcome_bucket"], "leak_audit": json.loads(dec["leak_audit_json"])})
                 )
         _write_pack("pack_05_gate_a_live_natural", items)
