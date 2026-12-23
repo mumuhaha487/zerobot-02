@@ -65,7 +65,7 @@ def sync_and_run(script_rel: str, script_args: list[str], pull_rel_paths: list[s
             f"R14_DATA_DIR={remote_base}/data "
             f"{venv_py} -B {script_rel} {extra}"
         )
-        stdin, stdout, stderr = cl.exec_command(cmd, timeout=900)
+        stdin, stdout, stderr = cl.exec_command(cmd, timeout=7200)
         out = stdout.read().decode("utf-8", errors="replace")
         err = stderr.read().decode("utf-8", errors="replace")
         rc = stdout.channel.recv_exit_status()
