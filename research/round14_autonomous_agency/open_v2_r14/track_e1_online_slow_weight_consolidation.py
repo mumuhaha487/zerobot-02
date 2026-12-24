@@ -177,7 +177,7 @@ def _verify_zero_bigram_overlap() -> None:
 
 def main() -> int:
     _verify_zero_bigram_overlap()
-    env_file = Path(r"D:\project\zerobot-r14-win-live\win_colab_tunnel.env")
+    env_file = Path(r"D:\project\zerobot-02-rnn\.local_r14_runtime\zerobot-r14-win-live\win_colab_tunnel.env")
     client = T4AuditedYi9BClient(env_file)
 
     refs18 = [client.extract_hidden(t, layer_idx=18)["vector"] for t in NEUTRAL_CENTER_REFS]

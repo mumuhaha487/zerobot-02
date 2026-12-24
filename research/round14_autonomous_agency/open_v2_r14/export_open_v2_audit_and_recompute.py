@@ -54,8 +54,8 @@ def _bid(prefix: str, key: str) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--commit-sha", required=True)
-    parser.add_argument("--env-file", default=r"D:\project\zerobot-r14-win-live\win_colab_tunnel.env")
-    parser.add_argument("--handoff-public", default=r"D:\project\ZeroBot-R14-交接\执行公开")
+    parser.add_argument("--env-file", default=r"D:\project\zerobot-02-rnn\.local_r14_runtime\zerobot-r14-win-live\win_colab_tunnel.env")
+    parser.add_argument("--handoff-public", default=r"D:\project\zerobot-02-rnn\ZeroBot-R14-交接\执行公开")
     args = parser.parse_args()
 
     raw_dir = R14_ROOT / "raw_results_r14"
