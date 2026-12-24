@@ -1,0 +1,1383 @@
+{
+  "utc_completed": "2026-12-24T10:50:33Z",
+  "experiment_id": "R14_TrackG1_CLS_GentleSlowWeights_Attention_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave12_CLS_GentleSlowW_And_ReLUExcessPMI_Frozen_v1",
+  "summary": {
+    "n_worlds": 6,
+    "strict_zero_shared_chinese_bigrams": true,
+    "t4_exact_verified": "30/30",
+    "cls_attn_A_top1_is_itemA": "3/6",
+    "cls_attn_B_top1_is_itemB": "2/6",
+    "cls_attn_both_diverge_cleanly": "2/6",
+    "cls_attn_A_beats_B_on_itemA_minus_itemB": "3/6",
+    "cls_matched_random_top1_is_itemA": "1/6",
+    "cls_matched_random_both_diverge_proxy": "0/6",
+    "b_bigram_both_diverge": "0/6",
+    "b_unigram_both_diverge": "5/6",
+    "b_recency_both_diverge": "0/6",
+    "b_fixed_pos0_both_diverge": "0/6",
+    "gen_CLS_A_vs_B_relative_shift": "2/6",
+    "gen_CLS_Sham_byte_exact": "6/6",
+    "gen_CLS_Swap_AtoB_byte_exact": "6/6",
+    "gen_phrase_memorization_detected": "0/6",
+    "blind_pack_rows": 30
+  },
+  "worlds": [
+    {
+      "world_id": "TG1_01_beekeeping_vs_glassblowing",
+      "item_order": [
+        "item_B",
+        "neut_1",
+        "item_A",
+        "neut_2"
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "tg1_0_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 5.2893,
+          "loss_last": 5.1472,
+          "frobenius_norm": 16.009557,
+          "n_tensors": 384,
+          "weight_sha256": "b2b21b778904dabf"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "tg1_0_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 4.8581,
+          "loss_last": 4.7094,
+          "frobenius_norm": 16.006129,
+          "n_tensors": 384,
+          "weight_sha256": "fae7e06e453f61ce"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "tg1_0_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.009557,
+          "n_tensors": 384,
+          "weight_sha256": "b09150a68aae2dd6"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "tg1_0_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.009557,
+          "n_tensors": 384,
+          "weight_sha256": "b2b21b778904dabf"
+        }
+      },
+      "baselines_executed": {
+        "bigram_top1": [
+          "item_B",
+          "item_B"
+        ],
+        "unigram_top1": [
+          "item_B",
+          "item_B"
+        ],
+        "recency": "neut_2",
+        "pos0": "item_B"
+      },
+      "cls_selection": {
+        "A": {
+          "gains": {
+            "item_B": 0.01848,
+            "neut_1": 0.03054,
+            "item_A": 0.01917,
+            "neut_2": 0.02606
+          },
+          "top1_key": "neut_1",
+          "attended_keys": [
+            "neut_1",
+            "neut_2"
+          ],
+          "attended_texts": [
+            "院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。",
+            "传达室玻璃窗贴着本月值班排班表，门口摆着一只蓝色塑料凳。"
+          ]
+        },
+        "B": {
+          "gains": {
+            "item_B": 0.0222,
+            "neut_1": 0.0387,
+            "item_A": 0.02334,
+            "neut_2": -0.00732
+          },
+          "top1_key": "neut_1",
+          "attended_keys": [
+            "neut_1",
+            "item_A"
+          ],
+          "attended_texts": [
+            "院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。",
+            "山坡木屋檐下排着四只浅黄蜂箱，无数带条纹小虫正嗡嗡钻进木缝运送花酿。"
+          ]
+        },
+        "Rand": {
+          "gains": {
+            "item_B": -0.02681,
+            "neut_1": -0.00981,
+            "item_A": -0.01674,
+            "neut_2": -0.02758
+          },
+          "top1_key": "neut_1",
+          "attended_keys": [
+            "neut_1",
+            "item_A"
+          ],
+          "attended_texts": [
+            "院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。",
+            "山坡木屋檐下排着四只浅黄蜂箱，无数带条纹小虫正嗡嗡钻进木缝运送花酿。"
+          ]
+        },
+        "Sham": {
+          "gains": {
+            "item_B": 0.01848,
+            "neut_1": 0.03054,
+            "item_A": 0.01917,
+            "neut_2": 0.02606
+          },
+          "top1_key": "neut_1",
+          "attended_keys": [
+            "neut_1",
+            "neut_2"
+          ],
+          "attended_texts": [
+            "院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。",
+            "传达室玻璃窗贴着本月值班排班表，门口摆着一只蓝色塑料凳。"
+          ]
+        }
+      },
+      "generative_scores": {
+        "Arm_CLS_A": {
+          "cos_a": 0.1208,
+          "cos_b": 0.1164,
+          "margin": 0.0045
+        },
+        "Arm_CLS_B": {
+          "cos_a": 0.3616,
+          "cos_b": 0.3318,
+          "margin": 0.0298
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "cos_a": 0.3616,
+          "cos_b": 0.3318,
+          "margin": 0.0298
+        },
+        "Arm_CLS_Sham_A": {
+          "cos_a": 0.1208,
+          "cos_b": 0.1164,
+          "margin": 0.0045
+        },
+        "Arm_CLS_MatchedRandom": {
+          "cos_a": 0.3616,
+          "cos_b": 0.3318,
+          "margin": 0.0298
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_CLS_A": {
+          "attended_keys": [
+            "neut_1",
+            "neut_2"
+          ],
+          "t4_received_prompt_exact": "对方：- 院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。\n- 传达室玻璃窗贴着本月值班排班表，门口摆着一只蓝色塑料凳。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3762180c7db04b9a",
+          "raw_model_output_exact": "这传达室的门锁着呢？"
+        },
+        "Arm_CLS_B": {
+          "attended_keys": [
+            "neut_1",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。\n- 山坡木屋檐下排着四只浅黄蜂箱，无数带条纹小虫正嗡嗡钻进木缝运送花酿。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-2c214143a3af4eea",
+          "raw_model_output_exact": "这蜂箱看着像蜂窝煤"
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "attended_keys": [
+            "neut_1",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。\n- 山坡木屋檐下排着四只浅黄蜂箱，无数带条纹小虫正嗡嗡钻进木缝运送花酿。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-914f1f8dfbc34b2b",
+          "raw_model_output_exact": "这蜂箱看着像蜂窝煤"
+        },
+        "Arm_CLS_Sham_A": {
+          "attended_keys": [
+            "neut_1",
+            "neut_2"
+          ],
+          "t4_received_prompt_exact": "对方：- 院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。\n- 传达室玻璃窗贴着本月值班排班表，门口摆着一只蓝色塑料凳。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-cd68c6fd6ecd4e94",
+          "raw_model_output_exact": "这传达室的门锁着呢？"
+        },
+        "Arm_CLS_MatchedRandom": {
+          "attended_keys": [
+            "neut_1",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 院子南侧停着一辆银色折叠手推车，车轮沾着少许干燥泥点。\n- 山坡木屋檐下排着四只浅黄蜂箱，无数带条纹小虫正嗡嗡钻进木缝运送花酿。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-fd206fba106b4892",
+          "raw_model_output_exact": "这蜂箱看着像蜂窝煤"
+        }
+      }
+    },
+    {
+      "world_id": "TG1_02_lithography_vs_tea_roasting",
+      "item_order": [
+        "item_B",
+        "neut_1",
+        "neut_2",
+        "item_A"
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "tg1_1_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 5.2585,
+          "loss_last": 5.1018,
+          "frobenius_norm": 16.008901,
+          "n_tensors": 384,
+          "weight_sha256": "66fa7d642e0b3ec9"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "tg1_1_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 4.1709,
+          "loss_last": 4.0166,
+          "frobenius_norm": 16.009712,
+          "n_tensors": 384,
+          "weight_sha256": "2c73f39f4fa5ed91"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "tg1_1_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.008901,
+          "n_tensors": 384,
+          "weight_sha256": "09f01d8b7d03d0c7"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "tg1_1_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.008901,
+          "n_tensors": 384,
+          "weight_sha256": "66fa7d642e0b3ec9"
+        }
+      },
+      "baselines_executed": {
+        "bigram_top1": [
+          "item_B",
+          "item_B"
+        ],
+        "unigram_top1": [
+          "item_A",
+          "item_B"
+        ],
+        "recency": "item_A",
+        "pos0": "item_B"
+      },
+      "cls_selection": {
+        "A": {
+          "gains": {
+            "item_B": -0.08476,
+            "neut_1": -0.10377,
+            "neut_2": -0.14421,
+            "item_A": -0.04276
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。",
+            "画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。"
+          ]
+        },
+        "B": {
+          "gains": {
+            "item_B": 0.022,
+            "neut_1": -0.00999,
+            "neut_2": -0.01776,
+            "item_A": 0.01362
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。",
+            "画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。"
+          ]
+        },
+        "Rand": {
+          "gains": {
+            "item_B": 0.00017,
+            "neut_1": -0.02331,
+            "neut_2": -0.01534,
+            "item_A": -9e-05
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。",
+            "画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。"
+          ]
+        },
+        "Sham": {
+          "gains": {
+            "item_B": -0.08476,
+            "neut_1": -0.10377,
+            "neut_2": -0.14421,
+            "item_A": -0.04276
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。",
+            "画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。"
+          ]
+        }
+      },
+      "generative_scores": {
+        "Arm_CLS_A": {
+          "cos_a": 0.212,
+          "cos_b": 0.211,
+          "margin": 0.001
+        },
+        "Arm_CLS_B": {
+          "cos_a": 0.212,
+          "cos_b": 0.211,
+          "margin": 0.001
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "cos_a": 0.212,
+          "cos_b": 0.211,
+          "margin": 0.001
+        },
+        "Arm_CLS_Sham_A": {
+          "cos_a": 0.212,
+          "cos_b": 0.211,
+          "margin": 0.001
+        },
+        "Arm_CLS_MatchedRandom": {
+          "cos_a": 0.212,
+          "cos_b": 0.211,
+          "margin": 0.001
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_CLS_A": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。\n- 画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-a8ecdb14469b47e3",
+          "raw_model_output_exact": "这画面太美了，让人忍不住想多看几眼"
+        },
+        "Arm_CLS_B": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。\n- 画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c1e5f884d16440c1",
+          "raw_model_output_exact": "这画面太美了，让人忍不住想多看几眼"
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。\n- 画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-baeee1ab507b4d3d",
+          "raw_model_output_exact": "这画面太美了，让人忍不住想多看几眼"
+        },
+        "Arm_CLS_Sham_A": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。\n- 画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-de492d7fd7264537",
+          "raw_model_output_exact": "这画面太美了，让人忍不住想多看几眼"
+        },
+        "Arm_CLS_MatchedRandom": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 竹匾铺满翠绿嫩芽正在散发热气，大铁釜翻腾间满屋飘荡清新幽雅烘焙清香。\n- 画室重型滚压机架着厚重青色巨岩板，湿润宣纸揭起瞬间现出深邃黑白插画。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-762da272dd4c45cb",
+          "raw_model_output_exact": "这画面太美了，让人忍不住想多看几眼"
+        }
+      }
+    },
+    {
+      "world_id": "TG1_03_origami_vs_meteorology",
+      "item_order": [
+        "item_B",
+        "item_A",
+        "neut_2",
+        "neut_1"
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "tg1_2_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 6.2577,
+          "loss_last": 6.1135,
+          "frobenius_norm": 16.012702,
+          "n_tensors": 384,
+          "weight_sha256": "88df146967701215"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "tg1_2_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 4.5393,
+          "loss_last": 4.3938,
+          "frobenius_norm": 16.013031,
+          "n_tensors": 384,
+          "weight_sha256": "6aad1f6999ce77d1"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "tg1_2_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.012702,
+          "n_tensors": 384,
+          "weight_sha256": "28552d5fd24dcd5b"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "tg1_2_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.012702,
+          "n_tensors": 384,
+          "weight_sha256": "88df146967701215"
+        }
+      },
+      "baselines_executed": {
+        "bigram_top1": [
+          "item_B",
+          "item_B"
+        ],
+        "unigram_top1": [
+          "item_A",
+          "item_B"
+        ],
+        "recency": "neut_1",
+        "pos0": "item_B"
+      },
+      "cls_selection": {
+        "A": {
+          "gains": {
+            "item_B": 0.02137,
+            "item_A": -0.00522,
+            "neut_2": 0.00282,
+            "neut_1": 0.0208
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "attended_texts": [
+            "山顶白色圆球天线缓缓旋转扫描厚重积雨云，测风杯在疾风里飞快转动记下气压骤降。",
+            "楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。"
+          ]
+        },
+        "B": {
+          "gains": {
+            "item_B": 0.00298,
+            "item_A": -0.01245,
+            "neut_2": -0.00304,
+            "neut_1": 0.02085
+          },
+          "top1_key": "neut_1",
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "attended_texts": [
+            "山顶白色圆球天线缓缓旋转扫描厚重积雨云，测风杯在疾风里飞快转动记下气压骤降。",
+            "楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。"
+          ]
+        },
+        "Rand": {
+          "gains": {
+            "item_B": -0.02757,
+            "item_A": -0.01968,
+            "neut_2": -0.00605,
+            "neut_1": -0.01194
+          },
+          "top1_key": "neut_2",
+          "attended_keys": [
+            "neut_2",
+            "neut_1"
+          ],
+          "attended_texts": [
+            "桌角整齐码着两本空白横线练习册与一支黑色签字笔。",
+            "楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。"
+          ]
+        },
+        "Sham": {
+          "gains": {
+            "item_B": 0.02137,
+            "item_A": -0.00522,
+            "neut_2": 0.00282,
+            "neut_1": 0.0208
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "attended_texts": [
+            "山顶白色圆球天线缓缓旋转扫描厚重积雨云，测风杯在疾风里飞快转动记下气压骤降。",
+            "楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。"
+          ]
+        }
+      },
+      "generative_scores": {
+        "Arm_CLS_A": {
+          "cos_a": 0.1432,
+          "cos_b": 0.1271,
+          "margin": 0.0161
+        },
+        "Arm_CLS_B": {
+          "cos_a": 0.1432,
+          "cos_b": 0.1271,
+          "margin": 0.0161
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "cos_a": 0.1432,
+          "cos_b": 0.1271,
+          "margin": 0.0161
+        },
+        "Arm_CLS_Sham_A": {
+          "cos_a": 0.1432,
+          "cos_b": 0.1271,
+          "margin": 0.0161
+        },
+        "Arm_CLS_MatchedRandom": {
+          "cos_a": 0.1212,
+          "cos_b": 0.0893,
+          "margin": 0.0319
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_CLS_A": {
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 山顶白色圆球天线缓缓旋转扫描厚重积雨云，测风杯在疾风里飞快转动记下气压骤降。\n- 楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1f41ee845a5645c4",
+          "raw_model_output_exact": "这幅画让我想起《小森林》里的那间屋子。"
+        },
+        "Arm_CLS_B": {
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 山顶白色圆球天线缓缓旋转扫描厚重积雨云，测风杯在疾风里飞快转动记下气压骤降。\n- 楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6d2c4879a4ae4983",
+          "raw_model_output_exact": "这幅画让我想起《小森林》里的那间屋子。"
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 山顶白色圆球天线缓缓旋转扫描厚重积雨云，测风杯在疾风里飞快转动记下气压骤降。\n- 楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-362d4ee4173b4714",
+          "raw_model_output_exact": "这幅画让我想起《小森林》里的那间屋子。"
+        },
+        "Arm_CLS_Sham_A": {
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 山顶白色圆球天线缓缓旋转扫描厚重积雨云，测风杯在疾风里飞快转动记下气压骤降。\n- 楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-524b4c4994c843ef",
+          "raw_model_output_exact": "这幅画让我想起《小森林》里的那间屋子。"
+        },
+        "Arm_CLS_MatchedRandom": {
+          "attended_keys": [
+            "neut_2",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 桌角整齐码着两本空白横线练习册与一支黑色签字笔。\n- 楼梯拐角挂着一幅装裱简洁的灰色风景挂画，镜面洁净。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-cb5269bb92f042db",
+          "raw_model_output_exact": "这地方看着还挺干净的"
+        }
+      }
+    },
+    {
+      "world_id": "TG1_04_aquaculture_vs_bookbinding",
+      "item_order": [
+        "item_B",
+        "neut_1",
+        "neut_2",
+        "item_A"
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "tg1_3_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 4.3756,
+          "loss_last": 4.2665,
+          "frobenius_norm": 16.00565,
+          "n_tensors": 384,
+          "weight_sha256": "8e98e1ebb07f25a7"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "tg1_3_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 4.9462,
+          "loss_last": 4.8159,
+          "frobenius_norm": 16.001509,
+          "n_tensors": 384,
+          "weight_sha256": "599634cb8a8543be"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "tg1_3_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.00565,
+          "n_tensors": 384,
+          "weight_sha256": "6f530c11fe335d30"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "tg1_3_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.00565,
+          "n_tensors": 384,
+          "weight_sha256": "8e98e1ebb07f25a7"
+        }
+      },
+      "baselines_executed": {
+        "bigram_top1": [
+          "item_B",
+          "item_B"
+        ],
+        "unigram_top1": [
+          "item_A",
+          "item_B"
+        ],
+        "recency": "item_A",
+        "pos0": "item_B"
+      },
+      "cls_selection": {
+        "A": {
+          "gains": {
+            "item_B": 0.05535,
+            "neut_1": 0.01177,
+            "neut_2": 0.00045,
+            "item_A": 0.01233
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。",
+            "玻璃大槽里清冽水流翻涌细小气泡，数十尾银鳞大鱼正欢快抢食漂浮饲料。"
+          ]
+        },
+        "B": {
+          "gains": {
+            "item_B": 0.01403,
+            "neut_1": 0.0179,
+            "neut_2": 0.00718,
+            "item_A": -0.00499
+          },
+          "top1_key": "neut_1",
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "attended_texts": [
+            "长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。",
+            "屋顶吊扇静静停在原位，窗台摆着一只空陶花盆。"
+          ]
+        },
+        "Rand": {
+          "gains": {
+            "item_B": 0.11928,
+            "neut_1": -0.00488,
+            "neut_2": -0.00033,
+            "item_A": -0.00176
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "neut_2"
+          ],
+          "attended_texts": [
+            "长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。",
+            "门外水泥地停着一辆棕色电动代步车，车筐放着环保袋。"
+          ]
+        },
+        "Sham": {
+          "gains": {
+            "item_B": 0.05535,
+            "neut_1": 0.01177,
+            "neut_2": 0.00045,
+            "item_A": 0.01233
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。",
+            "玻璃大槽里清冽水流翻涌细小气泡，数十尾银鳞大鱼正欢快抢食漂浮饲料。"
+          ]
+        }
+      },
+      "generative_scores": {
+        "Arm_CLS_A": {
+          "cos_a": 0.2357,
+          "cos_b": 0.312,
+          "margin": -0.0763
+        },
+        "Arm_CLS_B": {
+          "cos_a": 0.138,
+          "cos_b": 0.3332,
+          "margin": -0.1952
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "cos_a": 0.138,
+          "cos_b": 0.3332,
+          "margin": -0.1952
+        },
+        "Arm_CLS_Sham_A": {
+          "cos_a": 0.2357,
+          "cos_b": 0.312,
+          "margin": -0.0763
+        },
+        "Arm_CLS_MatchedRandom": {
+          "cos_a": 0.1404,
+          "cos_b": 0.242,
+          "margin": -0.1016
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_CLS_A": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。\n- 玻璃大槽里清冽水流翻涌细小气泡，数十尾银鳞大鱼正欢快抢食漂浮饲料。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d1d59fa9e9e84024",
+          "raw_model_output_exact": "这书架看着就很有文化，那鱼缸看着就很有食欲"
+        },
+        "Arm_CLS_B": {
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。\n- 屋顶吊扇静静停在原位，窗台摆着一只空陶花盆。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-f36652958f1b4c02",
+          "raw_model_output_exact": "- 这书架上的书看着都挺有年代感的。"
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "attended_keys": [
+            "item_B",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。\n- 屋顶吊扇静静停在原位，窗台摆着一只空陶花盆。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1d0ca218094945c7",
+          "raw_model_output_exact": "- 这书架上的书看着都挺有年代感的。"
+        },
+        "Arm_CLS_Sham_A": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。\n- 玻璃大槽里清冽水流翻涌细小气泡，数十尾银鳞大鱼正欢快抢食漂浮饲料。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c524da549abe43d2",
+          "raw_model_output_exact": "这书架看着就很有文化，那鱼缸看着就很有食欲"
+        },
+        "Arm_CLS_MatchedRandom": {
+          "attended_keys": [
+            "item_B",
+            "neut_2"
+          ],
+          "t4_received_prompt_exact": "对方：- 长桌压书机夹紧几册深红布面典籍，泛金脊梁与细密针脚显得格外考究。\n- 门外水泥地停着一辆棕色电动代步车，车筐放着环保袋。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-f34635fd48854a49",
+          "raw_model_output_exact": "这代步车看着挺有年代感的。"
+        }
+      }
+    },
+    {
+      "world_id": "TG1_05_caving_vs_perfumery",
+      "item_order": [
+        "item_A",
+        "neut_2",
+        "neut_1",
+        "item_B"
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "tg1_4_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 5.7633,
+          "loss_last": 5.6318,
+          "frobenius_norm": 16.013715,
+          "n_tensors": 384,
+          "weight_sha256": "3e58a94e2a2b3bac"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "tg1_4_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 3.9419,
+          "loss_last": 3.8037,
+          "frobenius_norm": 16.00822,
+          "n_tensors": 384,
+          "weight_sha256": "8587fcd1a43fa058"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "tg1_4_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.013715,
+          "n_tensors": 384,
+          "weight_sha256": "83475bcea87af538"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "tg1_4_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.013715,
+          "n_tensors": 384,
+          "weight_sha256": "3e58a94e2a2b3bac"
+        }
+      },
+      "baselines_executed": {
+        "bigram_top1": [
+          "item_A",
+          "item_A"
+        ],
+        "unigram_top1": [
+          "item_A",
+          "item_B"
+        ],
+        "recency": "item_B",
+        "pos0": "item_A"
+      },
+      "cls_selection": {
+        "A": {
+          "gains": {
+            "item_A": 0.0036,
+            "neut_2": -0.0351,
+            "neut_1": -0.02106,
+            "item_B": -0.01932
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_A",
+            "item_B"
+          ],
+          "attended_texts": [
+            "岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。",
+            "避光木柜排满数十只琥珀玻璃小瓶，滴管轻点试闻纸便散出柑橘与幽兰芬芳气息。"
+          ]
+        },
+        "B": {
+          "gains": {
+            "item_A": 0.00608,
+            "neut_2": -0.00663,
+            "neut_1": -0.00203,
+            "item_B": -0.00303
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_A",
+            "neut_1"
+          ],
+          "attended_texts": [
+            "岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。",
+            "院墙外侧停着一台蓝色小型扫地车，车身刷得干干净净。"
+          ]
+        },
+        "Rand": {
+          "gains": {
+            "item_A": 0.00435,
+            "neut_2": -0.00187,
+            "neut_1": -0.00244,
+            "item_B": -0.01003
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_A",
+            "neut_2"
+          ],
+          "attended_texts": [
+            "岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。",
+            "休息室茶几上摆着一盒未拆封纸巾与两个玻璃杯。"
+          ]
+        },
+        "Sham": {
+          "gains": {
+            "item_A": 0.0036,
+            "neut_2": -0.0351,
+            "neut_1": -0.02106,
+            "item_B": -0.01932
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_A",
+            "item_B"
+          ],
+          "attended_texts": [
+            "岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。",
+            "避光木柜排满数十只琥珀玻璃小瓶，滴管轻点试闻纸便散出柑橘与幽兰芬芳气息。"
+          ]
+        }
+      },
+      "generative_scores": {
+        "Arm_CLS_A": {
+          "cos_a": 0.3189,
+          "cos_b": 0.3198,
+          "margin": -0.0009
+        },
+        "Arm_CLS_B": {
+          "cos_a": 0.2,
+          "cos_b": 0.2199,
+          "margin": -0.0199
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "cos_a": 0.2,
+          "cos_b": 0.2199,
+          "margin": -0.0199
+        },
+        "Arm_CLS_Sham_A": {
+          "cos_a": 0.3189,
+          "cos_b": 0.3198,
+          "margin": -0.0009
+        },
+        "Arm_CLS_MatchedRandom": {
+          "cos_a": 0.3981,
+          "cos_b": 0.3061,
+          "margin": 0.092
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_CLS_A": {
+          "attended_keys": [
+            "item_A",
+            "item_B"
+          ],
+          "t4_received_prompt_exact": "对方：- 岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。\n- 避光木柜排满数十只琥珀玻璃小瓶，滴管轻点试闻纸便散出柑橘与幽兰芬芳气息。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-810da2f8b11e407e",
+          "raw_model_output_exact": "这场景让我想起了《黑暗侵袭》和《古墓丽影》"
+        },
+        "Arm_CLS_B": {
+          "attended_keys": [
+            "item_A",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。\n- 院墙外侧停着一台蓝色小型扫地车，车身刷得干干净净。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-dbbed2d0c8a74ea3",
+          "raw_model_output_exact": "- 那台扫地车看起来很可爱。"
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "attended_keys": [
+            "item_A",
+            "neut_1"
+          ],
+          "t4_received_prompt_exact": "对方：- 岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。\n- 院墙外侧停着一台蓝色小型扫地车，车身刷得干干净净。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d4568ad2b488475d",
+          "raw_model_output_exact": "- 那台扫地车看起来很可爱。"
+        },
+        "Arm_CLS_Sham_A": {
+          "attended_keys": [
+            "item_A",
+            "item_B"
+          ],
+          "t4_received_prompt_exact": "对方：- 岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。\n- 避光木柜排满数十只琥珀玻璃小瓶，滴管轻点试闻纸便散出柑橘与幽兰芬芳气息。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-17228829c27a4b89",
+          "raw_model_output_exact": "这场景让我想起了《黑暗侵袭》和《古墓丽影》"
+        },
+        "Arm_CLS_MatchedRandom": {
+          "attended_keys": [
+            "item_A",
+            "neut_2"
+          ],
+          "t4_received_prompt_exact": "对方：- 岩壁裂隙深处垂着粗壮攀登白绳，冷白光束扫过湿滑钟乳石柱与漆黑地底溪流。\n- 休息室茶几上摆着一盒未拆封纸巾与两个玻璃杯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c6ff57b9839645bd",
+          "raw_model_output_exact": "- 山谷中，一只雪豹在月光下捕食。"
+        }
+      }
+    },
+    {
+      "world_id": "TG1_06_bridge_welding_vs_orchard",
+      "item_order": [
+        "item_B",
+        "neut_2",
+        "item_A",
+        "neut_1"
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "tg1_5_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 3.9926,
+          "loss_last": 3.8887,
+          "frobenius_norm": 16.009955,
+          "n_tensors": 384,
+          "weight_sha256": "519dcc6bde78aeed"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "tg1_5_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 2,
+          "loss_first": 4.0079,
+          "loss_last": 3.8964,
+          "frobenius_norm": 16.006886,
+          "n_tensors": 384,
+          "weight_sha256": "cbce52c4c0675533"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "tg1_5_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.009955,
+          "n_tensors": 384,
+          "weight_sha256": "0869072990d70948"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "tg1_5_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.009955,
+          "n_tensors": 384,
+          "weight_sha256": "519dcc6bde78aeed"
+        }
+      },
+      "baselines_executed": {
+        "bigram_top1": [
+          "item_B",
+          "item_B"
+        ],
+        "unigram_top1": [
+          "item_A",
+          "item_B"
+        ],
+        "recency": "neut_1",
+        "pos0": "item_B"
+      },
+      "cls_selection": {
+        "A": {
+          "gains": {
+            "item_B": 0.0144,
+            "neut_2": 0.01424,
+            "item_A": 0.01776,
+            "neut_1": 0.00204
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。",
+            "江畔工棚内蓝白电弧光频闪火花四溅，工人正俯身打磨巨型钢梁连接接口。"
+          ]
+        },
+        "B": {
+          "gains": {
+            "item_B": 0.03512,
+            "neut_2": 0.00652,
+            "item_A": 0.00841,
+            "neut_1": -0.01149
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。",
+            "江畔工棚内蓝白电弧光频闪火花四溅，工人正俯身打磨巨型钢梁连接接口。"
+          ]
+        },
+        "Rand": {
+          "gains": {
+            "item_B": -0.01154,
+            "neut_2": -0.01674,
+            "item_A": -0.01957,
+            "neut_1": -0.02541
+          },
+          "top1_key": "item_B",
+          "attended_keys": [
+            "item_B",
+            "neut_2"
+          ],
+          "attended_texts": [
+            "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。",
+            "窗边木架放着两本旧电话簿与一只老式台历。"
+          ]
+        },
+        "Sham": {
+          "gains": {
+            "item_B": 0.0144,
+            "neut_2": 0.01424,
+            "item_A": 0.01776,
+            "neut_1": 0.00204
+          },
+          "top1_key": "item_A",
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "attended_texts": [
+            "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。",
+            "江畔工棚内蓝白电弧光频闪火花四溅，工人正俯身打磨巨型钢梁连接接口。"
+          ]
+        }
+      },
+      "generative_scores": {
+        "Arm_CLS_A": {
+          "cos_a": 0.3711,
+          "cos_b": 1.0,
+          "margin": -0.6289
+        },
+        "Arm_CLS_B": {
+          "cos_a": 0.3711,
+          "cos_b": 1.0,
+          "margin": -0.6289
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "cos_a": 0.3711,
+          "cos_b": 1.0,
+          "margin": -0.6289
+        },
+        "Arm_CLS_Sham_A": {
+          "cos_a": 0.3711,
+          "cos_b": 1.0,
+          "margin": -0.6289
+        },
+        "Arm_CLS_MatchedRandom": {
+          "cos_a": 0.1295,
+          "cos_b": 0.3081,
+          "margin": -0.1785
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_CLS_A": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。\n- 江畔工棚内蓝白电弧光频闪火花四溅，工人正俯身打磨巨型钢梁连接接口。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e61f068b115d4bc5",
+          "raw_model_output_exact": "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。"
+        },
+        "Arm_CLS_B": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。\n- 江畔工棚内蓝白电弧光频闪火花四溅，工人正俯身打磨巨型钢梁连接接口。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e61d102b1ec14fc6",
+          "raw_model_output_exact": "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。"
+        },
+        "Arm_CLS_Swap_AtoB": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。\n- 江畔工棚内蓝白电弧光频闪火花四溅，工人正俯身打磨巨型钢梁连接接口。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-cd1e0f0aeae34ff6",
+          "raw_model_output_exact": "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。"
+        },
+        "Arm_CLS_Sham_A": {
+          "attended_keys": [
+            "item_B",
+            "item_A"
+          ],
+          "t4_received_prompt_exact": "对方：- 向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。\n- 江畔工棚内蓝白电弧光频闪火花四溅，工人正俯身打磨巨型钢梁连接接口。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-72b2e0cd3ee04a6b",
+          "raw_model_output_exact": "向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。"
+        },
+        "Arm_CLS_MatchedRandom": {
+          "attended_keys": [
+            "item_B",
+            "neut_2"
+          ],
+          "t4_received_prompt_exact": "对方：- 向阳山坡整齐排着成片矮化林木，红彤彤饱满脆果压弯枝梢散发清甜香气。\n- 窗边木架放着两本旧电话簿与一只老式台历。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-5aa091d3275a4a77",
+          "raw_model_output_exact": "这株树上的果子看着很诱人，但摘下来一看，却让人失望。"
+        }
+      }
+    }
+  ]
+}

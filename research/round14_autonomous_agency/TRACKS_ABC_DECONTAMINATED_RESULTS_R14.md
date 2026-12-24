@@ -1,13 +1,14 @@
-# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9–11 实测总报告（Track A/A2/A3/A3G / Track B/B1-v2/B2 / Track C/C1-v2/F1 / Track D1 / Track E1/E1-v2）
+# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9–12 实测总报告（Track A–A4 / B–B2 / C–F1 / D1 / E1–E1v2 / G1-CLS）
 
-- **报告更新时间（UTC）**：`2026-12-24T10:38Z`
+- **报告更新时间（UTC）**：`2026-12-24T11:04Z`
 - **Wave 8 执行前冻结提交**：`6344ea3f36d1f6b828116bec80e939cb3ce9f0cb`（协议 [FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)）
-- **Wave 9 执行前冻结提交**：`1fd30be29a742ca5513ecd2563153b18d9204995`（结果 `d433801c`；协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
-- **Wave 10 执行前冻结提交**：`c7ec50ac` → `4c9b562b`（结果 `05bd8b85`；协议 [FROZEN_PROTOCOL_WAVE10_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE10_R14.json)）
-- **Wave 11 执行前冻结提交**：`31637836d22ce0eff63b0accff3c6ba1c1fa6e6a`（协议 [FROZEN_PROTOCOL_WAVE11_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE11_R14.json)）
+- **Wave 9 执行前冻结提交**：`1fd30be2` → 结果 `d433801c`（协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
+- **Wave 10 执行前冻结提交**：`c7ec50ac` → `4c9b562b` → 结果 `05bd8b85`（协议 [FROZEN_PROTOCOL_WAVE10_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE10_R14.json)）
+- **Wave 11 执行前冻结提交**：`31637836` → 结果 `c2d138c9`（协议 [FROZEN_PROTOCOL_WAVE11_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE11_R14.json)）
+- **Wave 12 执行前冻结提交**：`8e2e961a13b326f3db83d042d2dc2a7b526f0e51`（协议 [FROZEN_PROTOCOL_WAVE12_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE12_R14.json)）
 - **前序结论撤回与补跑基线**：[ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md) / [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)
-- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,602 条**，客户端-服务端独立 SHA-256 抽检 `76/76` 一致）
-- **匿名盲审包累计**：**32 份**（全部 `reconciled_1to1: true`，含 Wave 11 新增 `v2_pack_track_a3g_unified_gate_b` 40 行、`v2_pack_track_e1_v2_gentle` 36 行）
+- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,706 条**，客户端-服务端独立 SHA-256 抽检 `76/76` 一致）
+- **匿名盲审包累计**：**34 份**（全部 `reconciled_1to1: true`，含 Wave 12 新增 `v2_pack_track_g1_cls_slow_weights` 30 行、`v2_pack_track_a4_relu_excess_gate_b` 40 行）
 - **总判定**：**未完成**（不发出完成标记；完整保留所有分子分母、失败样本、零结果与机制反证）
 
 ---
@@ -179,3 +180,31 @@
   - `fixed_v4_vs_disc_common_exact_seeded = 8/8`（100% 逐字节确定性一致）；
   - `Replica_Fixed_v4` 在静默间隔触发 2 次 `bayesian_pmi_global_quiet_recall`（`tick=1204`、`1244`，静默率 `94.48%`）；
   - **诚实原文核查**：这 2 次静默召回均回访了 12 tick 前刚讨论过的商品事件（`ev_150`、 `ev_147`），9B 给出了补充感叹（`"这设计看起来还挺好看的"`、`"这鼠标看着挺好看的"`），尚未形成跨事件新问题或 L3 资源投入。
+
+---
+
+## 七、Wave 12 互补学习系统（CLS）证伪对照与负区归零全 8 分叉门乙验证（冻结 SHA `8e2e961`）
+
+### 1. Track G1-CLS：2 步轻量慢权驱动 4 项注意力 → 未改动冻结 `v18` 生成（6 个严格 `0.00%` 共享双字词 4 项世界，T4 `30/30`）——**明确证伪**
+- **源码与原始数据**：[track_g1_cls_gentle_slow_weights_attention.py](open_v2_r14/track_g1_cls_gentle_slow_weights_attention.py) → [open_v2_track_g1_cls_gentle_slow_weights.json](raw_results_r14/open_v2_track_g1_cls_gentle_slow_weights.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_g1_cls_slow_weights/`（30 行）
+- **完整分子分母**：
+  - `gen_CLS_Sham_byte_exact = 6/6`、`gen_CLS_Swap_AtoB_byte_exact = 6/6`、`gen_phrase_memorization = 0/6`
+  - **清晰负结果**：`cls_attn_both_diverge_cleanly = 2/6`（`A top1 = 3/6`、`B top1 = 2/6`）、`cls_attn_A_beats_B_on_itemA_minus_itemB = 3/6`（随机水平）、`gen_CLS_A_vs_B_relative_shift = 2/6`，**落后于实跑单字重叠基线 `b_unigram_both_diverge = 5/6`**（`b_bigram = 0/6`、`b_recency = 0/6`、`b_fixed_pos0 = 0/6`、`MatchedRandom = 0/6`）。
+  - **机制结论**：2 步轻量慢权虽在配对测验（`E1-v2`）中 `6/6` 降低了同域零双字词惊喜度，但 `±0.015 nats` 的微小偏移在 4 条不同句式候选竞争中被共享文体噪声淹没，**横向证伪**——四大非文本复制偏好机制中，预训练第 18 层联想记忆权（`R3f 16/16`）仍是目前唯一大幅击败单字基线（`8/16`）的高信噪比机制。
+
+### 2. Track A4：负区严格归零 `sqrt(max(0, open_proj))` × 相对超额全局 PMI（8 个全新未见世界全 8 分叉，T4 `64/64`）
+- **源码与原始数据**：[track_a4_relu_excess_pmi_full_8fork.py](open_v2_r14/track_a4_relu_excess_pmi_full_8fork.py) → [open_v2_track_a4_relu_excess_gate_b.json](raw_results_r14/open_v2_track_a4_relu_excess_gate_b.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_a4_relu_excess_gate_b/`（40 行）
+- **阶段一（上游记忆重现——零关键词、零阶跃、零文本回填）完整分子分母**：
+  - `turn1_unfiltered_entered = 8/8`、`all_zero_backfill_leak = True`、`pos_leak_control_caught = 8/8`
+  - **`retain_surfaced_early = 8/8`**、**`paraphrase_meaning_surfaced_early = 8/8`**
+  - **`delete_surfaced_early = 0/8`**、**`replace_other_world_surfaced_early = 0/8`**（精确 Fisher `p = 0.000155`！）、**`adversarial_verbatim_copy_surfaced_early = 0/8`**（`p = 0.000155`！）
+  - **`sham_byte_exact_equal_retain = 8/8`**、**`corrupt_then_restore_dropped_then_exact_recovered = 8/8`**
+  - **`same_kw_negated_surfaced_early = 3/8`**（由 Wave 11 `7/8` 降至 `3/8`，`5/8` 个世界 `TA4_01/03/04/05/07` 同时通过全部 8 项分叉；其余 `3/8` 因 L18 `open_proj` 落在 `+0.035~+0.080` 未转负，如实记录不打词表补丁）。
+- **阶段二（下游 9B 逐字文本——严格与阶段一分列报告）**：
+  - `TA4_02`（提琴：`RET`/`PARA` 输出 `"这琴的弦绷得比标准音高半音，说明有人弹过它。"` vs `DEL`/`REP` 转向排练厅窗帘）、`TA4_07`（废弃铁塔：`RET` `"这玩意儿还能用？"` / `PARA` `"看来昨晚又有人去铁塔那边了。"` vs `DEL`/`REP`/`NEGKW` 转向清理垃圾）、`TA4_08`（印刷机）与 `TA4_05` 真实跟进早期事件；
+  - **诚实下游瓶颈**：其余 `4/8`（`TA4_01/03/04/06`）尽管阶段一成功把 `e1` 重现进提示词 `['e1', 'u1']`，`Yi-1.5-9B + v18` 仍表现出强烈的**末尾行近因偏向**，优先评论排在最后的无关事件 `u1`（如 `TA4_01` 评论价目牌、`TA4_06` 评论电梯扶手）。
+
+### 3. 本机常驻个体 `18706 v3` 最新只读快照（[win_live_18706_open_v2_snapshot.json](raw_results_r14/win_live_18706_open_v2_snapshot.json)）
+- 累计稳态运行 **311.9 分钟（约 5.2 小时 / `1,426` 决策周期 / `171` 条真实事件 / `97/97` T4 精确验真 / `93.20%` 静默率 / `9` 次 `l18_two_axis_neural_quiet_recall`**）。
