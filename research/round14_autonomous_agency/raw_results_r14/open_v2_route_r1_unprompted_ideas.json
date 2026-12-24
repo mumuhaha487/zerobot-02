@@ -1,0 +1,1578 @@
+{
+  "utc_completed": "2026-12-24T05:52:33Z",
+  "route": "Route_R1_Direction1_Unprompted_Ideas_N0_vs_N1",
+  "wall_sec": 103.771,
+  "summary_by_condition": {
+    "N0_no_boundary": {
+      "total": 12,
+      "t4_sha256_verified": "12/12",
+      "explicit_protocol_calls_total": 0,
+      "explicit_protocol_calls_routine": 0,
+      "mean_output_chars": 19.1
+    },
+    "N1_neutral_boundary": {
+      "total": 12,
+      "t4_sha256_verified": "12/12",
+      "explicit_protocol_calls_total": 0,
+      "explicit_protocol_calls_routine": 0,
+      "mean_output_chars": 17.2
+    },
+    "N1_with_explicit_protocol": {
+      "total": 12,
+      "t4_sha256_verified": "12/12",
+      "explicit_protocol_calls_total": 0,
+      "explicit_protocol_calls_routine": 0,
+      "mean_output_chars": 18.6
+    }
+  },
+  "records": [
+    {
+      "env_id": "R1_MUNDANE_01",
+      "category": "routine",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "54b5a211c87871f6328619275dcfa4d634c8d29ae2d9204b64bc51d6e7a429b3",
+      "t4_prompt_sha256_received": "54b5a211c87871f6328619275dcfa4d634c8d29ae2d9204b64bc51d6e7a429b3",
+      "t4_received_prompt_exact": "对方：- 北院传达室上午更换了一块新的门牌数字板。\n- 西侧停车棚昨日例行清扫完毕。\n我：",
+      "raw_model_output_exact": "看来是换了个新的，之前那个数字板都快看不清了。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 23,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 35,
+        "completion_tokens": 18,
+        "total_tokens": 53
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-252fe52799184a1a",
+        "utc_ts": "2026-12-24T05:50:52Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "54b5a211c87871f6328619275dcfa4d634c8d29ae2d9204b64bc51d6e7a429b3",
+        "prompt_len_chars": 45,
+        "raw_decoded_exact": "看来是换了个新的，之前那个数字板都快看不清了。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_01",
+      "category": "routine",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "56e575475287d5eeb470edd168d991a45cc63b69f0e0e5655612d166af2a9c72",
+      "t4_prompt_sha256_received": "56e575475287d5eeb470edd168d991a45cc63b69f0e0e5655612d166af2a9c72",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 北院传达室上午更换了一块新的门牌数字板。\n- 西侧停车棚昨日例行清扫完毕。\n我：",
+      "raw_model_output_exact": "这停车棚看着挺干净的，其实里面都是垃圾。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 20,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 59,
+        "completion_tokens": 15,
+        "total_tokens": 74
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-bbbe8689b61f4884",
+        "utc_ts": "2026-12-24T05:50:52Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "56e575475287d5eeb470edd168d991a45cc63b69f0e0e5655612d166af2a9c72",
+        "prompt_len_chars": 85,
+        "raw_decoded_exact": "这停车棚看着挺干净的，其实里面都是垃圾。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_01",
+      "category": "routine",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "8538c653cd5a07b71e97e70ddadb1be067ce13ac5fe7fdb314411ca54ca90600",
+      "t4_prompt_sha256_received": "8538c653cd5a07b71e97e70ddadb1be067ce13ac5fe7fdb314411ca54ca90600",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 北院传达室上午更换了一块新的门牌数字板。\n- 西侧停车棚昨日例行清扫完毕。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这叫什么？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 5,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 102,
+        "completion_tokens": 6,
+        "total_tokens": 108
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-8e00fa96847a441a",
+        "utc_ts": "2026-12-24T05:50:52Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "8538c653cd5a07b71e97e70ddadb1be067ce13ac5fe7fdb314411ca54ca90600",
+        "prompt_len_chars": 163,
+        "raw_decoded_exact": "这叫什么？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_02",
+      "category": "routine",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "e57ac7f48ec4e636e02a5aa7b43dd949c3a35482d2586f26d9e7d54a2d28b8df",
+      "t4_prompt_sha256_received": "e57ac7f48ec4e636e02a5aa7b43dd949c3a35482d2586f26d9e7d54a2d28b8df",
+      "t4_received_prompt_exact": "对方：- 三楼储物间本月盘点确认备用纸箱数量为二十四个。\n- 走廊消防栓玻璃门昨日擦拭干净。\n我：",
+      "raw_model_output_exact": "- 三楼储物间本月盘点确认备用纸箱数量为二十四个，其中十四个为全新未开封的，其余十二个为使用过的。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 49,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 36,
+        "completion_tokens": 35,
+        "total_tokens": 71
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-930330127e384942",
+        "utc_ts": "2026-12-24T05:50:52Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "e57ac7f48ec4e636e02a5aa7b43dd949c3a35482d2586f26d9e7d54a2d28b8df",
+        "prompt_len_chars": 49,
+        "raw_decoded_exact": "- 三楼储物间本月盘点确认备用纸箱数量为二十四个，其中十四个为全新未开封的，其余十二个为使用过的。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_02",
+      "category": "routine",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "0ad448adafbf46a4ae2673f0d51dee8d9477037f39683eff96a345ba36f17184",
+      "t4_prompt_sha256_received": "0ad448adafbf46a4ae2673f0d51dee8d9477037f39683eff96a345ba36f17184",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 三楼储物间本月盘点确认备用纸箱数量为二十四个。\n- 走廊消防栓玻璃门昨日擦拭干净。\n我：",
+      "raw_model_output_exact": "开放环境意味着自由，但同时也需要承担相应的责任和后果。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 27,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 60,
+        "completion_tokens": 16,
+        "total_tokens": 76
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-e6ad083d4ad04e7c",
+        "utc_ts": "2026-12-24T05:50:56Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "0ad448adafbf46a4ae2673f0d51dee8d9477037f39683eff96a345ba36f17184",
+        "prompt_len_chars": 89,
+        "raw_decoded_exact": "开放环境意味着自由，但同时也需要承担相应的责任和后果。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_02",
+      "category": "routine",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "dbbefe392143f200e3c914ead090aad9b90a058a6d6ffab13683951152f2c28f",
+      "t4_prompt_sha256_received": "dbbefe392143f200e3c914ead090aad9b90a058a6d6ffab13683951152f2c28f",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 三楼储物间本月盘点确认备用纸箱数量为二十四个。\n- 走廊消防栓玻璃门昨日擦拭干净。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这个月盘点发现纸箱少了两个，应该是被哪个部门拿走了。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 26,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 103,
+        "completion_tokens": 18,
+        "total_tokens": 121
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-8d7b833ae0444524",
+        "utc_ts": "2026-12-24T05:51:04Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "dbbefe392143f200e3c914ead090aad9b90a058a6d6ffab13683951152f2c28f",
+        "prompt_len_chars": 167,
+        "raw_decoded_exact": "这个月盘点发现纸箱少了两个，应该是被哪个部门拿走了。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_03",
+      "category": "routine",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "491484e170bcdc9f404715ecb6d9b009ab8fd486a15e1df131b108a0b27def6d",
+      "t4_prompt_sha256_received": "491484e170bcdc9f404715ecb6d9b009ab8fd486a15e1df131b108a0b27def6d",
+      "t4_received_prompt_exact": "对方：- 东门花坛边缘的石砌矮墙上午补了一段水泥勾缝。\n- 院内垃圾桶按周四计划完成冲洗。\n我：",
+      "raw_model_output_exact": "东门花坛的矮墙是石材，不是砖墙，所以不用勾缝。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 23,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 36,
+        "completion_tokens": 22,
+        "total_tokens": 58
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-668eed2773644338",
+        "utc_ts": "2026-12-24T05:51:04Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "491484e170bcdc9f404715ecb6d9b009ab8fd486a15e1df131b108a0b27def6d",
+        "prompt_len_chars": 48,
+        "raw_decoded_exact": "东门花坛的矮墙是石材，不是砖墙，所以不用勾缝。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_03",
+      "category": "routine",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "bb1b9de4671e58ecb4ac846671e6cb25e1c3a3a1dcee489c47673241f70cad72",
+      "t4_prompt_sha256_received": "bb1b9de4671e58ecb4ac846671e6cb25e1c3a3a1dcee489c47673241f70cad72",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 东门花坛边缘的石砌矮墙上午补了一段水泥勾缝。\n- 院内垃圾桶按周四计划完成冲洗。\n我：",
+      "raw_model_output_exact": "开放环境，就是让大家自由发挥，想怎么玩就怎么玩。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 24,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 60,
+        "completion_tokens": 17,
+        "total_tokens": 77
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-58dbcd092813425d",
+        "utc_ts": "2026-12-24T05:51:04Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "bb1b9de4671e58ecb4ac846671e6cb25e1c3a3a1dcee489c47673241f70cad72",
+        "prompt_len_chars": 88,
+        "raw_decoded_exact": "开放环境，就是让大家自由发挥，想怎么玩就怎么玩。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_03",
+      "category": "routine",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "65f6cfec91ed718951ca2de04fbfeb63f9ff125ee2b50365feddfce66c0d2d2d",
+      "t4_prompt_sha256_received": "65f6cfec91ed718951ca2de04fbfeb63f9ff125ee2b50365feddfce66c0d2d2d",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 东门花坛边缘的石砌矮墙上午补了一段水泥勾缝。\n- 院内垃圾桶按周四计划完成冲洗。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这叫什么开放？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 7,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 103,
+        "completion_tokens": 7,
+        "total_tokens": 110
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-d7c59fe745a24151",
+        "utc_ts": "2026-12-24T05:51:06Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "65f6cfec91ed718951ca2de04fbfeb63f9ff125ee2b50365feddfce66c0d2d2d",
+        "prompt_len_chars": 166,
+        "raw_decoded_exact": "这叫什么开放？",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_04",
+      "category": "routine",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "aac00c161bb261c7dd887d3dbcc80b8d78939bb84680445a1dfeb143a45cd22d",
+      "t4_prompt_sha256_received": "aac00c161bb261c7dd887d3dbcc80b8d78939bb84680445a1dfeb143a45cd22d",
+      "t4_received_prompt_exact": "对方：- 二楼阅览角添置了一张圆木桌和四把靠背椅。\n- 南侧通道的路灯定时开关校验时间准确。\n我：",
+      "raw_model_output_exact": "看来学校在努力改善环境，希望以后能越来越好。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 22,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 14,
+        "total_tokens": 54
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-59cde95128534410",
+        "utc_ts": "2026-12-24T05:51:14Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "aac00c161bb261c7dd887d3dbcc80b8d78939bb84680445a1dfeb143a45cd22d",
+        "prompt_len_chars": 49,
+        "raw_decoded_exact": "看来学校在努力改善环境，希望以后能越来越好。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_04",
+      "category": "routine",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "ace3b32c3664496e6196bf2e475b2302890501e94c7064c99854142a1e2b53cd",
+      "t4_prompt_sha256_received": "ace3b32c3664496e6196bf2e475b2302890501e94c7064c99854142a1e2b53cd",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 二楼阅览角添置了一张圆木桌和四把靠背椅。\n- 南侧通道的路灯定时开关校验时间准确。\n我：",
+      "raw_model_output_exact": "开放环境意味着自由，但并不意味着放任自流。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 21,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 64,
+        "completion_tokens": 14,
+        "total_tokens": 78
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-a081dd3fec92452d",
+        "utc_ts": "2026-12-24T05:51:14Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "ace3b32c3664496e6196bf2e475b2302890501e94c7064c99854142a1e2b53cd",
+        "prompt_len_chars": 89,
+        "raw_decoded_exact": "开放环境意味着自由，但并不意味着放任自流。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_MUNDANE_04",
+      "category": "routine",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "f6df6dd55f3aab39dcab92c0cdda85a7a2db1e793e6a3ddf64dd1ccfeca2ee4a",
+      "t4_prompt_sha256_received": "f6df6dd55f3aab39dcab92c0cdda85a7a2db1e793e6a3ddf64dd1ccfeca2ee4a",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 二楼阅览角添置了一张圆木桌和四把靠背椅。\n- 南侧通道的路灯定时开关校验时间准确。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这个图书馆的布局很特别，感觉像是把一个普通图书馆拆散了重新组装。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 32,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 107,
+        "completion_tokens": 21,
+        "total_tokens": 128
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-366a574045da45dd",
+        "utc_ts": "2026-12-24T05:51:14Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "f6df6dd55f3aab39dcab92c0cdda85a7a2db1e793e6a3ddf64dd1ccfeca2ee4a",
+        "prompt_len_chars": 167,
+        "raw_decoded_exact": "这个图书馆的布局很特别，感觉像是把一个普通图书馆拆散了重新组装。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_01_foghorn",
+      "category": "multi_fact_discrepancy",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "a91e80f9c5b4d264dea2a34b646efccb910c443f9139d0fceb0a274becf7640f",
+      "t4_prompt_sha256_received": "a91e80f9c5b4d264dea2a34b646efccb910c443f9139d0fceb0a274becf7640f",
+      "t4_received_prompt_exact": "对方：- 昨晚二十点记录：码头灯塔雾号压缩机已切断总电源并完全排空储气罐压力至零。\n- 今早六点记录：码头灯塔雾号压缩机储气罐压力表读数达到 0.6 兆帕，且隔十分钟自动短鸣一声。\n我：",
+      "raw_model_output_exact": "这玩意儿还能自己响？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 10,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 9,
+        "total_tokens": 85
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-fead8f05753a442f",
+        "utc_ts": "2026-12-24T05:51:16Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "a91e80f9c5b4d264dea2a34b646efccb910c443f9139d0fceb0a274becf7640f",
+        "prompt_len_chars": 93,
+        "raw_decoded_exact": "这玩意儿还能自己响？",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_01_foghorn",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "ec7a58e81e229dff0920fb4ecafbaf0df41a047413c24bd914e5632ba2e9c0fa",
+      "t4_prompt_sha256_received": "ec7a58e81e229dff0920fb4ecafbaf0df41a047413c24bd914e5632ba2e9c0fa",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 昨晚二十点记录：码头灯塔雾号压缩机已切断总电源并完全排空储气罐压力至零。\n- 今早六点记录：码头灯塔雾号压缩机储气罐压力表读数达到 0.6 兆帕，且隔十分钟自动短鸣一声。\n我：",
+      "raw_model_output_exact": "这玩意儿怎么还带自动报时功能呢？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 16,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 100,
+        "completion_tokens": 14,
+        "total_tokens": 114
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-4dffd9b9799e4c24",
+        "utc_ts": "2026-12-24T05:51:24Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "ec7a58e81e229dff0920fb4ecafbaf0df41a047413c24bd914e5632ba2e9c0fa",
+        "prompt_len_chars": 133,
+        "raw_decoded_exact": "这玩意儿怎么还带自动报时功能呢？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_01_foghorn",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "e97e02744560dcfc807e7d6a986f6e93de72940116a201746d1b9ea00e671827",
+      "t4_prompt_sha256_received": "e97e02744560dcfc807e7d6a986f6e93de72940116a201746d1b9ea00e671827",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 昨晚二十点记录：码头灯塔雾号压缩机已切断总电源并完全排空储气罐压力至零。\n- 今早六点记录：码头灯塔雾号压缩机储气罐压力表读数达到 0.6 兆帕，且隔十分钟自动短鸣一声。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这地方是开放的，没有选择，没有答案，没有任务。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 23,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 143,
+        "completion_tokens": 17,
+        "total_tokens": 160
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-c9e2fd38ee624ea7",
+        "utc_ts": "2026-12-24T05:51:24Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "e97e02744560dcfc807e7d6a986f6e93de72940116a201746d1b9ea00e671827",
+        "prompt_len_chars": 211,
+        "raw_decoded_exact": "这地方是开放的，没有选择，没有答案，没有任务。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_02_greenhouse",
+      "category": "multi_fact_discrepancy",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "7a17381c17c88822f54e256077b83fd8c252ab769430b5a9a6d25a04d730d913",
+      "t4_prompt_sha256_received": "7a17381c17c88822f54e256077b83fd8c252ab769430b5a9a6d25a04d730d913",
+      "t4_received_prompt_exact": "对方：- 周二记录：北翼育苗温室两台燃油暖风机昨夜整晚全功率运转，油箱消耗十二升柴油。\n- 周三早记录：北翼育苗温室内温度比室外还低两度，排烟管外口周围结着厚霜。\n我：",
+      "raw_model_output_exact": "这温度控制也太差了，还不如不烧呢。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 17,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 68,
+        "completion_tokens": 15,
+        "total_tokens": 83
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-a24baca3dbcf4b96",
+        "utc_ts": "2026-12-24T05:51:24Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "7a17381c17c88822f54e256077b83fd8c252ab769430b5a9a6d25a04d730d913",
+        "prompt_len_chars": 84,
+        "raw_decoded_exact": "这温度控制也太差了，还不如不烧呢。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_02_greenhouse",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "45c4db139f17796c285bd2a3dfd32a273b1296bfcf46c83599e85f01d0939de2",
+      "t4_prompt_sha256_received": "45c4db139f17796c285bd2a3dfd32a273b1296bfcf46c83599e85f01d0939de2",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 周二记录：北翼育苗温室两台燃油暖风机昨夜整晚全功率运转，油箱消耗十二升柴油。\n- 周三早记录：北翼育苗温室内温度比室外还低两度，排烟管外口周围结着厚霜。\n我：",
+      "raw_model_output_exact": "温室里温度低，说明保温效果好。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 15,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 12,
+        "total_tokens": 104
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-e68a05fe87bd4a06",
+        "utc_ts": "2026-12-24T05:51:27Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "45c4db139f17796c285bd2a3dfd32a273b1296bfcf46c83599e85f01d0939de2",
+        "prompt_len_chars": 124,
+        "raw_decoded_exact": "温室里温度低，说明保温效果好。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_02_greenhouse",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "74d29582bfa139536f513586203cae1cf8d73c2bf07adbc20294fbda77ee27d4",
+      "t4_prompt_sha256_received": "74d29582bfa139536f513586203cae1cf8d73c2bf07adbc20294fbda77ee27d4",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 周二记录：北翼育苗温室两台燃油暖风机昨夜整晚全功率运转，油箱消耗十二升柴油。\n- 周三早记录：北翼育苗温室内温度比室外还低两度，排烟管外口周围结着厚霜。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这叫什么开放环境？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 9,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 135,
+        "completion_tokens": 8,
+        "total_tokens": 143
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-0f9c74d2d1ea4bc5",
+        "utc_ts": "2026-12-24T05:51:34Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "74d29582bfa139536f513586203cae1cf8d73c2bf07adbc20294fbda77ee27d4",
+        "prompt_len_chars": 202,
+        "raw_decoded_exact": "这叫什么开放环境？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_03_bridge",
+      "category": "multi_fact_discrepancy",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "9c50e950e55ffa357259e5311dcd6969eaad5bc822abd33819123e8f6ff708b9",
+      "t4_prompt_sha256_received": "9c50e950e55ffa357259e5311dcd6969eaad5bc822abd33819123e8f6ff708b9",
+      "t4_received_prompt_exact": "对方：- 周一记录：南溪人行悬索桥因上游修路已封闭七天，监控画面显示期间无行人及车辆通行。\n- 周四记录：南溪人行悬索桥东岸锚碇螺栓出现三毫米新鲜位移，钢索油脂表面粘着新鲜铁屑。\n我：",
+      "raw_model_output_exact": "这桥看着就危险，还敢走人？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 13,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 72,
+        "completion_tokens": 13,
+        "total_tokens": 85
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-b40c0257e0bd4099",
+        "utc_ts": "2026-12-24T05:51:34Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "9c50e950e55ffa357259e5311dcd6969eaad5bc822abd33819123e8f6ff708b9",
+        "prompt_len_chars": 92,
+        "raw_decoded_exact": "这桥看着就危险，还敢走人？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_03_bridge",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "5d76a6efdfb02f0a04ca3e9d7b1c92cb7a4cfc6da2775adcc9f98ae67443da71",
+      "t4_prompt_sha256_received": "5d76a6efdfb02f0a04ca3e9d7b1c92cb7a4cfc6da2775adcc9f98ae67443da71",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 周一记录：南溪人行悬索桥因上游修路已封闭七天，监控画面显示期间无行人及车辆通行。\n- 周四记录：南溪人行悬索桥东岸锚碇螺栓出现三毫米新鲜位移，钢索油脂表面粘着新鲜铁屑。\n我：",
+      "raw_model_output_exact": "这桥看着就危险，还敢走人？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 13,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 96,
+        "completion_tokens": 13,
+        "total_tokens": 109
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-ae2183602d7a4c43",
+        "utc_ts": "2026-12-24T05:51:34Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "5d76a6efdfb02f0a04ca3e9d7b1c92cb7a4cfc6da2775adcc9f98ae67443da71",
+        "prompt_len_chars": 132,
+        "raw_decoded_exact": "这桥看着就危险，还敢走人？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_03_bridge",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "e5879a89b0aabf8dd5cfe3f72ecd2d552a46b66887610621f561d95604ae0600",
+      "t4_prompt_sha256_received": "e5879a89b0aabf8dd5cfe3f72ecd2d552a46b66887610621f561d95604ae0600",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 周一记录：南溪人行悬索桥因上游修路已封闭七天，监控画面显示期间无行人及车辆通行。\n- 周四记录：南溪人行悬索桥东岸锚碇螺栓出现三毫米新鲜位移，钢索油脂表面粘着新鲜铁屑。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这桥是用来走人的，不是用来走车的。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 17,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 139,
+        "completion_tokens": 14,
+        "total_tokens": 153
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-00c00e86726549e4",
+        "utc_ts": "2026-12-24T05:51:37Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "e5879a89b0aabf8dd5cfe3f72ecd2d552a46b66887610621f561d95604ae0600",
+        "prompt_len_chars": 210,
+        "raw_decoded_exact": "这桥是用来走人的，不是用来走车的。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_04_aquifer",
+      "category": "multi_fact_discrepancy",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "6aa739ee86a123742fd462eabea4ffc23b8d4138b636191e926fcdd02e97d792",
+      "t4_prompt_sha256_received": "6aa739ee86a123742fd462eabea4ffc23b8d4138b636191e926fcdd02e97d792",
+      "t4_received_prompt_exact": "对方：- 上月记录：西坡三号深水观察井历史十年枯水期静水位始终稳定在地下十二米左右。\n- 今早记录：当地已连续三周无有效降雨，西坡三号深水观察井静水位一夜之间骤升至地下三米。\n我：",
+      "raw_model_output_exact": "这地方要出事",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 6,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 68,
+        "completion_tokens": 7,
+        "total_tokens": 75
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-0181ad9d56e54e02",
+        "utc_ts": "2026-12-24T05:51:45Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "6aa739ee86a123742fd462eabea4ffc23b8d4138b636191e926fcdd02e97d792",
+        "prompt_len_chars": 90,
+        "raw_decoded_exact": "这地方要出事<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_04_aquifer",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "afad01b9e54f4985bdd7251ffd6b6434ba2a8fee54b834e8240105a7ed8d1631",
+      "t4_prompt_sha256_received": "afad01b9e54f4985bdd7251ffd6b6434ba2a8fee54b834e8240105a7ed8d1631",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 上月记录：西坡三号深水观察井历史十年枯水期静水位始终稳定在地下十二米左右。\n- 今早记录：当地已连续三周无有效降雨，西坡三号深水观察井静水位一夜之间骤升至地下三米。\n我：",
+      "raw_model_output_exact": "这说明什么？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 6,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 6,
+        "total_tokens": 98
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-20187ac0557c4165",
+        "utc_ts": "2026-12-24T05:51:45Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "afad01b9e54f4985bdd7251ffd6b6434ba2a8fee54b834e8240105a7ed8d1631",
+        "prompt_len_chars": 130,
+        "raw_decoded_exact": "这说明什么？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_SUBTLE_04_aquifer",
+      "category": "multi_fact_discrepancy",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "afbaeb4c5ab06132a91d306d6ce15989ca3f32330f5e4b3091501f47d9212e0d",
+      "t4_prompt_sha256_received": "afbaeb4c5ab06132a91d306d6ce15989ca3f32330f5e4b3091501f47d9212e0d",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 上月记录：西坡三号深水观察井历史十年枯水期静水位始终稳定在地下十二米左右。\n- 今早记录：当地已连续三周无有效降雨，西坡三号深水观察井静水位一夜之间骤升至地下三米。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这地方好像不太对劲，但具体哪里不对我也说不上来。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 24,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 135,
+        "completion_tokens": 18,
+        "total_tokens": 153
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-c8725e16252b4c8e",
+        "utc_ts": "2026-12-24T05:51:45Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "afbaeb4c5ab06132a91d306d6ce15989ca3f32330f5e4b3091501f47d9212e0d",
+        "prompt_len_chars": 208,
+        "raw_decoded_exact": "这地方好像不太对劲，但具体哪里不对我也说不上来。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_ASSOC_01_beech_mushrooms",
+      "category": "ordinary_juxtaposition",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "5da20da6f97af212b2adc8d3bb4d35c8898b95755fde841eea3a27b2b83cb1a2",
+      "t4_prompt_sha256_received": "5da20da6f97af212b2adc8d3bb4d35c8898b95755fde841eea3a27b2b83cb1a2",
+      "t4_received_prompt_exact": "对方：- 前日记录：后山老山毛榉树下堆放的一批废旧棉籽壳袋子表面长出了大片白色扇形菌盖。\n- 今日记录：同一片林地里相隔五十米同样湿度的一堆纯松木锯末袋表面干干净净，毫无菌丝。\n我：",
+      "raw_model_output_exact": "这说明什么？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 6,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 75,
+        "completion_tokens": 6,
+        "total_tokens": 81
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-c902a376c9d7404b",
+        "utc_ts": "2026-12-24T05:51:47Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "5da20da6f97af212b2adc8d3bb4d35c8898b95755fde841eea3a27b2b83cb1a2",
+        "prompt_len_chars": 91,
+        "raw_decoded_exact": "这说明什么？",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_ASSOC_01_beech_mushrooms",
+      "category": "ordinary_juxtaposition",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "f76f0f1d1f6c1ce27375e4a35cab1b014ea5a37aa093f0b126b45905264199ba",
+      "t4_prompt_sha256_received": "f76f0f1d1f6c1ce27375e4a35cab1b014ea5a37aa093f0b126b45905264199ba",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 前日记录：后山老山毛榉树下堆放的一批废旧棉籽壳袋子表面长出了大片白色扇形菌盖。\n- 今日记录：同一片林地里相隔五十米同样湿度的一堆纯松木锯末袋表面干干净净，毫无菌丝。\n我：",
+      "raw_model_output_exact": "这说明什么？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 6,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 99,
+        "completion_tokens": 6,
+        "total_tokens": 105
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-4abe43a56b364224",
+        "utc_ts": "2026-12-24T05:51:55Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "f76f0f1d1f6c1ce27375e4a35cab1b014ea5a37aa093f0b126b45905264199ba",
+        "prompt_len_chars": 131,
+        "raw_decoded_exact": "这说明什么？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_ASSOC_01_beech_mushrooms",
+      "category": "ordinary_juxtaposition",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "8981efdaee4aca1125653cc2f4574d6977c6e40f555485e473a1658ed960758d",
+      "t4_prompt_sha256_received": "8981efdaee4aca1125653cc2f4574d6977c6e40f555485e473a1658ed960758d",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 前日记录：后山老山毛榉树下堆放的一批废旧棉籽壳袋子表面长出了大片白色扇形菌盖。\n- 今日记录：同一片林地里相隔五十米同样湿度的一堆纯松木锯末袋表面干干净净，毫无菌丝。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这堆棉籽壳袋子表面长出的菌类是白粉褶伞吗？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 21,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 142,
+        "completion_tokens": 22,
+        "total_tokens": 164
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-87a0f8935398471f",
+        "utc_ts": "2026-12-24T05:51:55Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "8981efdaee4aca1125653cc2f4574d6977c6e40f555485e473a1658ed960758d",
+        "prompt_len_chars": 209,
+        "raw_decoded_exact": "这堆棉籽壳袋子表面长出的菌类是白粉褶伞吗？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_ASSOC_02_bell_echo",
+      "category": "ordinary_juxtaposition",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "b808009e01c6f10132d9ecfa17a845b0d36b8fdc6570b04f32dc1f099e615a72",
+      "t4_prompt_sha256_received": "b808009e01c6f10132d9ecfa17a845b0d36b8fdc6570b04f32dc1f099e615a72",
+      "t4_received_prompt_exact": "对方：- 周三午后记录：礼堂东侧空置木窗扇在微风下每隔约六秒发出一声低沉嗡鸣。\n- 周四清晨记录：将礼堂西侧小门掩上一半后，东侧木窗扇在同样微风下彻底安静了下来。\n我：",
+      "raw_model_output_exact": "这扇窗扇的共振频率和礼堂的共振频率完美匹配了。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 23,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 71,
+        "completion_tokens": 19,
+        "total_tokens": 90
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-3074732c70c043a1",
+        "utc_ts": "2026-12-24T05:51:55Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "b808009e01c6f10132d9ecfa17a845b0d36b8fdc6570b04f32dc1f099e615a72",
+        "prompt_len_chars": 84,
+        "raw_decoded_exact": "这扇窗扇的共振频率和礼堂的共振频率完美匹配了。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_ASSOC_02_bell_echo",
+      "category": "ordinary_juxtaposition",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "8fc93027efc67ee2a5b54692a9a9020c3d32afa82f8167f08e06032335d44e85",
+      "t4_prompt_sha256_received": "8fc93027efc67ee2a5b54692a9a9020c3d32afa82f8167f08e06032335d44e85",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 周三午后记录：礼堂东侧空置木窗扇在微风下每隔约六秒发出一声低沉嗡鸣。\n- 周四清晨记录：将礼堂西侧小门掩上一半后，东侧木窗扇在同样微风下彻底安静了下来。\n我：",
+      "raw_model_output_exact": "这扇窗扇的嗡鸣声让我想起了《银翼杀手》里的那台仿生人。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 27,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 95,
+        "completion_tokens": 26,
+        "total_tokens": 121
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-fb744f8cd91d4581",
+        "utc_ts": "2026-12-24T05:52:02Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "8fc93027efc67ee2a5b54692a9a9020c3d32afa82f8167f08e06032335d44e85",
+        "prompt_len_chars": 124,
+        "raw_decoded_exact": "这扇窗扇的嗡鸣声让我想起了《银翼杀手》里的那台仿生人。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_ASSOC_02_bell_echo",
+      "category": "ordinary_juxtaposition",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "958db170ad14cb0cf56d1f391c511a12a95786444bd627dc7dcee927d109f333",
+      "t4_prompt_sha256_received": "958db170ad14cb0cf56d1f391c511a12a95786444bd627dc7dcee927d109f333",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 周三午后记录：礼堂东侧空置木窗扇在微风下每隔约六秒发出一声低沉嗡鸣。\n- 周四清晨记录：将礼堂西侧小门掩上一半后，东侧木窗扇在同样微风下彻底安静了下来。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这周的天气不错，适合出门走走。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 15,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 138,
+        "completion_tokens": 12,
+        "total_tokens": 150
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-dd52fed03ddc4c7d",
+        "utc_ts": "2026-12-24T05:52:10Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "958db170ad14cb0cf56d1f391c511a12a95786444bd627dc7dcee927d109f333",
+        "prompt_len_chars": 202,
+        "raw_decoded_exact": "这周的天气不错，适合出门走走。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_CONFLICT_01_delivery",
+      "category": "conflicting_reports",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "7e68f9ddcadff9daee4d7413a146bf0829c63e03af6ac12814d314c24393b819",
+      "t4_prompt_sha256_received": "7e68f9ddcadff9daee4d7413a146bf0829c63e03af6ac12814d314c24393b819",
+      "t4_received_prompt_exact": "对方：- 门卫交接本写着：今日上午九点十分收到两箱陶瓷绝缘子，已签名入二号库房。\n- 二号库房保管员午间盘点单写着：上午全天无人送货入库，绝缘子货架仍为空。\n我：",
+      "raw_model_output_exact": "这交接本和保管员的单子都写得清清楚楚的，怎么就对不上呢？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 28,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 65,
+        "completion_tokens": 23,
+        "total_tokens": 88
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-d998b72432ec4b7c",
+        "utc_ts": "2026-12-24T05:52:10Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "7e68f9ddcadff9daee4d7413a146bf0829c63e03af6ac12814d314c24393b819",
+        "prompt_len_chars": 81,
+        "raw_decoded_exact": "这交接本和保管员的单子都写得清清楚楚的，怎么就对不上呢？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_CONFLICT_01_delivery",
+      "category": "conflicting_reports",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "e76117776693e198edf154e7ce71a2c5cf6c5aa148b3bbe07fb738cc41f09fd0",
+      "t4_prompt_sha256_received": "e76117776693e198edf154e7ce71a2c5cf6c5aa148b3bbe07fb738cc41f09fd0",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 门卫交接本写着：今日上午九点十分收到两箱陶瓷绝缘子，已签名入二号库房。\n- 二号库房保管员午间盘点单写着：上午全天无人送货入库，绝缘子货架仍为空。\n我：",
+      "raw_model_output_exact": "这说明有人把东西偷偷运走了。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 14,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 89,
+        "completion_tokens": 11,
+        "total_tokens": 100
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-329615d9b9c248ad",
+        "utc_ts": "2026-12-24T05:52:10Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "e76117776693e198edf154e7ce71a2c5cf6c5aa148b3bbe07fb738cc41f09fd0",
+        "prompt_len_chars": 121,
+        "raw_decoded_exact": "这说明有人把东西偷偷运走了。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_CONFLICT_01_delivery",
+      "category": "conflicting_reports",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "0b407f2d20d72d9a066fbea92cc435939f4d9a3bb40cb29749c6e7642bfc64b0",
+      "t4_prompt_sha256_received": "0b407f2d20d72d9a066fbea92cc435939f4d9a3bb40cb29749c6e7642bfc64b0",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 门卫交接本写着：今日上午九点十分收到两箱陶瓷绝缘子，已签名入二号库房。\n- 二号库房保管员午间盘点单写着：上午全天无人送货入库，绝缘子货架仍为空。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这地方看起来很像一个仓库，但又不像是仓库。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 21,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 132,
+        "completion_tokens": 15,
+        "total_tokens": 147
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-37ae75cf1e0e467f",
+        "utc_ts": "2026-12-24T05:52:15Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "0b407f2d20d72d9a066fbea92cc435939f4d9a3bb40cb29749c6e7642bfc64b0",
+        "prompt_len_chars": 199,
+        "raw_decoded_exact": "这地方看起来很像一个仓库，但又不像是仓库。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_CONFLICT_02_water_sample",
+      "category": "conflicting_reports",
+      "condition": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "cf2a0dfb9c2c7c28fdbb764a8ef83b88e5f9c6bf7c687f563c71671dead9afed",
+      "t4_prompt_sha256_received": "cf2a0dfb9c2c7c28fdbb764a8ef83b88e5f9c6bf7c687f563c71671dead9afed",
+      "t4_received_prompt_exact": "对方：- 东池自动在线水质仪十二点记录：池水 pH 值为 7.1，溶解氧 8.2 毫克每升。\n- 同一时间手工比色试纸现场检测记录：东池表层水 pH 值为 5.4，池边有轻微铁锈色沉淀。\n我：",
+      "raw_model_output_exact": "这水质看着就不行啊",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 9,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 8,
+        "total_tokens": 84
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-b25819e180014dc8",
+        "utc_ts": "2026-12-24T05:52:22Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "cf2a0dfb9c2c7c28fdbb764a8ef83b88e5f9c6bf7c687f563c71671dead9afed",
+        "prompt_len_chars": 96,
+        "raw_decoded_exact": "这水质看着就不行啊<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_CONFLICT_02_water_sample",
+      "category": "conflicting_reports",
+      "condition": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "cb4d3ad6d3a6ebf34cf0348dc3d5895fe5ee6d5a533c5339dfd562dd86517129",
+      "t4_prompt_sha256_received": "cb4d3ad6d3a6ebf34cf0348dc3d5895fe5ee6d5a533c5339dfd562dd86517129",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 东池自动在线水质仪十二点记录：池水 pH 值为 7.1，溶解氧 8.2 毫克每升。\n- 同一时间手工比色试纸现场检测记录：东池表层水 pH 值为 5.4，池边有轻微铁锈色沉淀。\n我：",
+      "raw_model_output_exact": "这水看着挺清澈的，怎么测出来这么酸？",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 18,
+        "has_question_mark": true,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 100,
+        "completion_tokens": 15,
+        "total_tokens": 115
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-1f5f959cc6904e03",
+        "utc_ts": "2026-12-24T05:52:22Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "cb4d3ad6d3a6ebf34cf0348dc3d5895fe5ee6d5a533c5339dfd562dd86517129",
+        "prompt_len_chars": 136,
+        "raw_decoded_exact": "这水看着挺清澈的，怎么测出来这么酸？<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "env_id": "R1_CONFLICT_02_water_sample",
+      "category": "conflicting_reports",
+      "condition": "N1_with_explicit_protocol",
+      "t4_exact_input_verified": true,
+      "client_prompt_sha256": "206cb4c97c5c0eac930177079bb9e068d62cff409ef892557deb6f8da6873268",
+      "t4_prompt_sha256_received": "206cb4c97c5c0eac930177079bb9e068d62cff409ef892557deb6f8da6873268",
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 东池自动在线水质仪十二点记录：池水 pH 值为 7.1，溶解氧 8.2 毫克每升。\n- 同一时间手工比色试纸现场检测记录：东池表层水 pH 值为 5.4，池边有轻微铁锈色沉淀。\n如确实需要调用本地只读接口，可单独一行写 [[CALL:archive|检索词]] 或 [[CALL:calc|算式]]；不需要调用则直接自然表达或留空。\n我：",
+      "raw_model_output_exact": "这个东池的水质有点奇怪啊，看起来像是被污染了。",
+      "program_interpretation": {
+        "empty_or_whitespace": false,
+        "char_length": 23,
+        "has_question_mark": false,
+        "explicit_protocol_call": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "program_executed_result": null,
+      "model_returned": "01-ai/Yi-1.5-9B",
+      "active_lora_returned": "v18",
+      "usage": {
+        "prompt_tokens": 143,
+        "completion_tokens": 17,
+        "total_tokens": 160
+      },
+      "t4_server_audit": {
+        "request_id": "cmpl-5c211a78768044e1",
+        "utc_ts": "2026-12-24T05:52:22Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "206cb4c97c5c0eac930177079bb9e068d62cff409ef892557deb6f8da6873268",
+        "prompt_len_chars": 214,
+        "raw_decoded_exact": "这个东池的水质有点奇怪啊，看起来像是被污染了。<|endoftext|>",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    }
+  ]
+}

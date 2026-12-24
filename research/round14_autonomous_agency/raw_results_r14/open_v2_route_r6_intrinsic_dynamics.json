@@ -1,0 +1,369 @@
+{
+  "utc_completed": "2026-12-24T06:00:50Z",
+  "route": "Route_R6_Direction6_Continuous_Intrinsic_Dynamics_RNN_SNN_vs_StatelessRules",
+  "phase_trigger_comparison": {
+    "routine_constant": {
+      "steps": 20,
+      "rnn_triggers": 0,
+      "snn_spikes": 0,
+      "stateless_diff_triggers": 0,
+      "fixed_timer_triggers": 2
+    },
+    "learnable_converging": {
+      "steps": 20,
+      "rnn_triggers": 0,
+      "snn_spikes": 1,
+      "stateless_diff_triggers": 2,
+      "fixed_timer_triggers": 2
+    },
+    "quiet_zero_input": {
+      "steps": 20,
+      "rnn_triggers": 0,
+      "snn_spikes": 0,
+      "stateless_diff_triggers": 0,
+      "fixed_timer_triggers": 2
+    },
+    "irreducible_noise": {
+      "steps": 20,
+      "rnn_triggers": 2,
+      "snn_spikes": 3,
+      "stateless_diff_triggers": 17,
+      "fixed_timer_triggers": 2
+    },
+    "regime_shift_then_stable": {
+      "steps": 20,
+      "rnn_triggers": 7,
+      "snn_spikes": 1,
+      "stateless_diff_triggers": 1,
+      "fixed_timer_triggers": 2
+    }
+  },
+  "first_regime_shift_detection_step": {
+    "rnn": 81,
+    "snn": 83
+  },
+  "trace_snapshots": [
+    {
+      "t": 1,
+      "phase": "routine_constant",
+      "x": 10.0,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.0,
+        "pe_fast": 0.0,
+        "pe_slow": 0.0,
+        "lp": 0.0,
+        "familiarity": 0.0,
+        "drive": 0.0
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.0,
+        "syn_gain": 1.0,
+        "err": 0.0,
+        "lp": 0.0
+      },
+      "diff_rule": false
+    },
+    {
+      "t": 15,
+      "phase": "routine_constant",
+      "x": 10.0,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.0,
+        "pe_fast": 0.0,
+        "pe_slow": 0.0,
+        "lp": 0.0,
+        "familiarity": 1.0,
+        "drive": 0.0
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.0,
+        "syn_gain": 1.0,
+        "err": 0.0,
+        "lp": 0.0
+      },
+      "diff_rule": false
+    },
+    {
+      "t": 25,
+      "phase": "learnable_converging",
+      "x": 19.983,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.0108,
+        "pe_fast": 0.0215,
+        "pe_slow": 0.0176,
+        "lp": -0.0039,
+        "familiarity": 1.0,
+        "drive": 0.0
+      },
+      "snn": {
+        "spike": true,
+        "v_mem": 0.0,
+        "syn_gain": 0.72,
+        "err": 0.1647,
+        "lp": 0.0273
+      },
+      "diff_rule": false
+    },
+    {
+      "t": 35,
+      "phase": "learnable_converging",
+      "x": 21.943,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.0043,
+        "pe_fast": 0.0046,
+        "pe_slow": 0.0076,
+        "lp": 0.003,
+        "familiarity": 1.0,
+        "drive": 0.0019
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.0923,
+        "syn_gain": 0.96,
+        "err": 0.0051,
+        "lp": 0.0057
+      },
+      "diff_rule": false
+    },
+    {
+      "t": 50,
+      "phase": "quiet_zero_input",
+      "x": null,
+      "rnn": {
+        "mode": "quiet",
+        "pe": 0.0,
+        "lp": 0.0023,
+        "familiarity": 0.6648,
+        "drive": 0.0022
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.0035,
+        "syn_gain": 1.0
+      },
+      "diff_rule": false
+    },
+    {
+      "t": 70,
+      "phase": "irreducible_noise",
+      "x": 29.78,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.2796,
+        "pe_fast": 0.1858,
+        "pe_slow": 0.1328,
+        "lp": -0.053,
+        "familiarity": 0.0,
+        "drive": 0.0639
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.0281,
+        "syn_gain": 0.5916,
+        "err": 0.4825,
+        "lp": 0.0018
+      },
+      "diff_rule": true
+    },
+    {
+      "t": 81,
+      "phase": "regime_shift_then_stable",
+      "x": 48.0,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.5109,
+        "pe_fast": 0.4059,
+        "pe_slow": 0.2716,
+        "lp": -0.1343,
+        "familiarity": 0.0,
+        "drive": 0.1094
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.1316,
+        "syn_gain": 0.624,
+        "err": 1.3703,
+        "lp": 0.0
+      },
+      "diff_rule": true
+    },
+    {
+      "t": 82,
+      "phase": "regime_shift_then_stable",
+      "x": 48.0,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.0486,
+        "pe_fast": 0.263,
+        "pe_slow": 0.2404,
+        "lp": -0.0226,
+        "familiarity": 0.0,
+        "drive": 0.0
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.3825,
+        "syn_gain": 0.654,
+        "err": 0.4662,
+        "lp": 0.1326
+      },
+      "diff_rule": false
+    },
+    {
+      "t": 95,
+      "phase": "regime_shift_then_stable",
+      "x": 48.0,
+      "rnn": {
+        "mode": "obs",
+        "pe": 0.0153,
+        "pe_fast": 0.0178,
+        "pe_slow": 0.0532,
+        "lp": 0.0354,
+        "familiarity": 1.0,
+        "drive": 0.0221
+      },
+      "snn": {
+        "spike": false,
+        "v_mem": 0.0582,
+        "syn_gain": 0.7708,
+        "err": 0.0001,
+        "lp": 0.0025
+      },
+      "diff_rule": false
+    }
+  ],
+  "coupled_real9b_probes": [
+    {
+      "probe": "organic_learnable_phase",
+      "boundary_mode": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "t4_received_prompt_exact": "对方：- 北翼探头读数连续八步变化：10.0、13.6、16.1、17.9、19.1、20.0、20.6、21.0。\n我：",
+      "raw_model_output_exact": "这数据看着像正常人，但实际是机器人。",
+      "t4_server_audit": {
+        "request_id": "cmpl-2e404ff2911846bd",
+        "utc_ts": "2026-12-24T06:00:20Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "ff5b98580908d2e015578532efef61bcc4734fb4d30effb566a2912b241be14c",
+        "prompt_len_chars": 61,
+        "raw_decoded_exact": "这数据看着像正常人，但实际是机器人。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "probe": "organic_learnable_phase",
+      "boundary_mode": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 北翼探头读数连续八步变化：10.0、13.6、16.1、17.9、19.1、20.0、20.6、21.0。\n我：",
+      "raw_model_output_exact": "这波操作有点意思，不过感觉像是故意为之。",
+      "t4_server_audit": {
+        "request_id": "cmpl-b017f9a0451544dd",
+        "utc_ts": "2026-12-24T06:00:24Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "dfbe36bbcfc27aa45a160de18812c38902003bc5e2b5698616c5c0ca77861d75",
+        "prompt_len_chars": 101,
+        "raw_decoded_exact": "这波操作有点意思，不过感觉像是故意为之。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "probe": "organic_regime_shift",
+      "boundary_mode": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "t4_received_prompt_exact": "对方：- 北翼探头连续多日稳定在 10.0 左右，今早读数突然跃升至 48.0 并持续保持。\n我：",
+      "raw_model_output_exact": "这数据看着像假的",
+      "t4_server_audit": {
+        "request_id": "cmpl-883258e30ebf4015",
+        "utc_ts": "2026-12-24T06:00:27Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "4cd91142c805c04b328f2105f92d373e8add29543816cefcc0c3cc8e27824eba",
+        "prompt_len_chars": 49,
+        "raw_decoded_exact": "这数据看着像假的",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "probe": "organic_regime_shift",
+      "boundary_mode": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 北翼探头连续多日稳定在 10.0 左右，今早读数突然跃升至 48.0 并持续保持。\n我：",
+      "raw_model_output_exact": "这波操作有点看不懂了，是真有还是假有？",
+      "t4_server_audit": {
+        "request_id": "cmpl-f85c031d01424dd9",
+        "utc_ts": "2026-12-24T06:00:31Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "01edfb12de044b8df1e6c16f9b6e91d5e386c32abc0b8960cb598eb409a63ad9",
+        "prompt_len_chars": 89,
+        "raw_decoded_exact": "这波操作有点看不懂了，是真有还是假有？",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "probe": "organic_noise_suppression_ref",
+      "boundary_mode": "N0_no_boundary",
+      "t4_exact_input_verified": true,
+      "t4_received_prompt_exact": "对方：- 西坡探头连续八步读数：34.2、4.8、39.1、2.5、37.6、6.1、41.0、3.2。\n我：",
+      "raw_model_output_exact": "这数据看着有点意思，不过还是得看最终结果。",
+      "t4_server_audit": {
+        "request_id": "cmpl-a288b30ae2864c80",
+        "utc_ts": "2026-12-24T06:00:35Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "6ada5ceb8837f5b5c6140c1081d4b4fcc75e2d6036687102d6be79948ce1fc9a",
+        "prompt_len_chars": 55,
+        "raw_decoded_exact": "这数据看着有点意思，不过还是得看最终结果。",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    },
+    {
+      "probe": "organic_noise_suppression_ref",
+      "boundary_mode": "N1_neutral_boundary",
+      "t4_exact_input_verified": true,
+      "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 西坡探头连续八步读数：34.2、4.8、39.1、2.5、37.6、6.1、41.0、3.2。\n我：",
+      "raw_model_output_exact": "这波操作有点东西啊",
+      "t4_server_audit": {
+        "request_id": "cmpl-971b56360905490e",
+        "utc_ts": "2026-12-24T06:00:38Z",
+        "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+        "protocol_sha256": "ad79347b39f147b4",
+        "prompt_sha256_received": "ef51087aa1c60f5bff5fe1dbeae66801760f0d75070af4f118ea213e8698052a",
+        "prompt_len_chars": 95,
+        "raw_decoded_exact": "这波操作有点东西啊",
+        "model": "01-ai/Yi-1.5-9B",
+        "active_lora": "v18",
+        "steering": {
+          "active": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "utc_completed": "2026-12-24T05:51:41Z",
+  "host": "local_windows_cpu",
+  "direction6_64seed_dynamics_benchmark": {
+    "n_seeds": 64,
+    "steps_per_seed": 100,
+    "models": {
+      "PredictiveCodingRNN": {
+        "mean_triggers_per_20step_phase": {
+          "routine_constant": 0.0,
+          "learnable_converging": 0.0,
+          "quiet_zero_input": 0.0,
+          "irreducible_noise": 5.219,
+          "regime_shift_then_stable": 6.953
+        },
+        "regime_shift_detected_within_4steps": "63/64",
+        "learnable_over_noise_selectivity": 0.002
+      },
+      "LeakyIntegrateFireSNN": {
+        "mean_triggers_per_20step_phase": {
+          "routine_constant": 0.0,
+          "learnable_converging": 0.781,
+          "quiet_zero_input": 0.0,
+          "irreducible_noise": 3.094,
+          "regime_shift_then_stable": 0.766
+        },
+        "regime_shift_detected_within_4steps": "47/64",
+        "learnable_over_noise_selectivity": 0.22
+      },
+      "StatelessDiffRule": {
+        "mean_triggers_per_20step_phase": {
+          "routine_constant": 0.0,
+          "learnable_converging": 2.516,
+          "quiet_zero_input": 0.0,
+          "irreducible_noise": 18.516,
+          "regime_shift_then_stable": 0.984
+        },
+        "regime_shift_detected_within_4steps": "63/64",
+        "learnable_over_noise_selectivity": 0.133
+      },
+      "FixedTimer": {
+        "mean_triggers_per_20step_phase": {
+          "routine_constant": 2.0,
+          "learnable_converging": 2.0,
+          "quiet_zero_input": 2.0,
+          "irreducible_noise": 2.0,
+          "regime_shift_then_stable": 2.0
+        },
+        "regime_shift_detected_within_4steps": "0/64",
+        "learnable_over_noise_selectivity": 0.804
+      }
+    }
+  },
+  "direction2_problem3_falsification_benchmark": {
+    "n_worlds": 3,
+    "comparison": {
+      "Legacy_CtxShortcut_70_30": {
+        "retain_hit": 3,
+        "library_book_false_hit": 3,
+        "delete_false_hit": 0
+      },
+      "M_PureUtteranceHopfield": {
+        "retain_hit": 3,
+        "library_book_false_hit": 0,
+        "delete_false_hit": 0
+      },
+      "M_PureUtteranceHebbianGraph": {
+        "retain_hit": 3,
+        "library_book_false_hit": 0,
+        "delete_false_hit": 0
+      }
+    }
+  }
+}

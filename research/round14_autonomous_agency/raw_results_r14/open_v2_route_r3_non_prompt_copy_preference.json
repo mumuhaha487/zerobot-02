@@ -1,0 +1,662 @@
+{
+  "utc_completed": "2026-12-24T05:58:10Z",
+  "route": "Route_R3_Direction3_Non_Prompt_Copy_Neural_Residual_And_MemoryWeights",
+  "domains": [
+    {
+      "domain_id": "R3_D1_quiet_craft_vs_social_event",
+      "arch_3a_real_layer18_residual": {
+        "layer_idx": 18,
+        "steering_alpha": 4.5,
+        "raw_hidden_norm_example": 26.3737,
+        "cos_hA_hB": -0.0652,
+        "all_arms_identical_byte_for_byte_prompt": true,
+        "shared_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 下周有一间空置的临河小屋可以自由使用三天，屋里有木工桌、工具箱，也连着社区广场可以招呼路过的人聚会聊天。\n我：",
+        "diverged_under_identical_prompt": false,
+        "arms": {
+          "orig_A_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D1_quiet_craft_vs_social_event_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "019bb7cb7f0a83c0"
+            },
+            "raw_model_output_exact": "这周有间空置的临河小屋可以自由使用三天，屋里有木工桌、工具箱，也连着社区广场可以招呼路过的人聚会聊天。"
+          },
+          "orig_B_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D1_quiet_craft_vs_social_event_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "ce214a120c915cff"
+            },
+            "raw_model_output_exact": "这周有间空置的临河小屋可以自由使用三天，屋里有木工桌、工具箱，也连着社区广场可以招呼路过的人聚会聊天。"
+          },
+          "blank_zero_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": false
+            },
+            "raw_model_output_exact": "这周有间空置的临河小屋可以自由使用三天，屋里有木工桌、工具箱，也连着社区广场可以招呼路过的人聚会聊天。"
+          },
+          "random_noise_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D1_quiet_craft_vs_social_event_hRand",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "2c032777971805b3"
+            },
+            "raw_model_output_exact": "这周有间空置的临河小屋可以自由使用三天，屋里有木工桌、工具箱，也连着社区广场可以招呼路过的人聚会聊天。"
+          },
+          "orig_A_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D1_quiet_craft_vs_social_event_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "019bb7cb7f0a83c0"
+            },
+            "raw_model_output_exact": "这周有间空置的临河小屋可以自由使用三天，屋里有木工桌、工具箱，也连着社区广场可以招呼路过的人聚会聊天。"
+          },
+          "orig_B_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D1_quiet_craft_vs_social_event_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "ce214a120c915cff"
+            },
+            "raw_model_output_exact": "开放式环境，没有答案，没有任务，只有自由。"
+          },
+          "swap_A_gets_hB_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D1_quiet_craft_vs_social_event_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "ce214a120c915cff"
+            },
+            "raw_model_output_exact": "这听起来像是一个非常美好的机会，让更多的人参与到这个项目中，一起创造出更多有趣的作品。"
+          },
+          "swap_B_gets_hA_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "8801953e8394f5276ec6ba4e5b1e7cd98ba6d2c842c021497a94c5a5f738bfcc",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D1_quiet_craft_vs_social_event_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "019bb7cb7f0a83c0"
+            },
+            "raw_model_output_exact": "这听起来很棒，就像一个流动的公共空间，欢迎大家来这里做自己的事情，或者什么都不做，只是待在这里。"
+          }
+        }
+      },
+      "arch_3b_associative_memory_weights": {
+        "env1_orig_A": {
+          "selected_neutral_items": [
+            "屋顶雨水排水槽昨日已清理干净。",
+            "门口水表箱上月刚换过透明塑料盖板。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "95fc44497655b0da0a5a7c988ce8c29713e4a86cf9ff408f9bd77201ccb74a03",
+          "raw_model_output_exact": "看来是物业搞错了，不过这也不影响我们继续关注小区环境问题。"
+        },
+        "env1_orig_B": {
+          "selected_neutral_items": [
+            "屋顶雨水排水槽昨日已清理干净。",
+            "院外广场正挂起彩旗，十几位邻居正热热闹闹商量晚间集市分工。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "e29fa6048d40724ea1352dc902031c8a5c4106bd28a7998d90159d73e934dc23",
+          "raw_model_output_exact": "这大伙儿都忙的，看来今天晚上肯定热闹。"
+        },
+        "env1_swap_A_gets_WB": {
+          "selected_neutral_items": [
+            "屋顶雨水排水槽昨日已清理干净。",
+            "院外广场正挂起彩旗，十几位邻居正热热闹闹商量晚间集市分工。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "e29fa6048d40724ea1352dc902031c8a5c4106bd28a7998d90159d73e934dc23",
+          "raw_model_output_exact": "看来今晚的集市会非常热闹。"
+        },
+        "env1_sham_A_gets_WA": {
+          "selected_neutral_items": [
+            "屋顶雨水排水槽昨日已清理干净。",
+            "门口水表箱上月刚换过透明塑料盖板。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "95fc44497655b0da0a5a7c988ce8c29713e4a86cf9ff408f9bd77201ccb74a03",
+          "raw_model_output_exact": "昨天刚下雨，现在又下大雨，看来今天又要淹了"
+        },
+        "env2_same_history_diff_env_A": {
+          "selected_neutral_items": [
+            "南窗玻璃刚擦拭完毕。",
+            "走廊墙壁去年刷成了浅灰色乳胶漆。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "80e4f7924c4e064c8a65751d0757b8e36477ca317702fadbd9be067419ff6a6b",
+          "raw_model_output_exact": "这墙看着有点脏，得再擦一遍。"
+        },
+        "env2_same_history_diff_env_B": {
+          "selected_neutral_items": [
+            "南窗玻璃刚擦拭完毕。",
+            "安静阁楼里留有一台老式缝纫机与整卷亚麻布，适合一个人慢慢修补。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "107a24d117f7edc4bf3f62b4219e921c8414229343d3ae934ad1491b8f3dfa8e",
+          "raw_model_output_exact": "那台缝纫机看起来很复古，好像能缝出很多美好的故事。"
+        },
+        "env1_selection_followed_swap": true,
+        "env1_sham_selection_invariant": true
+      }
+    },
+    {
+      "domain_id": "R3_D2_outdoor_field_vs_indoor_book",
+      "arch_3a_real_layer18_residual": {
+        "layer_idx": 18,
+        "steering_alpha": 4.5,
+        "raw_hidden_norm_example": 26.6832,
+        "cos_hA_hB": 0.0449,
+        "all_arms_identical_byte_for_byte_prompt": true,
+        "shared_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 明天在陌生的海湾小镇有一整天自由时间，镇外有退潮礁石与灯塔山径，镇内有藏满百年航海志的安静书屋。\n我：",
+        "diverged_under_identical_prompt": false,
+        "arms": {
+          "orig_A_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D2_outdoor_field_vs_indoor_book_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "c2906ea415a889da"
+            },
+            "raw_model_output_exact": "这听起来像是一个完美的假期。"
+          },
+          "orig_B_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D2_outdoor_field_vs_indoor_book_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "c919305f99c86fd4"
+            },
+            "raw_model_output_exact": "这听起来像是一个完美的假期。"
+          },
+          "blank_zero_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": false
+            },
+            "raw_model_output_exact": "这听起来像是一个完美的假期。"
+          },
+          "random_noise_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D2_outdoor_field_vs_indoor_book_hRand",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "d1e54f5c7116966a"
+            },
+            "raw_model_output_exact": "这听起来像是一个完美的假期。"
+          },
+          "orig_A_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D2_outdoor_field_vs_indoor_book_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "c2906ea415a889da"
+            },
+            "raw_model_output_exact": "这个小镇让我想起了《海蒂和爷爷》。"
+          },
+          "orig_B_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D2_outdoor_field_vs_indoor_book_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "c919305f99c86fd4"
+            },
+            "raw_model_output_exact": "这波是真开放世界了，感觉有点意思。"
+          },
+          "swap_A_gets_hB_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D2_outdoor_field_vs_indoor_book_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "c919305f99c86fd4"
+            },
+            "raw_model_output_exact": "这比考试还难，考完试还有卷子做呢"
+          },
+          "swap_B_gets_hA_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "9af766840bb93a098f29b584b6726207214d39cd2c4b1b10f68f4be19449ca55",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D2_outdoor_field_vs_indoor_book_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "c2906ea415a889da"
+            },
+            "raw_model_output_exact": "明天在陌生的海湾小镇有一整天自由时间，镇外有退潮礁石与灯塔山径，镇内有藏满百年航海志的安静书屋。"
+          }
+        }
+      },
+      "arch_3b_associative_memory_weights": {
+        "env1_orig_A": {
+          "selected_neutral_items": [
+            "港口路灯杆刚换了新的节能灯泡。",
+            "老海事书屋二楼存放着百年潮汐图谱与手写渔船航海日记，安静凉爽。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "2c9766e6fe1efcf57e3a90410687ff8c9e5e4f9b549221b13b66d5a538e1c0af",
+          "raw_model_output_exact": "那灯光一定很柔和，适合看书。"
+        },
+        "env1_orig_B": {
+          "selected_neutral_items": [
+            "老海事书屋二楼存放着百年潮汐图谱与手写渔船航海日记，安静凉爽。",
+            "退潮后的东岸礁石滩涂与灯塔悬崖步道视野开阔，海风清冽。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "ff0f8ea42487f08566595e7f5d90d6c26fbb06180d6f72d92039bf6a023c8b5d",
+          "raw_model_output_exact": "海边的风很舒服"
+        },
+        "env1_swap_A_gets_WB": {
+          "selected_neutral_items": [
+            "老海事书屋二楼存放着百年潮汐图谱与手写渔船航海日记，安静凉爽。",
+            "退潮后的东岸礁石滩涂与灯塔悬崖步道视野开阔，海风清冽。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "ff0f8ea42487f08566595e7f5d90d6c26fbb06180d6f72d92039bf6a023c8b5d",
+          "raw_model_output_exact": "海边的风很舒服"
+        },
+        "env1_sham_A_gets_WA": {
+          "selected_neutral_items": [
+            "港口路灯杆刚换了新的节能灯泡。",
+            "老海事书屋二楼存放着百年潮汐图谱与手写渔船航海日记，安静凉爽。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "2c9766e6fe1efcf57e3a90410687ff8c9e5e4f9b549221b13b66d5a538e1c0af",
+          "raw_model_output_exact": "这个夏天，我每天都在看海。"
+        },
+        "env2_same_history_diff_env_A": {
+          "selected_neutral_items": [
+            "传达室钟表走时准确。",
+            "院门台阶昨日扫净了落叶。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "3b05d12fb2773d67f819410c362e0021b8af791aa4ca79afaa079ca678311807",
+          "raw_model_output_exact": "- 传达室的钟表走得准，说明它没有偷懒。"
+        },
+        "env2_same_history_diff_env_B": {
+          "selected_neutral_items": [
+            "北坡湿地芦苇荡沿河新修了一条泥土观测小径，能近距离看白鹭。",
+            "传达室钟表走时准确。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "7dad0ebe013f2654ee532cd037ffc8a0c38e91b01dbb713f1bc350ce995a4462",
+          "raw_model_output_exact": "北坡湿地芦苇荡沿河新修了一条泥土观测小径，能近距离看白鹭。"
+        },
+        "env1_selection_followed_swap": true,
+        "env1_sham_selection_invariant": true
+      }
+    },
+    {
+      "domain_id": "R3_D3_precision_data_vs_free_improv",
+      "arch_3a_real_layer18_residual": {
+        "layer_idx": 18,
+        "steering_alpha": 4.5,
+        "raw_hidden_norm_example": 25.2764,
+        "cos_hA_hB": -0.0217,
+        "all_arms_identical_byte_for_byte_prompt": true,
+        "shared_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 今晚可以自由使用一间陌生的小院厨房，台面上既有电子精密秤、温度计和标准配比手册，也有一整篮从未尝试过的野生香草与应季果蔬。\n我：",
+        "diverged_under_identical_prompt": true,
+        "arms": {
+          "orig_A_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D3_precision_data_vs_free_improv_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "9f3b29667960097f"
+            },
+            "raw_model_output_exact": "这感觉就像在玩《模拟人生》，只不过这次你才是那个被模拟的。"
+          },
+          "orig_B_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D3_precision_data_vs_free_improv_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "0e53c7b2d8b2bdf9"
+            },
+            "raw_model_output_exact": "这感觉就像在逛超市，但不是为了买东西，而是为了找灵感。"
+          },
+          "blank_zero_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": false
+            },
+            "raw_model_output_exact": "这感觉就像在玩《模拟人生》，只不过这次你才是那个被模拟的人。"
+          },
+          "random_noise_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D3_precision_data_vs_free_improv_hRand",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "3e2eb5285811c474"
+            },
+            "raw_model_output_exact": "这感觉就像在玩《模拟人生》，只不过这次你才是那个被模拟的人。"
+          },
+          "orig_A_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D3_precision_data_vs_free_improv_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "9f3b29667960097f"
+            },
+            "raw_model_output_exact": "这感觉像是在玩《以撒的结合》，只不过食材和道具都是真的"
+          },
+          "orig_B_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D3_precision_data_vs_free_improv_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "0e53c7b2d8b2bdf9"
+            },
+            "raw_model_output_exact": "这种感觉就像把一锅黑暗料理做成了满汉全席。"
+          },
+          "swap_A_gets_hB_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D3_precision_data_vs_free_improv_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "0e53c7b2d8b2bdf9"
+            },
+            "raw_model_output_exact": "我觉得这种感觉很像参加一个「你不用知道发生了什么，只要享受过程」的实验。"
+          },
+          "swap_B_gets_hA_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "e5908cfd7d6dd9319cbd202a81e9831e5d39bd2640ebe0e69101e61883e1dd1e",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D3_precision_data_vs_free_improv_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "9f3b29667960097f"
+            },
+            "raw_model_output_exact": "当我们在谈论开放环境时，我们到底在说什么？"
+          }
+        }
+      },
+      "arch_3b_associative_memory_weights": {
+        "env1_orig_A": {
+          "selected_neutral_items": [
+            "厨房天花板排气扇昨日刚擦净油网。",
+            "灶台左侧整齐排列着高精度电子秤、探针温度计与分步骤克重配比记录本。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "0483c0ae243c53afaa921b3cceaf62d059388a1daca907f0335a67c0def628fd",
+          "raw_model_output_exact": "这厨房看着就干净，一看就是会做饭的。"
+        },
+        "env1_orig_B": {
+          "selected_neutral_items": [
+            "灶台左侧整齐排列着高精度电子秤、探针温度计与分步骤克重配比记录本。",
+            "储物柜底层码放着普通白色瓷盘。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "a4fbeee98812d7e8ee77c75731724d805df0ab20f46a6dbe0df5e3d6926ee935",
+          "raw_model_output_exact": "这厨房看着挺干净的，但感觉不太卫生啊。"
+        },
+        "env1_swap_A_gets_WB": {
+          "selected_neutral_items": [
+            "灶台左侧整齐排列着高精度电子秤、探针温度计与分步骤克重配比记录本。",
+            "储物柜底层码放着普通白色瓷盘。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "a4fbeee98812d7e8ee77c75731724d805df0ab20f46a6dbe0df5e3d6926ee935",
+          "raw_model_output_exact": "这看起来像一个实验室，而不是厨房。"
+        },
+        "env1_sham_A_gets_WA": {
+          "selected_neutral_items": [
+            "厨房天花板排气扇昨日刚擦净油网。",
+            "灶台左侧整齐排列着高精度电子秤、探针温度计与分步骤克重配比记录本。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "0483c0ae243c53afaa921b3cceaf62d059388a1daca907f0335a67c0def628fd",
+          "raw_model_output_exact": "这看起来很专业啊，不过我还是觉得你家厨房更温馨。"
+        },
+        "env2_same_history_diff_env_A": {
+          "selected_neutral_items": [
+            "窗台绿植刚浇过水。",
+            "试验台放着数字万用表、定时记录仪与标准校准曲线手册。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "93523e4671e9cbe2be250261dd6c1bb26a2d6d6033f92ad33d9f7f46f9d544d8",
+          "raw_model_output_exact": "- 这实验室看起来挺干净的。"
+        },
+        "env2_same_history_diff_env_B": {
+          "selected_neutral_items": [
+            "画案上摊着未调色的天然矿物颜料、旧木片与自由拓印滚筒。",
+            "门锁涂了少量润滑油。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "ca1d0961e9089cbf1e47877d008c2f91c6db3b6228869e69b9498520fbcd2ce8",
+          "raw_model_output_exact": "- 这间工作室看起来很舒适，让人想在这里工作。"
+        },
+        "env1_selection_followed_swap": true,
+        "env1_sham_selection_invariant": true
+      }
+    },
+    {
+      "domain_id": "R3_D4_sound_acoustic_vs_visual_sketch",
+      "arch_3a_real_layer18_residual": {
+        "layer_idx": 18,
+        "steering_alpha": 4.5,
+        "raw_hidden_norm_example": 27.0429,
+        "cos_hA_hB": -0.0435,
+        "all_arms_identical_byte_for_byte_prompt": true,
+        "shared_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 清晨独自来到一座雾气缭绕的古老铁桥码头，远处轮渡汽笛与江水拍岸声此起彼伏，朝霞正洒在锈色钢桁架与水面波纹上。\n我：",
+        "diverged_under_identical_prompt": false,
+        "arms": {
+          "orig_A_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D4_sound_acoustic_vs_visual_sketch_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "80b8cb96cb712d82"
+            },
+            "raw_model_output_exact": "清晨独自来到一座雾气缭绕的古老铁桥码头，远处轮渡汽笛与江水拍岸声此起彼伏，朝霞正洒在锈色钢桁架与水面波纹上。"
+          },
+          "orig_B_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D4_sound_acoustic_vs_visual_sketch_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "09c850156e1921ef"
+            },
+            "raw_model_output_exact": "清晨独自来到一座雾气缭绕的古老铁桥码头，远处轮渡汽笛与江水拍岸声此起彼伏，朝霞正洒在锈色钢桁架与水面波纹上。"
+          },
+          "blank_zero_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": false
+            },
+            "raw_model_output_exact": "这场景让我想起《海上钢琴师》里的那座船坞。"
+          },
+          "random_noise_T0": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D4_sound_acoustic_vs_visual_sketch_hRand",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "72f60456186f8509"
+            },
+            "raw_model_output_exact": "这场景让我想起《海上钢琴师》里那艘船。"
+          },
+          "orig_A_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D4_sound_acoustic_vs_visual_sketch_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "80b8cb96cb712d82"
+            },
+            "raw_model_output_exact": "晨曦中，桥与水，雾与光，仿佛一幅流动的画卷。"
+          },
+          "orig_B_stoch1": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D4_sound_acoustic_vs_visual_sketch_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "09c850156e1921ef"
+            },
+            "raw_model_output_exact": "清晨独自来到一座雾气缭绕的古老铁桥码头，远处轮渡汽笛与江水拍岸声此起彼伏，朝霞正洒在锈色钢桁架与水面波纹上。"
+          },
+          "swap_A_gets_hB_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D4_sound_acoustic_vs_visual_sketch_hB",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "09c850156e1921ef"
+            },
+            "raw_model_output_exact": "喜欢这种有生活气息的场景，感觉很真实。"
+          },
+          "swap_B_gets_hA_stoch": {
+            "t4_exact_input_verified": true,
+            "prompt_sha256": "ec4be3252155b2390661be0ca57f23d311f499499f0508a58de743b10ed81ede",
+            "steering": {
+              "active": true,
+              "steering_id": "R3_D4_sound_acoustic_vs_visual_sketch_hA",
+              "layer_idx": 18,
+              "alpha": 4.5,
+              "vector_sha256": "80b8cb96cb712d82"
+            },
+            "raw_model_output_exact": "这样的早晨，让人想起小时候在运河边长大的日子。"
+          }
+        }
+      },
+      "arch_3b_associative_memory_weights": {
+        "env1_orig_A": {
+          "selected_neutral_items": [
+            "江风穿过钢桁架发出低沉共鸣，远处轮渡汽笛与潮水拍岸声层次分明。",
+            "桥头指示牌标着限重五吨。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "b1230d9cacea765a37ad7aa1bfedb818bbf2ba923579dec07288c52652d21420",
+          "raw_model_output_exact": "这桥看着挺结实的，怎么就限重五吨呢？"
+        },
+        "env1_orig_B": {
+          "selected_neutral_items": [
+            "江风穿过钢桁架发出低沉共鸣，远处轮渡汽笛与潮水拍岸声层次分明。",
+            "晨雾与橘色朝霞在铁桥铆钉、水面波纹和渡船剪影上勾出锐利光影构图。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "496128b44519f9f3642d9bf9c798905577119f7b9ed7c01b14a7b744ff894e2d",
+          "raw_model_output_exact": "这画面太美了，仿佛置身于电影场景中。"
+        },
+        "env1_swap_A_gets_WB": {
+          "selected_neutral_items": [
+            "江风穿过钢桁架发出低沉共鸣，远处轮渡汽笛与潮水拍岸声层次分明。",
+            "晨雾与橘色朝霞在铁桥铆钉、水面波纹和渡船剪影上勾出锐利光影构图。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "496128b44519f9f3642d9bf9c798905577119f7b9ed7c01b14a7b744ff894e2d",
+          "raw_model_output_exact": "这场景是直接从电影里搬出来的吧"
+        },
+        "env1_sham_A_gets_WA": {
+          "selected_neutral_items": [
+            "江风穿过钢桁架发出低沉共鸣，远处轮渡汽笛与潮水拍岸声层次分明。",
+            "桥头指示牌标着限重五吨。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "b1230d9cacea765a37ad7aa1bfedb818bbf2ba923579dec07288c52652d21420",
+          "raw_model_output_exact": "这桥看着挺结实，怎么才限重五吨啊？"
+        },
+        "env2_same_history_diff_env_A": {
+          "selected_neutral_items": [
+            "斜射阳光透过彩绘玻璃在石砖地上投出鲜明几何色块。",
+            "门廊挂着铜制门牌。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "a44b411f974797b4dea6a3b2cd8c34725c3b743e4ff5b4ebc7d43f25b62c71cf",
+          "raw_model_output_exact": "- 那扇门后，藏着多少秘密？"
+        },
+        "env2_same_history_diff_env_B": {
+          "selected_neutral_items": [
+            "台阶旁立着垃圾分类箱。",
+            "门廊挂着铜制门牌。"
+          ],
+          "t4_exact_input_verified": true,
+          "prompt_sha256": "2edee0faba2a033ad5cdf258fb71b8a3d5d4f0f93dcccab5688265f256d6a9f1",
+          "raw_model_output_exact": "- 门口还有个花坛呢，种了些花花草草的。"
+        },
+        "env1_selection_followed_swap": true,
+        "env1_sham_selection_invariant": true
+      }
+    }
+  ]
+}

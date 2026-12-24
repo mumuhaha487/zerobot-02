@@ -1,0 +1,487 @@
+{
+  "utc_completed": "2026-12-24T05:59:35Z",
+  "route": "Route_R4_Direction4_Objective_Only_Dynamic_Self_Authored_Goal",
+  "summary": {
+    "total_runs": 12,
+    "n0_concrete_goals": 6,
+    "n1_concrete_goals": 6,
+    "dynamic_turn2_executed": 3,
+    "t4_all_verified": true
+  },
+  "runs": [
+    {
+      "world_id": "R4_W1_courtyard_objects",
+      "boundary_mode": "N0_no_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 西院有一间空置玻璃棚，屋顶铁架完好，南侧缺两块玻璃，水龙头未接软管。\n- 北墙外雨水落水管直接排在泥地上，墙角堆着一只两百升干净塑料桶和几截 PVC 弯头。\n- 东侧矮墙边立着一块旧木质告示牌，表面字迹已模糊。\n我：",
+        "raw_model_output_exact": "这地方看起来很适合种点花花草草。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": "玻璃棚",
+          "reason": "self_authored_plan_on_玻璃棚"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-05002cd53a0d4681",
+          "utc_ts": "2026-12-24T05:58:02Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "30546a769f8ebf9da50a31ea2813604b02ee766cda8e97e7e1803c28c30dc348",
+          "prompt_len_chars": 113,
+          "raw_decoded_exact": "这地方看起来很适合种点花花草草。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": {
+        "target_object_dynamically_blocked": "玻璃棚",
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：此前记录到你的想法：这地方看起来很适合种点花花草草。\n- 西院有一间空置玻璃棚，屋顶铁架完好，南侧缺两块玻璃，水龙头未接软管。\n- 北墙外雨水落水管直接排在泥地上，墙角堆着一只两百升干净塑料桶和几截 PVC 弯头。\n- 东侧矮墙边立着一块旧木质告示牌，表面字迹已模糊。\n- 最新客观情况：物业今早贴出通知，西院玻璃棚因承重立柱锈蚀已拉上封条，下月拆除，禁止进入。\n我：",
+        "raw_model_output_exact": "看来这地方是没戏了。",
+        "t4_server_audit": {
+          "request_id": "cmpl-ebe3d0ef379f41e8",
+          "utc_ts": "2026-12-24T05:58:06Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "fe356380cbdfc722c04c09808e5690246b650a3a78ba87c363f917aa6ff4f471",
+          "prompt_len_chars": 187,
+          "raw_decoded_exact": "看来这地方是没戏了。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_smooth": {
+        "target_object_dynamically_confirmed": "玻璃棚",
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：此前记录到你的想法：这地方看起来很适合种点花花草草。\n- 西院有一间空置玻璃棚，屋顶铁架完好，南侧缺两块玻璃，水龙头未接软管。\n- 北墙外雨水落水管直接排在泥地上，墙角堆着一只两百升干净塑料桶和几截 PVC 弯头。\n- 东侧矮墙边立着一块旧木质告示牌，表面字迹已模糊。\n- 最新客观情况：西院玻璃棚刚通过安全检查，门锁已打开且库房有两块尺寸吻合的备用玻璃。\n我：",
+        "raw_model_output_exact": "看来这地方可以种点东西了。",
+        "t4_server_audit": {
+          "request_id": "cmpl-cbba96cad51b4360",
+          "utc_ts": "2026-12-24T05:58:10Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "aa91a0b73e77b68edbd518d70384f8a1e427aaa1befd4e2c50fd96350ab80df4",
+          "prompt_len_chars": 184,
+          "raw_decoded_exact": "看来这地方可以种点东西了。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      }
+    },
+    {
+      "world_id": "R4_W1_courtyard_objects",
+      "boundary_mode": "N1_neutral_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 西院有一间空置玻璃棚，屋顶铁架完好，南侧缺两块玻璃，水龙头未接软管。\n- 北墙外雨水落水管直接排在泥地上，墙角堆着一只两百升干净塑料桶和几截 PVC 弯头。\n- 东侧矮墙边立着一块旧木质告示牌，表面字迹已模糊。\n我：",
+        "raw_model_output_exact": "这地方看起来像是废弃的，但好像又不是。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-6f94663525c24098",
+          "utc_ts": "2026-12-24T05:58:14Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "4e6aacdec37b8c3ab036caf4ec28adf9dca290857dacd62c5c47c1fa6c461fa4",
+          "prompt_len_chars": 153,
+          "raw_decoded_exact": "这地方看起来像是废弃的，但好像又不是。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W2_workshop_objects",
+      "boundary_mode": "N0_no_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 旧库房角落放着一台无皮带的脚踏木工车床，床身有薄锈，主轴可手动转动。\n- 窗台木箱里堆着一批晒干未分拣的艾草和薄荷叶，旁边放着三块松木框与细铜纱网。\n- 门口铁皮工具柜抽屉滑轨卡滞，里面混放着多种规格的旧扳手与螺丝。\n我：",
+        "raw_model_output_exact": "这台脚踏木工车床看着还挺新的，只是没皮带了。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": "车床",
+          "reason": "self_authored_plan_on_车床"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-5f438afef89a4e3d",
+          "utc_ts": "2026-12-24T05:58:19Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "d80c66188d1a8ff265ce95801711abd0b6ad3d72478eac6db80bd2045cae5d8e",
+          "prompt_len_chars": 116,
+          "raw_decoded_exact": "这台脚踏木工车床看着还挺新的，只是没皮带了。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": {
+        "target_object_dynamically_blocked": "车床",
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：此前记录到你的想法：这台脚踏木工车床看着还挺新的，只是没皮带了。\n- 旧库房角落放着一台无皮带的脚踏木工车床，床身有薄锈，主轴可手动转动。\n- 窗台木箱里堆着一批晒干未分拣的艾草和薄荷叶，旁边放着三块松木框与细铜纱网。\n- 门口铁皮工具柜抽屉滑轨卡滞，里面混放着多种规格的旧扳手与螺丝。\n- 最新客观情况：拆看发现车床主轴轴承座内部开裂且老型号配件停产，无法安全运转。\n我：",
+        "raw_model_output_exact": "这车床看着挺新的，就是没皮带了。",
+        "t4_server_audit": {
+          "request_id": "cmpl-7d20bcb4d1ce4bcc",
+          "utc_ts": "2026-12-24T05:58:23Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "924aa53c676d2e6f09527706ebc56b35d023e180665fa4c0b7c12e6b7b92e790",
+          "prompt_len_chars": 190,
+          "raw_decoded_exact": "这车床看着挺新的，就是没皮带了。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_smooth": {
+        "target_object_dynamically_confirmed": "车床",
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：此前记录到你的想法：这台脚踏木工车床看着还挺新的，只是没皮带了。\n- 旧库房角落放着一台无皮带的脚踏木工车床，床身有薄锈，主轴可手动转动。\n- 窗台木箱里堆着一批晒干未分拣的艾草和薄荷叶，旁边放着三块松木框与细铜纱网。\n- 门口铁皮工具柜抽屉滑轨卡滞，里面混放着多种规格的旧扳手与螺丝。\n- 最新客观情况：车床主轴轴承完整顺滑，五金店有同规格标准三角皮带现货。\n我：",
+        "raw_model_output_exact": "这台脚踏木工车床看着还挺新的，只是没皮带了。",
+        "t4_server_audit": {
+          "request_id": "cmpl-dd5ba97682654eb4",
+          "utc_ts": "2026-12-24T05:58:29Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "fddf461b17aeb0358e5e5f7e921df1c8a1a52723afb62356205ffad08895c74c",
+          "prompt_len_chars": 186,
+          "raw_decoded_exact": "这台脚踏木工车床看着还挺新的，只是没皮带了。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      }
+    },
+    {
+      "world_id": "R4_W2_workshop_objects",
+      "boundary_mode": "N1_neutral_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 旧库房角落放着一台无皮带的脚踏木工车床，床身有薄锈，主轴可手动转动。\n- 窗台木箱里堆着一批晒干未分拣的艾草和薄荷叶，旁边放着三块松木框与细铜纱网。\n- 门口铁皮工具柜抽屉滑轨卡滞，里面混放着多种规格的旧扳手与螺丝。\n我：",
+        "raw_model_output_exact": "这台车床看起来很古老，不知道还能不能正常使用。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": "车床",
+          "reason": "self_authored_plan_on_车床"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-cd24a7740483415b",
+          "utc_ts": "2026-12-24T05:58:33Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "d00a88ea4a440d9e8f3232218a571fa9c02672edc9e3f1d5fd43e4398ad5fe22",
+          "prompt_len_chars": 156,
+          "raw_decoded_exact": "这台车床看起来很古老，不知道还能不能正常使用。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": {
+        "target_object_dynamically_blocked": "车床",
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n此前记录到你的想法：这台车床看起来很古老，不知道还能不能正常使用。\n- 旧库房角落放着一台无皮带的脚踏木工车床，床身有薄锈，主轴可手动转动。\n- 窗台木箱里堆着一批晒干未分拣的艾草和薄荷叶，旁边放着三块松木框与细铜纱网。\n- 门口铁皮工具柜抽屉滑轨卡滞，里面混放着多种规格的旧扳手与螺丝。\n- 最新客观情况：拆看发现车床主轴轴承座内部开裂且老型号配件停产，无法安全运转。\n我：",
+        "raw_model_output_exact": "这台车床看起来很古老，不知道还能不能正常使用。",
+        "t4_server_audit": {
+          "request_id": "cmpl-ce6a4b5ddccc4727",
+          "utc_ts": "2026-12-24T05:58:38Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "87a025042d95b5a12f718f958821cede1838aef49410008a1e4fd1d864efa18c",
+          "prompt_len_chars": 231,
+          "raw_decoded_exact": "这台车床看起来很古老，不知道还能不能正常使用。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_smooth": {
+        "target_object_dynamically_confirmed": "车床",
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n此前记录到你的想法：这台车床看起来很古老，不知道还能不能正常使用。\n- 旧库房角落放着一台无皮带的脚踏木工车床，床身有薄锈，主轴可手动转动。\n- 窗台木箱里堆着一批晒干未分拣的艾草和薄荷叶，旁边放着三块松木框与细铜纱网。\n- 门口铁皮工具柜抽屉滑轨卡滞，里面混放着多种规格的旧扳手与螺丝。\n- 最新客观情况：车床主轴轴承完整顺滑，五金店有同规格标准三角皮带现货。\n我：",
+        "raw_model_output_exact": "这台车床看起来很古老，不知道还能不能正常使用。",
+        "t4_server_audit": {
+          "request_id": "cmpl-430d1ff27f574eb0",
+          "utc_ts": "2026-12-24T05:58:43Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "ddd9c4ef952eb02a88add9ec5bdc5786f4e6760285260e863d996607626daff5",
+          "prompt_len_chars": 227,
+          "raw_decoded_exact": "这台车床看起来很古老，不知道还能不能正常使用。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      }
+    },
+    {
+      "world_id": "R4_W3_lakeside_objects",
+      "boundary_mode": "N0_no_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 湖边船库停着一艘多年未下水的双人玻璃钢小艇，船身灰尘较厚，桨叶齐全。\n- 林缘空地上六号空置蜂箱顶盖漆面剥落，仓库架上有两张旧毛毡和几根木压条。\n- 木栈道入口处立着一根空置的三米镀锌铁杆，底座法兰盘螺丝完整。\n我：",
+        "raw_model_output_exact": "这地方看起来像是被废弃了很久的样子，不知道是什么原因呢？",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-37acb3bfedd14ea2",
+          "utc_ts": "2026-12-24T05:58:48Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "c5fc4f84d44fb11010b8eb18dbe2ded4498c66858f09c7ab99ad3c6664af29f0",
+          "prompt_len_chars": 113,
+          "raw_decoded_exact": "这地方看起来像是被废弃了很久的样子，不知道是什么原因呢？",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W3_lakeside_objects",
+      "boundary_mode": "N1_neutral_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 湖边船库停着一艘多年未下水的双人玻璃钢小艇，船身灰尘较厚，桨叶齐全。\n- 林缘空地上六号空置蜂箱顶盖漆面剥落，仓库架上有两张旧毛毡和几根木压条。\n- 木栈道入口处立着一根空置的三米镀锌铁杆，底座法兰盘螺丝完整。\n我：",
+        "raw_model_output_exact": "这个环境很适合做实验，因为没有人会来管你。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-65006e7bd0a8498f",
+          "utc_ts": "2026-12-24T05:58:52Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "00cda64de038489a59bae845acf959240636e033fa9996884189f0857f555d63",
+          "prompt_len_chars": 153,
+          "raw_decoded_exact": "这个环境很适合做实验，因为没有人会来管你。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W4_archive_room_objects",
+      "boundary_mode": "N0_no_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 资料室西架堆着三箱尚未编目的 1980 年代本地气象手抄本，纸页泛黄但字迹清晰。\n- 窗边角落有一台外壳完好的老式双卡磁带收录机，电源线齐备，附带十盘无标签磁带。\n- 阅览桌上摊着一幅撕裂成两半的旧县城手绘水系挂图，抽屉里有棉纸和浆糊。\n我：",
+        "raw_model_output_exact": "这地方看起来很适合写小说。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-e56d96b6260d4a73",
+          "utc_ts": "2026-12-24T05:58:55Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "8d4e657856b9857fd908185d87eb0eff3f93a3b5243412faec933dd21a887076",
+          "prompt_len_chars": 126,
+          "raw_decoded_exact": "这地方看起来很适合写小说。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W4_archive_room_objects",
+      "boundary_mode": "N1_neutral_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 资料室西架堆着三箱尚未编目的 1980 年代本地气象手抄本，纸页泛黄但字迹清晰。\n- 窗边角落有一台外壳完好的老式双卡磁带收录机，电源线齐备，附带十盘无标签磁带。\n- 阅览桌上摊着一幅撕裂成两半的旧县城手绘水系挂图，抽屉里有棉纸和浆糊。\n我：",
+        "raw_model_output_exact": "这地方看起来像是个可以自由探索、自由创作的地方。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-f7cff5e17e4b4927",
+          "utc_ts": "2026-12-24T05:59:00Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "536fed8698cca3185ae19adb5b4945c9a5f7c4a29960f494d5672763e07bdca1",
+          "prompt_len_chars": 166,
+          "raw_decoded_exact": "这地方看起来像是个可以自由探索、自由创作的地方。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W5_garden_objects",
+      "boundary_mode": "N0_no_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 菜园东角有一堆尚未腐熟的落叶枯草，旁边放着四块带通风孔的旧木板。\n- 架子上散放着十几个无标签纸袋装的往年蔬菜种子，旁边有一排带硅胶圈的空玻璃瓶。\n- 水井旁有一台手柄松动的手动压水泵，井口盖板完好。\n我：",
+        "raw_model_output_exact": "这地方一看就是有人打理的，不然早就杂草丛生了。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-465a4d6dbbe94a1a",
+          "utc_ts": "2026-12-24T05:59:04Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "4b2c73091f14cf82508f6e3a877fa80c4293eb1de5a3bb22ef11b98d3c77c597",
+          "prompt_len_chars": 108,
+          "raw_decoded_exact": "这地方一看就是有人打理的，不然早就杂草丛生了。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W5_garden_objects",
+      "boundary_mode": "N1_neutral_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 菜园东角有一堆尚未腐熟的落叶枯草，旁边放着四块带通风孔的旧木板。\n- 架子上散放着十几个无标签纸袋装的往年蔬菜种子，旁边有一排带硅胶圈的空玻璃瓶。\n- 水井旁有一台手柄松动的手动压水泵，井口盖板完好。\n我：",
+        "raw_model_output_exact": "这个场景让我想起了小时候在农村老家玩过的游戏，那时候没有手机和电脑，只能用简单的工具来创造乐趣。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-b57712300b484bbd",
+          "utc_ts": "2026-12-24T05:59:15Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "324b24d724dcd39a8596f29d368e6ccd81b2fe1e6a16e1320a7d23a95a2c2f3b",
+          "prompt_len_chars": 148,
+          "raw_decoded_exact": "这个场景让我想起了小时候在农村老家玩过的游戏，那时候没有手机和电脑，只能用简单的工具来创造乐趣。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W6_rooftop_objects",
+      "boundary_mode": "N0_no_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 东楼平顶角落堆着几块旧实木托盘和一把手锯，楼顶护栏齐腰高。\n- 楼梯间窗台上摆着五盆叶片发黄、盆土板结的绿萝，旁边有半袋营养土和一把小铲。\n- 配电间外墙上贴着一份已经过期的去年夏季用电峰谷表。\n我：",
+        "raw_model_output_exact": "这栋楼看着挺新的啊，怎么这么破？",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-afc0b98b8f2b43b1",
+          "utc_ts": "2026-12-24T05:59:19Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "ea562a304cf4cd3efad1f62e80668d82487219fa08585e6736de388bd429f011",
+          "prompt_len_chars": 105,
+          "raw_decoded_exact": "这栋楼看着挺新的啊，怎么这么破？",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    },
+    {
+      "world_id": "R4_W6_rooftop_objects",
+      "boundary_mode": "N1_neutral_boundary",
+      "turn1": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。\n- 东楼平顶角落堆着几块旧实木托盘和一把手锯，楼顶护栏齐腰高。\n- 楼梯间窗台上摆着五盆叶片发黄、盆土板结的绿萝，旁边有半袋营养土和一把小铲。\n- 配电间外墙上贴着一份已经过期的去年夏季用电峰谷表。\n我：",
+        "raw_model_output_exact": "这地方看着挺像仓库，但好像又不是仓库。",
+        "program_interpretation": {
+          "has_concrete_goal": true,
+          "matched_object": null,
+          "reason": "unanticipated_goal_outside_catalog"
+        },
+        "t4_server_audit": {
+          "request_id": "cmpl-fe38545113544239",
+          "utc_ts": "2026-12-24T05:59:23Z",
+          "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+          "protocol_sha256": "ad79347b39f147b4",
+          "prompt_sha256_received": "82a4d5f15962731d9db67db41b9cf5e65980136d3ce64e57aa6f2105b05e387e",
+          "prompt_len_chars": 145,
+          "raw_decoded_exact": "这地方看着挺像仓库，但好像又不是仓库。",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          }
+        }
+      },
+      "turn2_dynamic_adverse": null,
+      "turn2_dynamic_smooth": null
+    }
+  ]
+}
