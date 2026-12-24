@@ -92,8 +92,10 @@ class T4AuditedYi9BClient:
         with urllib.request.urlopen(f"{self.root_url}/t4_audit/transcript?last={int(last_n)}", timeout=10.0) as r:
             return json.loads(r.read().decode("utf-8"))
 
-    def extract_hidden(self, text: str, *, layer_idx: int = 18) -> dict[str, Any]:
-        payload = {"text": text, "layer_idx": int(layer_idx)}
+    def extract_hidden(self, text: str, *, layer_idx: int = 18, disable_lora: bool = False) -> dict[str, Any]:
+        payload: dict[str, Any] = {"text": text, "layer_idx": int(layer_idx)}
+        if disable_lora:
+            payload["disable_lora"] = True
         req = urllib.request.Request(
             f"{self.root_url}/v1/extract_hidden",
             data=json.dumps(payload).encode("utf-8"),
@@ -127,6 +129,7 @@ class T4AuditedYi9BClient:
         is_natural: bool = False,
         steering_id: str = "",
         steering_alpha: float = 0.0,
+        disable_lora: bool = False,
         request_tag: str = "",
     ) -> dict[str, Any]:
         client_sha = sha256_str(prompt)
@@ -147,6 +150,8 @@ class T4AuditedYi9BClient:
         if steering_id and abs(float(steering_alpha)) > 1e-8:
             extra_h["X-ZeroBot-Steering-Id"] = steering_id
             extra_h["X-ZeroBot-Steering-Alpha"] = f"{float(steering_alpha):.6f}"
+        if disable_lora:
+            extra_h["X-ZeroBot-Disable-Lora"] = "1"
 
         req = urllib.request.Request(
             f"{self.root_url}/v1/completions",

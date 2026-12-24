@@ -1,6 +1,9 @@
 # ZeroBot-02 第十四轮（Round 14）阶段状态与交接报告 — 当前状态：**持续推进中（六大长期方向去污染开放实证与核心消融完备，同步 20 份盲审包与 783 条 T4 转录本，尚未达最终整轮交付门槛）**
 
-- **更新时间（UTC）**：`2026-12-24T07:52Z`
+- **更新时间（UTC）**：`2026-12-24T08:13Z`
+- **第三方复核纠偏与正式撤回（必读）**：已全面接受第三方无 9B 基线复现结果，正式撤回 `R4b` 自主目标/历史因果主张、`R7b` 开放生态涌现主张（实测去除 `0→0.45` 阶跃后掉至 `1/8`）及 `R8` 投影正负修正主张；重定位 `R3f 16/16` 为上游材料排序、`R3g 7/8` 为相对投影方向、`R2e/R2f` 为单次上游召回+3 次解码、`R5c` Part B 实际任务与反例均 `3/4` 零分离。完整修订与补跑基线见 [ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md) 与 [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)。
+- **最新完成 `R9`（`v18` LoRA vs 纯基座 `Yi-1.5-9B` 四轴消融，T4 `52/52`）**：证明 `v18` 提供了第一人称观察语音（Axis 1 `4/8` vs 纯基座 `1/8` 坍缩）、`0/4` 工具协议属基座固有上限（双方均 `0/4`）、第 18 层零双字词几何源于预训练基座本身（双方均 `8/8`）。
+- **已冻结纠偏协议与代码**：[FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)（Track A / B / C 即将按冻结版本运行全新未见材料）。
 - **工作分支**：`round13-experience-choice`
 - **运行宿主机与被测模型**：本地 Windows 唯一实验宿主机 + Colab T4 单卡微批审计服务端（`01-ai/Yi-1.5-9B` NF4 + `active_lora=v18`，`max_batch_size=4`，协议 SHA-256 `ad79347b...`，服务端落盘 `/content/r14_t4_inference_transcript.jsonl`）
 - **总体判定**：**未完成**（不发出完成标记；严格执行显性/隐性选择题全面禁止、能力 A/B 严格分列及第三方独立复核口径）

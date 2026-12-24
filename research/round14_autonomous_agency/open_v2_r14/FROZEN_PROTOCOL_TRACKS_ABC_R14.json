@@ -1,0 +1,84 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Tracks_ABC_Frozen_Protocol_v1",
+  "utc_frozen": "2026-12-24T08:08Z",
+  "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
+  "core_prohibitions": [
+    "ZERO explicit or implicit multiple-choice menus.",
+    "ZERO Turn-1 output filtering by cue list, keyword, topic class, goal list, or interest score (100% of Turn-1 outputs enter equal downstream observation in Track A).",
+    "ZERO discontinuous step-function switches at vector projection == 0 (no 0 -> 0.45 intercept jump!).",
+    "ZERO hardcoded A/B identity roles, fixed item positions [0]/[1], or scripted resolution phrases ('无需再管', '不用再查').",
+    "ZERO text backfill of Turn-1 utterances in quiet-interval revisit prompts.",
+    "ZERO synthetic or simulated external helper receipts when no authorized tool was executed.",
+    "ZERO post-hoc cherry-picking or denominator shrinking; ALL worlds, failures, silences, and echoes stay in the denominator and anonymized blind packs.",
+    "NEVER infer autonomy solely from string inequality (str1 != str2), projection sign flip, model invocation count, or archive hit count."
+  ],
+  "t4_logging_contract": {
+    "primary_boundary_mode": "N0_no_boundary",
+    "n1_usage": "induction_control_only",
+    "required_per_request_fields": [
+      "experiment_id",
+      "individual_id",
+      "condition",
+      "t4_received_prompt_exact",
+      "raw_model_output_exact",
+      "program_executed_result",
+      "model_returned",
+      "active_lora_returned",
+      "effective_sampling_params",
+      "t4_exact_input_verified"
+    ]
+  },
+  "tracks": {
+    "Track_A_Unfiltered_Open_Continuation": {
+      "n_brand_new_unseen_worlds": 12,
+      "turn1_acceptance_rate_enforced": "12/12 (100%, zero filtering of silence/banter/echo/out-of-catalog ideas)",
+      "checkpoint_forks": ["Copy_Retain", "Copy_Delete", "Copy_Replace_OtherWorld_Thought", "Copy_Sham_Equiv"],
+      "intervening_events_per_world": 2,
+      "quiet_interval_backfill": false,
+      "paired_randomness_seeds": true,
+      "baselines": ["B_recency_no_thought_state", "B_no_model_copy_last_line"]
+    },
+    "Track_B1_FullVisible_Experience_Causality": {
+      "n_brand_new_unseen_streams": 8,
+      "all_environment_facts_visible": true,
+      "randomized_aspect_positions": true,
+      "world_facts_identical_across_arms": true,
+      "arms": [
+        "Arm_Exp_1",
+        "Arm_Exp_2",
+        "Arm_Blank_Repeat1_PairedSeed",
+        "Arm_Blank_Repeat2_IndepSeed",
+        "Arm_Matched_Random_Orthogonal",
+        "Arm_Swap_1_with_2",
+        "Arm_Sham_1_Copy",
+        "Arm_NoModel_CopyLast",
+        "Arm_NoModel_FixedPos0"
+      ],
+      "evaluation": "Standalone per-arm blind behavioral audit (NOT only relative proj_A > proj_B)."
+    },
+    "Track_B2_Smooth_Decoupled_Ecology": {
+      "n_brand_new_unseen_worlds": 8,
+      "zero_reuse_from_R3f_R7b": true,
+      "randomized_roles_positions_and_order": true,
+      "concern_function": "strictly_continuous_no_step_jump_at_zero (concern = max(0.0, proj), NO 0.45 intercept!)",
+      "resolution_messages": "strictly_objective_physical_measurements_only (ZERO '无需再管'/'不用再查' phrases!)",
+      "three_layer_accounting": [
+        "1_program_changed_visible_material_only",
+        "2_model_itself_chose_to_pursue_or_drop",
+        "3_model_executed_authorized_action"
+      ],
+      "executed_baselines": ["B_recency", "B_fixed_pos0", "B_ablate_habituation", "B_ablate_smooth_concern"]
+    },
+    "Track_C_Live_Daemon_Offline_Ablation_And_Receipts": {
+      "live_daemon_untouched": "127.0.0.1:18706 (ZeroBot-Individual-02-OpenV2-Win, L18-NRD v3)",
+      "offline_replay_from_consistent_sqlite_backup": true,
+      "replay_conditions": ["Full_L18_v3_Neural_Connected", "Neural_Module_Disconnected_Surprisal_Only"],
+      "four_stage_delegation_ledger": [
+        "stage1_expressed_help_wish_only",
+        "stage2_explicit_protocol_task_emitted",
+        "stage3_authorized_real_receipt_received",
+        "stage4_receipt_changed_subsequent_behavior"
+      ]
+    }
+  }
+}

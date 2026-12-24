@@ -1,6 +1,9 @@
 # ZeroBot-02 第十四轮：去污染多路线开放认知研究总报告（`open_v2_r14`）
 
-- **报告生成时间（UTC）**：`2026-12-24T07:52Z`
+- **报告生成时间（UTC）**：`2026-12-24T08:13Z`
+- **重要纠偏与正式撤回索引**：经第三方独立代码与无模型基线复核，本报告中 `R2e/R2f`、`R3f/R3g`、`R4b`、`R5c`、`R7b` 与 `R8` 的归因口径已全部修订，原文件保留不删，逐项撤回与补跑基线见 **[ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md)** 及 [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)。
+- **最新完成 `R9`（`v18` LoRA vs 纯基座 `01-ai/Yi-1.5-9B` 四轴控制消融，T4 `52/52`）**：数据见 [open_v2_route_r9_v18_vs_pure_base.json](raw_results_r14/open_v2_route_r9_v18_vs_pure_base.json)（Axis 1 自发观察 `v18 4/8` vs 纯基座 `1/8` 坍缩 `'-'`/复述；Axis 2 协议调用 `v18 0/4` vs 纯基座 `0/4` 确认属基座固有上限；Axis 4 零双字词材料排序 `v18 8/8` 与纯基座 `8/8` 证明第 18 层语义几何源于预训练基座）。
+- **已冻结下一阶段纠偏协议**：[FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)（Track A / B / C 代码与判据先于未见材料运行完成冻结）。
 - **工作分支**：`round13-experience-choice`（完整保留 v1–v7 历史、污染隔离记录与全部负面结果，严禁删改旧记录）
 - **运行宿主机与被测模型**：本地 Windows 主机调度、状态管理与审计 + Colab T4 单卡微批审计服务端（`01-ai/Yi-1.5-9B` NF4 + `active_lora=v18`，`max_batch_size=4`，显存常驻 `5796 MiB`）
 - **T4 正式约束协议与端到端输入核验**：

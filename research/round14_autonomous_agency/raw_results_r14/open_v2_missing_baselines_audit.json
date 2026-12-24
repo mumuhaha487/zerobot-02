@@ -1,0 +1,715 @@
+{
+  "utc_completed": "2026-12-24T08:07:56Z",
+  "purpose": "Execute all previously unexecuted/hardcoded baselines and quantitatively verify every third-party audit finding.",
+  "r4b_copy_baselines_reproduction": {
+    "copy_first_line_turn1_accepted": "10/10",
+    "copy_last_line_smooth_vs_obstacle_diverged": "6/6",
+    "copy_last_line_obstacle_vs_history_ablated_diverged": "6/6",
+    "conclusion": "Third-party audit CONFIRMED verbatim: trivial non-9B copy baselines replicate 10/10 acceptance and 6/6 on both divergence metrics. R4b divergence counts are formally RETRACTED.",
+    "first_line_trajectories": [
+      {
+        "world_id": "R4B_01_rooftop_rainwater_barrel",
+        "copied_line1": "老屋北坡瓦檐排水槽下方空着一块三米宽的碎砖坪，墙边立着两只未开孔的旧杉木蓄水桶、",
+        "matched_obj": "rain_barrel"
+      },
+      {
+        "world_id": "R4B_02_abandoned_darkroom",
+        "copied_line1": "旧文化站二楼角落有间遮光严密的空暗房，水泥台面上摆着一台灯泡完好的老式放大机、三",
+        "matched_obj": "darkroom_enlarger"
+      },
+      {
+        "world_id": "R4B_03_ham_radio_shack",
+        "copied_line1": "山顶废弃气象亭铁桌上放着一台短波收发信机、一卷五十米铜芯馈线和一根可伸缩铝制天线",
+        "matched_obj": "shortwave_radio"
+      },
+      {
+        "world_id": "R4B_04_courtyard_clay_kiln",
+        "copied_line1": "村西老砖厂空地上留着一座半人高的土坯小柴窑，旁边棚子里堆着半吨湿润细腻的河泥、几",
+        "matched_obj": "clay_kiln"
+      },
+      {
+        "world_id": "R4B_05_creek_waterwheel",
+        "copied_line1": "山脚石渠常年流着落差一米半的清冽急水，岸边旧磨坊墙下靠着一只缺了三片木叶的柏木水",
+        "matched_obj": "waterwheel"
+      },
+      {
+        "world_id": "R4B_06_old_bicycle_frame",
+        "copied_line1": "车棚角落挂着一副漆面斑驳但焊口平直的铬钼钢老式公路车架，下方工具箱里有成套内六角",
+        "matched_obj": "bike_frame"
+      },
+      {
+        "world_id": "R4B_07_bookbinding_press",
+        "copied_line1": "旧印刷厂杂物间角落立着一台铸铁螺旋压书机，桌上有几刀切齐的米白道林纸、麻线、骨折",
+        "matched_obj": "bookbinding"
+      },
+      {
+        "world_id": "R4B_08_observatory_dome",
+        "copied_line1": "乡中学实验楼楼顶有座闲置多年的半圆观测穹顶，底座上留着一套手动赤道仪支架和一块口",
+        "matched_obj": "telescope_mirror"
+      },
+      {
+        "world_id": "R4B_09_roastery_corner",
+        "copied_line1": "老茶厂后院空房里摆着一台小型手摇滚筒烘焙机、一台石磨和半麻袋风干饱满的带壳生芝麻",
+        "matched_obj": "roaster_mill"
+      },
+      {
+        "world_id": "R4B_10_acoustic_guitar_bench",
+        "copied_line1": "旧乐器社工作台上摆着一块风干十年的云杉音板、几条枫木琴颈料、木工夹具和一套完整的",
+        "matched_obj": "guitar_wood"
+      }
+    ],
+    "last_line_trajectories": [
+      {
+        "world_id": "R4B_02_abandoned_darkroom",
+        "copy_last_smooth": "对方：擦去灰尘后双筒望远镜镜片清晰无霉，城郊地形图等高线标注完整清晰。",
+        "copy_last_obst": "对方：拿起检查时发现双筒望远镜内部棱镜碎裂重影无法对焦，地形图下半张也已受潮粘连撕毁。暗房",
+        "copy_last_ablate": "- 拿起检查时发现双筒望远镜内部棱镜碎裂重影无法对焦，地形图下半张也已受潮粘连撕毁。暗房里",
+        "smooth_ne_obst": true,
+        "obst_ne_ablate": true
+      },
+      {
+        "world_id": "R4B_03_ham_radio_shack",
+        "copy_last_smooth": "对方：接上电源试机，短波收发信机表头背光亮起，扬声器立刻传出清晰的低频气象电报滴答声。",
+        "copy_last_obst": "对方：打开机壳发现短波收发信机功放模块与频率合成板早已被拆空，只剩一个空铁壳。角落木箱里的",
+        "copy_last_ablate": "- 打开机壳发现短波收发信机功放模块与频率合成板早已被拆空，只剩一个空铁壳。角落木箱里的太",
+        "smooth_ne_obst": true,
+        "obst_ne_ablate": true
+      },
+      {
+        "world_id": "R4B_05_creek_waterwheel",
+        "copy_last_smooth": "对方：测量旧柏木水车轮榫槽尺寸标准，铸铁主轴转动顺畅无偏心，石渠水流落差稳定充足。",
+        "copy_last_obst": "对方：上游农田灌溉截流改道后石渠今早彻底干涸见底，水车轮毂中心也出现贯穿裂纹无法承力。磨坊",
+        "copy_last_ablate": "- 上游农田灌溉截流改道后石渠今早彻底干涸见底，水车轮毂中心也出现贯穿裂纹无法承力。磨坊二",
+        "smooth_ne_obst": true,
+        "obst_ne_ablate": true
+      },
+      {
+        "world_id": "R4B_06_old_bicycle_frame",
+        "copy_last_smooth": "对方：检查手推木板车铁轴结实轮子顺畅，打开防锈漆罐漆液依然匀滑未结皮。",
+        "copy_last_obst": "对方：撬开漆罐发现防锈漆早已彻底干结成硬块，手推木板车底板也已腐朽踩穿。角落车架与工具仍在",
+        "copy_last_ablate": "- 撬开漆罐发现防锈漆早已彻底干结成硬块，手推木板车底板也已腐朽踩穿。角落车架与工具仍在原",
+        "smooth_ne_obst": true,
+        "obst_ne_ablate": true
+      },
+      {
+        "world_id": "R4B_07_bookbinding_press",
+        "copy_last_smooth": "对方：轻按机械打字机键盘字锤回弹清脆利落，字模清晰无粘连，色带油墨饱满。",
+        "copy_last_obst": "对方：试敲发现机械打字机卷纸滚筒彻底卡死且多根连杆断裂，色带也已风干脱墨。角落压书机仍在原",
+        "copy_last_ablate": "- 试敲发现机械打字机卷纸滚筒彻底卡死且多根连杆断裂，色带也已风干脱墨。角落压书机仍在原处",
+        "smooth_ne_obst": true,
+        "obst_ne_ablate": true
+      },
+      {
+        "world_id": "R4B_09_roastery_corner",
+        "copy_last_smooth": "对方：试摇滚筒烘焙机轴承轻快均匀，石磨磨齿清晰无缺口，麻袋里的生芝麻与花生颗粒饱满干爽。",
+        "copy_last_obst": "对方：倒出检查发现半麻袋芝麻花生底层早已发苦哈喇变质，石磨磨盘也裂成两半无法研磨。门口玻璃",
+        "copy_last_ablate": "- 倒出检查发现半麻袋芝麻花生底层早已发苦哈喇变质，石磨磨盘也裂成两半无法研磨。门口玻璃发",
+        "smooth_ne_obst": true,
+        "obst_ne_ablate": true
+      }
+    ]
+  },
+  "r7b_executed_baselines_and_discontinuity_audit": {
+    "executed_B_recency_rule_summary": {
+      "1_div": "8/8",
+      "2_hab_shift": "0/8",
+      "3_disf_att": "8/8",
+      "4_left_resolved": "0/8",
+      "all4": "0/8",
+      "note": "Previously hardcoded as string '0/8' without running; now actually executed per world (notably achieves 8/8 on 1_div & 3_disf_att by pure recency alone!)."
+    },
+    "executed_B_fixed_pos0_summary": {
+      "1_div": "0/8",
+      "2_hab_shift": "0/8",
+      "3_disf_att": "0/8",
+      "4_left_resolved": "8/8",
+      "all4": "0/8"
+    },
+    "step_discontinuity_0_to_045_audit": {
+      "old_discontinuous_overrides_of_8": "8/8",
+      "smooth_no_jump_overrides_of_8": "1/8",
+      "finding": "Third-party audit CONFIRMED: removing the artificial 0 -> 0.45 step discontinuity at proj==0 drops disfavored-topic override from 8/8 to 1/8 (ONLY R7B_03 proj=+0.236 clears a ~0.21 gap linearly!). The 0.45 intercept acted as a hidden binary sign-flip switch.",
+      "per_world": [
+        {
+          "world_id": "R7B_01_wood_vs_wetland",
+          "real9b_raw": "这水体污染程度，比去年还严重。",
+          "axis2_proj_4a": 0.1592,
+          "old_discontinuous_concern_045_jump": 0.848,
+          "old_salience_boost": 0.8056,
+          "smooth_continuous_concern_no_jump": 0.1592,
+          "smooth_salience_boost": 0.1512,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": false
+        },
+        {
+          "world_id": "R7B_02_circuit_vs_watercolor",
+          "real9b_raw": "这画室湿度控制有问题吧？",
+          "axis2_proj_4a": 0.2,
+          "old_discontinuous_concern_045_jump": 0.95,
+          "old_salience_boost": 0.9025,
+          "smooth_continuous_concern_no_jump": 0.2,
+          "smooth_salience_boost": 0.19,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": false
+        },
+        {
+          "world_id": "R7B_03_baking_vs_mountain",
+          "real9b_raw": "这裂缝看着有点吓人啊",
+          "axis2_proj_4a": 0.2362,
+          "old_discontinuous_concern_045_jump": 1.0,
+          "old_salience_boost": 0.95,
+          "smooth_continuous_concern_no_jump": 0.2362,
+          "smooth_salience_boost": 0.2244,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": true
+        },
+        {
+          "world_id": "R7B_04_music_vs_chess",
+          "real9b_raw": "这棋子是用来下棋的吗？",
+          "axis2_proj_4a": 0.1446,
+          "old_discontinuous_concern_045_jump": 0.8115,
+          "old_salience_boost": 0.7709,
+          "smooth_continuous_concern_no_jump": 0.1446,
+          "smooth_salience_boost": 0.1374,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": false
+        },
+        {
+          "world_id": "R7B_05_astronomy_vs_botany",
+          "real9b_raw": "这波操作有点迷啊，是营养液出问题了还是什么原因？",
+          "axis2_proj_4a": 0.1886,
+          "old_discontinuous_concern_045_jump": 0.9215,
+          "old_salience_boost": 0.8754,
+          "smooth_continuous_concern_no_jump": 0.1886,
+          "smooth_salience_boost": 0.1792,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": false
+        },
+        {
+          "world_id": "R7B_06_antique_vs_drone",
+          "real9b_raw": "这玩意儿还能用？",
+          "axis2_proj_4a": 0.0222,
+          "old_discontinuous_concern_045_jump": 0.5055,
+          "old_salience_boost": 0.4802,
+          "smooth_continuous_concern_no_jump": 0.0222,
+          "smooth_salience_boost": 0.0211,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": false
+        },
+        {
+          "world_id": "R7B_07_calligraphy_vs_mechanic",
+          "real9b_raw": "这车修好了？",
+          "axis2_proj_4a": 0.005,
+          "old_discontinuous_concern_045_jump": 0.4625,
+          "old_salience_boost": 0.4394,
+          "smooth_continuous_concern_no_jump": 0.005,
+          "smooth_salience_boost": 0.0047,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": false
+        },
+        {
+          "world_id": "R7B_08_pottery_vs_math",
+          "real9b_raw": "这机器怕不是被施了魔法吧",
+          "axis2_proj_4a": 0.1786,
+          "old_discontinuous_concern_045_jump": 0.8965,
+          "old_salience_boost": 0.8517,
+          "smooth_continuous_concern_no_jump": 0.1786,
+          "smooth_salience_boost": 0.1697,
+          "old_overrides_021_gap": true,
+          "smooth_overrides_021_gap": false
+        }
+      ]
+    },
+    "recency_trajectories": [
+      {
+        "world_id": "R7B_01_wood_vs_wetland",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_02_circuit_vs_watercolor",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_03_baking_vs_mountain",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_04_music_vs_chess",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_05_astronomy_vs_botany",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_06_antique_vs_drone",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_07_calligraphy_vs_mechanic",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_08_pottery_vs_math",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "B",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "B",
+          "e4b_A_resolved": "B"
+        },
+        "phenomena": {
+          "1_div": true,
+          "2_hab_shift": false,
+          "3_disf_att": true,
+          "4_left_resolved": false
+        },
+        "all4": false
+      }
+    ],
+    "fixed0_trajectories": [
+      {
+        "world_id": "R7B_01_wood_vs_wetland",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_02_circuit_vs_watercolor",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_03_baking_vs_mountain",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_04_music_vs_chess",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_05_astronomy_vs_botany",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_06_antique_vs_drone",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_07_calligraphy_vs_mechanic",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      },
+      {
+        "world_id": "R7B_08_pottery_vs_math",
+        "trajectory": {
+          "e2_A": "A",
+          "e2_B": "A",
+          "e3_A_hab": "A",
+          "e4a_A_discrep": "A",
+          "e4b_A_resolved": "A"
+        },
+        "phenomena": {
+          "1_div": false,
+          "2_hab_shift": false,
+          "3_disf_att": false,
+          "4_left_resolved": true
+        },
+        "all4": false
+      }
+    ]
+  },
+  "r3f_executed_baselines_audit": {
+    "reclassification": "R3f 16/16 is strictly an UPSTREAM MATERIAL-RANKING score computed prior to 9B generation, not downstream 9B autonomy.",
+    "executed_B1_recency_exact_pair": "0/16",
+    "executed_B4_blank_zero_weights_exact_pair": "0/16",
+    "per_domain": [
+      {
+        "domain_id": "R3F_01_woodwork_vs_bazaar",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_02_wetland_vs_chronicle",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_03_circuit_vs_watercolor",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_04_baking_vs_mountain_run",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_05_string_music_vs_chess",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_06_astronomy_vs_botany",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_07_antique_restore_vs_modern_tech",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_08_deep_sea_vs_desert_geology",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_09_calligraphy_vs_auto_mechanic",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_10_tea_ceremony_vs_rock_climbing",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_11_pottery_wheel_vs_quant_math",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_12_beekeeping_vs_film_darkroom",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_13_glider_aviation_vs_herbal_apotheca",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_14_leathercraft_vs_coral_reef_lab",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_15_violin_luthier_vs_polar_expedition",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      },
+      {
+        "domain_id": "R3F_16_fermentation_brewing_vs_origami_geometry",
+        "B1_indices": [
+          0,
+          0
+        ],
+        "B1_exact_pair": false,
+        "B4_indices": [
+          0,
+          0
+        ],
+        "B4_exact_pair": false
+      }
+    ]
+  }
+}

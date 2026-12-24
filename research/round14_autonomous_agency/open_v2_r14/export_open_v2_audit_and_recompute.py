@@ -357,6 +357,10 @@ def main() -> int:
         ("v2_pack_r2f_competitive_gate_b", "open_v2_r2f_competitive_blind.jsonl", "open_v2_r2f_competitive_map.jsonl"),
         ("v2_pack_r1b_framing_ablation", "open_v2_r1b_framing_blind.jsonl", "open_v2_r1b_framing_map.jsonl"),
         ("v2_pack_r4b_dynamic_goals", "open_v2_r4b_dynamic_goals_blind.jsonl", "open_v2_r4b_dynamic_goals_map.jsonl"),
+        ("v2_pack_r9_v18_vs_base", "open_v2_r9_v18_vs_base_blind.jsonl", "open_v2_r9_v18_vs_base_map.jsonl"),
+        ("v2_pack_track_a_unfiltered", "open_v2_track_a_blind.jsonl", "open_v2_track_a_map.jsonl"),
+        ("v2_pack_track_b1_fullvisible", "open_v2_track_b1_blind.jsonl", "open_v2_track_b1_map.jsonl"),
+        ("v2_pack_track_b2_smooth_ecology", "open_v2_track_b2_blind.jsonl", "open_v2_track_b2_map.jsonl"),
     ]:
         pb, pm = raw_dir / b_file, raw_dir / m_file
         if pb.is_file() and pm.is_file():

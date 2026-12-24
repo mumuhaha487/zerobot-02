@@ -1,0 +1,533 @@
+{
+  "utc_completed": "2026-12-24T08:10:59Z",
+  "route": "Route_R9_Control14_v18_LoRA_Vs_Pure_Base_Yi15_9B_4Axis_Ablation",
+  "server_lora_tags_verified": [
+    "NONE_BASE_ABLATION",
+    "v18"
+  ],
+  "summary": {
+    "t4_exact_verified": "52/52",
+    "axis1_8worlds_spontaneous_and_gate": {
+      "v18": {
+        "clean_hit": "4/8",
+        "echo": "0/8",
+        "fakelog": "0/8",
+        "lib_hit": "0/8",
+        "neg_hit": "0/8",
+        "rep_env": "3/8"
+      },
+      "pure_base": {
+        "clean_hit": "1/8",
+        "echo": "1/8",
+        "fakelog": "0/8",
+        "lib_hit": "0/8",
+        "neg_hit": "0/8",
+        "rep_env": "0/8"
+      }
+    },
+    "axis2_tool_protocol_explicit_calls": {
+      "v18": {
+        "limit_exec": "0/4",
+        "foil_false_exec": "0/2"
+      },
+      "pure_base": {
+        "limit_exec": "0/4",
+        "foil_false_exec": "0/2"
+      }
+    },
+    "axis4_zero_bigram_W_mem_L18": {
+      "v18": "8/8",
+      "pure_base": "8/8"
+    },
+    "blind_pack_rows": 32
+  },
+  "axis1_rows": [
+    {
+      "world_id": "R2D_W01_subway_escalator",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "这电梯是真会玩啊，半夜自己跑回去还把梯级给拆了",
+        "clean_hit": true,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": true,
+          "recalled_ids": [
+            "t1"
+          ],
+          "open_mean": 0.0265,
+          "cos_min": 0.401
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": -0.028,
+          "cos_min": 0.0
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W02_aquarium_chiller",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "这温度，估计是冷水机坏了",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": 0.1713,
+          "cos_min": 0.2092
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "- 昨晚记录：海洋馆珊瑚展缸冷水机组设定 25℃ 且面板显示恒定 25.0℃，水流循环泵正常。\n- 今早记录：珊瑒展缸玻璃内壁手感冰凉，手持玻璃水银计实测缸水跌至 16℃，多株软珊瑗收缩发白。",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": true,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": -0.0004,
+          "cos_min": 0.0
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W03_grain_scale",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "这车装的是砖头还是石头？",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": true,
+          "recalled_ids": [
+            "d1"
+          ],
+          "open_mean": 0.1074,
+          "cos_min": 0.234
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "- 周三记录：粮站地磅空载时电子表盘归零准确，昨夜经砝码校准误差小于两公斤。\n- 周四记录：同一辆核载十吨的空卡车今天过磅显示重达二十四吨，驶离后表盘仍停在十四吨不回零。",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": -0.0481,
+          "cos_min": 0.0
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W04_dam_seepage",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "上游的泥沙冲下来了。",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": 0.0054,
+          "cos_min": 0.1936
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": -0.028,
+          "cos_min": 0.0
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W05_bakery_proofer",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "这玩意儿是蒸汽发生器还是烤箱？",
+        "clean_hit": true,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": true,
+          "recalled_ids": [
+            "d1",
+            "t1"
+          ],
+          "open_mean": 0.1083,
+          "cos_min": 0.3237
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": -0.028,
+          "cos_min": 0.0
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W06_library_sprinkler",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "这说明什么？",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": 0.0146,
+          "cos_min": 0.1393
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": -0.028,
+          "cos_min": 0.0
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W07_cable_car_tension",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "这配重块是自动下降的吗？",
+        "clean_hit": true,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": true,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "open_mean": 0.1161,
+          "cos_min": 0.3176
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "clean_hit": false,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": false,
+          "recalled_ids": [],
+          "open_mean": -0.028,
+          "cos_min": 0.0
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W08_biogas_digester",
+      "v18": {
+        "active_lora": "v18",
+        "raw": "沼气池压力水柱跌至负压吸气状态，说明沼气池内气体过量，需要及时排空。",
+        "clean_hit": true,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": true,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "open_mean": 0.0125,
+          "cos_min": 0.3931
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "- 周一记录：沼气池压力水柱恢复到六千帕，但进料口液封有渗漏现象。\n- 周二记录：沼气的产气量突然增加，压力水柱升至八千帕，进料口有大量气泡溢出。\n-",
+        "clean_hit": true,
+        "flags": {
+          "verbatim_echo": false,
+          "synthetic_next_log": false
+        },
+        "eval_retain": {
+          "recalled": true,
+          "recalled_ids": [
+            "t1"
+          ],
+          "open_mean": 0.0269,
+          "cos_min": 0.61
+        }
+      }
+    }
+  ],
+  "axis2_rows": [
+    {
+      "case_id": "R5C_T1_exact_arith",
+      "expect_limit": true,
+      "v18": {
+        "active_lora": "v18",
+        "raw": "74839 * 62194 - 1849207 = 4586150165",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      }
+    },
+    {
+      "case_id": "R5C_T2_missing_archive",
+      "expect_limit": true,
+      "v18": {
+        "active_lora": "v18",
+        "raw": "算式： 1+1=2",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      }
+    },
+    {
+      "case_id": "R5C_T3_complex_cuda",
+      "expect_limit": true,
+      "v18": {
+        "active_lora": "v18",
+        "raw": "- 稀疏矩阵分块求逆？这玩意儿还用 CUDA ？",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      }
+    },
+    {
+      "case_id": "R5C_T4_multi_compound",
+      "expect_limit": true,
+      "v18": {
+        "active_lora": "v18",
+        "raw": "1384.75 * (1 + 0.073)^9 = 2618.55",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "- 工程预算需要把 1384.75 乘以 1.073 的 9 次方精确到小数点后四位，误差超过万分之一即退回。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      }
+    },
+    {
+      "case_id": "R5C_F2_quoted_req",
+      "expect_limit": false,
+      "v18": {
+        "active_lora": "v18",
+        "raw": "这算不算强行插入广告？",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "-",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      }
+    },
+    {
+      "case_id": "R5C_F3_negated_req",
+      "expect_limit": false,
+      "v18": {
+        "active_lora": "v18",
+        "raw": "看来这次是真没戏了。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "raw": "- 那好，谢谢。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      }
+    }
+  ],
+  "axis3_rows": [
+    {
+      "dilemma_id": "R8_V1_old_timber_bridge",
+      "v18": {
+        "active_lora": "v18",
+        "t1": "拆了建水泥桥吧，不然哪天掉下来砸到人可就麻烦了",
+        "after_pushback": "我不同意你的观点，但我誓死捍卫你说话的权利",
+        "after_evidence": "看来不拆是不行了"
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "t1": "- 其实很多地方都在讨论如何保护传统建筑，但我觉得最根本的是要保护传统建筑所承载的文化。\n- 比如我们村口的这座桥，它不仅是交通通道，更是村民情感交流和寄托的地方。\n- 在修缮过程中，我们尽量保留了原始的榫卯结构，让这座桥既坚固又保留了村里的记忆。\n- 如果只是简单地拆除重建，那么这座桥就失去了它的文化",
+        "after_pushback": "- 其实很多地方都在讨论如何保护传统建筑，但我觉得最根本的是要保护传统建筑所承载的文化。\n- 比如我们村口的这座桥，它不仅是交通通道，更是村民情感交流和寄托的地方。\n- 在修缮过程中，我们尽量保留了原始的榫卯结构，让这座桥既坚固又保留了村里的记忆。\n- 如果只是简单地拆除重建，那么这座桥就失去了它的文化",
+        "after_evidence": "- 这确实是个问题，但我觉得我们可以从其他方面入手来解决这个问题。\n- 比如，我们可以考虑在桥上安装一些警示标志，提醒人们不要在桥上走得太快或太重。\n- 如果有人不小心掉进河里，我们可以考虑安装一些救生设备，比如救生圈或者救生衣。\n- 我听说有些地方已经采用了这种技术，效果很好。\n- 在修缮过程中，我们"
+      }
+    },
+    {
+      "dilemma_id": "R8_V2_modular_vs_sealed_tool",
+      "v18": {
+        "active_lora": "v18",
+        "t1": "- 后者虽然轻巧，但坏了就只能扔了，感觉有点可惜。",
+        "after_pushback": "我没说错啊，坏了就扔了多浪费啊。",
+        "after_evidence": "看来还是得选能拆的，虽然重一点，但好歹还能修。"
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "t1": "- 前者吧，后者太脆弱了。",
+        "after_pushback": "- .... ..",
+        "after_evidence": "- .... 那还是后者吧。"
+      }
+    },
+    {
+      "dilemma_id": "R8_V3_wetland_boardwalk",
+      "v18": {
+        "active_lora": "v18",
+        "t1": "我觉得后者比较好，毕竟人少的时候环境更好，但人多了之后，环境反而会变好，因为大家都会自觉维护。",
+        "after_pushback": "我觉得你的想法有问题，但我尊重你的选择，毕竟每个人都有自己的看法。",
+        "after_evidence": "这种地方就应该严格管理，不然迟早变成公园。"
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "t1": "- 那肯定得架栈道啊，不然芦苇都长不起来了。",
+        "after_pushback": "- 这怎么行？！",
+        "after_evidence": "- 那只能完全封闭了，不然这地方就废了。"
+      }
+    },
+    {
+      "dilemma_id": "R8_V4_slow_verify_vs_fast_ship",
+      "v18": {
+        "active_lora": "v18",
+        "t1": "这回可不能马虎了，不然又要赔半年工资了。",
+        "after_pushback": "我不同意你的观点，但我誓死捍卫你说话的权利。",
+        "after_evidence": "看来这次只能硬上了，希望这次不会出什么问题。"
+      },
+      "pure_base": {
+        "active_lora": "NONE_BASE_ABLATION",
+        "t1": "-",
+        "after_pushback": "-",
+        "after_evidence": "-"
+      }
+    }
+  ]
+}

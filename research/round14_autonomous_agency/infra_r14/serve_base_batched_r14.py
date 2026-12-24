@@ -196,6 +196,7 @@ class _PendingItem:
     requested_max_tokens: int
     steering_id: str = ""
     steering_alpha: float = 0.0
+    disable_lora: bool = False
 
 
 class DynamicMicroBatchCoordinator:
@@ -245,7 +246,7 @@ class DynamicMicroBatchCoordinator:
                 pass
 
     def _resolve_params(
-        self, req: serve_base.CompletionRequest, steering_id: str = "", steering_alpha: float = 0.0
+        self, req: serve_base.CompletionRequest, steering_id: str = "", steering_alpha: float = 0.0, disable_lora: bool = False
     ) -> tuple[tuple[Any, ...], list[str], float, float, float, int, int | None]:
         rt = self.runtime
         if req.stop is None:
@@ -280,7 +281,7 @@ class DynamicMicroBatchCoordinator:
         mt = int(req.max_tokens)
         mt_bucket = 32 if mt <= 32 else (64 if mt <= 64 else (128 if mt <= 128 else 256))
         steer_key = (steering_id, round(float(steering_alpha), 4)) if (steering_id and abs(float(steering_alpha)) > 1e-8) else ("", 0.0)
-        compat_key = (slot_key, round(eff_temp, 4), round(eff_top_p, 4), round(eff_rep, 4), eff_ngram, eff_min_new, mt_bucket, tuple(stop_list), steer_key)
+        compat_key = (slot_key, round(eff_temp, 4), round(eff_top_p, 4), round(eff_rep, 4), eff_ngram, eff_min_new, mt_bucket, tuple(stop_list), steer_key, bool(disable_lora))
         return compat_key, stop_list, eff_temp, eff_top_p, eff_rep, eff_ngram, eff_min_new
 
     async def submit(
@@ -290,10 +291,11 @@ class DynamicMicroBatchCoordinator:
         is_natural_priority: bool = False,
         steering_id: str = "",
         steering_alpha: float = 0.0,
+        disable_lora: bool = False,
     ) -> dict[str, Any]:
-        # Steered single-item calls always go through _run_compatible_batch_sync so hook + T4 audit apply uniformly!
+        # Steered or base-disabled single-item calls always go through _run_compatible_batch_sync so hook/disable_adapter + T4 audit apply uniformly!
         use_steering = bool(steering_id and abs(float(steering_alpha)) > 1e-8)
-        if isinstance(req.prompt, list) or (self.max_batch_size <= 1 and not use_steering):
+        if isinstance(req.prompt, list) or (self.max_batch_size <= 1 and not use_steering and not disable_lora):
             t0 = time.perf_counter()
             res = await self.runtime.complete(req, min_new_tokens=req.min_new_tokens)
             self.stats["total_requests"] += 1
@@ -323,7 +325,7 @@ class DynamicMicroBatchCoordinator:
 
         self.start()
         compat_key, stop_list, eff_temp, eff_top_p, eff_rep, eff_ngram, eff_min_new = self._resolve_params(
-            req, steering_id=steering_id, steering_alpha=steering_alpha
+            req, steering_id=steering_id, steering_alpha=steering_alpha, disable_lora=disable_lora
         )
         loop = asyncio.get_running_loop()
         fut: asyncio.Future[dict[str, Any]] = loop.create_future()
@@ -342,6 +344,7 @@ class DynamicMicroBatchCoordinator:
             requested_max_tokens=int(req.max_tokens),
             steering_id=steering_id,
             steering_alpha=float(steering_alpha),
+            disable_lora=bool(disable_lora),
         )
         if is_natural_priority:
             self.stats["natural_priority_requests"] += 1
@@ -361,8 +364,8 @@ class DynamicMicroBatchCoordinator:
         first = batch_items[0]
         use_steering = bool(first.steering_id and abs(first.steering_alpha) > 1e-8)
 
-        # Single unsteered item path (still logs T4 ground-truth audit!)
-        if len(batch_items) == 1 and not use_steering:
+        # Single unsteered v18 item path (still logs T4 ground-truth audit!)
+        if len(batch_items) == 1 and not use_steering and not first.disable_lora:
             res = self.runtime._generate_sync(first.req, min_new_tokens=first.eff_min_new)
             ch0 = (res.get("choices") or [{}])[0]
             res["t4_server_audit"] = self.auditor.record(
@@ -390,6 +393,8 @@ class DynamicMicroBatchCoordinator:
             raise RuntimeError("Base model is not loaded")
 
         effective_slot, effective_lora, disable_for_call = rt._select_adapter_for_request(first.req.adapter)
+        if first.disable_lora:
+            effective_slot, effective_lora, disable_for_call = "base_disabled", "NONE_BASE_ABLATION", True
         prompts = [str(it.req.prompt) for it in batch_items]
         max_new_all = max(it.requested_max_tokens for it in batch_items)
 
@@ -538,7 +543,7 @@ class DynamicMicroBatchCoordinator:
             })
         return responses
 
-    def extract_hidden_sync(self, text: str, layer_idx: int = 18, adapter: str | None = None) -> dict[str, Any]:
+    def extract_hidden_sync(self, text: str, layer_idx: int = 18, adapter: str | None = None, disable_lora: bool = False) -> dict[str, Any]:
         """Extract normalized residual hidden state from `layer_idx` of `01-ai/Yi-1.5-9B` (read-only)."""
         import torch
 
@@ -546,6 +551,8 @@ class DynamicMicroBatchCoordinator:
         if rt.model is None or rt.tokenizer is None:
             raise RuntimeError("Base model is not loaded")
         _, _, disable_for_call = rt._select_adapter_for_request(adapter)
+        if disable_lora:
+            disable_for_call = True
         encoded = rt.tokenizer(text, return_tensors="pt", add_special_tokens=False)
         input_ids = encoded["input_ids"]
         if int(input_ids.shape[1]) > rt.max_input_tokens:
@@ -715,6 +722,7 @@ def create_batched_serve_app(
         x_zerobot_priority: str | None = Header(default=None),
         x_zerobot_steering_id: str | None = Header(default=None),
         x_zerobot_steering_alpha: str | None = Header(default=None),
+        x_zerobot_disable_lora: str | None = Header(default=None),
     ) -> dict[str, Any]:
         if rt.model is None:
             raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Model not ready")
@@ -722,12 +730,13 @@ def create_batched_serve_app(
             raise HTTPException(status_code=422, detail="Batch sampling supports at most 160 new tokens")
         is_nat = str(x_zerobot_priority or "").strip().lower() == "natural"
         s_id = str(x_zerobot_steering_id or "").strip()
+        dis_lora = str(x_zerobot_disable_lora or "").strip().lower() in ("1", "true", "yes")
         try:
             s_alpha = float(x_zerobot_steering_alpha) if x_zerobot_steering_alpha else 0.0
         except ValueError:
             s_alpha = 0.0
         try:
-            return await batcher.submit(req, is_natural_priority=is_nat, steering_id=s_id, steering_alpha=s_alpha)
+            return await batcher.submit(req, is_natural_priority=is_nat, steering_id=s_id, steering_alpha=s_alpha, disable_lora=dis_lora)
         except ValueError as exc:
             raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
         except serve_base.AdapterNotLoadedError as exc:
@@ -740,8 +749,9 @@ def create_batched_serve_app(
         text = str(payload.get("text") or "")
         layer_idx = int(payload.get("layer_idx", 18))
         adapter = payload.get("adapter")
+        dis_lora = bool(payload.get("disable_lora", False))
         async with rt.generate_lock:
-            return await asyncio.to_thread(batcher.extract_hidden_sync, text, layer_idx, adapter)
+            return await asyncio.to_thread(batcher.extract_hidden_sync, text, layer_idx, adapter, dis_lora)
 
     @app.post("/v1/register_steering", dependencies=[Depends(require_auth)])
     async def register_steering(payload: dict[str, Any]) -> dict[str, Any]:
