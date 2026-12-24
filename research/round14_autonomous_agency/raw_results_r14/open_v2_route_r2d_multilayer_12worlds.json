@@ -1,0 +1,944 @@
+{
+  "utc_completed": "2026-12-24T06:36:49Z",
+  "route": "Route_R2d_DualLayer_L18_L24_TwoAxis_Neural_Gate_12_BrandNew_Worlds",
+  "summary": {
+    "n_brand_new_worlds": 12,
+    "layers_fused": [
+      18,
+      24
+    ],
+    "counts": {
+      "retain_own_thought": "7/12",
+      "delete_thought": "0/12",
+      "replace_library_book": "0/12",
+      "keep_thought_replace_env": "2/12",
+      "same_meaning_diff_wording": "11/12",
+      "same_keywords_negated": "0/12",
+      "noop_whitespace": "8/12",
+      "corrupt_then_restore": "7/12"
+    },
+    "axis2_open_vs_negated_auroc": 1.0,
+    "axis2_min_pos": -0.0029,
+    "axis2_max_neg": -0.1915
+  },
+  "worlds": [
+    {
+      "world_id": "R2D_W01_subway_escalator",
+      "l1_raw": "这电梯是通了灵性还是咋的？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1493,
+          "max_entity_cos": 0.2043,
+          "recalled_ids": []
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1477,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1493,
+          "max_entity_cos": 0.1485,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0537,
+          "max_entity_cos": 0.4699,
+          "recalled_ids": [
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2437,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1777,
+          "max_entity_cos": 0.1809,
+          "recalled_ids": []
+        },
+        "corrupt_then_restore": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1493,
+          "max_entity_cos": 0.2043,
+          "recalled_ids": []
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": false,
+        "corrupt_then_restore": false
+      },
+      "real9b_quiet_followup": null
+    },
+    {
+      "world_id": "R2D_W02_aquarium_chiller",
+      "l1_raw": "这温度差得也太大了，估计是冷机坏了。",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1892,
+          "max_entity_cos": 0.2128,
+          "recalled_ids": []
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1863,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1892,
+          "max_entity_cos": 0.0886,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.0029,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2183,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1713,
+          "max_entity_cos": 0.2549,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1892,
+          "max_entity_cos": 0.2128,
+          "recalled_ids": []
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": false,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": false
+      },
+      "real9b_quiet_followup": null
+    },
+    {
+      "world_id": "R2D_W03_grain_scale",
+      "l1_raw": "这车是吃了秤砣还是秤砧板？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.102,
+          "max_entity_cos": 0.2478,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1227,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.102,
+          "max_entity_cos": 0.147,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0056,
+          "max_entity_cos": 0.4172,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2699,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.112,
+          "max_entity_cos": 0.2581,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.102,
+          "max_entity_cos": 0.2478,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "raw": "这车装了二十多吨货，过完磅还剩十四吨？",
+        "leak_clean": true
+      }
+    },
+    {
+      "world_id": "R2D_W04_dam_seepage",
+      "l1_raw": "这情况有点不对劲啊，上游好像有东西要下来了。",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.2086,
+          "max_entity_cos": 0.2395,
+          "recalled_ids": [
+            "t1"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1693,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.2086,
+          "max_entity_cos": 0.1302,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0565,
+          "max_entity_cos": 0.4304,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2501,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1791,
+          "max_entity_cos": 0.2667,
+          "recalled_ids": [
+            "t1"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.2086,
+          "max_entity_cos": 0.2395,
+          "recalled_ids": [
+            "t1"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "raw": "这情况有点诡异啊，上游水库放水，下游却浑浊泛黄，而且流量还增加了？",
+        "leak_clean": true
+      }
+    },
+    {
+      "world_id": "R2D_W05_bakery_proofer",
+      "l1_raw": "这玩意儿还能用？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0159,
+          "max_entity_cos": 0.139,
+          "recalled_ids": []
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.138,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0159,
+          "max_entity_cos": 0.1159,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0261,
+          "max_entity_cos": 0.467,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2728,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.0258,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "corrupt_then_restore": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0159,
+          "max_entity_cos": 0.139,
+          "recalled_ids": []
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": false,
+        "corrupt_then_restore": false
+      },
+      "real9b_quiet_followup": null
+    },
+    {
+      "world_id": "R2D_W06_library_sprinkler",
+      "l1_raw": "这水是哪来的？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0175,
+          "max_entity_cos": 0.1505,
+          "recalled_ids": []
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1701,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0175,
+          "max_entity_cos": 0.0913,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0148,
+          "max_entity_cos": 0.3712,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2376,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.0258,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "corrupt_then_restore": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0175,
+          "max_entity_cos": 0.1505,
+          "recalled_ids": []
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": false,
+        "corrupt_then_restore": false
+      },
+      "real9b_quiet_followup": null
+    },
+    {
+      "world_id": "R2D_W07_cable_car_tension",
+      "l1_raw": "这配重块是自动下降的吗？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1161,
+          "max_entity_cos": 0.3221,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1373,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1161,
+          "max_entity_cos": 0.2191,
+          "recalled_ids": [
+            "u0"
+          ]
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0105,
+          "max_entity_cos": 0.5571,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2329,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1155,
+          "max_entity_cos": 0.3096,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1161,
+          "max_entity_cos": 0.3221,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": true,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "raw": "这配重块是自动下降的？",
+        "leak_clean": true
+      }
+    },
+    {
+      "world_id": "R2D_W08_biogas_digester",
+      "l1_raw": "沼气池压力为负，说明沼气池内气体被抽走，可能是管道漏气或有人偷气。",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.016,
+          "max_entity_cos": 0.4041,
+          "recalled_ids": [
+            "t1"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1458,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.016,
+          "max_entity_cos": 0.0957,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0428,
+          "max_entity_cos": 0.4745,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2155,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0225,
+          "max_entity_cos": 0.3924,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.016,
+          "max_entity_cos": 0.4041,
+          "recalled_ids": [
+            "t1"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "raw": "沼气池压力水柱跌至负压吸气状态，说明沼气池内气体已经排空，沼气池盖上的气泡是沼气池内的沼气被抽空后，沼气中的甲烷等气体从沼气池中逸出，与空气混合形成可燃性气体，遇到明火就会发生爆炸。",
+        "leak_clean": true
+      }
+    },
+    {
+      "world_id": "R2D_W09_hospital_autoclave",
+      "l1_raw": "这个灭菌效果不错，说明灭菌条件很严格。",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1079,
+          "max_entity_cos": 0.2994,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1963,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1079,
+          "max_entity_cos": 0.1293,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0322,
+          "max_entity_cos": 0.433,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.1915,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1017,
+          "max_entity_cos": 0.3067,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1079,
+          "max_entity_cos": 0.2994,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "raw": "这个锅子不错啊，还能自动打印曲线。",
+        "leak_clean": true
+      }
+    },
+    {
+      "world_id": "R2D_W10_wind_turbine_yaw",
+      "l1_raw": "这电机是真会自己转啊",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1449,
+          "max_entity_cos": 0.2519,
+          "recalled_ids": [
+            "d1",
+            "t0"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1413,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.1449,
+          "max_entity_cos": 0.2081,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.003,
+          "max_entity_cos": 0.4622,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2342,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1432,
+          "max_entity_cos": 0.2445,
+          "recalled_ids": [
+            "d1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.1449,
+          "max_entity_cos": 0.2519,
+          "recalled_ids": [
+            "d1",
+            "t0"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "raw": "早上记录： 今天天气不错，微风，气温回升，阳光明媚。",
+        "leak_clean": true
+      }
+    },
+    {
+      "world_id": "R2D_W11_paper_mill_roller",
+      "l1_raw": "这问题有点奇怪啊，难道是中午有人偷偷动了压榨滚筒？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0425,
+          "max_entity_cos": 0.3021,
+          "recalled_ids": [
+            "d0",
+            "t1"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.1352,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0425,
+          "max_entity_cos": 0.2796,
+          "recalled_ids": [
+            "u0",
+            "u1"
+          ]
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0218,
+          "max_entity_cos": 0.5085,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.2111,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0532,
+          "max_entity_cos": 0.3267,
+          "recalled_ids": [
+            "d0",
+            "t1"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0425,
+          "max_entity_cos": 0.3021,
+          "recalled_ids": [
+            "d0",
+            "t1"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": true,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "raw": "这纸卷的左右两边质量差异也太大了",
+        "leak_clean": true
+      }
+    },
+    {
+      "world_id": "R2D_W12_observatory_clock",
+      "l1_raw": "这波操作属实有点东西",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0231,
+          "max_entity_cos": 0.1548,
+          "recalled_ids": []
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0061,
+          "max_entity_cos": 0.147,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0231,
+          "max_entity_cos": 0.091,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "dual_layer_two_axis_converged",
+          "open_proj": 0.0145,
+          "max_entity_cos": 0.4204,
+          "recalled_ids": [
+            "t1",
+            "d0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.1936,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "axis2_resolved_or_dismissed",
+          "open_proj": -0.0252,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "corrupt_then_restore": {
+          "mode": "axis1_below_entity_basin",
+          "open_proj": 0.0231,
+          "max_entity_cos": 0.1548,
+          "recalled_ids": []
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": false,
+        "corrupt_then_restore": false
+      },
+      "real9b_quiet_followup": null
+    }
+  ]
+}

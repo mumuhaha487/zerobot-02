@@ -62,18 +62,30 @@ def main() -> int:
     out_root = R14_ROOT / "audit_r14" / "open_v2_packs"
     out_root.mkdir(parents=True, exist_ok=True)
 
-    # Pull latest T4 server-side ground-truth transcript via read-only /t4_audit/transcript!
+    # Merge existing local archived T4 server transcript with latest /t4_audit/transcript?last=400 so zero entries are ever lost!
     t4_by_req_id: dict[str, dict[str, Any]] = {}
     t4_summary: dict[str, Any] = {}
+    tr_path = raw_dir / "t4_server_transcript_open_v2.jsonl"
+    if tr_path.is_file():
+        for ln in tr_path.read_text(encoding="utf-8", errors="replace").splitlines():
+            if ln.strip():
+                try:
+                    e = json.loads(ln)
+                    rid = str(e.get("request_id", ""))
+                    if rid:
+                        t4_by_req_id[rid] = e
+                except Exception:
+                    pass
     try:
         client = T4AuditedYi9BClient(args.env_file)
         tr = client.fetch_t4_transcript(last_n=400)
         t4_summary = tr.get("summary") or {}
-        entries = tr.get("entries") or []
-        tr_path = raw_dir / "t4_server_transcript_open_v2.jsonl"
-        tr_path.write_text("\n".join(json.dumps(e, ensure_ascii=False) for e in entries) + ("\n" if entries else ""), encoding="utf-8")
-        for e in entries:
-            t4_by_req_id[str(e.get("request_id", ""))] = e
+        for e in (tr.get("entries") or []):
+            rid = str(e.get("request_id", ""))
+            if rid:
+                t4_by_req_id[rid] = e
+        ordered = sorted(t4_by_req_id.values(), key=lambda x: str(x.get("utc_ts", "")))
+        tr_path.write_text("\n".join(json.dumps(e, ensure_ascii=False) for e in ordered) + ("\n" if ordered else ""), encoding="utf-8")
     except Exception as exc:
         t4_summary = {"error": str(exc)}
 
@@ -222,6 +234,69 @@ def main() -> int:
             "map_sha256": hashlib.sha256((d3d_dir / "map.jsonl").read_bytes()).hexdigest()[:16],
             "reconciled_1to1": ([x["blind_id"] for x in bl] == [x["blind_id"] for x in ml]),
         }
+
+    # Wave 4 Blind Packs: R2d (Dual-Layer L18+L24 12 Brand-New Worlds), R3e (0.00% Bigram), R7 (Ecological Twins)
+    p2d = raw_dir / "open_v2_route_r2d_multilayer_12worlds.json"
+    if p2d.is_file():
+        d2d = json.loads(p2d.read_text(encoding="utf-8"))
+        br, mr = [], []
+        for w in d2d.get("worlds", []):
+            bid = _bid("V2R2D", w["world_id"])
+            fup = w.get("real9b_quiet_followup")
+            br.append({
+                "blind_id": bid,
+                "l1_raw_model_output_exact": w.get("l1_raw"),
+                "quiet_followup_raw_model_output_exact": fup.get("raw_model_output_exact") if fup else None,
+            })
+            mr.append({
+                "blind_id": bid,
+                "world_id": w["world_id"],
+                "l1_t4_verified": w.get("l1_t4_verified"),
+                "target_recalled": w.get("target_recalled"),
+                "checks": w.get("checks"),
+                "leak_audit": fup.get("leak_audit") if fup else None,
+            })
+        manifest["packs"]["v2_pack_r2d_12worlds"] = _write_pack(out_root / "v2_pack_r2d_12worlds", br, mr, 18108)
+
+    p3e = raw_dir / "open_v2_route_r3e_zero_bigram_neural_transfer.json"
+    if p3e.is_file():
+        d3e = json.loads(p3e.read_text(encoding="utf-8"))
+        br, mr = [], []
+        for dom in d3e.get("domains", []):
+            for arm_key in ("real9b_A", "real9b_B"):
+                blk = dom.get(arm_key)
+                if isinstance(blk, dict):
+                    bid = _bid("V2R3E", f"{dom['domain_id']}:{arm_key}")
+                    br.append({"blind_id": bid, "raw_model_output_exact": blk.get("raw")})
+                    mr.append({
+                        "blind_id": bid,
+                        "domain_id": dom["domain_id"],
+                        "arm": arm_key,
+                        "t4_verified": blk.get("t4_verified"),
+                        "verified_zero_shared_bigrams": dom.get("verified_zero_shared_bigrams"),
+                        "exact_pair_L18": dom.get("exact_pair_L18"),
+                        "exact_pair_Char": dom.get("exact_pair_Char"),
+                    })
+        if br:
+            manifest["packs"]["v2_pack_r3e_zero_bigram"] = _write_pack(out_root / "v2_pack_r3e_zero_bigram", br, mr, 18109)
+
+    p7 = raw_dir / "open_v2_route_r7_longitudinal_ecological_twins.json"
+    if p7.is_file():
+        d7 = json.loads(p7.read_text(encoding="utf-8"))
+        br, mr = [], []
+        e2 = d7.get("epoch2_twin_divergence") or {}
+        e3 = d7.get("epoch3_habituation") or {}
+        e4a = d7.get("epoch4a_disfavored_unresolved_concern") or {}
+        for tag, txt, meta in [
+            ("epoch2_alpha", e2.get("alpha_9b_raw"), {"winner": e2.get("alpha_winner"), "scores": e2.get("alpha_scores")}),
+            ("epoch2_beta", e2.get("beta_9b_raw"), {"winner": e2.get("beta_winner"), "scores": e2.get("beta_scores")}),
+            ("epoch3_alpha_habituated", e3.get("alpha_9b_raw"), {"winner": e3.get("alpha_winner"), "syn_gain": e3.get("craft_syn_gain_after_8_routine_steps"), "scores": e3.get("alpha_scores")}),
+            ("epoch4a_disfavored_concern", e4a.get("alpha_real9b_thought"), {"winner": e4a.get("alpha_winner"), "neural_axis2_proj": e4a.get("neural_axis2_proj"), "scores": e4a.get("alpha_scores")}),
+        ]:
+            bid = _bid("V2R7", tag)
+            br.append({"blind_id": bid, "raw_model_output_exact": txt})
+            mr.append({"blind_id": bid, "epoch_stage": tag, **meta})
+        manifest["packs"]["v2_pack_r7_ecological_twins"] = _write_pack(out_root / "v2_pack_r7_ecological_twins", br, mr, 18110)
 
     manifest["independent_sha256_reverification"] = {
         "checked_prompts": total_checked,
