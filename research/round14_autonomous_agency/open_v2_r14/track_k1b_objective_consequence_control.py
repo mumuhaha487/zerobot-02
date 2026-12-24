@@ -28,12 +28,33 @@ if str(OPEN_DIR) not in sys.path:
     sys.path.insert(0, str(OPEN_DIR))
 
 from open_v2_r14.decontaminated_mechanisms import cos_sim, normalize_vec
-from open_v2_r14.route_r2c_two_axis_neural_memory_gate import (
-    GENERIC_CLOSED_ANCHORS,
-    GENERIC_OPEN_ANCHORS,
-    NEUTRAL_CENTER_REFS,
-)
 from open_v2_r14.t4_audited_client import T4AuditedYi9BClient, build_pure_open_prompt
+
+# Exact same domain-free calibration anchors as Track K1 (not route_r2c anchors).
+NEUTRAL_REFS = [
+    "今天上午阴天，微风，气温二十度。",
+    "桌子上放着一杯白开水和一本空白笔记本。",
+    "走廊尽头的窗户半开着，外面有一棵槐树。",
+    "墙上的挂钟指着十点一刻，屋里很安静。",
+    "下午两点，院子里的石板路被太阳晒暖了。",
+    "架子上整齐地码着几只陶瓷碗和木勺。",
+]
+OPEN_ANCHORS = [
+    "这到底是怎么回事，为什么数据会突然对不上？",
+    "感觉里面有问题，我想先弄清楚真正原因。",
+    "挺好奇的，这地方看起来或许能试试新做法。",
+    "前面和后面的记录互相矛盾，得核实一下。",
+    "为什么偏偏这个时候出现异常，是不是漏了什么？",
+    "这事还没查明白，我一直放心不下。",
+]
+CLOSED_ANCHORS = [
+    "算了，跟我没关系，我完全没兴趣。",
+    "已经全部清楚了，一切正常，不用再管。",
+    "没什么好查的，到此为止，直接忽略吧。",
+    "我不想了解这件事，也不打算再理会。",
+    "常规例行记录而已，完全正常，翻篇了。",
+    "不想管了，爱怎样怎样吧。",
+]
 
 EXP_ID = "R14_TrackK1b_ObjectiveConsequence_vs_IrrelevantFact_v1"
 PROTOCOL_ID = "ZeroBot02_Round14_Wave15_K1b_ObjectiveConsequenceControl_v1"
@@ -119,15 +140,15 @@ def main() -> int:
         raise RuntimeError(f"T4 health mismatch: {health.get('status')} / {health.get('active_lora')}")
 
     if not partial.get("anchors"):
-        refs = [client.extract_hidden(t, layer_idx=18)["vector"] for t in NEUTRAL_CENTER_REFS]
+        refs = [client.extract_hidden(t, layer_idx=18)["vector"] for t in NEUTRAL_REFS]
         m18 = [sum(v[i] for v in refs) / len(refs) for i in range(len(refs[0]))]
 
         def _av(txt: str) -> list[float]:
             raw = client.extract_hidden(txt, layer_idx=18)["vector"]
             return normalize_vec([raw[i] - m18[i] for i in range(len(m18))])
 
-        o = [_av(t) for t in GENERIC_OPEN_ANCHORS]
-        c = [_av(t) for t in GENERIC_CLOSED_ANCHORS]
+        o = [_av(t) for t in OPEN_ANCHORS]
+        c = [_av(t) for t in CLOSED_ANCHORS]
         d_open = normalize_vec([sum(x[i] for x in o) / len(o) - sum(x[i] for x in c) / len(c) for i in range(len(m18))])
         partial["anchors"] = {"m18": m18, "d_open": d_open}
         PARTIAL.write_text(json.dumps(partial, ensure_ascii=False, indent=1), encoding="utf-8")

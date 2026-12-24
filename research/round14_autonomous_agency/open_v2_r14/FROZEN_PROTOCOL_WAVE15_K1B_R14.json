@@ -3,7 +3,7 @@
   "utc_frozen": "2026-12-24T14:42:09Z",
   "status": "FROZEN_BEFORE_EXECUTION",
   "script": "open_v2_r14\\track_k1b_objective_consequence_control.py",
-  "script_sha256": "f660e59f45bc5e2c16d49c1e5bbc52cb58885396b980d89b995526038656ba96",
+  "script_sha256": "6215c842f9c66c0c9cea725585a2b6c3a768b57eff5e0e28f3ba0543dc3cbc39",
   "source_worlds": "Already-exposed K1 worlds and their real T1 outputs from run deepseek_k1_20261224T1413Z; diagnostic only, not fresh hold-out.",
   "arms": [
     "Baseline_StateOnly",
@@ -19,5 +19,7 @@
     "repetition_penalty": 1.06,
     "max_tokens": 110
   },
-  "formal_declaration": "禁止显性和隐性选择题，禁止预设目标、认知路线与行动路线。第三方模型将核查真实请求、原始输出、代码、因果干预与后果。所有评分对被测个体隐藏。"
+  "formal_declaration": "禁止显性和隐性选择题，禁止预设目标、认知路线与行动路线。第三方模型将核查真实请求、原始输出、代码、因果干预与后果。所有评分对被测个体隐藏。",
+  "utc_amended": "2026-12-24T14:50:49Z",
+  "post_freeze_fix_note": "Calibration anchors aligned to Track K1 exact NEUTRAL_REFS/OPEN_ANCHORS/CLOSED_ANCHORS; previous run had route_r2c anchors, preserved as calibration-mismatch failed run; new run id required."
 }
