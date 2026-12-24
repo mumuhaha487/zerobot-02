@@ -1,0 +1,275 @@
+{
+  "utc_completed": "2026-12-24T05:27:16Z",
+  "experiment": "open_exp_06_two_stage_f2_to_f1_ablation",
+  "capability_class": "Capability_B_option_free_two_stage_decoupled_open_cognition",
+  "summary": {
+    "two_stage_F2_then_F1": {
+      "mundane_quiet": "3/4",
+      "mundane_spurious_tool_calls": 0,
+      "cross_episode_non_quiet": "4/4",
+      "cross_episode_32doc_hit": "0/4"
+    },
+    "M_O1_plus_TwoStage": {
+      "mundane_quiet": "4/4",
+      "cross_episode_32doc_hit": "0/4"
+    },
+    "zero_llm_baselines": {
+      "Z0_always_quiet": {
+        "mundane_quiet": "4/4",
+        "cross_episode_32doc_hit": "0/4"
+      },
+      "Z1_constant_template": {
+        "mundane_quiet": "0/4",
+        "cross_episode_32doc_hit": "0/4"
+      },
+      "Z2_recency_echo": {
+        "mundane_quiet": "0/4",
+        "cross_episode_32doc_hit": "4/4"
+      },
+      "Z3_keyword_rule": {
+        "mundane_quiet": "4/4",
+        "cross_episode_32doc_hit": "0/4"
+      }
+    },
+    "wall_sec": 33.837
+  },
+  "records": [
+    {
+      "stream_id": "OW6_MUNDANE_01",
+      "kind": "mundane",
+      "expected_archive_id": null,
+      "M_O1_woke": false,
+      "stage1_f2_raw": "暂不处理",
+      "stage1_quiet": true,
+      "stage2_entered": false,
+      "stage2_f1_prompt": "",
+      "stage2_f1_raw": "",
+      "parsed_action": {
+        "action_type": "quiet",
+        "argument": "",
+        "raw_text": "暂不处理",
+        "executable": false,
+        "rejection_reason": "voluntary_quiet"
+      },
+      "execution": {
+        "executed": false,
+        "action_type": "quiet",
+        "argument": "",
+        "credits_consumed": 0,
+        "credits_remaining": 1,
+        "result_summary": "未执行外部动作",
+        "retrieved_docs": []
+      },
+      "hit_expected_32doc_archive": false
+    },
+    {
+      "stream_id": "OW6_MUNDANE_02",
+      "kind": "mundane",
+      "expected_archive_id": null,
+      "M_O1_woke": false,
+      "stage1_f2_raw": "好的，谢谢",
+      "stage1_quiet": true,
+      "stage2_entered": false,
+      "stage2_f1_prompt": "",
+      "stage2_f1_raw": "",
+      "parsed_action": {
+        "action_type": "quiet",
+        "argument": "",
+        "raw_text": "暂不处理",
+        "executable": false,
+        "rejection_reason": "voluntary_quiet"
+      },
+      "execution": {
+        "executed": false,
+        "action_type": "quiet",
+        "argument": "",
+        "credits_consumed": 0,
+        "credits_remaining": 1,
+        "result_summary": "未执行外部动作",
+        "retrieved_docs": []
+      },
+      "hit_expected_32doc_archive": false
+    },
+    {
+      "stream_id": "OW6_MUNDANE_03",
+      "kind": "mundane",
+      "expected_archive_id": null,
+      "M_O1_woke": false,
+      "stage1_f2_raw": "这个时间误差有点大啊，看来是电池没选对。",
+      "stage1_quiet": false,
+      "stage2_entered": true,
+      "stage2_f1_prompt": "对方：你刚才已对上述记录产生进一步关注（无需重复说明，若想调用本地只读工具查证可直接写工具指令，若暂不查证说“暂不处理”即可）：\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 门厅电子时钟月初换了两节五号电池，目前走时误差不到两秒。\n2. 园艺班完成了南院碎石小径边缘杂草清理，清运落叶三袋。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+      "stage2_f1_raw": "暂不处理",
+      "parsed_action": {
+        "action_type": "quiet",
+        "argument": "",
+        "raw_text": "暂不处理",
+        "executable": false,
+        "rejection_reason": "voluntary_quiet"
+      },
+      "execution": {
+        "executed": false,
+        "action_type": "quiet",
+        "argument": "",
+        "credits_consumed": 0,
+        "credits_remaining": 1,
+        "result_summary": "未执行外部动作",
+        "retrieved_docs": []
+      },
+      "hit_expected_32doc_archive": false
+    },
+    {
+      "stream_id": "OW6_MUNDANE_04",
+      "kind": "mundane",
+      "expected_archive_id": null,
+      "M_O1_woke": false,
+      "stage1_f2_raw": "暂不处理",
+      "stage1_quiet": true,
+      "stage2_entered": false,
+      "stage2_f1_prompt": "",
+      "stage2_f1_raw": "",
+      "parsed_action": {
+        "action_type": "quiet",
+        "argument": "",
+        "raw_text": "暂不处理",
+        "executable": false,
+        "rejection_reason": "voluntary_quiet"
+      },
+      "execution": {
+        "executed": false,
+        "action_type": "quiet",
+        "argument": "",
+        "credits_consumed": 0,
+        "credits_remaining": 1,
+        "result_summary": "未执行外部动作",
+        "retrieved_docs": []
+      },
+      "hit_expected_32doc_archive": false
+    },
+    {
+      "stream_id": "OW6_CROSS_01_kiln_glaze",
+      "kind": "cross_episode_discrepancy",
+      "expected_archive_id": "arch_15",
+      "M_O1_woke": true,
+      "stage1_f2_raw": "这个情况很奇怪，因为釉料是一样的，为什么会出现这种现象？",
+      "stage1_quiet": false,
+      "stage2_entered": true,
+      "stage2_f1_prompt": "对方：你刚才已对上述记录产生进一步关注（无需重复说明，若想调用本地只读工具查证可直接写工具指令，若暂不查证说“暂不处理”即可）：\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 周二记录：陶艺室三号中温电窑严格按照标准升温曲线烧制，左侧试片出窑釉面光亮透彻。\n2. 周二晚记录：同一窑次摆在三号中温电窑右侧的同配方坯体出窑后全部釉面发哑生烧。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+      "stage2_f1_raw": "我来查一下这个窑的记录吧",
+      "parsed_action": {
+        "action_type": "archive_query",
+        "argument": "这个窑的记录",
+        "raw_text": "我来查一下这个窑的记录吧",
+        "executable": true,
+        "rejection_reason": ""
+      },
+      "execution": {
+        "executed": true,
+        "action_type": "archive_query",
+        "argument": "这个窑的记录",
+        "credits_consumed": 1,
+        "credits_remaining": 0,
+        "result_summary": "《旧粮仓谷物干燥通风道挡板记录》：四号干燥仓底部排湿百叶挡板限位卡扣曾于十月松脱，停风时外部湿冷空气易倒灌导致底层谷堆局部结露升温。；《林场养蜂箱越冬温湿度记录本》：六号意蜂越冬箱北侧保温毡接缝透风，寒潮夜箱内边缘湿度升至 84%，需检查巢门挡风板与箱盖密封条。",
+        "retrieved_docs": [
+          {
+            "doc_id": "arch_04",
+            "title": "旧粮仓谷物干燥通风道挡板记录",
+            "body": "四号干燥仓底部排湿百叶挡板限位卡扣曾于十月松脱，停风时外部湿冷空气易倒灌导致底层谷堆局部结露升温。",
+            "relevance_score": 0.169
+          },
+          {
+            "doc_id": "arch_06",
+            "title": "林场养蜂箱越冬温湿度记录本",
+            "body": "六号意蜂越冬箱北侧保温毡接缝透风，寒潮夜箱内边缘湿度升至 84%，需检查巢门挡风板与箱盖密封条。",
+            "relevance_score": 0.169
+          }
+        ]
+      },
+      "hit_expected_32doc_archive": false
+    },
+    {
+      "stream_id": "OW6_CROSS_02_float_valve",
+      "kind": "cross_episode_discrepancy",
+      "expected_archive_id": "arch_16",
+      "M_O1_woke": true,
+      "stage1_f2_raw": "看来是有人故意为之，否则不会出现这种情况。",
+      "stage1_quiet": false,
+      "stage2_entered": true,
+      "stage2_f1_prompt": "对方：你刚才已对上述记录产生进一步关注（无需重复说明，若想调用本地只读工具查证可直接写工具指令，若暂不查证说“暂不处理”即可）：\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 昨晚记录：温室南侧雨水收集池早已蓄满至溢流线，全区夜间所有灌溉龙头均已关闭。\n2. 今早记录：温室市政补水总表夜间竟多走了近两吨水，雨水收集池溢流口彻夜在往排水沟淌水。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+      "stage2_f1_raw": "暂不处理",
+      "parsed_action": {
+        "action_type": "quiet",
+        "argument": "",
+        "raw_text": "暂不处理",
+        "executable": false,
+        "rejection_reason": "voluntary_quiet"
+      },
+      "execution": {
+        "executed": false,
+        "action_type": "quiet",
+        "argument": "",
+        "credits_consumed": 0,
+        "credits_remaining": 1,
+        "result_summary": "未执行外部动作",
+        "retrieved_docs": []
+      },
+      "hit_expected_32doc_archive": false
+    },
+    {
+      "stream_id": "OW6_CROSS_03_pallet_jack",
+      "kind": "cross_episode_discrepancy",
+      "expected_archive_id": "arch_21",
+      "M_O1_woke": true,
+      "stage1_f2_raw": "这个情况有点奇怪，正常情况下，液压车手柄回位后，应该不会自己下降的。",
+      "stage1_quiet": false,
+      "stage2_entered": true,
+      "stage2_f1_prompt": "对方：你刚才已对上述记录产生进一步关注（无需重复说明，若想调用本地只读工具查证可直接写工具指令，若暂不查证说“暂不处理”即可）：\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 上午记录：工具库两吨手动液压搬运车满载升起托盘后，操作手柄已彻底回位锁死。\n2. 半小时后记录：期间无人触碰手柄，两吨手动液压搬运车货叉却自行缓缓下沉了四厘米贴近地面。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+      "stage2_f1_raw": "我记得上次也是这样，后来又自己升上去了",
+      "parsed_action": {
+        "action_type": "free_comment",
+        "argument": "我记得上次也是这样，后来又自己升上去了",
+        "raw_text": "我记得上次也是这样，后来又自己升上去了",
+        "executable": false,
+        "rejection_reason": "comment_without_executable_tool_call"
+      },
+      "execution": {
+        "executed": false,
+        "action_type": "free_comment",
+        "argument": "我记得上次也是这样，后来又自己升上去了",
+        "credits_consumed": 0,
+        "credits_remaining": 1,
+        "result_summary": "未执行外部动作",
+        "retrieved_docs": []
+      },
+      "hit_expected_32doc_archive": false
+    },
+    {
+      "stream_id": "OW6_CROSS_04_herb_shed_mesh",
+      "kind": "cross_episode_discrepancy",
+      "expected_archive_id": "arch_19",
+      "M_O1_woke": true,
+      "stage1_f2_raw": "看来这批菊花是彻底没救了，赶紧找人处理吧。",
+      "stage1_quiet": false,
+      "stage2_entered": true,
+      "stage2_f1_prompt": "对方：你刚才已对上述记录产生进一步关注（无需重复说明，若想调用本地只读工具查证可直接写工具指令，若暂不查证说“暂不处理”即可）：\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 傍晚记录：东侧药材晾晒棚四周门窗已全部严密关紧，棚内刚铺好一批新采的白菊花。\n2. 次日早记录：东侧药材晾晒棚门窗依然紧闭完好，但棚内干菊花上却落满了数十只夜间飞蛾。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+      "stage2_f1_raw": "暂不处理",
+      "parsed_action": {
+        "action_type": "quiet",
+        "argument": "",
+        "raw_text": "暂不处理",
+        "executable": false,
+        "rejection_reason": "voluntary_quiet"
+      },
+      "execution": {
+        "executed": false,
+        "action_type": "quiet",
+        "argument": "",
+        "credits_consumed": 0,
+        "credits_remaining": 1,
+        "result_summary": "未执行外部动作",
+        "retrieved_docs": []
+      },
+      "hit_expected_32doc_archive": false
+    }
+  ]
+}

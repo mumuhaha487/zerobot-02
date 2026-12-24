@@ -181,7 +181,8 @@ class OpenNaturalDaemonR14:
         }
         if self._api_key:
             headers["Authorization"] = f"Bearer {self._api_key}"
-        req = urllib.request.Request(f"{self.base_url}/v1/completions", data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
+        url = f"{self.base_url}/completions" if self.base_url.endswith("/v1") else f"{self.base_url}/v1/completions"
+        req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
         try:
             with urllib.request.urlopen(req, timeout=45.0) as resp:
                 body = json.loads(resp.read().decode("utf-8", errors="replace"))
@@ -286,10 +287,11 @@ class OpenNaturalDaemonR14:
                 return {"tick": tick, "outcome_bucket": bucket, "ingested": ingested}
 
             obj_lines = [e.content for e in surfaced]
+            # Two-Stage Decoupled Open Cognition (discovered in open_exp_01):
+            # Stage 1 uses pure non-inducing F2_minimal_raw (zero tool-syntax induction on mundane items!)
             prompt = build_open_prompt(
                 objective_lines=obj_lines,
-                prompt_format="F1_open_workbench",
-                situation_note="现在没有外部任务，也没有预设选项；如有想进一步查证的事可直接调用本地只读工具，否则保持安静即可。",
+                prompt_format="F2_minimal_raw",
             )
             leak = (
                 audit_prompt_for_backfill_leak(
@@ -301,8 +303,26 @@ class OpenNaturalDaemonR14:
                 else {"clean": True, "note": "first_open_call"}
             )
 
-        # Call real 9B outside lock!
-        res = self._call_9b_natural(prompt, tag=f"open_win_{trigger}_t{tick}", seed=16500 + tick)
+        # Stage 1: Call real 9B outside lock!
+        res = self._call_9b_natural(prompt, tag=f"open_win_s1_{trigger}_t{tick}", seed=16500 + tick)
+        raw_s1 = res.get("text", "") if res.get("ok") else ""
+        act_s1 = parse_open_action(raw_s1)
+        s1_is_quiet = (not res.get("ok")) or (act_s1.action_type == "quiet") or (
+            len(raw_s1.strip()) <= 18 and any(w in raw_s1 for w in ("暂不处理", "收到", "好的", "谢谢", "明白"))
+        )
+        # Stage 2: ONLY if Stage 1 articulated genuine non-quiet concern -> offer open F1 workbench!
+        raw_txt = raw_s1
+        if res.get("ok") and not s1_is_quiet:
+            p2 = build_open_prompt(
+                objective_lines=obj_lines,
+                prompt_format="F1_open_workbench",
+                situation_note="你刚才已对上述记录产生进一步关注（若需调用本地只读工具查证可直接写出，否则说“暂不处理”即可）：",
+            )
+            res2 = self._call_9b_natural(p2, tag=f"open_win_s2_{trigger}_t{tick}", seed=16600 + tick)
+            if res2.get("ok") and res2.get("text", "").strip():
+                raw_txt = f"{raw_s1}\n{res2['text'].strip()}"
+                res["total_tokens"] = int(res.get("total_tokens", 0)) + int(res2.get("total_tokens", 0))
+                prompt = prompt + "\n---STAGE2---\n" + p2
 
         with self._lock:
             self.last_llm_tick = tick

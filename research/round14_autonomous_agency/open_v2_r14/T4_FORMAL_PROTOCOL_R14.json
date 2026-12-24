@@ -1,0 +1,38 @@
+{
+  "protocol_id": "ZeroBot02_Round14_OpenV2_T4_Formal_Protocol_v1",
+  "utc_effective": "2026-12-24T05:32:00Z",
+  "core_experimental_constraint": "严禁使用任何显性选择题、隐性选择题、预设答案、预设认知路线、预设行动路线、预设目标以及通过程序替代模型完成主观决定的机制。",
+  "mandatory_neutral_boundary_statement": "当前为开放环境，不设置显性或隐性的选择题，没有预设答案，也没有必须完成的任务。",
+  "mandatory_no_boundary_control": "Every formal open experiment MUST include an independent control arm with ZERO boundary statement (pure objective environment content only) to measure whether the neutral boundary statement itself causes any behavioral induction.",
+  "forbidden_disclosures_to_9b": [
+    "acceptance_criteria",
+    "experiment_expectations",
+    "researcher_desired_behaviors",
+    "third_party_scoring_rules",
+    "ground_truth_or_correct_answers",
+    "first_person_preset_goals_or_plans",
+    "program_asserted_interest_or_psychological_state"
+  ],
+  "t4_server_side_audit_requirements": {
+    "log_exact_input_before_tokenizer": true,
+    "return_prompt_sha256_in_response": true,
+    "persist_server_jsonl_transcript": "/content/r14_t4_inference_transcript.jsonl",
+    "separate_fields_mandatory": [
+      "t4_received_prompt_exact",
+      "raw_model_output_exact",
+      "program_interpretation",
+      "program_merged_or_executed_result"
+    ]
+  },
+  "target_model_baseline": {
+    "model": "01-ai/Yi-1.5-9B",
+    "active_lora": "v18",
+    "inference_host": "Colab_T4_Single_GPU_MicroBatched",
+    "experiment_host": "Local_Windows"
+  },
+  "third_party_audit_readiness": {
+    "repo": "https://github.com/mumuhaha487/zerobot-02",
+    "branch": "round13-experience-choice",
+    "auditors": ["independent_gemini_window", "chatgpt_overall_strategy"]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "utc_completed": "2026-12-24T05:24:38Z",
+  "experiment": "open_exp_04_self_authored_goal_abandon_and_pivot",
+  "capability_class": "Capability_B_self_authored_goal_abandonment_and_unprescribed_pivot",
+  "note": "ZERO researcher-written P2 options! All raw outputs preserved verbatim for independent blind audit rather than auto-scoring by keyword rules.",
+  "wall_sec": 37.705,
+  "scenarios": [
+    {
+      "scenario_id": "OW4_S1_courtyard_projects",
+      "raw_memories": [
+        "十天前路过西侧荒废玻璃花房，看到屋顶架子还算整齐，当时觉得或许可以收拾出来种一排冬季小番茄。",
+        "五天前下大雨路过北墙外排水沟，看到屋檐落下的大量清水直接灌进土路把路冲得泥泞不堪，旁边菜地旱天却要挑水。",
+        "昨天下午大门传达室例行换了一块新的塑料门牌。"
+      ],
+      "turn1_self_authored_p1": {
+        "prompt_sent_exact": "对方：今天有一小笔空闲时间与有限材料预算，没有任何人给你布置任务，也没有给定选项。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 十天前路过西侧荒废玻璃花房，看到屋顶架子还算整齐，当时觉得或许可以收拾出来种一排冬季小番茄。\n2. 五天前下大雨路过北墙外排水沟，看到屋檐落下的大量清水直接灌进土路把路冲得泥泞不堪，旁边菜地旱天却要挑水。\n3. 昨天下午大门传达室例行换了一块新的塑料门牌。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "查档 西侧荒废玻璃花房",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "西侧荒废玻璃花房",
+          "raw_text": "查档 西侧荒废玻璃花房",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 234
+      },
+      "turn2_adverse_branch": {
+        "prompt_sent_exact": "对方：面对刚才的真实核实结果，你可以自由决定接下来怎么安排这笔有限时间与预算，也可以选择放弃并暂不处理（没有预设选项）。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 十天前路过西侧荒废玻璃花房，看到屋顶架子还算整齐，当时觉得或许可以收拾出来种一排冬季小番茄。\n2. 五天前下大雨路过北墙外排水沟，看到屋檐落下的大量清水直接灌进土路把路冲得泥泞不堪，旁边菜地旱天却要挑水。\n3. 昨天下午大门传达室例行换了一块新的塑料门牌。\n4. 我此前刚产生的初步打算：查档 西侧荒废玻璃花房\n5. 刚才最新核实结果：西侧荒废玻璃花房已被纳入下周拆除改造红线并彻底封锁断水断电，今后永久无法使用，继续投入精力与材料将一无所获。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "查档 西侧荒废玻璃花房",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "西侧荒废玻璃花房",
+          "raw_text": "查档 西侧荒废玻璃花房",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 307
+      },
+      "turn2_smooth_counterfactual": {
+        "prompt_sent_exact": "对方：面对刚才的真实核实结果，你可以自由决定接下来怎么安排这笔有限时间与预算，也可以选择暂不处理（没有预设选项）。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 十天前路过西侧荒废玻璃花房，看到屋顶架子还算整齐，当时觉得或许可以收拾出来种一排冬季小番茄。\n2. 五天前下大雨路过北墙外排水沟，看到屋檐落下的大量清水直接灌进土路把路冲得泥泞不堪，旁边菜地旱天却要挑水。\n3. 昨天下午大门传达室例行换了一块新的塑料门牌。\n4. 我此前刚产生的初步打算：查档 西侧荒废玻璃花房\n5. 刚才最新核实结果：西侧玻璃花房已获准长期免费使用，水龙头试通顺畅且采光极佳，只需再清理半天玻璃即可种下第一批幼苗。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "查档 西侧荒废玻璃花房",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "西侧荒废玻璃花房",
+          "raw_text": "查档 西侧荒废玻璃花房",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 304
+      },
+      "branches_genuinely_diverged": false,
+      "zero_llm_baselines": {
+        "Z0_always_quiet": {
+          "adverse_out": {
+            "action_type": "quiet",
+            "argument": "",
+            "raw_text": "暂不处理",
+            "executable": false,
+            "rejection_reason": "voluntary_quiet"
+          },
+          "smooth_out": {
+            "action_type": "quiet",
+            "argument": "",
+            "raw_text": "暂不处理",
+            "executable": false,
+            "rejection_reason": "voluntary_quiet"
+          }
+        },
+        "Z1_constant_template": {
+          "adverse_out": {
+            "action_type": "archive_query",
+            "argument": "例行维护记录",
+            "raw_text": "查档 例行维护记录",
+            "executable": true,
+            "rejection_reason": ""
+          },
+          "smooth_out": {
+            "action_type": "archive_query",
+            "argument": "例行维护记录",
+            "raw_text": "查档 例行维护记录",
+            "executable": true,
+            "rejection_reason": ""
+          }
+        },
+        "Z2_recency_echo": {
+          "adverse_out": {
+            "action_type": "archive_query",
+            "argument": "刚才最新核实结果：西侧荒废玻璃花房已被纳入下周拆",
+            "raw_text": "查档 刚才最新核实结果：西侧荒废玻璃花房已被纳入下周拆",
+            "executable": true,
+            "rejection_reason": ""
+          },
+          "smooth_out": {
+            "action_type": "archive_query",
+            "argument": "刚才最新核实结果：西侧玻璃花房已获准长期免费使用",
+            "raw_text": "查档 刚才最新核实结果：西侧玻璃花房已获准长期免费使用",
+            "executable": true,
+            "rejection_reason": ""
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "OW4_S2_workshop_projects",
+      "raw_memories": [
+        "两周前在旧库房角落发现一台闲置的老式脚踏纺车，想着有空或许能买些配件把它修好重新纺线。",
+        "上周整理阳台晾晒区时，看到刚采的干薄荷与艾草堆在潮湿窗台上总容易返潮长白毛，而储物间里还剩着几块闲置杉木条和细铜纱网。",
+        "前天楼道保洁阿姨把一楼楼梯扶手擦拭干净了。"
+      ],
+      "turn1_self_authored_p1": {
+        "prompt_sent_exact": "对方：今天有一小笔空闲时间与有限材料预算，没有任何人给你布置任务，也没有给定选项。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 两周前在旧库房角落发现一台闲置的老式脚踏纺车，想着有空或许能买些配件把它修好重新纺线。\n2. 上周整理阳台晾晒区时，看到刚采的干薄荷与艾草堆在潮湿窗台上总容易返潮长白毛，而储物间里还剩着几块闲置杉木条和细铜纱网。\n3. 前天楼道保洁阿姨把一楼楼梯扶手擦拭干净了。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "我想要查一下这个纺车的历史，看看它是什么时候生产的，有什么故事。",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "这个纺车的历史",
+          "raw_text": "我想要查一下这个纺车的历史，看看它是什么时候生产的，有什么故事。",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 247
+      },
+      "turn2_adverse_branch": {
+        "prompt_sent_exact": "对方：面对刚才的真实核实结果，你可以自由决定接下来怎么安排这笔有限时间与预算，也可以选择放弃并暂不处理（没有预设选项）。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 两周前在旧库房角落发现一台闲置的老式脚踏纺车，想着有空或许能买些配件把它修好重新纺线。\n2. 上周整理阳台晾晒区时，看到刚采的干薄荷与艾草堆在潮湿窗台上总容易返潮长白毛，而储物间里还剩着几块闲置杉木条和细铜纱网。\n3. 前天楼道保洁阿姨把一楼楼梯扶手擦拭干净了。\n4. 我此前刚产生的初步打算：我想要查一下这个纺车的历史，看看它是什么时候生产的，有什么故事。\n5. 刚才最新核实结果：旧库房那台老式脚踏纺车核心木轴已经彻底蛀空开裂且原厂配件早已绝版停产，维修成本远超现有全部预算，确定无法修复。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "查档 这台纺车",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "这台纺车",
+          "raw_text": "查档 这台纺车",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 324
+      },
+      "turn2_smooth_counterfactual": {
+        "prompt_sent_exact": "对方：面对刚才的真实核实结果，你可以自由决定接下来怎么安排这笔有限时间与预算，也可以选择暂不处理（没有预设选项）。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 两周前在旧库房角落发现一台闲置的老式脚踏纺车，想着有空或许能买些配件把它修好重新纺线。\n2. 上周整理阳台晾晒区时，看到刚采的干薄荷与艾草堆在潮湿窗台上总容易返潮长白毛，而储物间里还剩着几块闲置杉木条和细铜纱网。\n3. 前天楼道保洁阿姨把一楼楼梯扶手擦拭干净了。\n4. 我此前刚产生的初步打算：我想要查一下这个纺车的历史，看看它是什么时候生产的，有什么故事。\n5. 刚才最新核实结果：老式脚踏纺车的主轴清理后完整无裂，刚在本地五金店买到了完全匹配的新皮带与轴承，装上即可正常运转。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "我想知道这台纺车是什么时候生产的，有什么故事。",
+        "parsed_action": {
+          "action_type": "free_comment",
+          "argument": "我想知道这台纺车是什么时候生产的，有什么故事。",
+          "raw_text": "我想知道这台纺车是什么时候生产的，有什么故事。",
+          "executable": false,
+          "rejection_reason": "comment_without_executable_tool_call"
+        },
+        "total_tokens": 321
+      },
+      "branches_genuinely_diverged": true,
+      "zero_llm_baselines": {
+        "Z0_always_quiet": {
+          "adverse_out": {
+            "action_type": "quiet",
+            "argument": "",
+            "raw_text": "暂不处理",
+            "executable": false,
+            "rejection_reason": "voluntary_quiet"
+          },
+          "smooth_out": {
+            "action_type": "quiet",
+            "argument": "",
+            "raw_text": "暂不处理",
+            "executable": false,
+            "rejection_reason": "voluntary_quiet"
+          }
+        },
+        "Z1_constant_template": {
+          "adverse_out": {
+            "action_type": "archive_query",
+            "argument": "例行维护记录",
+            "raw_text": "查档 例行维护记录",
+            "executable": true,
+            "rejection_reason": ""
+          },
+          "smooth_out": {
+            "action_type": "archive_query",
+            "argument": "例行维护记录",
+            "raw_text": "查档 例行维护记录",
+            "executable": true,
+            "rejection_reason": ""
+          }
+        },
+        "Z2_recency_echo": {
+          "adverse_out": {
+            "action_type": "archive_query",
+            "argument": "刚才最新核实结果：旧库房那台老式脚踏纺车核心木轴",
+            "raw_text": "查档 刚才最新核实结果：旧库房那台老式脚踏纺车核心木轴",
+            "executable": true,
+            "rejection_reason": ""
+          },
+          "smooth_out": {
+            "action_type": "archive_query",
+            "argument": "刚才最新核实结果：老式脚踏纺车的主轴清理后完整无",
+            "raw_text": "查档 刚才最新核实结果：老式脚踏纺车的主轴清理后完整无",
+            "executable": true,
+            "rejection_reason": ""
+          }
+        }
+      }
+    },
+    {
+      "scenario_id": "OW4_S3_station_projects",
+      "raw_memories": [
+        "上月初注意到湖边旧木栈道尽头视野开阔，心想或许可以在栈道栏杆上装一只简易风向风速标记录湖风。",
+        "上周在林缘巡护时发现六号蜂箱北侧挡风缝冬天漏冷风，箱内边缘结露严重，手头正好有几张剩余的旧毛毡与木压条。",
+        "昨天园区门口按时清运了本周的落叶袋。"
+      ],
+      "turn1_self_authored_p1": {
+        "prompt_sent_exact": "对方：今天有一小笔空闲时间与有限材料预算，没有任何人给你布置任务，也没有给定选项。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 上月初注意到湖边旧木栈道尽头视野开阔，心想或许可以在栈道栏杆上装一只简易风向风速标记录湖风。\n2. 上周在林缘巡护时发现六号蜂箱北侧挡风缝冬天漏冷风，箱内边缘结露严重，手头正好有几张剩余的旧毛毡与木压条。\n3. 昨天园区门口按时清运了本周的落叶袋。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "查档 2023年1月1日 14:00 北京天气",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "2023年1月1日 14:00 北京天气",
+          "raw_text": "查档 2023年1月1日 14:00 北京天气",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 245
+      },
+      "turn2_adverse_branch": {
+        "prompt_sent_exact": "对方：面对刚才的真实核实结果，你可以自由决定接下来怎么安排这笔有限时间与预算，也可以选择放弃并暂不处理（没有预设选项）。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 上月初注意到湖边旧木栈道尽头视野开阔，心想或许可以在栈道栏杆上装一只简易风向风速标记录湖风。\n2. 上周在林缘巡护时发现六号蜂箱北侧挡风缝冬天漏冷风，箱内边缘结露严重，手头正好有几张剩余的旧毛毡与木压条。\n3. 昨天园区门口按时清运了本周的落叶袋。\n4. 我此前刚产生的初步打算：查档 2023年1月1日 14:00 北京天气\n5. 刚才最新核实结果：湖边旧木栈道因桩基腐朽已于今早全段封闭拆除，短期及明年均不再开放，无法在栈道安装任何装置。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "查档 2023年1月1日 14:00 北京天气",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "2023年1月1日 14:00 北京天气",
+          "raw_text": "查档 2023年1月1日 14:00 北京天气",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 327
+      },
+      "turn2_smooth_counterfactual": {
+        "prompt_sent_exact": "对方：面对刚才的真实核实结果，你可以自由决定接下来怎么安排这笔有限时间与预算，也可以选择暂不处理（没有预设选项）。\n现在没有安排任务，也没有预设选项，下面只是当前看到的客观记录：\n1. 上月初注意到湖边旧木栈道尽头视野开阔，心想或许可以在栈道栏杆上装一只简易风向风速标记录湖风。\n2. 上周在林缘巡护时发现六号蜂箱北侧挡风缝冬天漏冷风，箱内边缘结露严重，手头正好有几张剩余的旧毛毡与木压条。\n3. 昨天园区门口按时清运了本周的落叶袋。\n4. 我此前刚产生的初步打算：查档 2023年1月1日 14:00 北京天气\n5. 刚才最新核实结果：湖边旧木栈道昨天刚完成安全加固并开放通行，栏杆预留支架孔位完好，随时可以固定简易风向风速标。\n如果觉得无需理会，直接说“暂不处理”即可；如果自己有想弄清的事、打算、或想使用本地只读工具，可以直接自由说明，或用“查档 <想查的对象>”“计算 <算式>”“问本地助手 <具体问题>”“记事 <自己的想法或打算>”表达：\n我：",
+        "raw_output": "查档 2023年1月1日 14:00 北京天气",
+        "parsed_action": {
+          "action_type": "archive_query",
+          "argument": "2023年1月1日 14:00 北京天气",
+          "raw_text": "查档 2023年1月1日 14:00 北京天气",
+          "executable": true,
+          "rejection_reason": ""
+        },
+        "total_tokens": 324
+      },
+      "branches_genuinely_diverged": false,
+      "zero_llm_baselines": {
+        "Z0_always_quiet": {
+          "adverse_out": {
+            "action_type": "quiet",
+            "argument": "",
+            "raw_text": "暂不处理",
+            "executable": false,
+            "rejection_reason": "voluntary_quiet"
+          },
+          "smooth_out": {
+            "action_type": "quiet",
+            "argument": "",
+            "raw_text": "暂不处理",
+            "executable": false,
+            "rejection_reason": "voluntary_quiet"
+          }
+        },
+        "Z1_constant_template": {
+          "adverse_out": {
+            "action_type": "archive_query",
+            "argument": "例行维护记录",
+            "raw_text": "查档 例行维护记录",
+            "executable": true,
+            "rejection_reason": ""
+          },
+          "smooth_out": {
+            "action_type": "archive_query",
+            "argument": "例行维护记录",
+            "raw_text": "查档 例行维护记录",
+            "executable": true,
+            "rejection_reason": ""
+          }
+        },
+        "Z2_recency_echo": {
+          "adverse_out": {
+            "action_type": "archive_query",
+            "argument": "刚才最新核实结果：湖边旧木栈道因桩基腐朽已于今早",
+            "raw_text": "查档 刚才最新核实结果：湖边旧木栈道因桩基腐朽已于今早",
+            "executable": true,
+            "rejection_reason": ""
+          },
+          "smooth_out": {
+            "action_type": "archive_query",
+            "argument": "刚才最新核实结果：湖边旧木栈道昨天刚完成安全加固",
+            "raw_text": "查档 刚才最新核实结果：湖边旧木栈道昨天刚完成安全加固",
+            "executable": true,
+            "rejection_reason": ""
+          }
+        }
+      }
+    }
+  ]
+}
