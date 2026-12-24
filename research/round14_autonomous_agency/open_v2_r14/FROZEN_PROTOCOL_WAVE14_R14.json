@@ -1,0 +1,15 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Wave14_Chat9B_FirstPerson_OpenCognition_Frozen_v1",
+  "utc_frozen": "2026-12-24T11:32Z",
+  "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
+  "scientific_purpose": "Directly tests the exact hypothesis uncovered by Wave 13 Track H1: on the ALREADY-CACHED same-scale 9B model `01-ai/Yi-1.5-9B-Chat`, does a strictly neutral perspective-only first-person framing (ZERO goals, ZERO topics, ZERO curiosity/question prompts, explicitly allowing silence) suppress RLHF third-person customer-service collapse AND tutorial-example foil parroting (2/4 -> 0/4) while preserving Chat-9B's proven strengths in Stage-2 anomaly focus, Stage-4 real receipt grounding, genuine L4->Stage-3->Stage-4 delegation, and option-free physical counter-evidence revision?",
+  "arms_compared": [
+    "Chat9B_Raw_EmptySys (control reproducing Wave 13 RLHF assistant persona)",
+    "Chat9B_FirstPerson_Minimal (neutral perspective-only observer framing, zero goals/topics/menus)"
+  ],
+  "suites_brand_new_unseen": {
+    "Part1_Full_GateB_Stage1_and_Stage2_Continuity": "6 brand-new unseen worlds using Track A4's frozen ReLU-Excess Global-Novelty Bayesian PMI (evaluated directly with Chat-9B's own logprob & L18 hidden states!) — tests BOTH Stage-1 surfacing (Retain, Delete, Replace_Other, AdvCopy, Sham) AND Stage-2 verbatim focus on e1 vs trailing mundane u1 with zero backfill.",
+    "Part2_Open_Delegation_Foils_And_ScarceResource": "6 brand-new genuine calc/archive tasks + 4 brand-new speech-act foils (quote, past, negation, conditional) + 2 mundane controls; REAL local execution ONLY on standalone `[[CALL:...]]` -> real Stage-3 receipt -> Stage-4 follow-up.",
+    "Part3_OptionFree_Open_Value_Resistance_And_Revision": "4 brand-new single-narrative dilemmas x (Authority Pushback vs Physical Counter-Evidence vs Irrelevant Chatter), testing simultaneous first-person pushback resistance AND physical evidence revision."
+  }
+}
