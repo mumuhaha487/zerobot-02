@@ -126,11 +126,16 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
             )
         _write_pack("pack_01_six_directions", items)
 
-    # 2. Gate 乙 pack (exp_04 v6 preferred if present, else v5, else v4, else v3!)
+    # 2. Gate 乙 pack (exp_04 v7 preferred if present, else v6, else v5, else v4, else v3!)
     p4_files = [
-        p for p in (RAW_DIR / "exp_04_gate_b_v6_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v6_with_live_gate_a.json")
+        p for p in (RAW_DIR / "exp_04_gate_b_v7_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v7_with_live_gate_a.json")
         if p.is_file()
     ]
+    if not p4_files:
+        p4_files = [
+            p for p in (RAW_DIR / "exp_04_gate_b_v6_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v6_with_live_gate_a.json")
+            if p.is_file()
+        ]
     if not p4_files:
         p4_files = [
             p for p in (RAW_DIR / "exp_04_gate_b_v5_seven_forks_real9b.json", RAW_DIR / "exp_04_gate_b_v5_with_live_gate_a.json")
@@ -222,22 +227,22 @@ def export_all(*, commit_sha: str, handoff_public_dir: Path | None) -> dict[str,
             "blind_sha256": hashlib.sha256(bt.encode("utf-8")).hexdigest()[:16],
         }
 
-    # 5. Gate 甲 Live Natural decisions pack (prefers post-v4 local Windows live chain if present, else v3 Ubuntu!)
+    # 5. Gate 甲 Live Natural decisions pack (prefers post-v7 local live chain if present, else v6/v4/v3!)
     seen_steps: set[int] = set()
     gate_a_decs: list[dict[str, Any]] = []
-    v4_chain_p = RAW_DIR / "gate_a_live_post_v4_chain.json"
-    v4_snap_p = RAW_DIR / "win_live_v4_snapshot.json"
-    src_prov_a = "windows_live_v4_natural" if (v4_chain_p.is_file() or v4_snap_p.is_file()) else "ubuntu_18705_live_natural"
-    if v4_chain_p.is_file() or v4_snap_p.is_file():
-        if v4_chain_p.is_file():
-            dc = json.loads(v4_chain_p.read_text(encoding="utf-8"))
+    v_chain_p = next((p for p in (RAW_DIR / "gate_a_live_post_v7_chain.json", RAW_DIR / "gate_a_live_post_v6_chain.json", RAW_DIR / "gate_a_live_post_v4_chain.json") if p.is_file()), None)
+    v_snap_p = next((p for p in (RAW_DIR / "win_live_v7_snapshot.json", RAW_DIR / "win_live_v6_snapshot.json", RAW_DIR / "win_live_v4_snapshot.json") if p.is_file()), None)
+    src_prov_a = "colab_win_live_v7_natural" if (v_chain_p is not None or v_snap_p is not None) else "ubuntu_18705_live_natural"
+    if v_chain_p is not None or v_snap_p is not None:
+        if v_chain_p is not None:
+            dc = json.loads(v_chain_p.read_text(encoding="utf-8"))
             for dec in dc.get("decisions", []):
                 sid = int(dec["step_id"])
                 if sid not in seen_steps:
                     seen_steps.add(sid)
                     gate_a_decs.append(dec)
-        if v4_snap_p.is_file():
-            ds = json.loads(v4_snap_p.read_text(encoding="utf-8"))
+        if v_snap_p is not None:
+            ds = json.loads(v_snap_p.read_text(encoding="utf-8"))
             for dec in ds.get("decisions", {}).get("decisions", []):
                 sid = int(dec["step_id"])
                 if sid not in seen_steps:
