@@ -349,7 +349,7 @@ class Chat9BEngine:
             "exact_prompt_fed": rendered,
             "prompt_sha256": sha256_text(rendered),
             "prompt_tokens": plen,
-            "generated_tokens": int(gen_ids.shape[1]),
+            "generated_tokens": int(gen_ids.numel()),
             "raw_output_exact": txt,
             "effective_generation": {
                 "seed": int(seed),
