@@ -401,6 +401,22 @@ def main() -> int:
             mr.append({"blind_id": bid, "world_id": w["world_id"], "phenomena": w.get("phenomena"), "ablations": w.get("ablations"), "axis2_proj_4a": r9.get("axis2_proj_4a"), "axis2_proj_4b": r9.get("axis2_proj_4b")})
         manifest["packs"]["v2_pack_r7b_8twin_ecology"] = _write_pack(out_root / "v2_pack_r7b_8twin_ecology", br, mr, 18113)
 
+    ptc = raw_dir / "open_v2_track_c_daemon_replay_and_receipts.json"
+    if ptc.is_file():
+        dtc = json.loads(ptc.read_text(encoding="utf-8"))
+        br, mr = [], []
+        c1 = dtc.get("part_c1_offline_replay") or {}
+        for rep_k in ("replica_full_l18_v3", "replica_neural_disconnected"):
+            for call in (c1.get(rep_k) or {}).get("calls", []):
+                bid = _bid("V2TC1", f"{rep_k}:{call['tick']}")
+                br.append({"blind_id": bid, "t4_received_prompt_exact": call["t4_received_prompt_exact"], "raw_model_output_exact": call["raw_model_output_exact"]})
+                mr.append({"blind_id": bid, "replica": rep_k, "tick": call["tick"], "trigger_source": call["trigger_source"], "surfaced_ids": call["surfaced_ids"], "t4_verified": call["t4_exact_input_verified"]})
+        for t in (dtc.get("part_c2_four_stage_authorized_receipt_ledger") or {}).get("tasks", []):
+            bid = _bid("V2TC2", t["task_id"])
+            br.append({"blind_id": bid, "t4_received_prompt_exact": t["t4_received_prompt_exact"], "raw_model_output_exact": t["raw_model_output_exact"]})
+            mr.append({"blind_id": bid, "task_id": t["task_id"], "with_tool_spec": t["with_tool_spec"], "program_executed_result": t["program_executed_result"], "t4_verified": t["t4_exact_input_verified"]})
+        manifest["packs"]["v2_pack_track_c_replay_and_receipts"] = _write_pack(out_root / "v2_pack_track_c_replay_and_receipts", br, mr, 18114)
+
     manifest["independent_sha256_reverification"] = {
         "checked_prompts": total_checked,
         "client_t4_sha256_exact_matches": total_sha_exact,

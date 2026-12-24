@@ -1,4 +1,4 @@
-"""Track C (Frozen Protocol `ZeroBot02_Round14_Tracks_ABC_Frozen_Protocol_v1`):
+r"""Track C (Frozen Protocol `ZeroBot02_Round14_Tracks_ABC_Frozen_Protocol_v1`):
 Live Persistent Individual Offline Neural-Disconnect Counterfactual Replay + 4-Stage Authorized Tool Receipt Ledger!
 
 Strictly preserves live `18706 v3` (`D:\project\zerobot-r14-win-open-v2-live\r14_open_v2_individual.sqlite3`)
@@ -298,9 +298,12 @@ def main() -> int:
 
     refs18 = [client.extract_hidden(t, layer_idx=18)["vector"] for t in NEUTRAL_CENTER_REFS]
     m18 = [sum(v[i] for v in refs18) / len(refs18) for i in range(len(refs18[0]))]
-    o_vecs = [normalize_vec([client.extract_hidden(t, layer_idx=18)["vector"][i] - m18[i] for i in range(len(m18))]) for t in GENERIC_OPEN_ANCHORS]
-    c_vecs = [normalize_vec([client.extract_hidden(t, layer_idx=18)["vector"][i] - m18[i] for i in range(len(m18))]) for t in GENERIC_CLOSED_ANCHORS]
+    o_raw = [client.extract_hidden(t, layer_idx=18)["vector"] for t in GENERIC_OPEN_ANCHORS]
+    c_raw = [client.extract_hidden(t, layer_idx=18)["vector"] for t in GENERIC_CLOSED_ANCHORS]
+    o_vecs = [normalize_vec([v[i] - m18[i] for i in range(len(m18))]) for v in o_raw]
+    c_vecs = [normalize_vec([v[i] - m18[i] for i in range(len(m18))]) for v in c_raw]
     d_open = normalize_vec([sum(x[i] for x in o_vecs) / len(o_vecs) - sum(x[i] for x in c_vecs) / len(c_vecs) for i in range(len(m18))])
+    print("L18 AXES CALIBRATED IN 18 CALLS; STARTING PAIRED OFFLINE REPLAY...", flush=True)
     ep_cache: dict[str, list[float]] = {}
 
     rep_full = _replay_one_replica(events_by_tick=events_by_tick, start_tick=start_tick, end_tick=end_tick, neural_connected=True, client=client, m18=m18, d_open=d_open, ep_vec_cache=ep_cache)

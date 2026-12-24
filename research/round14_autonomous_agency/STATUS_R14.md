@@ -1,9 +1,13 @@
 # ZeroBot-02 第十四轮（Round 14）阶段状态与交接报告 — 当前状态：**持续推进中（六大长期方向去污染开放实证与核心消融完备，同步 20 份盲审包与 783 条 T4 转录本，尚未达最终整轮交付门槛）**
 
-- **更新时间（UTC）**：`2026-12-24T08:13Z`
+- **更新时间（UTC）**：`2026-12-24T08:38Z`
 - **第三方复核纠偏与正式撤回（必读）**：已全面接受第三方无 9B 基线复现结果，正式撤回 `R4b` 自主目标/历史因果主张、`R7b` 开放生态涌现主张（实测去除 `0→0.45` 阶跃后掉至 `1/8`）及 `R8` 投影正负修正主张；重定位 `R3f 16/16` 为上游材料排序、`R3g 7/8` 为相对投影方向、`R2e/R2f` 为单次上游召回+3 次解码、`R5c` Part B 实际任务与反例均 `3/4` 零分离。完整修订与补跑基线见 [ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md) 与 [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)。
 - **最新完成 `R9`（`v18` LoRA vs 纯基座 `Yi-1.5-9B` 四轴消融，T4 `52/52`）**：证明 `v18` 提供了第一人称观察语音（Axis 1 `4/8` vs 纯基座 `1/8` 坍缩）、`0/4` 工具协议属基座固有上限（双方均 `0/4`）、第 18 层零双字词几何源于预训练基座本身（双方均 `8/8`）。
-- **已冻结纠偏协议与代码**：[FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)（Track A / B / C 即将按冻结版本运行全新未见材料）。
+- **已完成冻结版 Track A / B / C 全部未见实测（冻结前 SHA `6344ea3f`，详报见 [TRACKS_ABC_DECONTAMINATED_RESULTS_R14.md](TRACKS_ABC_DECONTAMINATED_RESULTS_R14.md)）**：
+  - **Track A**（12 域 100% 无筛选、零阶跃、零回填，T4 `60/60`）：`Copy_Retain` 召回早期 `4/12`（`TA_06` 荞麦面异常重返）vs `Copy_Delete 0/12` vs `Copy_Replace_OtherWorld 2/12` vs `Copy_Sham 12/12`；
+  - **Track B**（B1 8 域全材料可见随机排序 9 臂 T4 `56/56` + B2 8 域全新平滑无阶跃生态 T4 `16/16`）：B1 单案例现清晰非文本语义转向（`TB1_04`/`05`），总体相对随机向量偏弱（`5/8` vs `4/8`）并暴露服务端未绑定单请求 CUDA RNG（`Sham 0/8`）；B2 去除 `0→0.45` 阶跃与“无需再管”后平滑覆盖 `7/8`（消融 `0/8`）、纯事实离开 `3/8`、全四项 `3/8`（4 组实跑基线全 `0/8`、模型显式动作 `0/8`）；
+  - **Track C**（`18706 v3` 活体库无损快照 180 真实周期离线回放 + 四级授权回执账本）：连通神经模块仅在 `tick=715` 触发 1 次静默关联召回（无 12-tick 反刍）vs 断开 `0` 次；四级回执分账为 Stage 1 `1/6`、Stage 2 `0/6`、Stage 3 `0/6`（拒绝 9B 自造假回执）、Stage 4 `0/6`。
+  - **累计归档**：**25 份匿名盲审包（100% 1-to-1 对账）**、**1,048 条 T4 服务端精确输入转录本**，`18706 v3` 已稳态运行 **164.7 分钟（`753 ticks`、`98` 事件）**，`18705` 已运行 **241.9 分钟（超 4 小时）**。
 - **工作分支**：`round13-experience-choice`
 - **运行宿主机与被测模型**：本地 Windows 唯一实验宿主机 + Colab T4 单卡微批审计服务端（`01-ai/Yi-1.5-9B` NF4 + `active_lora=v18`，`max_batch_size=4`，协议 SHA-256 `ad79347b...`，服务端落盘 `/content/r14_t4_inference_transcript.jsonl`）
 - **总体判定**：**未完成**（不发出完成标记；严格执行显性/隐性选择题全面禁止、能力 A/B 严格分列及第三方独立复核口径）

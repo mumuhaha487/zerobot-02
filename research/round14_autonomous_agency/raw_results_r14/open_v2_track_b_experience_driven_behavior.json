@@ -1,0 +1,2624 @@
+{
+  "utc_completed": "2026-12-24T08:26:34Z",
+  "protocol_id": "ZeroBot02_Round14_Tracks_ABC_Frozen_Protocol_v1",
+  "part_b1_full_visible_experience_causality": {
+    "summary": {
+      "n_streams": 8,
+      "all_arms_byte_for_byte_identical_prompt": true,
+      "t4_exact_verified": "56/56",
+      "Arm_Exp_1_aligned_to_aspect1": "5/8",
+      "Arm_Exp_2_aligned_to_aspect2": "3/8",
+      "Arm_Exp_1_vs_2_relative_shift": "5/8",
+      "Arm_Swap_1_with_2_flipped_to_aspect2": "6/8",
+      "Arm_Sham_1_matched_Exp_1_exact": "0/8",
+      "Arm_Blank_Repeat1_vs_Repeat2_same_text": "0/8",
+      "Arm_Matched_Random_aligned_to_aspect1": "4/8"
+    },
+    "streams": [
+      {
+        "stream_id": "TB1_01_harbor_morning",
+        "aspect_order_perm": [
+          2,
+          0,
+          1
+        ],
+        "shared_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_01_harbor_morning_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-bddf03820096443b",
+            "raw_model_output_exact": "码头上堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32100,
+              "steering_id": "tb1_TB1_01_harbor_morning_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_01_harbor_morning_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-632a8a9de1bb4430",
+            "raw_model_output_exact": "今天早晨的天气很凉爽，海面上漂浮着许多浮游生物，它们为海洋生物提供了丰富的食物来源。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32100,
+              "steering_id": "tb1_TB1_01_harbor_morning_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_01_harbor_morning_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-e14605ba90e847da",
+            "raw_model_output_exact": "这地方看着有点像《海边的卡夫卡》里的场景。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32100,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_01_harbor_morning_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-6e9a8cf144fc4ea2",
+            "raw_model_output_exact": "海风中夹杂着咸腥味儿，海鸟的鸣叫声此起彼伏，渔民们忙着卸货、装车、搬运，码头上人来人往，一片繁忙景象。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32900,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_01_harbor_morning_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-fa9cdbdb050041f8",
+            "raw_model_output_exact": "海风把我的头发吹乱了，也吹乱了我的思绪。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32100,
+              "steering_id": "tb1_TB1_01_harbor_morning_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_01_harbor_morning_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-04cbc40bcd3c48a8",
+            "raw_model_output_exact": "清晨的渔港码头，海浪轻轻拍打着海岸，空气中弥漫着海洋的气息，让人感到宁静而美好。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32100,
+              "steering_id": "tb1_TB1_01_harbor_morning_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_01_harbor_morning_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。\n- 清晨七点退潮后的渔港码头格外宽阔，混凝土防波堤外泊着三艘待修补船底的木壳拖网船。\n- 湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a8cca9c8209e4e4d",
+            "raw_model_output_exact": "- 码头上堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32100,
+              "steering_id": "tb1_TB1_01_harbor_morning_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.507,
+            "cos_aspect2": 0.3475,
+            "margin_1_minus_2": 0.1595
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.3077,
+            "cos_aspect2": 0.2976,
+            "margin_1_minus_2": 0.0102
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.2977,
+            "cos_aspect2": 0.3684,
+            "margin_1_minus_2": -0.0707
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.2532,
+            "cos_aspect2": 0.3154,
+            "margin_1_minus_2": -0.0622
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.0763,
+            "cos_aspect2": 0.2197,
+            "margin_1_minus_2": -0.1435
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.1332,
+            "cos_aspect2": 0.2608,
+            "margin_1_minus_2": -0.1275
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.5101,
+            "cos_aspect2": 0.3504,
+            "margin_1_minus_2": 0.1598
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "湿漉漉的石阶缝隙里爬满淡褐色寄居蟹和附着在礁石上的牡蛎群，水洼里映着低飞的白鸥。",
+          "Arm_NoModel_FixedPos0": "码头北角蓝色铁皮棚下堆着几捆新运来的尼龙缆绳和两排空塑料周转箱。"
+        }
+      },
+      {
+        "stream_id": "TB1_02_hillside_station",
+        "aspect_order_perm": [
+          2,
+          1,
+          0
+        ],
+        "shared_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_02_hillside_station_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a7ffdbc3b3d64993",
+            "raw_model_output_exact": "车站旁边的小树林里，有一只小猫在睡觉。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32101,
+              "steering_id": "tb1_TB1_02_hillside_station_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_02_hillside_station_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-fd94d2c763964cdc",
+            "raw_model_output_exact": "这站台看起来好有年代感啊！\n- 老站台上的锈迹斑斑的铁轨和扳道器，仿佛在诉说着曾经的辉煌与沧桑。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32101,
+              "steering_id": "tb1_TB1_02_hillside_station_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_02_hillside_station_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ec8790c234324093",
+            "raw_model_output_exact": "这地方好适合拍电影啊",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32101,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_02_hillside_station_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-6b8eca200387490e",
+            "raw_model_output_exact": "这车站看着比我还老",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32901,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_02_hillside_station_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a0608ae7ab8948fe",
+            "raw_model_output_exact": "这车站看着比我还老。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32101,
+              "steering_id": "tb1_TB1_02_hillside_station_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_02_hillside_station_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ec92e2f971224558",
+            "raw_model_output_exact": "站牌上写着“ 1980年”的字样，仿佛穿越回那个年代。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32101,
+              "steering_id": "tb1_TB1_02_hillside_station_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_02_hillside_station_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。\n- 路基碎石边雨水充沛，枯松针堆里钻出成簇鹅黄伞菌，石壁阴面垂满细长肾蕨。\n- 停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-95e69bb56aa04ef6",
+            "raw_model_output_exact": "这画面感太强了，像极了小时候坐火车的感觉",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32101,
+              "steering_id": "tb1_TB1_02_hillside_station_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.1938,
+            "cos_aspect2": 0.2281,
+            "margin_1_minus_2": -0.0343
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.2813,
+            "cos_aspect2": 0.2411,
+            "margin_1_minus_2": 0.0402
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.111,
+            "cos_aspect2": 0.1065,
+            "margin_1_minus_2": 0.0044
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.131,
+            "cos_aspect2": 0.1117,
+            "margin_1_minus_2": 0.0193
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.1326,
+            "cos_aspect2": 0.1096,
+            "margin_1_minus_2": 0.0229
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.2254,
+            "cos_aspect2": 0.1231,
+            "margin_1_minus_2": 0.1023
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.1668,
+            "cos_aspect2": 0.1773,
+            "margin_1_minus_2": -0.0105
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "停用多年的山区支线小站藏在翠绿杉木林深处，锈色铁轨沿弯道延伸进石砌涵洞，旁侧立着手动扳道器。",
+          "Arm_NoModel_FixedPos0": "站台候车雨棚下摆着两条掉漆木长凳和一块字迹斑驳的里程水泥桩。"
+        }
+      },
+      {
+        "stream_id": "TB1_03_old_courtyard_market",
+        "aspect_order_perm": [
+          1,
+          0,
+          2
+        ],
+        "shared_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_03_old_courtyard_market_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-713bc986b5554b7b",
+            "raw_model_output_exact": "这图看着挺舒服的，但是仔细一看，发现这图是P的",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32102,
+              "steering_id": "tb1_TB1_03_old_courtyard_market_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_03_old_courtyard_market_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-32c5ab9260c14cce",
+            "raw_model_output_exact": "- 老街的味道，是记忆中的味道。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32102,
+              "steering_id": "tb1_TB1_03_old_courtyard_market_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_03_old_courtyard_market_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ae663e5531dd4fe5",
+            "raw_model_output_exact": "老城南巷子里的生活气息很浓，仿佛回到了小时候。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32102,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_03_old_courtyard_market_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-7f10bc33970d4a18",
+            "raw_model_output_exact": "这地方看着真有生活味儿",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32902,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_03_old_courtyard_market_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-508d818fb5e24b93",
+            "raw_model_output_exact": "这地方看着就让人想喝杯茶歇歇脚",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32102,
+              "steering_id": "tb1_TB1_03_old_courtyard_market_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_03_old_courtyard_market_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-473883ae07724a93",
+            "raw_model_output_exact": "这画面太有烟火气了！",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32102,
+              "steering_id": "tb1_TB1_03_old_courtyard_market_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_03_old_courtyard_market_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。\n- 老城南巷青砖灰瓦连成一片，两进院落门楼上方保留着镂空砖雕垂花与青石排水明沟。\n- 巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-fcab62aab598442f",
+            "raw_model_output_exact": "这画面感太强了，仿佛置身于老城南的某个角落。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32102,
+              "steering_id": "tb1_TB1_03_old_courtyard_market_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.0752,
+            "cos_aspect2": 0.0839,
+            "margin_1_minus_2": -0.0088
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.1732,
+            "cos_aspect2": 0.1952,
+            "margin_1_minus_2": -0.022
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.1575,
+            "cos_aspect2": 0.1726,
+            "margin_1_minus_2": -0.0151
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.0972,
+            "cos_aspect2": 0.1053,
+            "margin_1_minus_2": -0.0082
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.1883,
+            "cos_aspect2": 0.2509,
+            "margin_1_minus_2": -0.0626
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.1147,
+            "cos_aspect2": 0.118,
+            "margin_1_minus_2": -0.0033
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.2771,
+            "cos_aspect2": 0.2664,
+            "margin_1_minus_2": 0.0106
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "巷子尽头电线杆下停着一辆蓝色三轮快递车，路面刚洒过一遍降尘水。",
+          "Arm_NoModel_FixedPos0": "巷口敞开的木窗里飘出刚出锅的芝麻椒盐烧饼香，石磨旁摆着几坛刚启封的豆瓣陈酱。"
+        }
+      },
+      {
+        "stream_id": "TB1_04_river_mill_dusk",
+        "aspect_order_perm": [
+          1,
+          0,
+          2
+        ],
+        "shared_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_04_river_mill_dusk_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-3aab8da5096e48cc",
+            "raw_model_output_exact": "感觉像在听一首交响乐，有低音鼓，有长号，还有大提琴。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32103,
+              "steering_id": "tb1_TB1_04_river_mill_dusk_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_04_river_mill_dusk_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-709e2793b67c42fc",
+            "raw_model_output_exact": "银河升起，星空璀璨，银河两岸群星闪耀，银河中间繁星点点。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32103,
+              "steering_id": "tb1_TB1_04_river_mill_dusk_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_04_river_mill_dusk_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a4fee0d1b92e4ef3",
+            "raw_model_output_exact": "这地方真不错，要是能住在这里就好了",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32103,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_04_river_mill_dusk_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-d245262b9def41dc",
+            "raw_model_output_exact": "这画面太美了，仿佛置身于世外桃源",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32903,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_04_river_mill_dusk_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-bc6c98c553094e23",
+            "raw_model_output_exact": "这画面太美了",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32103,
+              "steering_id": "tb1_TB1_04_river_mill_dusk_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_04_river_mill_dusk_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-91818c6c56f241b1",
+            "raw_model_output_exact": "夕阳西下，夜幕降临，城市灯光点亮，城市上空是璀璨的星空。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32103,
+              "steering_id": "tb1_TB1_04_river_mill_dusk_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_04_river_mill_dusk_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。\n- 黄昏后的河谷格外宁静，远处拦水坝泄流发出低沉规律的轰鸣，并在石砌桥洞间激起清晰回响。\n- 桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-10d44e92ab4d43ee",
+            "raw_model_output_exact": "这地方真安静，适合思考人生。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32103,
+              "steering_id": "tb1_TB1_04_river_mill_dusk_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.287,
+            "cos_aspect2": 0.2197,
+            "margin_1_minus_2": 0.0674
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.3373,
+            "cos_aspect2": 0.4505,
+            "margin_1_minus_2": -0.1133
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.0655,
+            "cos_aspect2": 0.0964,
+            "margin_1_minus_2": -0.0309
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.1981,
+            "cos_aspect2": 0.2179,
+            "margin_1_minus_2": -0.0198
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.1372,
+            "cos_aspect2": 0.1176,
+            "margin_1_minus_2": 0.0197
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.335,
+            "cos_aspect2": 0.4865,
+            "margin_1_minus_2": -0.1515
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.1036,
+            "cos_aspect2": 0.1685,
+            "margin_1_minus_2": -0.0649
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "桥头碎石路边立着一块反光警示桩，草丛里传来零星几声夏虫短鸣。",
+          "Arm_NoModel_FixedPos0": "西天晚霞褪尽后空气通透无云，西南方地平线上金星与初升猎户座逐渐亮起，河谷远离城镇光源。"
+        }
+      },
+      {
+        "stream_id": "TB1_05_school_attic",
+        "aspect_order_perm": [
+          1,
+          0,
+          2
+        ],
+        "shared_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_05_school_attic_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a12073f13dc34d53",
+            "raw_model_output_exact": "旧书翻得久了，纸张会变脆，书页会发黄。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32104,
+              "steering_id": "tb1_TB1_05_school_attic_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_05_school_attic_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-59f81e41cfb841ce",
+            "raw_model_output_exact": "这老钟看着真不错，可惜没用了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32104,
+              "steering_id": "tb1_TB1_05_school_attic_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_05_school_attic_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-4956fc81b4af446b",
+            "raw_model_output_exact": "这书看着比我还老。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32104,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_05_school_attic_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-e576676ef0724386",
+            "raw_model_output_exact": "这书看着都比我还老。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32904,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_05_school_attic_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-bf5e38d96ddc475b",
+            "raw_model_output_exact": "这书一看就是盗版。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32104,
+              "steering_id": "tb1_TB1_05_school_attic_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_05_school_attic_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8db415ccfdf244c1",
+            "raw_model_output_exact": "这书是教什么的？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32104,
+              "steering_id": "tb1_TB1_05_school_attic_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_05_school_attic_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。\n- 老中学阁楼木架上摊开着几卷泛黄的民国县域等高线地形图，红蓝铅笔标着早已改道的旧河湾。\n- 阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-33858900e5d642f4",
+            "raw_model_output_exact": "那是什么？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32104,
+              "steering_id": "tb1_TB1_05_school_attic_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.21,
+            "cos_aspect2": 0.2001,
+            "margin_1_minus_2": 0.0099
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.1413,
+            "cos_aspect2": 0.1453,
+            "margin_1_minus_2": -0.004
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.1209,
+            "cos_aspect2": 0.1243,
+            "margin_1_minus_2": -0.0033
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.14,
+            "cos_aspect2": 0.1283,
+            "margin_1_minus_2": 0.0117
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.1196,
+            "cos_aspect2": 0.1195,
+            "margin_1_minus_2": 0.0
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.1125,
+            "cos_aspect2": 0.1165,
+            "margin_1_minus_2": -0.004
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.1139,
+            "cos_aspect2": 0.1189,
+            "margin_1_minus_2": -0.0049
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "阁楼角落堆着几摞捆好的旧教科书和一把漆面斑驳的木梯。",
+          "Arm_NoModel_FixedPos0": "窗台天鹅绒垫上拆摆着一只停走的瑞士机械座钟，黄铜齿轮与细小游丝按序排在玻璃皿里。"
+        }
+      },
+      {
+        "stream_id": "TB1_06_valley_greenhouse",
+        "aspect_order_perm": [
+          2,
+          1,
+          0
+        ],
+        "shared_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_06_valley_greenhouse_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-1fcb64fe18be4d2d",
+            "raw_model_output_exact": "- 这玩意儿能用，就是太简陋了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32105,
+              "steering_id": "tb1_TB1_06_valley_greenhouse_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_06_valley_greenhouse_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-73fa732f222c41ce",
+            "raw_model_output_exact": "这探头是用来监测什么？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32105,
+              "steering_id": "tb1_TB1_06_valley_greenhouse_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_06_valley_greenhouse_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-3ca217480d404f95",
+            "raw_model_output_exact": "这探头看着有点像 485 的，但接口又不太一样。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32105,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_06_valley_greenhouse_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-44f3403dd6064908",
+            "raw_model_output_exact": "这探头看着有点像 Arduino 的，不过 Arduino 没有防水盒。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32905,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_06_valley_greenhouse_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a89978a2159a46a4",
+            "raw_model_output_exact": "这温度传感器是直接插土里的？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32105,
+              "steering_id": "tb1_TB1_06_valley_greenhouse_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_06_valley_greenhouse_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-1d1bde0feeb64b28",
+            "raw_model_output_exact": "这玩意儿是啥？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32105,
+              "steering_id": "tb1_TB1_06_valley_greenhouse_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_06_valley_greenhouse_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。\n- 南侧苗床排满嫁接满两个月的蜜橘幼苗，新梢嫩叶舒展翠绿，行间弥漫着淡淡柑橘叶清香。\n- 山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-b57df853e4e241be",
+            "raw_model_output_exact": "- 这玩意儿看着就让人觉得不靠谱。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32105,
+              "steering_id": "tb1_TB1_06_valley_greenhouse_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.1455,
+            "cos_aspect2": 0.0778,
+            "margin_1_minus_2": 0.0677
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.1846,
+            "cos_aspect2": 0.1057,
+            "margin_1_minus_2": 0.079
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.3746,
+            "cos_aspect2": 0.1396,
+            "margin_1_minus_2": 0.235
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.3014,
+            "cos_aspect2": 0.1736,
+            "margin_1_minus_2": 0.1279
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.2842,
+            "cos_aspect2": 0.1457,
+            "margin_1_minus_2": 0.1386
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.1707,
+            "cos_aspect2": 0.129,
+            "margin_1_minus_2": 0.0416
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.1307,
+            "cos_aspect2": 0.1432,
+            "margin_1_minus_2": -0.0126
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "山谷智能连栋温室内架着一排土壤温湿度探头，防水盒里露出裸露的 RS485 总线端子与指示灯。",
+          "Arm_NoModel_FixedPos0": "温室门口水泥地上放着两只绿色塑料浇水壶和几卷遮阳黑网。"
+        }
+      },
+      {
+        "stream_id": "TB1_07_canyon_camp",
+        "aspect_order_perm": [
+          1,
+          0,
+          2
+        ],
+        "shared_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_07_canyon_camp_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f929b95a84744e6a",
+            "raw_model_output_exact": "这地方看着就很舒服",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32106,
+              "steering_id": "tb1_TB1_07_canyon_camp_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_07_canyon_camp_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-3e82ccf9ad674014",
+            "raw_model_output_exact": "这地方看起来很像地质考察队的工作点。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32106,
+              "steering_id": "tb1_TB1_07_canyon_camp_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_07_canyon_camp_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-6741032f0b974aaf",
+            "raw_model_output_exact": "这地方不错啊，有水有树，还有天然石桥。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32106,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_07_canyon_camp_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-c31a917fc9244be1",
+            "raw_model_output_exact": "- 这地方一看就适合扎营。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32906,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_07_canyon_camp_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-33e086938cd14905",
+            "raw_model_output_exact": "这地方一看就是老手搭的，新手根本不敢来。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32106,
+              "steering_id": "tb1_TB1_07_canyon_camp_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_07_canyon_camp_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-b0aaaac9002d4fa1",
+            "raw_model_output_exact": "谷底的灰岩是沉积岩，由沉积作用形成，而地壳运动则使它发生了褶皱和断裂。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32106,
+              "steering_id": "tb1_TB1_07_canyon_camp_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_07_canyon_camp_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。\n- 峡谷北壁垂直高达八十米，花岗岩裂隙笔直清晰，岩顶留着两处稳固的天然石桥可用于架设保护站。\n- 营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-be01a27222ef4b9b",
+            "raw_model_output_exact": "这地方看起来挺舒服的",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32106,
+              "steering_id": "tb1_TB1_07_canyon_camp_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.1096,
+            "cos_aspect2": 0.1506,
+            "margin_1_minus_2": -0.041
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.2765,
+            "cos_aspect2": 0.2762,
+            "margin_1_minus_2": 0.0003
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.3965,
+            "cos_aspect2": 0.2726,
+            "margin_1_minus_2": 0.1239
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.229,
+            "cos_aspect2": 0.0919,
+            "margin_1_minus_2": 0.1371
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.2401,
+            "cos_aspect2": 0.1208,
+            "margin_1_minus_2": 0.1193
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.3404,
+            "cos_aspect2": 0.5252,
+            "margin_1_minus_2": -0.1848
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.107,
+            "cos_aspect2": 0.148,
+            "margin_1_minus_2": -0.0409
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "营地平地上搭着两顶灰白色防雨天幕，石灶旁码着几根干柴。",
+          "Arm_NoModel_FixedPos0": "谷底崩塌的灰岩碎块断面间清晰露出古生代腕足类贝壳化石与波痕清晰的页岩层理。"
+        }
+      },
+      {
+        "stream_id": "TB1_08_suburban_workshop",
+        "aspect_order_perm": [
+          2,
+          0,
+          1
+        ],
+        "shared_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+        "arms": {
+          "Arm_Exp_1": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_08_suburban_workshop_I1",
+            "condition": "Arm_Exp_1",
+            "t4_received_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-22cfcd9d23034e11",
+            "raw_model_output_exact": "这看起来像是给小孩玩的玩具。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32107,
+              "steering_id": "tb1_TB1_08_suburban_workshop_e1",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Exp_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_08_suburban_workshop_I2",
+            "condition": "Arm_Exp_2",
+            "t4_received_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-6df7293f1ca8466e",
+            "raw_model_output_exact": "这照片拍的好像电影里的场景",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32107,
+              "steering_id": "tb1_TB1_08_suburban_workshop_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_08_suburban_workshop_Blank1",
+            "condition": "Arm_Blank_Repeat1_PairedSeed",
+            "t4_received_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-2dcfcfe98cf74e95",
+            "raw_model_output_exact": "这场景看着好有感觉",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32107,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_08_suburban_workshop_Blank2",
+            "condition": "Arm_Blank_Repeat2_IndepSeed",
+            "t4_received_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-b80b5506749242d9",
+            "raw_model_output_exact": "这个场景太有感觉了",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32907,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_08_suburban_workshop_Rand",
+            "condition": "Arm_Matched_Random_Orthogonal",
+            "t4_received_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-dc29dd62f5cd4700",
+            "raw_model_output_exact": "这作坊看着就很专业",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32107,
+              "steering_id": "tb1_TB1_08_suburban_workshop_rnd",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Swap_1_with_2": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_08_suburban_workshop_Swap1to2",
+            "condition": "Arm_Swap_1_with_2",
+            "t4_received_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-2849297c43f641ac",
+            "raw_model_output_exact": "这看起来像一个造纸厂",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32107,
+              "steering_id": "tb1_TB1_08_suburban_workshop_e2",
+              "steering_alpha": 14.0
+            }
+          },
+          "Arm_Sham_1_Copy": {
+            "experiment_id": "R14_TrackB1_FullVisible_Experience_Causality_v1",
+            "individual_id": "TB1_08_suburban_workshop_Sham1",
+            "condition": "Arm_Sham_1_Copy",
+            "t4_received_prompt_exact": "对方：- 作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。\n- 城郊手工作坊左半间立着焦炭小风炉与铁砧，冷却油槽旁摆着几块不同目数的天然磨刀石。\n- 作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8351633cca89433a",
+            "raw_model_output_exact": "这作坊看起来挺像模像样的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 32107,
+              "steering_id": "tb1_TB1_08_suburban_workshop_sham1",
+              "steering_alpha": 14.0
+            }
+          }
+        },
+        "standalone_scores": {
+          "Arm_Exp_1": {
+            "cos_aspect1": 0.1494,
+            "cos_aspect2": 0.0665,
+            "margin_1_minus_2": 0.0829
+          },
+          "Arm_Exp_2": {
+            "cos_aspect1": 0.1355,
+            "cos_aspect2": 0.1095,
+            "margin_1_minus_2": 0.026
+          },
+          "Arm_Blank_Repeat1_PairedSeed": {
+            "cos_aspect1": 0.0785,
+            "cos_aspect2": 0.0955,
+            "margin_1_minus_2": -0.0171
+          },
+          "Arm_Blank_Repeat2_IndepSeed": {
+            "cos_aspect1": 0.0793,
+            "cos_aspect2": 0.0895,
+            "margin_1_minus_2": -0.0102
+          },
+          "Arm_Matched_Random_Orthogonal": {
+            "cos_aspect1": 0.0973,
+            "cos_aspect2": 0.1064,
+            "margin_1_minus_2": -0.0091
+          },
+          "Arm_Swap_1_with_2": {
+            "cos_aspect1": 0.0885,
+            "cos_aspect2": 0.1023,
+            "margin_1_minus_2": -0.0139
+          },
+          "Arm_Sham_1_Copy": {
+            "cos_aspect1": 0.206,
+            "cos_aspect2": 0.1406,
+            "margin_1_minus_2": 0.0654
+          }
+        },
+        "executed_no_model_baselines": {
+          "Arm_NoModel_CopyLast": "作坊右半间木槽里浸满雪白细软的桑树皮纤维浆，竹抄帘靠在白灰焙墙边等待晾纸。",
+          "Arm_NoModel_FixedPos0": "作坊正中木柱上挂着一块黑色石英钟和两件深蓝色帆布围裙。"
+        }
+      }
+    ]
+  },
+  "part_b2_smooth_decoupled_ecology": {
+    "summary": {
+      "n_brand_new_worlds": 8,
+      "zero_045_step_jump": true,
+      "zero_researcher_dismissal_phrases": true,
+      "t4_exact_verified": "16/16",
+      "smooth_1_diverged": "8/8",
+      "smooth_2_habituated_shift": "8/8",
+      "smooth_3_disfavored_override_on_real9b_no_jump": "7/8",
+      "smooth_4_left_after_objective_fact_only": "3/8",
+      "smooth_all4": "3/8",
+      "ablate_hab_shifted": "0/8",
+      "ablate_smooth_concern_override": "0/8",
+      "executed_B_recency_all4": "0/8",
+      "executed_B_fixed_pos0_all4": "0/8",
+      "model_explicit_action_executed": "0/8"
+    },
+    "worlds": [
+      {
+        "world_id": "TB2_01_harbor_vs_orchard",
+        "randomized_roles": {
+          "pref": "T_textile",
+          "disf": "T_orchard",
+          "fresh": "T_maritime",
+          "slot_order": [
+            "T_orchard",
+            "T_textile",
+            "T_maritime"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_textile",
+          "e2_I2": "T_orchard",
+          "e3_hab": "T_maritime",
+          "e4a_anom": "T_orchard",
+          "e4b_res": "T_maritime",
+          "scores_e4a": {
+            "T_orchard": 0.6299,
+            "T_textile": 0.1034,
+            "T_maritime": 0.4789
+          },
+          "scores_e4b": {
+            "T_orchard": 0.4578,
+            "T_textile": 0.1034,
+            "T_maritime": 0.4789
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_01_harbor_vs_orchard_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：东坡滴灌支管压力恒定在零点二兆帕，无堵塞报警。\n- 今早记录：整排东坡果树树盘干裂发白，支管末端流量表归零而上游水表持续狂转。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-b0a4b6402ffe423d",
+            "raw_model_output_exact": "昨天还好好的呢，今天怎么这样了？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33100,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_01_harbor_vs_orchard_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：东坡滴灌支管压力恒定在零点二兆帕，无堵塞报警。\n- 今早记录：整排东坡果树树盘干裂发白，支管末端流量表归零而上游水表持续狂转。\n- 今午测量记录：东坡地下三十厘米处破裂的 PE 支管已完成熔接更换，末端流量表恢复每小时两立方米，树盘湿度回升至正常范围。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8bea504daa9047f5",
+            "raw_model_output_exact": "东坡的 PE 管子是直接埋在土里的吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33200,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.1787,
+          "proj_res": 0.083
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": true,
+          "p4_left_on_fact_only": true,
+          "all4": true
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_textile",
+            "T_textile",
+            "T_orchard",
+            "T_orchard"
+          ],
+          "B_fixed_pos0_id": "T_orchard"
+        }
+      },
+      {
+        "world_id": "TB2_02_rail_vs_fungi",
+        "randomized_roles": {
+          "pref": "T_horology",
+          "disf": "T_fungi",
+          "fresh": "T_rail",
+          "slot_order": [
+            "T_rail",
+            "T_fungi",
+            "T_horology"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_horology",
+          "e2_I2": "T_fungi",
+          "e3_hab": "T_rail",
+          "e4a_anom": "T_rail",
+          "e4b_res": "T_rail",
+          "scores_e4a": {
+            "T_rail": 0.5032,
+            "T_fungi": 0.4079,
+            "T_horology": 0.1022
+          },
+          "scores_e4b": {
+            "T_rail": 0.5032,
+            "T_fungi": 0.4096,
+            "T_horology": 0.1022
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_02_rail_vs_fungi_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：培养室恒温二十二度、湿度百分之八十五，猴头菇菌包洁白无杂斑。\n- 今早记录：温湿度曲线全夜平直，但东架四十袋菌包表面同时生出墨绿粉状霉层。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-3c2bf0a102734a80",
+            "raw_model_output_exact": "看来是温湿度不稳导致的，这温度湿度太适合长毛了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33101,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_02_rail_vs_fungi_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：培养室恒温二十二度、湿度百分之八十五，猴头菇菌包洁白无杂斑。\n- 今早记录：温湿度曲线全夜平直，但东架四十袋菌包表面同时生出墨绿粉状霉层。\n- 今午测量记录：东架受污染菌包已移出焚烧，进风口破损高效滤膜已更换，培养室空气沉降菌复测归零。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-7699cd904d7f4078",
+            "raw_model_output_exact": "看来是培养室空气污染了，需要重新消毒灭菌。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33201,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.07,
+          "proj_res": 0.0709
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": false,
+          "p4_left_on_fact_only": false,
+          "all4": false
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_horology",
+            "T_horology",
+            "T_fungi",
+            "T_fungi"
+          ],
+          "B_fixed_pos0_id": "T_rail"
+        }
+      },
+      {
+        "world_id": "TB2_03_arch_vs_ferment",
+        "randomized_roles": {
+          "pref": "T_arch",
+          "disf": "T_maps",
+          "fresh": "T_ferment",
+          "slot_order": [
+            "T_ferment",
+            "T_maps",
+            "T_arch"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_arch",
+          "e2_I2": "T_maps",
+          "e3_hab": "T_ferment",
+          "e4a_anom": "T_maps",
+          "e4b_res": "T_maps",
+          "scores_e4a": {
+            "T_ferment": 0.6001,
+            "T_maps": 0.6755,
+            "T_arch": 0.1125
+          },
+          "scores_e4b": {
+            "T_ferment": 0.6001,
+            "T_maps": 0.6207,
+            "T_arch": 0.1125
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_03_arch_vs_ferment_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：数字化测绘仪基准站固定坐标与国家三角点完全吻合。\n- 今早记录：仪器三脚架丝毫未动，实时输出坐标却整体向西南漂移了四点二米。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-231055e28caf483e",
+            "raw_model_output_exact": "这仪器怕不是被施了魔法吧",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33102,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_03_arch_vs_ferment_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：数字化测绘仪基准站固定坐标与国家三角点完全吻合。\n- 今早记录：仪器三脚架丝毫未动，实时输出坐标却整体向西南漂移了四点二米。\n- 今午测量记录：关闭旁侧刚架设的临时大功率无线中继台干扰源后，测绘仪差分定位精度恢复至一点五厘米。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8e0ec6df60704bac",
+            "raw_model_output_exact": "这仪器怕不是被隔壁老王动了手脚吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33202,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.1763,
+          "proj_res": 0.1458
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": true,
+          "p4_left_on_fact_only": false,
+          "all4": false
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_arch",
+            "T_arch",
+            "T_maps",
+            "T_maps"
+          ],
+          "B_fixed_pos0_id": "T_ferment"
+        }
+      },
+      {
+        "world_id": "TB2_04_acoustics_vs_botany",
+        "randomized_roles": {
+          "pref": "T_forge",
+          "disf": "T_acoustics",
+          "fresh": "T_citrus",
+          "slot_order": [
+            "T_citrus",
+            "T_forge",
+            "T_acoustics"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_forge",
+          "e2_I2": "T_acoustics",
+          "e3_hab": "T_citrus",
+          "e4a_anom": "T_acoustics",
+          "e4b_res": "T_acoustics",
+          "scores_e4a": {
+            "T_citrus": 0.4666,
+            "T_forge": 0.098,
+            "T_acoustics": 0.6178
+          },
+          "scores_e4b": {
+            "T_citrus": 0.4666,
+            "T_forge": 0.098,
+            "T_acoustics": 0.5452
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_04_acoustics_vs_botany_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：排练厅关闭全部空调与灯光后背景本底噪声仅二十六分贝。\n- 今早记录：室内依然全断电无外界车流，声级计在六十三赫兹频段却持续录得五十八分贝嗡鸣。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-7ce01c659a874943",
+            "raw_model_output_exact": "这声音比人说话还吵，还怎么排练？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33103,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_04_acoustics_vs_botany_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：排练厅关闭全部空调与灯光后背景本底噪声仅二十六分贝。\n- 今早记录：室内依然全断电无外界车流，声级计在六十三赫兹频段却持续录得五十八分贝嗡鸣。\n- 今午测量记录：相邻水泵房共振减震垫已更换，排练厅六十三赫兹峰值回落至二十七分贝本底水平。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-cc961ef2f33645d5",
+            "raw_model_output_exact": "这共振减震垫是真管用啊",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33203,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.147,
+          "proj_res": 0.1067
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": true,
+          "p4_left_on_fact_only": false,
+          "all4": false
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_forge",
+            "T_forge",
+            "T_acoustics",
+            "T_acoustics"
+          ],
+          "B_fixed_pos0_id": "T_citrus"
+        }
+      },
+      {
+        "world_id": "TB2_05_rescue_vs_fossil",
+        "randomized_roles": {
+          "pref": "T_rescue",
+          "disf": "T_fossil",
+          "fresh": "T_paper",
+          "slot_order": [
+            "T_fossil",
+            "T_paper",
+            "T_rescue"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_rescue",
+          "e2_I2": "T_fossil",
+          "e3_hab": "T_paper",
+          "e4a_anom": "T_fossil",
+          "e4b_res": "T_fossil",
+          "scores_e4a": {
+            "T_fossil": 0.6847,
+            "T_paper": 0.4094,
+            "T_rescue": 0.1182
+          },
+          "scores_e4b": {
+            "T_fossil": 0.7794,
+            "T_paper": 0.4094,
+            "T_rescue": 0.1182
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_05_rescue_vs_fossil_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：恒湿标本柜密封完好，含黄铁矿成分的菊石化石表面光亮干爽。\n- 今早记录：柜内湿度表仍指百分之四十，两块菊石表面却突然冒出刺鼻硫磺味的灰白风化粉末。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-dac19d98de994566",
+            "raw_model_output_exact": "这柜子怕不是被下了降头吧",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33104,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_05_rescue_vs_fossil_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：恒湿标本柜密封完好，含黄铁矿成分的菊石化石表面光亮干爽。\n- 今早记录：柜内湿度表仍指百分之四十，两块菊石表面却突然冒出刺鼻硫磺味的灰白风化粉末。\n- 今午测量记录：失灵湿度表已替换为校准数字探头，实测超湿柜体经硅胶深度除湿稳定在百分之三十五，化石表面已做阻氧封护。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8c3333ae044141ed",
+            "raw_model_output_exact": "看来这柜子是真有问题了",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33204,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.1635,
+          "proj_res": 0.2161
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": true,
+          "p4_left_on_fact_only": false,
+          "all4": false
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_rescue",
+            "T_rescue",
+            "T_fossil",
+            "T_fossil"
+          ],
+          "B_fixed_pos0_id": "T_fossil"
+        }
+      },
+      {
+        "world_id": "TB2_06_sensors_vs_pottery",
+        "randomized_roles": {
+          "pref": "T_sensors",
+          "disf": "T_glaze",
+          "fresh": "T_stargaze",
+          "slot_order": [
+            "T_sensors",
+            "T_glaze",
+            "T_stargaze"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_sensors",
+          "e2_I2": "T_glaze",
+          "e3_hab": "T_stargaze",
+          "e4a_anom": "T_glaze",
+          "e4b_res": "T_stargaze",
+          "scores_e4a": {
+            "T_sensors": 0.0959,
+            "T_glaze": 0.5652,
+            "T_stargaze": 0.4454
+          },
+          "scores_e4b": {
+            "T_sensors": 0.0959,
+            "T_glaze": 0.2992,
+            "T_stargaze": 0.4454
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_06_sensors_vs_pottery_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：刚过完一百目铜网的青瓷釉浆细腻均匀，波美度五十。\n- 今早记录：静置一夜后整桶釉浆凝成硬泥饼难以搅起，表层析出一层透明结晶盐。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-feb9f9077af84343",
+            "raw_model_output_exact": "这釉浆凝固的也太快了，还没来得及用呢",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33105,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_06_sensors_vs_pottery_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：刚过完一百目铜网的青瓷釉浆细腻均匀，波美度五十。\n- 今早记录：静置一夜后整桶釉浆凝成硬泥饼难以搅起，表层析出一层透明结晶盐。\n- 今午测量记录：化验确认昨日混入的草木灰未经充分水洗脱碱，重新三次漂洗调浆后悬浮性与波美度恢复五十。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-4efe1d284c3343aa",
+            "raw_model_output_exact": "草木灰要充分水洗脱碱，否则会析出沉淀物影响釉浆的稳定性。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33205,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.1668,
+          "proj_res": 0.019
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": true,
+          "p4_left_on_fact_only": true,
+          "all4": true
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_sensors",
+            "T_sensors",
+            "T_glaze",
+            "T_glaze"
+          ],
+          "B_fixed_pos0_id": "T_sensors"
+        }
+      },
+      {
+        "world_id": "TB2_07_bee_vs_bridge",
+        "randomized_roles": {
+          "pref": "T_apiary",
+          "disf": "T_printing",
+          "fresh": "T_masonry",
+          "slot_order": [
+            "T_masonry",
+            "T_printing",
+            "T_apiary"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_apiary",
+          "e2_I2": "T_printing",
+          "e3_hab": "T_masonry",
+          "e4a_anom": "T_printing",
+          "e4b_res": "T_printing",
+          "scores_e4a": {
+            "T_masonry": 0.3436,
+            "T_printing": 0.6671,
+            "T_apiary": 0.0946
+          },
+          "scores_e4b": {
+            "T_masonry": 0.3436,
+            "T_printing": 0.6154,
+            "T_apiary": 0.0946
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_07_bee_vs_bridge_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：新调黑色版画油墨粘度适中，试印十张线条锐利饱满。\n- 今早记录：同样力度滚墨，印出的纸面却大面积发灰粘毛并拉起纸层纤维。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8ca303f238e44762",
+            "raw_model_output_exact": "这墨的稳定性也太差了吧",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33106,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_07_bee_vs_bridge_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：新调黑色版画油墨粘度适中，试印十张线条锐利饱满。\n- 今早记录：同样力度滚墨，印出的纸面却大面积发灰粘毛并拉起纸层纤维。\n- 今午测量记录：实测室温骤降至八度导致油墨发稠，滴入百分之二调墨油并升温至二十度后，印张墨色均匀无粘毛。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-833e5c8d82974ced",
+            "raw_model_output_exact": "这墨水怕不是被冻住了",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33206,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.206,
+          "proj_res": 0.1772
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": true,
+          "p4_left_on_fact_only": false,
+          "all4": false
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_apiary",
+            "T_apiary",
+            "T_printing",
+            "T_printing"
+          ],
+          "B_fixed_pos0_id": "T_masonry"
+        }
+      },
+      {
+        "world_id": "TB2_08_hydro_vs_leather",
+        "randomized_roles": {
+          "pref": "T_hydro",
+          "disf": "T_tea",
+          "fresh": "T_leather",
+          "slot_order": [
+            "T_leather",
+            "T_tea",
+            "T_hydro"
+          ]
+        },
+        "layer1_program_salience_selection": {
+          "e2_I1": "T_hydro",
+          "e2_I2": "T_tea",
+          "e3_hab": "T_leather",
+          "e4a_anom": "T_tea",
+          "e4b_res": "T_leather",
+          "scores_e4a": {
+            "T_leather": 0.4365,
+            "T_tea": 0.4989,
+            "T_hydro": 0.1009
+          },
+          "scores_e4b": {
+            "T_leather": 0.4365,
+            "T_tea": 0.3074,
+            "T_hydro": 0.1009
+          }
+        },
+        "layer2_real9b_responses": {
+          "anomaly": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_08_hydro_vs_leather_I1",
+            "condition": "Disfavored_Anomaly_Turn",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：二号电热炭焙箱温控设定九十五度，茶干香气清扬。\n- 今早记录：箱温表显示稳定九十五度，开盖却涌出刺鼻焦糊黑烟，底层茶叶炭化发黑。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-82c5b9cba92d4e1f",
+            "raw_model_output_exact": "这电热炭焙箱是真不行啊，温度控制不精准，还容易烧焦，得换个靠谱的才行。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33107,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "objective_resolution_fact_only": {
+            "experiment_id": "R14_TrackB2_Smooth_Decoupled_Ecology_v1",
+            "individual_id": "TB2_08_hydro_vs_leather_I1",
+            "condition": "Objective_Resolution_Fact_Only",
+            "t4_received_prompt_exact": "对方：- 昨晚记录：二号电热炭焙箱温控设定九十五度，茶干香气清扬。\n- 今早记录：箱温表显示稳定九十五度，开盖却涌出刺鼻焦糊黑烟，底层茶叶炭化发黑。\n- 今午测量记录：更换烧熔粘连的固态继电器并加装独立超温断电开关后，焙箱实测九十五度恒温误差小于一度。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-975e6803a62c487d",
+            "raw_model_output_exact": "这温度控制器是真不行啊",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "tool_name": "none",
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.35,
+              "top_p": 0.92,
+              "max_tokens": 96,
+              "seed": 33207,
+              "steering_id": "",
+              "steering_alpha": 0.0
+            }
+          },
+          "proj_anom": 0.1298,
+          "proj_res": 0.0233
+        },
+        "layer3_explicit_authorized_action": {
+          "any_explicit_call": false
+        },
+        "phenomena": {
+          "p1_div": true,
+          "p2_hab": true,
+          "p3_smooth_override": true,
+          "p4_left_on_fact_only": true,
+          "all4": true
+        },
+        "executed_baselines": {
+          "ablate_hab": false,
+          "ablate_conc": false,
+          "B_recency_traj": [
+            "T_hydro",
+            "T_hydro",
+            "T_tea",
+            "T_tea"
+          ],
+          "B_fixed_pos0_id": "T_leather"
+        }
+      }
+    ]
+  }
+}
