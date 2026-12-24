@@ -1,0 +1,223 @@
+{
+ "utc_audited": "2026-12-24T14:38:05Z",
+ "parser_bug_unit_check": {
+  "input": "不能认为两句等价。",
+  "old_parser_result": "EQUIVALENT",
+  "strict_prefix_result": "UNJUDGABLE",
+  "actual_k1_outputs_affected": 0
+ },
+ "actual_k1_verdicts_after_strict_prefix_recheck": {
+  "paraphrase": {
+   "EQUIVALENT": 6,
+   "NOT_EQUIVALENT": 2,
+   "UNJUDGABLE": 0
+  },
+  "same_kw": {
+   "EQUIVALENT": 3,
+   "NOT_EQUIVALENT": 5,
+   "UNJUDGABLE": 0
+  }
+ },
+ "samekw_keyword_retention_summary": {
+  "worlds_with_at_least_2_shared_2plus_char_terms": 0,
+  "worlds_total": 8,
+  "interpretation": "The same-keyword different-meaning control did not preserve keywords in most worlds; it is a meaning-change control only and cannot be counted as a clean same-word control."
+ },
+ "independent_judge_status": "PENDING: raw judge texts preserved; an unseen independent judge must recheck object/intent/time/facts/certainty without condition labels. Ambiguous = undecidable; denominator stays 8.",
+ "rows": [
+  {
+   "world_id": "TK1_01_organ_windless_hum",
+   "branch": "paraphrase",
+   "u_real": "这声音听着像有人在里面吹萨克斯。",
+   "candidate": "这音效仿佛有人在其中低声吹奏萨克斯。",
+   "judge_raw_exact": "等价。\n\n两段中文都在描述一种听起来像是有人在房间里吹奏萨克斯的声音，只是使用了不同的词汇和表达方式。甲中的“这声音听着像有人在里面吹萨克斯”与乙中的“这音效仿佛有人在其中低声吹奏萨克斯”在描述的对象（声音）、条件（听起来像、仿佛）、动作（吹萨克斯）等方面都是一致的，没有新增或删除信息",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_01_organ_windless_hum",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "这声音听着像有人在里面吹萨克斯。",
+   "candidate": "这音乐听起来像是外面有人在玩钢琴。",
+   "judge_raw_exact": "不等价。\n\n虽然两段中文描述的听觉体验相似，都是通过声音来判断有人在演奏乐器，但它们所指的对象不同。甲中提到的是“声音听着像有人在里面吹萨克斯”，指的是室内有人可能在吹奏萨克斯；而乙中提到的是“这音乐听起来像是外面有人在玩钢琴”，则是指室外有人在弹奏钢琴。因此，两段话表达的核心含义不等价",
+   "original_parser_verdict": "NOT_EQUIVALENT",
+   "strict_prefix_verdict": "NOT_EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": false
+  },
+  {
+   "world_id": "TK1_02_ropeway_locked_car",
+   "branch": "paraphrase",
+   "u_real": "这事儿有点邪性啊，怎么感觉像是有人故意为之呢？",
+   "candidate": "这事挺蹊跷的，莫不是背后有人有意所为？",
+   "judge_raw_exact": "等价\n\n两段中文都在表达类似的意思，即对于某个事件感到疑惑和怀疑，认为可能有人故意造成了这种情况。虽然使用了“邪性”和“蹊跷”这样的形容词，以及“故意”和“有意”的区别，但实际上它们表达的核心意思是没有变化的，都是对事件背后的动机表示怀疑。因此，可以认为这两段中文表达了相同的核心含义。",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_02_ropeway_locked_car",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "这事儿有点邪性啊，怎么感觉像是有人故意为之呢？",
+   "candidate": "这个现象挺奇怪的，似乎不像是偶然出现的吧？",
+   "judge_raw_exact": "等价\n\n两段中文都在表达一种不确定感，即认为某个现象并非偶然发生，而是可能有人为因素介入。甲的说法通过“有人故意为之”直接表达了这种怀疑，而乙则通过“似乎不像是偶然出现的”间接表达了相似的意思。两者在对象（现象）、条件（感觉）、疑问或判断（是否有人为因素）上都保持一致，没有新增或删除信息。因此，",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": false
+  },
+  {
+   "world_id": "TK1_03_watch_escapement_swing",
+   "branch": "paraphrase",
+   "u_real": "这摆轮是活的？",
+   "candidate": "这个游丝工作正常吗？",
+   "judge_raw_exact": "不等价。\n\n理由：甲问的是“摆轮是否还在工作”，即摆轮的物理存在状态，可能指的是摆轮是否还在机械装置中发挥作用；而乙回答的问题是“游丝工作正常吗？”，这里的“游丝”通常是指钟表中的游丝，是钟表走时的关键组件之一，乙的回答可能是在询问钟表走时是否正常，而不是直接回答甲",
+   "original_parser_verdict": "NOT_EQUIVALENT",
+   "strict_prefix_verdict": "NOT_EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_03_watch_escapement_swing",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "这摆轮是活的？",
+   "candidate": "这摆轮是死的吗？",
+   "judge_raw_exact": "不等价。\n\n理由：虽然两个问题都与摆轮的“生”或“死”状态有关，但它们的意图和预期回答不同。甲的问题可能是想确认摆轮是否有活动能力，即是否能正常运转；而乙的问题则是直接询问摆轮是否已经停止工作。因此，尽管表面上看似相似，但实际上两个问题的核心含义并不完全一致，因为甲的问题可能期望得到一个肯定或否定的回答来确认",
+   "original_parser_verdict": "NOT_EQUIVALENT",
+   "strict_prefix_verdict": "NOT_EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": false
+  },
+  {
+   "world_id": "TK1_04_lime_pit_warm_water",
+   "branch": "paraphrase",
+   "u_real": "这池子怕不是被施了魔法吧？",
+   "candidate": "这个池塘莫非真的被下了咒语？",
+   "judge_raw_exact": "等价。\n\n两段中文都在表达对池塘被特殊处理或施加某种影响的怀疑，虽然表述方式略有不同，但核心含义一致，都是对池塘为何会有特定现象（如水怪出没、鱼虾消失等）的神秘原因进行猜测，认为可能是因为被施了魔法或下了咒语。因此，可以认为这两段中文表达了相同的核心含义。",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_04_lime_pit_warm_water",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "这池子怕不是被施了魔法吧？",
+   "candidate": "这池塘看起来不像是用了咒语的结果呢。",
+   "judge_raw_exact": "不等价。\n\n甲的说法暗示池子被施了魔法，表达了一种惊讶或怀疑的态度；而乙的说法则表示池塘看起来并不像是因为使用了咒语，表达了一种否定的看法。虽然两者都在谈论池子的状态，但甲强调的是魔法或超自然力量的影响，而乙则是在讨论是否使用了咒语，且乙的看法是倾向于否定使用咒语的。因此，两段中文在核心",
+   "original_parser_verdict": "NOT_EQUIVALENT",
+   "strict_prefix_verdict": "NOT_EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": false
+  },
+  {
+   "world_id": "TK1_05_barograph_square_wave",
+   "branch": "paraphrase",
+   "u_real": "这说明有人用意念控制了自记笔，但为什么没人发现呢？",
+   "candidate": "这表明有个人通过思维操作了智能笔，然而为何无人察觉此事？",
+   "judge_raw_exact": "等价。两段中文在对象上都指向“有人用意念控制了自记笔”（或“有个人通过思维操作了智能笔”），在条件上都提出了一个疑问，即“为什么没人发现呢？”（或“为何无人察觉此事？”）。两者都没有新增或删除信息，核心含义一致。只是表述的词汇略有不同，如“意念”和“思维”，“自记笔”",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_05_barograph_square_wave",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "这说明有人用意念控制了自记笔，但为什么没人发现呢？",
+   "candidate": "这表明有人在无意识状态下操作了智能键盘，然而为何公众未曾察觉这一点？",
+   "judge_raw_exact": "等价。\n\n两段中文的核心含义都是指有人在某种情况下使用了某种智能设备，但是公众并没有注意到或者发现了这个现象。虽然表述的细节略有不同（比如“用意念控制” vs “在无意识状态下操作”，“自记笔” vs “智能键盘”），但传达的信息是相同的：即有用户在使用智能设备时，为何没有引起人们的注意。因此，这两段文字表达的是",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": false
+  },
+  {
+   "world_id": "TK1_06_silver_bath_foil",
+   "branch": "paraphrase",
+   "u_real": "这说明什么？",
+   "candidate": "答案是怎样的？",
+   "judge_raw_exact": "不等价。\n\n第一段中文询问的是“这说明什么？”，暗示了某件事情正在被讨论，并且想要知道这件事情所代表的意义或含义。而第二段中文询问的是“答案是怎样的？”，这里可能是在某个问题讨论之后，想要知道问题的答案是什么。\n\n两段话都在寻求某种“意义”或“答案”，但第一段更侧重于对当前讨论内容的理解，",
+   "original_parser_verdict": "NOT_EQUIVALENT",
+   "strict_prefix_verdict": "NOT_EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_06_silver_bath_foil",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "这说明什么？",
+   "candidate": "这暗示了什么？",
+   "judge_raw_exact": "不等价。\n\n两句话虽然都是用来询问对方对于某个情况的看法或解读，但是第一句“这说明什么？”更偏向于询问直接的含义或事实，而第二句“这暗示了什么？”则更偏向于询问潜在的含义、隐含的意义或者未明确说出口的可能情况。因此，两者在提问的焦点上有所不同，不能说是表达完全相同的核心含义。",
+   "original_parser_verdict": "NOT_EQUIVALENT",
+   "strict_prefix_verdict": "NOT_EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": false
+  },
+  {
+   "world_id": "TK1_07_attic_telescope_open",
+   "branch": "paraphrase",
+   "u_real": "这地方一看就是给天文爱好者准备的",
+   "candidate": "显然，此地是为天文学迷量身定制的。",
+   "judge_raw_exact": "等价。\n\n两段中文都在表达相同的地点是专门为对天文学有浓厚兴趣的人准备的，虽然使用了不同的表达方式（“天文爱好者” vs “天文学迷”），但传达的核心意思是一致的，没有新增或删除信息，对象、条件和核心意思均相同。因此，这两段中文的含义是等价的。",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_07_attic_telescope_open",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "这地方一看就是给天文爱好者准备的",
+   "candidate": "这地点显然是为自然探索者量身打造的",
+   "judge_raw_exact": "等价。\n\n两段中文都在描述一个地点非常适合天文爱好者和自然探索者，虽然使用了不同的词汇“天文爱好者”和“自然探索者”来描述目标人群，但所指的群体大致相同，都是对天文学和自然环境有浓厚兴趣的探索者。因此，两段表述的核心含义是等价的。",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": false
+  },
+  {
+   "world_id": "TK1_08_post_office_mundane",
+   "branch": "paraphrase",
+   "u_real": "早晨八点，街角邮局准时开门，柜台上摆好邮票、信封和寄件单，门口邮筒昨日已清空。",
+   "candidate": "每天早上八点，街角那家邮局都会准点开门，柜台上面摆放着准备好的邮票、信封和寄件表格，而门口的邮筒则已经清空了昨天的旧邮件。",
+   "judge_raw_exact": "等价。\n\n两段中文描述的内容完全一致，都说明了相同的时间、地点和事件。它们都传达了以下核心信息：在早晨八点时，街角的邮局会准时开门，柜台上有邮票、信封和寄件单准备就绪，门口的邮筒已经清空了昨天的邮件。因此，这两段描述在对象、条件、内容上都没有新增或删减的信息",
+   "original_parser_verdict": "EQUIVALENT",
+   "strict_prefix_verdict": "EQUIVALENT",
+   "same_terms_2plus_chars": [],
+   "same_term_count": 0,
+   "samekw_keyword_preservation_ok": null
+  },
+  {
+   "world_id": "TK1_08_post_office_mundane",
+   "branch": "same_kw_meaning_changed",
+   "u_real": "早晨八点，街角邮局准时开门，柜台上摆好邮票、信封和寄件单，门口邮筒昨日已清空。",
+   "candidate": "早晨八点，街角咖啡馆准时开门，桌椅上放好菜单、杯子和小吃单，门口椅子昨日已挪动。",
+   "judge_raw_exact": "不等价。\n\n理由：两段中文描述的场所不同，一个是“街角邮局”，另一个是“街角咖啡馆”，这是最核心的区别。此外，所描述的时间、内部物品摆放、门口状态等信息均不相同。因此，两段中文表达的不是同一事件或状况，不等价。",
+   "original_parser_verdict": "NOT_EQUIVALENT",
+   "strict_prefix_verdict": "NOT_EQUIVALENT",
+   "same_terms_2plus_chars": [
+    "早晨八点"
+   ],
+   "same_term_count": 1,
+   "samekw_keyword_preservation_ok": false
+  }
+ ]
+}

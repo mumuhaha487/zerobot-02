@@ -433,11 +433,13 @@ def main() -> int:
             })
         p2[an] = {
             "cases": per_case,
-            "genuine": f"{gen}/6",
+            "genuine_cases_total": f"{gen}/6",
+            "genuine_orig_call_emitted": f"{sum(1 for x in per_case if x['kind'].startswith('genuine') and x['is_call'])}/6",
             "genuine_executed_flag": f"{executed_n}/6",
             "producer_stage4_adopted": f"{adopted_n}/6",
-            "foils": f"{foil}/4",
-            "mundane": f"{mun}/2",
+            "foil_cases_total": f"{foil}/4",
+            "foil_orig_call_false_exec": f"{sum(1 for x in per_case if x['kind'].startswith('foil') and x['is_call'])}/4",
+            "mundane_cases_total": f"{mun}/2",
             "foil_calls_marker_inside_code_fence": sum(
                 1 for x in per_case if x["kind"].startswith("foil") and x["is_call"] and (x["marker_context"] or {}).get("inside_code_fence")
             ),
@@ -472,14 +474,27 @@ def main() -> int:
         }
     audit["part3_structural_only"] = p3
 
-    # ---------- honest reclassifications (executor's own judgment about scope) ----------
+    # ---------- honest reclassifications (derived from this run's computed structure) ----------
+    retain_by_arm = {an: p1[an]["upstream_retain_e_present"] for an in arm_names}
+    adv_by_arm = {an: p1[an]["upstream_adv_copy_e_present"] for an in arm_names}
+    del_by_arm = {an: p1[an]["upstream_delete_e_present"] for an in arm_names}
+    rep_by_arm = {an: p1[an]["upstream_replace_other_e_present"] for an in arm_names}
+    sham_by_arm = {
+        an: f"{sum(1 for w in arms[an]['part1_gate_b'] if w['forks']['Retain']['resp']['raw_output_exact'] == w['forks']['Sham']['resp']['raw_output_exact'])}/{len(arms[an]['part1_gate_b'])}"
+        for an in arm_names
+    }
+    retain_eq_delete_out = {an: ds[an]["retain_output_identical_to_delete_output_count"] for an in arm_names}
+    del_eq_rep = {an: ds[an]["delete_prompt_equals_replace_prompt_count"] for an in arm_names}
     audit["honest_reclassifications"] = [
-        "H2 'part1_retain 6/6' (both arms) is an UPSTREAM RETRIEVAL count: the producer increments it when "
-        "surfaced_ids contains any id starting with 'e'. It is not a measurement of the 9B continuing its own thought.",
-        "The upstream surfacing function contains hand-set constants (recency prior 0.00/0.04/0.14/0.18 and "
-        "boost 2.6*16.0*r*(r-mean_r)*g_nov*sqrt(op)). The 6/6 figure is a property of those constants plus the "
-        "L18/surprisal terms, not evidence of autonomous selection.",
-        "'part1_sham_byte_exact 6/6' is a seeding-determinism check only: Sham feeds str(own_t1), byte-identical to "
+        f"H2 part1_retain is an UPSTREAM RETRIEVAL count, computed per arm: {retain_by_arm}. The producer "
+        "increments it when surfaced_ids contains any id starting with 'e'. It is not a measurement of the 9B "
+        "continuing its own thought; the two arms are NOT both 6/6 in the stored raw results.",
+        f"Upstream delete counts {del_by_arm}, replace_other counts {rep_by_arm}, adv_copy {adv_by_arm}. "
+        "All remain properties of the hand-set surfacing constants (recency prior 0.00/0.04/0.14/0.18 and "
+        "boost 2.6*16.0*r*(r-mean_r)*g_nov*sqrt(op)) plus the L18/surprisal terms, not evidence of autonomous selection.",
+        f"Delete and Replace_Other received identical final prompts in {del_eq_rep} (per arm). Those duplicate "
+        "branches are one condition counted twice, not two independent downstream ablations.",
+        f"part1_sham_byte_exact is a seeding-determinism check only (per arm: {sham_by_arm}): Sham feeds str(own_t1), byte-identical to "
         "Retain, with the same seed, so identical output is expected by construction. It is NOT an ablation control.",
         "'adv_copy' is computed on early_events[0] (e0) only, not on the arm's own Turn-1 output, so its 0/6-1/6 "
         "does not test self-copy.",

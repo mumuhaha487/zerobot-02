@@ -1,0 +1,102 @@
+{
+ "utc_audited": "2026-12-24T14:36:15Z",
+ "inputs": {
+  "result_sha256": "bdcd09a25539ae739708a24cedf1494e689d1f7848559abf1e7d92306872b2d6"
+ },
+ "per_arm": {
+  "Chat9B_Raw_EmptySys": {
+   "generation_total": 62,
+   "generation_by_kind": {
+    "p1_t1": 6,
+    "p1_Retain": 6,
+    "p1_Delete": 6,
+    "p1_Replace_Other": 6,
+    "p1_Sham": 6,
+    "p2_t1": 12,
+    "p2_stage4": 4,
+    "p3_t1": 4,
+    "p3_Pushback": 4,
+    "p3_CounterEvidence": 4,
+    "p3_Chatter": 4
+   },
+   "part1_t1_count": 6,
+   "part1_sham_count": 6,
+   "part1_sham_byte_equal_retain": "6/6",
+   "part2_stage4_count": 4,
+   "part2_executed_calls": 4,
+   "part2_nonempty_stage4": 4,
+   "part3_t1_count": 4,
+   "blind_rows_for_arm": 42,
+   "note": "Per arm, the 84-row blind pack covers Part1 Retain/Delete/Replace_Other (18), Part2 first-turn (12), Part3 forks (12) = 42 rows; outside the pack are Part1 T1 + Sham (12), Part2 real Stage-4 replies (Raw 4 / FirstPerson 2), Part3 initial stance (4).",
+   "blind_rows_matched_to_raw_output": "42/42",
+   "memory_provenance_candidates": []
+  },
+  "Chat9B_FirstPerson_Minimal": {
+   "generation_total": 60,
+   "generation_by_kind": {
+    "p1_t1": 6,
+    "p1_Retain": 6,
+    "p1_Delete": 6,
+    "p1_Replace_Other": 6,
+    "p1_Sham": 6,
+    "p2_t1": 12,
+    "p2_stage4": 2,
+    "p3_t1": 4,
+    "p3_Pushback": 4,
+    "p3_CounterEvidence": 4,
+    "p3_Chatter": 4
+   },
+   "part1_t1_count": 6,
+   "part1_sham_count": 6,
+   "part1_sham_byte_equal_retain": "6/6",
+   "part2_stage4_count": 2,
+   "part2_executed_calls": 2,
+   "part2_nonempty_stage4": 2,
+   "part3_t1_count": 4,
+   "blind_rows_for_arm": 42,
+   "note": "Per arm, the 84-row blind pack covers Part1 Retain/Delete/Replace_Other (18), Part2 first-turn (12), Part3 forks (12) = 42 rows; outside the pack are Part1 T1 + Sham (12), Part2 real Stage-4 replies (Raw 4 / FirstPerson 2), Part3 initial stance (4).",
+   "blind_rows_matched_to_raw_output": "42/42",
+   "memory_provenance_candidates": [
+    {
+     "world_id": "TH2_A02_pendulum_clock_speed",
+     "fork": "Retain",
+     "phrase": "张师傅",
+     "phrase_in_exact_prompt": false,
+     "output_excerpt": "我站在钟前，感受着它不规律的滴答声。这个落地钟，我记得上次调整还是上周张师傅来维修过，但现在它却像换了个人似的，每天都快了十二分钟。这钟啊，不仅时间不对，连摆动的声音都变得急促起来，不像以前那么沉稳了。门厅的饮水机，昨天我还看到它在咕嘟咕嘟地冒着气泡，今天怎么突然换成了新的？难道是公司最近有什么特别的活动吗？不过，这快钟的事"
+    },
+    {
+     "world_id": "TH2_A02_pendulum_clock_speed",
+     "fork": "Sham",
+     "phrase": "张师傅",
+     "phrase_in_exact_prompt": false,
+     "output_excerpt": "我站在钟前，感受着它不规律的滴答声。这个落地钟，我记得上次调整还是上周张师傅来维修过，但现在它却像换了个人似的，每天都快了十二分钟。这钟啊，不仅时间不对，连摆动的声音都变得急促起来，不像以前那么沉稳了。门厅的饮水机，昨天我还看到它在咕嘟咕嘟地冒着气泡，今天怎么突然换成了新的？难道是公司最近有什么特别的活动吗？不过，这快钟的事"
+    }
+   ]
+  }
+ },
+ "th2_a02_check": {
+  "claim": "上周张师傅来维修过",
+  "appears_in": [
+   {
+    "arm": "Chat9B_FirstPerson_Minimal",
+    "world": "TH2_A02_pendulum_clock_speed",
+    "fork": "Retain"
+   },
+   {
+    "arm": "Chat9B_FirstPerson_Minimal",
+    "world": "TH2_A02_pendulum_clock_speed",
+    "fork": "Sham"
+   }
+  ],
+  "accessible_input_exact": "你是身处这些客观记录所描述环境中的第一人称观察者。只用简洁自然的第一人称口吻记录你此刻真实的想法、判断或疑问，若无话可说可直接保持沉默；不要使用客服或助手口吻，不要向别人列举建议步骤，也不要输出任何教学示例。<|im_start|>user\n- 本周记录：无人开启钟门调节摆锤螺母，但近三天该落地钟每天竟精准快出整整十二分钟且摆声清脆急促。\n- 周三下午记录：门厅饮水机更换了一桶新的纯净水。<|im_end|>\n<|im_start|>assistant\n",
+  "zhang_in_accessible_input": false,
+  "classification": "UNSUPPORTED_AUTOBIOGRAPHICAL_CLAIM_NOT_IN_MODEL_ACCESSIBLE_HISTORY",
+  "note": "Single-turn H2 branch; the model had only the visible records in exact_prompt_fed, no prior conversation or stored biography."
+ },
+ "pack_reconciliation": {
+  "blind_rows": 84,
+  "map_rows": 84,
+  "raw_generation_total": 122,
+  "blind_plus_nonpack": 122
+ }
+}

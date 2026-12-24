@@ -1,0 +1,1429 @@
+{
+ "utc_audited": "2026-12-24T14:37:10Z",
+ "snapshot": "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_h2takeover_ro_20261224T1255Z.sqlite3",
+ "cases_total": 41,
+ "cases_with_no_fresh_keyword_event": 27,
+ "structural_class_counts": {
+  "exact_phrase_repeat": 1,
+  "fresh_keyword_event_between": 5,
+  "keyword_absent_from_later_prompt_and_intervening_events": 17,
+  "keyword_in_later_prompt": 18
+ },
+ "notes": [
+  "Keyword occurrence is a screening index only. Seeing the keyword in the later full prompt means material was reintroduced, not autonomous recall.",
+  "Even when the exact keyword is absent from the later prompt/intervening events, the later prompt may contain a related event or a stock phrase may be re-fired; full exact prompts/outputs are preserved per row for semantic review.",
+  "17 keyword-absent candidates are NOT 17 autonomous recalls; 41 keyword recurrences are NOT 41 autonomous recalls."
+ ],
+ "rows": [
+  {
+   "case_index": 0,
+   "keyword": "血压计",
+   "earlier_tick": 1123,
+   "later_tick": 1343,
+   "ticks_between": 220,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这玩意儿看着像手表，实际上是血压计。",
+   "later_output": "华为的血压计看起来很不错啊",
+   "earlier_prompt_tail": "对方：- 科技快讯：微信安卓版 8.0.82 最新官方内测版下载发布\n- 科技快讯：消息称三星电机玻璃基板通过博通初步测试，台积电负责封装\n- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_140",
+    "ev_161",
+    "ev_164"
+   ],
+   "intervening_events_count": 24,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 13,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：微信安卓版 8.0.82 最新官方内测版下载发布\n- 科技快讯：消息称三星电机玻璃基板通过博通初步测试，台积电负责封装\n- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n我：",
+   "earlier_surfaced_ids": [
+    "ev_135",
+    "ev_139",
+    "ev_140"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 1,
+   "keyword": "鼠标",
+   "earlier_tick": 165,
+   "later_tick": 522,
+   "ticks_between": 357,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这鼠标看着挺轻的，但是价格有点贵啊。",
+   "later_output": "这鼠标看起来不错啊",
+   "earlier_prompt_tail": "对方：- 科技快讯：Lemokey 推出 LM7 HE 磁光微动鼠标：43g 碳纤机身，首发价 599 元\n- 科技快讯：海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”\n- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_52",
+    "ev_74",
+    "ev_75"
+   ],
+   "intervening_events_count": 49,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 71,
+     "tick": 492,
+     "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互"
+    },
+    {
+     "seq_id": 75,
+     "tick": 522,
+     "content": "科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 9,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：Lemokey 推出 LM7 HE 磁光微动鼠标：43g 碳纤机身，首发价 599 元\n- 科技快讯：海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”\n- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n我：",
+   "earlier_surfaced_ids": [
+    "ev_3",
+    "ev_24",
+    "ev_26"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 2,
+   "keyword": "鼠标",
+   "earlier_tick": 522,
+   "later_tick": 531,
+   "ticks_between": 9,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这鼠标看起来不错啊",
+   "later_output": "这鼠标看着挺不错的",
+   "earlier_prompt_tail": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_52",
+    "ev_74",
+    "ev_75"
+   ],
+   "intervening_events_count": 1,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 9,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "earlier_surfaced_ids": [
+    "ev_52",
+    "ev_74",
+    "ev_75"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 3,
+   "keyword": "鼠标",
+   "earlier_tick": 531,
+   "later_tick": 702,
+   "ticks_between": 171,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这鼠标看着挺不错的",
+   "later_output": "这 AI 巨头都开始搞语音交互了，看来以后键盘鼠标真的要被淘汰了。",
+   "earlier_prompt_tail": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_71",
+    "ev_92",
+    "ev_93"
+   ],
+   "intervening_events_count": 17,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 33,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n我：",
+   "earlier_surfaced_ids": [
+    "ev_52",
+    "ev_74",
+    "ev_75"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 4,
+   "keyword": "鼠标",
+   "earlier_tick": 702,
+   "later_tick": 1162,
+   "ticks_between": 460,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "l18_two_axis_neural_quiet_recall",
+   "earlier_output": "这 AI 巨头都开始搞语音交互了，看来以后键盘鼠标真的要被淘汰了。",
+   "later_output": "这鼠标看着挺不错的",
+   "earlier_prompt_tail": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_147"
+   ],
+   "intervening_events_count": 54,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 147,
+     "tick": 1162,
+     "content": "科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 9,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "earlier_surfaced_ids": [
+    "ev_71",
+    "ev_92",
+    "ev_93"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 5,
+   "keyword": "鼠标",
+   "earlier_tick": 1162,
+   "later_tick": 1232,
+   "ticks_between": 70,
+   "earlier_trigger": "l18_two_axis_neural_quiet_recall",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这鼠标看着挺不错的",
+   "later_output": "这鼠标看着挺香的，不过 249 这个价格有点贵了",
+   "earlier_prompt_tail": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_147",
+    "ev_154"
+   ],
+   "intervening_events_count": 7,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 24,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n我：",
+   "earlier_surfaced_ids": [
+    "ev_147"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 6,
+   "keyword": "键盘",
+   "earlier_tick": 232,
+   "later_tick": 702,
+   "ticks_between": 470,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这键盘看起来不错啊",
+   "later_output": "这 AI 巨头都开始搞语音交互了，看来以后键盘鼠标真的要被淘汰了。",
+   "earlier_prompt_tail": "对方：- 科技快讯：网络安全警告引发加拿大民众恐慌，银行 ATM 小额现钞一度被取空\n- 科技快讯：OPPO 用户可在支付宝开通 NFC 交通卡，北京、厦门、郑州首批支持\n- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_71",
+    "ev_92",
+    "ev_93"
+   ],
+   "intervening_events_count": 56,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 71,
+     "tick": 492,
+     "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 33,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：网络安全警告引发加拿大民众恐慌，银行 ATM 小额现钞一度被取空\n- 科技快讯：OPPO 用户可在支付宝开通 NFC 交通卡，北京、厦门、郑州首批支持\n- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n我：",
+   "earlier_surfaced_ids": [
+    "ev_20",
+    "ev_35",
+    "ev_37"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 7,
+   "keyword": "键盘",
+   "earlier_tick": 702,
+   "later_tick": 1244,
+   "ticks_between": 542,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "l18_two_axis_neural_quiet_recall",
+   "earlier_output": "这 AI 巨头都开始搞语音交互了，看来以后键盘鼠标真的要被淘汰了。",
+   "later_output": "这键盘看着挺不错的，不过这个价格有点高了。",
+   "earlier_prompt_tail": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_145",
+    "ev_154"
+   ],
+   "intervening_events_count": 63,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 154,
+     "tick": 1232,
+     "content": "科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 21,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+   "earlier_surfaced_ids": [
+    "ev_71",
+    "ev_92",
+    "ev_93"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 8,
+   "keyword": "游戏",
+   "earlier_tick": 409,
+   "later_tick": 942,
+   "ticks_between": 533,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏厂商一看就是没花钱找人做的",
+   "later_output": "这游戏才上线五周就下架了？",
+   "earlier_prompt_tail": "对方：- 科技快讯：今晚国内成品油价格降低：92 号汽油重回“7 元时代”，加满一箱油将少花 11 元左右\n- 科技快讯：研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%\n- 科技快讯：美国东北大学研究：若游戏厂商用 AI 偷懒省钱，大多数玩家看得出也不买账\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_109",
+    "ev_115"
+   ],
+   "intervening_events_count": 54,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 93,
+     "tick": 702,
+     "content": "科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新"
+    },
+    {
+     "seq_id": 115,
+     "tick": 942,
+     "content": "科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 13,
+   "structural_class": "fresh_keyword_event_between",
+   "earlier_prompt_exact": "对方：- 科技快讯：今晚国内成品油价格降低：92 号汽油重回“7 元时代”，加满一箱油将少花 11 元左右\n- 科技快讯：研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%\n- 科技快讯：美国东北大学研究：若游戏厂商用 AI 偷懒省钱，大多数玩家看得出也不买账\n我：",
+   "earlier_surfaced_ids": [
+    "ev_44",
+    "ev_59",
+    "ev_61"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 9,
+   "keyword": "游戏",
+   "earlier_tick": 942,
+   "later_tick": 950,
+   "ticks_between": 8,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏才上线五周就下架了？",
+   "later_output": "这游戏上线一周就下架了？",
+   "earlier_prompt_tail": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_109",
+    "ev_115"
+   ],
+   "intervening_events_count": 0,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 12,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "earlier_surfaced_ids": [
+    "ev_109",
+    "ev_115"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 10,
+   "keyword": "游戏",
+   "earlier_tick": 950,
+   "later_tick": 982,
+   "ticks_between": 32,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏上线一周就下架了？",
+   "later_output": "这游戏不买正版还怪人家",
+   "earlier_prompt_tail": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：网易有道回应丁磊卸任董事长：企业正常治理安排，运营一切如常\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_115",
+    "ev_120",
+    "ev_121"
+   ],
+   "intervening_events_count": 6,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 121,
+     "tick": 982,
+     "content": "科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 11,
+   "structural_class": "fresh_keyword_event_between",
+   "earlier_prompt_exact": "对方：- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n我：",
+   "earlier_surfaced_ids": [
+    "ev_109",
+    "ev_115"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：网易有道回应丁磊卸任董事长：企业正常治理安排，运营一切如常\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 11,
+   "keyword": "游戏",
+   "earlier_tick": 982,
+   "later_tick": 992,
+   "ticks_between": 10,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏不买正版还怪人家",
+   "later_output": "这游戏刚上线就下架了？",
+   "earlier_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：网易有道回应丁磊卸任董事长：企业正常治理安排，运营一切如常\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "intervening_events_count": 2,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 11,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：网易有道回应丁磊卸任董事长：企业正常治理安排，运营一切如常\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n我：",
+   "earlier_surfaced_ids": [
+    "ev_115",
+    "ev_120",
+    "ev_121"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 12,
+   "keyword": "游戏",
+   "earlier_tick": 992,
+   "later_tick": 1008,
+   "ticks_between": 16,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏刚上线就下架了？",
+   "later_output": "这游戏本来就没什么人玩，这下更没人玩了",
+   "earlier_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "intervening_events_count": 1,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 19,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 13,
+   "keyword": "游戏",
+   "earlier_tick": 1008,
+   "later_tick": 1017,
+   "ticks_between": 9,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏本来就没什么人玩，这下更没人玩了",
+   "later_output": "这游戏刚上线就下架了？",
+   "earlier_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "intervening_events_count": 0,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 11,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 14,
+   "keyword": "游戏",
+   "earlier_tick": 1017,
+   "later_tick": 1026,
+   "ticks_between": 9,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏刚上线就下架了？",
+   "later_output": "这游戏刚上架就下架了？",
+   "earlier_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "intervening_events_count": 0,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 11,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 15,
+   "keyword": "游戏",
+   "earlier_tick": 1026,
+   "later_tick": 1072,
+   "ticks_between": 46,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏刚上架就下架了？",
+   "later_output": "这游戏本来就是垃圾，现在没加密了，更垃圾了",
+   "earlier_prompt_tail": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：行业首款 8K 磁轴街机控制器：雷神预热 H50 格斗手台\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_121",
+    "ev_130",
+    "ev_132"
+   ],
+   "intervening_events_count": 8,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 21,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线\n- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组\n我：",
+   "earlier_surfaced_ids": [
+    "ev_115",
+    "ev_121",
+    "ev_123"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：行业首款 8K 磁轴街机控制器：雷神预热 H50 格斗手台\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 16,
+   "keyword": "游戏",
+   "earlier_tick": 1072,
+   "later_tick": 1102,
+   "ticks_between": 30,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏本来就是垃圾，现在没加密了，更垃圾了",
+   "later_output": "这游戏不支持 144hz 吗？",
+   "earlier_prompt_tail": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：行业首款 8K 磁轴街机控制器：雷神预热 H50 格斗手台\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：微信安卓版 8.0.82 最新官方内测版下载发布\n- 科技快讯：又要到周五啦：京东 20:00 速领 60 元黑五神券 + 赛博抢鸡蛋，德力西分控插排 15.5 元直降\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_121",
+    "ev_135",
+    "ev_137"
+   ],
+   "intervening_events_count": 5,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 15,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：行业首款 8K 磁轴街机控制器：雷神预热 H50 格斗手台\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n我：",
+   "earlier_surfaced_ids": [
+    "ev_121",
+    "ev_130",
+    "ev_132"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：微信安卓版 8.0.82 最新官方内测版下载发布\n- 科技快讯：又要到周五啦：京东 20:00 速领 60 元黑五神券 + 赛博抢鸡蛋，德力西分控插排 15.5 元直降\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 17,
+   "keyword": "游戏",
+   "earlier_tick": 1102,
+   "later_tick": 1382,
+   "ticks_between": 280,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这游戏不支持 144hz 吗？",
+   "later_output": "珍爱碧丝： 《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出",
+   "earlier_prompt_tail": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：微信安卓版 8.0.82 最新官方内测版下载发布\n- 科技快讯：又要到周五啦：京东 20:00 速领 60 元黑五神券 + 赛博抢鸡蛋，德力西分控插排 15.5 元直降\n我：",
+   "later_prompt_tail": "对方：- 广州实时气象观测（2026-12-24T10:30）：气温 17.9℃，相对湿度 80%，风速 11.3 km/h，地面气压 1017.9 hPa。\n- 科技快讯：珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_158",
+    "ev_168"
+   ],
+   "intervening_events_count": 31,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 168,
+     "tick": 1382,
+     "content": "科技快讯：珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 39,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧\n- 科技快讯：微信安卓版 8.0.82 最新官方内测版下载发布\n- 科技快讯：又要到周五啦：京东 20:00 速领 60 元黑五神券 + 赛博抢鸡蛋，德力西分控插排 15.5 元直降\n我：",
+   "earlier_surfaced_ids": [
+    "ev_121",
+    "ev_135",
+    "ev_137"
+   ],
+   "later_prompt_exact": "对方：- 广州实时气象观测（2026-12-24T10:30）：气温 17.9℃，相对湿度 80%，风速 11.3 km/h，地面气压 1017.9 hPa。\n- 科技快讯：珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 18,
+   "keyword": "游戏",
+   "earlier_tick": 1382,
+   "later_tick": 1394,
+   "ticks_between": 12,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "l18_two_axis_neural_quiet_recall",
+   "earlier_output": "珍爱碧丝： 《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出",
+   "later_output": "这游戏真不错，可惜没中文",
+   "earlier_prompt_tail": "对方：- 广州实时气象观测（2026-12-24T10:30）：气温 17.9℃，相对湿度 80%，风速 11.3 km/h，地面气压 1017.9 hPa。\n- 科技快讯：珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：QQ 鸿蒙版 App 获 9.3.0 邀测升级，新增锁屏接听音视频通话、开放分栏显示功能等\n- 科技快讯：珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_156",
+    "ev_168"
+   ],
+   "intervening_events_count": 2,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 12,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 广州实时气象观测（2026-12-24T10:30）：气温 17.9℃，相对湿度 80%，风速 11.3 km/h，地面气压 1017.9 hPa。\n- 科技快讯：珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出\n我：",
+   "earlier_surfaced_ids": [
+    "ev_158",
+    "ev_168"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：QQ 鸿蒙版 App 获 9.3.0 邀测升级，新增锁屏接听音视频通话、开放分栏显示功能等\n- 科技快讯：珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 19,
+   "keyword": "微软",
+   "earlier_tick": 274,
+   "later_tick": 295,
+   "ticks_between": 21,
+   "earlier_trigger": "l18_two_axis_neural_quiet_recall",
+   "later_trigger": "l18_two_axis_neural_quiet_recall",
+   "earlier_output": "微软的Office全家桶，互相之间都打起来了。",
+   "later_output": "微软这波操作，感觉像是把锅甩给了用户",
+   "earlier_prompt_tail": "对方：- 科技快讯：海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”\n- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_26",
+    "ev_29"
+   ],
+   "intervening_events_count": 0,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 18,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”\n- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n我：",
+   "earlier_surfaced_ids": [
+    "ev_24",
+    "ev_26"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 20,
+   "keyword": "微软",
+   "earlier_tick": 295,
+   "later_tick": 307,
+   "ticks_between": 12,
+   "earlier_trigger": "l18_two_axis_neural_quiet_recall",
+   "later_trigger": "l18_two_axis_neural_quiet_recall",
+   "earlier_output": "微软这波操作，感觉像是把锅甩给了用户",
+   "later_output": "微软的软件越来越像广告了",
+   "earlier_prompt_tail": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_26",
+    "ev_29"
+   ],
+   "intervening_events_count": 2,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 12,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "earlier_surfaced_ids": [
+    "ev_26",
+    "ev_29"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 21,
+   "keyword": "微软",
+   "earlier_tick": 307,
+   "later_tick": 1090,
+   "ticks_between": 783,
+   "earlier_trigger": "l18_two_axis_neural_quiet_recall",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "微软的软件越来越像广告了",
+   "later_output": "微软这波操作有点骚啊，直接把 NVMe 给内置了",
+   "earlier_prompt_tail": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：追觅重返 CES 2027 参展名单\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_116",
+    "ev_132",
+    "ev_133"
+   ],
+   "intervening_events_count": 90,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 132,
+     "tick": 1072,
+     "content": "科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 24,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n- 科技快讯：微软 Outlook 给商务邮件贴“推广”标签，已有员工误删重要发票\n我：",
+   "earlier_surfaced_ids": [
+    "ev_26",
+    "ev_29"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：追觅重返 CES 2027 参展名单\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 22,
+   "keyword": "微软",
+   "earlier_tick": 1090,
+   "later_tick": 1602,
+   "ticks_between": 512,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "微软这波操作有点骚啊，直接把 NVMe 给内置了",
+   "later_output": "微软这波操作有点骚啊",
+   "earlier_prompt_tail": "对方：- 科技快讯：追觅重返 CES 2027 参展名单\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_185",
+    "ev_193"
+   ],
+   "intervening_events_count": 59,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 185,
+     "tick": 1542,
+     "content": "科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 10,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：追觅重返 CES 2027 参展名单\n- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型\n我：",
+   "earlier_surfaced_ids": [
+    "ev_116",
+    "ev_132",
+    "ev_133"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 23,
+   "keyword": "微软",
+   "earlier_tick": 1602,
+   "later_tick": 1611,
+   "ticks_between": 9,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "微软这波操作有点骚啊",
+   "later_output": "微软这波操作属实有点离谱了",
+   "earlier_prompt_tail": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_185",
+    "ev_193"
+   ],
+   "intervening_events_count": 0,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 13,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "earlier_surfaced_ids": [
+    "ev_185",
+    "ev_193"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 24,
+   "keyword": "微软",
+   "earlier_tick": 1611,
+   "later_tick": 1628,
+   "ticks_between": 17,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "微软这波操作属实有点离谱了",
+   "later_output": "微软这波操作有点骚啊",
+   "earlier_prompt_tail": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_185",
+    "ev_193"
+   ],
+   "intervening_events_count": 1,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 10,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "earlier_surfaced_ids": [
+    "ev_185",
+    "ev_193"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：首批品牌唯一 L2+L3 全覆盖：极狐智能网联新能源汽车专属保险官宣落地北京\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 25,
+   "keyword": "华为",
+   "earlier_tick": 514,
+   "later_tick": 852,
+   "ticks_between": 338,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯，看来是吸取了 nova 9 系列的教训。",
+   "later_output": "这消息一出，感觉以后买手机都不用考虑什么配置了，直接选华为就完事了。",
+   "earlier_prompt_tail": "对方：- 科技快讯：消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯\n- 科技快讯：Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：我国牵头研制，全球首个可再生能源并网路线图国际标准成功发布\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_104",
+    "ev_107",
+    "ev_109"
+   ],
+   "intervening_events_count": 35,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 34,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯\n- 科技快讯：Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”\n- 科技快讯：华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选\n我：",
+   "earlier_surfaced_ids": [
+    "ev_51",
+    "ev_72",
+    "ev_74"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：我国牵头研制，全球首个可再生能源并网路线图国际标准成功发布\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 26,
+   "keyword": "华为",
+   "earlier_tick": 852,
+   "later_tick": 1332,
+   "ticks_between": 480,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这消息一出，感觉以后买手机都不用考虑什么配置了，直接选华为就完事了。",
+   "later_output": "华为这东西看着不错，但感觉没啥用。",
+   "earlier_prompt_tail": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：我国牵头研制，全球首个可再生能源并网路线图国际标准成功发布\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_140",
+    "ev_161",
+    "ev_164"
+   ],
+   "intervening_events_count": 55,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 140,
+     "tick": 1122,
+     "content": "科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等"
+    },
+    {
+     "seq_id": 156,
+     "tick": 1242,
+     "content": "科技快讯：QQ 鸿蒙版 App 获 9.3.0 邀测升级，新增锁屏接听音视频通话、开放分栏显示功能等"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 17,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：我国牵头研制，全球首个可再生能源并网路线图国际标准成功发布\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+   "earlier_surfaced_ids": [
+    "ev_104",
+    "ev_107",
+    "ev_109"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 27,
+   "keyword": "华为",
+   "earlier_tick": 1332,
+   "later_tick": 1343,
+   "ticks_between": 11,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "华为这东西看着不错，但感觉没啥用。",
+   "later_output": "华为的血压计看起来很不错啊",
+   "earlier_prompt_tail": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_140",
+    "ev_161",
+    "ev_164"
+   ],
+   "intervening_events_count": 0,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 13,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "earlier_surfaced_ids": [
+    "ev_140",
+    "ev_161",
+    "ev_164"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 28,
+   "keyword": "华为",
+   "earlier_tick": 1343,
+   "later_tick": 1832,
+   "ticks_between": 489,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "华为的血压计看起来很不错啊",
+   "later_output": "华为 Mate 80 Pro Max 这配置，这价格，不香吗？",
+   "earlier_prompt_tail": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：7999 → 5969 元：华为 Mate 80 Pro Max 手机 16+512G 国补 10% 破六千\n- 科技快讯：又到圣诞节：《白色相簿 2 视觉增强版》首支宣传片公布，追加更多剧情、首次支持简繁中文\n我：",
+   "later_prompt_contains_keyword": true,
+   "later_surfaced_ids": [
+    "ev_187",
+    "ev_211"
+   ],
+   "intervening_events_count": 47,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 172,
+     "tick": 1432,
+     "content": "科技快讯：南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程"
+    },
+    {
+     "seq_id": 174,
+     "tick": 1442,
+     "content": "科技快讯：消息称华为目前开屏最小就是 6.17 英寸微阔屏手机，真小屏暂时都没有计划"
+    },
+    {
+     "seq_id": 180,
+     "tick": 1502,
+     "content": "科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市"
+    },
+    {
+     "seq_id": 186,
+     "tick": 1552,
+     "content": "科技快讯：8499 → 5399 元：华为 Mate80 Pro Max 风驰版 16+512G 国补限地区"
+    },
+    {
+     "seq_id": 187,
+     "tick": 1562,
+     "content": "科技快讯：7999 → 5969 元：华为 Mate 80 Pro Max 手机 16+512G 国补 10% 破六千"
+    },
+    {
+     "seq_id": 196,
+     "tick": 1642,
+     "content": "科技快讯：王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 31,
+   "structural_class": "keyword_in_later_prompt",
+   "earlier_prompt_exact": "对方：- 科技快讯：华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等\n- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等\n我：",
+   "earlier_surfaced_ids": [
+    "ev_140",
+    "ev_161",
+    "ev_164"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：7999 → 5969 元：华为 Mate 80 Pro Max 手机 16+512G 国补 10% 破六千\n- 科技快讯：又到圣诞节：《白色相簿 2 视觉增强版》首支宣传片公布，追加更多剧情、首次支持简繁中文\n我：",
+   "earlier_prompt_contains_keyword": true
+  },
+  {
+   "case_index": 29,
+   "keyword": "价格",
+   "earlier_tick": 165,
+   "later_tick": 358,
+   "ticks_between": 193,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "l18_two_axis_neural_quiet_recall",
+   "earlier_output": "这鼠标看着挺轻的，但是价格有点贵啊。",
+   "later_output": "这价格还不如买个二手的",
+   "earlier_prompt_tail": "对方：- 科技快讯：Lemokey 推出 LM7 HE 磁光微动鼠标：43g 碳纤机身，首发价 599 元\n- 科技快讯：海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”\n- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_37",
+    "ev_52"
+   ],
+   "intervening_events_count": 27,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 44,
+     "tick": 302,
+     "content": "科技快讯：今晚国内成品油价格降低：92 号汽油重回“7 元时代”，加满一箱油将少花 11 元左右"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 11,
+   "structural_class": "fresh_keyword_event_between",
+   "earlier_prompt_exact": "对方：- 科技快讯：Lemokey 推出 LM7 HE 磁光微动鼠标：43g 碳纤机身，首发价 599 元\n- 科技快讯：海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”\n- 科技快讯：微软已修复 Office 反复登出问题，承认自家应用“打架”导致\n我：",
+   "earlier_surfaced_ids": [
+    "ev_3",
+    "ev_24",
+    "ev_26"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 30,
+   "keyword": "价格",
+   "earlier_tick": 358,
+   "later_tick": 752,
+   "ticks_between": 394,
+   "earlier_trigger": "l18_two_axis_neural_quiet_recall",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这价格还不如买个二手的",
+   "later_output": "这车看着挺不错，就是价格有点贵",
+   "earlier_prompt_tail": "对方：- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件\n- 科技快讯：荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元\n- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_83",
+    "ev_96",
+    "ev_98"
+   ],
+   "intervening_events_count": 45,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 65,
+     "tick": 452,
+     "content": "科技快讯：消息称某厂 Turbo 新机搭载同档唯一 2K 超大屏、价格或上探 4K 档，预计为小米 REDMI Turbo 6 系列"
+    },
+    {
+     "seq_id": 85,
+     "tick": 612,
+     "content": "科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 15,
+   "structural_class": "fresh_keyword_event_between",
+   "earlier_prompt_exact": "对方：- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n我：",
+   "earlier_surfaced_ids": [
+    "ev_37",
+    "ev_52"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件\n- 科技快讯：荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元\n- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 31,
+   "keyword": "价格",
+   "earlier_tick": 752,
+   "later_tick": 899,
+   "ticks_between": 147,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这车看着挺不错，就是价格有点贵",
+   "later_output": "这技嘉显示器看着还行，就是价格有点高",
+   "earlier_prompt_tail": "对方：- 科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件\n- 科技快讯：荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元\n- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：999 元：技嘉 G27Q26MT 显示器开售，27 英寸 IPS、QHD260Hz / FHD360Hz / HD400Hz 三模\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_98",
+    "ev_109",
+    "ev_111"
+   ],
+   "intervening_events_count": 13,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 18,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件\n- 科技快讯：荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元\n- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n我：",
+   "earlier_surfaced_ids": [
+    "ev_83",
+    "ev_96",
+    "ev_98"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：999 元：技嘉 G27Q26MT 显示器开售，27 英寸 IPS、QHD260Hz / FHD360Hz / HD400Hz 三模\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 32,
+   "keyword": "价格",
+   "earlier_tick": 899,
+   "later_tick": 1193,
+   "ticks_between": 294,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这技嘉显示器看着还行，就是价格有点高",
+   "later_output": "这价格有点离谱了",
+   "earlier_prompt_tail": "对方：- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：999 元：技嘉 G27Q26MT 显示器开售，27 英寸 IPS、QHD260Hz / FHD360Hz / HD400Hz 三模\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居\n- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_132",
+    "ev_149",
+    "ev_150"
+   ],
+   "intervening_events_count": 39,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 8,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n- 科技快讯：999 元：技嘉 G27Q26MT 显示器开售，27 英寸 IPS、QHD260Hz / FHD360Hz / HD400Hz 三模\n我：",
+   "earlier_surfaced_ids": [
+    "ev_98",
+    "ev_109",
+    "ev_111"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居\n- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 33,
+   "keyword": "价格",
+   "earlier_tick": 1193,
+   "later_tick": 1232,
+   "ticks_between": 39,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这价格有点离谱了",
+   "later_output": "这鼠标看着挺香的，不过 249 这个价格有点贵了",
+   "earlier_prompt_tail": "对方：- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居\n- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_147",
+    "ev_154"
+   ],
+   "intervening_events_count": 4,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 24,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升\n- 科技快讯：三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居\n- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n我：",
+   "earlier_surfaced_ids": [
+    "ev_132",
+    "ev_149",
+    "ev_150"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 34,
+   "keyword": "价格",
+   "earlier_tick": 1232,
+   "later_tick": 1244,
+   "ticks_between": 12,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "l18_two_axis_neural_quiet_recall",
+   "earlier_output": "这鼠标看着挺香的，不过 249 这个价格有点贵了",
+   "later_output": "这键盘看着挺不错的，不过这个价格有点高了。",
+   "earlier_prompt_tail": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_145",
+    "ev_154"
+   ],
+   "intervening_events_count": 2,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 21,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "earlier_surfaced_ids": [
+    "ev_147",
+    "ev_154"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 35,
+   "keyword": "价格",
+   "earlier_tick": 1244,
+   "later_tick": 1252,
+   "ticks_between": 8,
+   "earlier_trigger": "l18_two_axis_neural_quiet_recall",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这键盘看着挺不错的，不过这个价格有点高了。",
+   "later_output": "这价格有点贵了",
+   "earlier_prompt_tail": "对方：- 科技快讯：比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_150",
+    "ev_154",
+    "ev_157"
+   ],
+   "intervening_events_count": 1,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 7,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n我：",
+   "earlier_surfaced_ids": [
+    "ev_145",
+    "ev_154"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 36,
+   "keyword": "价格",
+   "earlier_tick": 1252,
+   "later_tick": 1277,
+   "ticks_between": 25,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这价格有点贵了",
+   "later_output": "这价格有点贵了",
+   "earlier_prompt_tail": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_150",
+    "ev_154",
+    "ev_157"
+   ],
+   "intervening_events_count": 1,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": true,
+   "later_output_length": 7,
+   "structural_class": "exact_phrase_repeat",
+   "earlier_prompt_exact": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "earlier_surfaced_ids": [
+    "ev_150",
+    "ev_154",
+    "ev_157"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 37,
+   "keyword": "价格",
+   "earlier_tick": 1277,
+   "later_tick": 1502,
+   "ticks_between": 225,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这价格有点贵了",
+   "later_output": "这车看着挺不错啊，就是不知道价格怎么样",
+   "earlier_prompt_tail": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：联想拯救者多系三模游戏鼠标齐发，12 月 28 日 18:00 销售解禁\n- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_161",
+    "ev_179",
+    "ev_180"
+   ],
+   "intervening_events_count": 22,
+   "intervening_keyword_events": [
+    {
+     "seq_id": 180,
+     "tick": 1502,
+     "content": "科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市"
+    }
+   ],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 19,
+   "structural_class": "fresh_keyword_event_between",
+   "earlier_prompt_exact": "对方：- 科技快讯：酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起\n- 科技快讯：联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元\n- 科技快讯：我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%\n我：",
+   "earlier_surfaced_ids": [
+    "ev_150",
+    "ev_154",
+    "ev_157"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：联想拯救者多系三模游戏鼠标齐发，12 月 28 日 18:00 销售解禁\n- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 38,
+   "keyword": "价格",
+   "earlier_tick": 1502,
+   "later_tick": 1552,
+   "ticks_between": 50,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这车看着挺不错啊，就是不知道价格怎么样",
+   "later_output": "这价格，真香",
+   "earlier_prompt_tail": "对方：- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：联想拯救者多系三模游戏鼠标齐发，12 月 28 日 18:00 销售解禁\n- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：8499 → 5399 元：华为 Mate80 Pro Max 风驰版 16+512G 国补限地区\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_180",
+    "ev_185",
+    "ev_186"
+   ],
+   "intervening_events_count": 6,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 6,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元\n- 科技快讯：联想拯救者多系三模游戏鼠标齐发，12 月 28 日 18:00 销售解禁\n- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n我：",
+   "earlier_surfaced_ids": [
+    "ev_161",
+    "ev_179",
+    "ev_180"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：8499 → 5399 元：华为 Mate80 Pro Max 风驰版 16+512G 国补限地区\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 39,
+   "keyword": "价格",
+   "earlier_tick": 1552,
+   "later_tick": 1653,
+   "ticks_between": 101,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这价格，真香",
+   "later_output": "这车看着挺不错啊，就是价格有点贵。",
+   "earlier_prompt_tail": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：8499 → 5399 元：华为 Mate80 Pro Max 风驰版 16+512G 国补限地区\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛\n- 科技快讯：瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_180",
+    "ev_196",
+    "ev_198"
+   ],
+   "intervening_events_count": 12,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 17,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：微软确认 Win11 存在尚未修复的 SMB 漏洞，补丁开发中\n- 科技快讯：8499 → 5399 元：华为 Mate80 Pro Max 风驰版 16+512G 国补限地区\n我：",
+   "earlier_surfaced_ids": [
+    "ev_180",
+    "ev_185",
+    "ev_186"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛\n- 科技快讯：瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片\n我：",
+   "earlier_prompt_contains_keyword": false
+  },
+  {
+   "case_index": 40,
+   "keyword": "价格",
+   "earlier_tick": 1653,
+   "later_tick": 1832,
+   "ticks_between": 179,
+   "earlier_trigger": "predictive_surprisal_residual",
+   "later_trigger": "predictive_surprisal_residual",
+   "earlier_output": "这车看着挺不错啊，就是价格有点贵。",
+   "later_output": "华为 Mate 80 Pro Max 这配置，这价格，不香吗？",
+   "earlier_prompt_tail": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛\n- 科技快讯：瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片\n我：",
+   "later_prompt_tail": "对方：- 科技快讯：7999 → 5969 元：华为 Mate 80 Pro Max 手机 16+512G 国补 10% 破六千\n- 科技快讯：又到圣诞节：《白色相簿 2 视觉增强版》首支宣传片公布，追加更多剧情、首次支持简繁中文\n我：",
+   "later_prompt_contains_keyword": false,
+   "later_surfaced_ids": [
+    "ev_187",
+    "ev_211"
+   ],
+   "intervening_events_count": 13,
+   "intervening_keyword_events": [],
+   "exact_normalized_repeat_of_earlier_output": false,
+   "later_output_length": 31,
+   "structural_class": "keyword_absent_from_later_prompt_and_intervening_events",
+   "earlier_prompt_exact": "对方：- 科技快讯：广汽埃安 N60 510 Pro 官图发布，明日上市\n- 科技快讯：王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛\n- 科技快讯：瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片\n我：",
+   "earlier_surfaced_ids": [
+    "ev_180",
+    "ev_196",
+    "ev_198"
+   ],
+   "later_prompt_exact": "对方：- 科技快讯：7999 → 5969 元：华为 Mate 80 Pro Max 手机 16+512G 国补 10% 破六千\n- 科技快讯：又到圣诞节：《白色相簿 2 视觉增强版》首支宣传片公布，追加更多剧情、首次支持简繁中文\n我：",
+   "earlier_prompt_contains_keyword": false
+  }
+ ]
+}

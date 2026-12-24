@@ -1,0 +1,448 @@
+{
+ "utc_audited": "2026-12-24T14:37:43Z",
+ "snapshot": "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3",
+ "all_qualifying_windows": 25,
+ "first12_original_analysis": {
+  "window_ids": [
+   "W18706_t322_to_t382",
+   "W18706_t392_to_t452",
+   "W18706_t445_to_t505",
+   "W18706_t491_to_t551",
+   "W18706_t542_to_t602",
+   "W18706_t592_to_t652",
+   "W18706_t640_to_t700",
+   "W18706_t694_to_t754",
+   "W18706_t742_to_t802",
+   "W18706_t792_to_t852",
+   "W18706_t842_to_t902",
+   "W18706_t899_to_t959"
+  ],
+  "adjacent_pairs": [
+   {
+    "pair": [
+     "W18706_t322_to_t382",
+     "W18706_t392_to_t452"
+    ],
+    "tick_ranges_overlap": false,
+    "shared_event_ids": [],
+    "shares_event": false
+   },
+   {
+    "pair": [
+     "W18706_t392_to_t452",
+     "W18706_t445_to_t505"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_65"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t445_to_t505",
+     "W18706_t491_to_t551"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_71",
+     "ev_72"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t491_to_t551",
+     "W18706_t542_to_t602"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_79"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t542_to_t602",
+     "W18706_t592_to_t652"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_82",
+     "ev_83"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t592_to_t652",
+     "W18706_t640_to_t700"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_88"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t640_to_t700",
+     "W18706_t694_to_t754"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [],
+    "shares_event": false
+   },
+   {
+    "pair": [
+     "W18706_t694_to_t754",
+     "W18706_t742_to_t802"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_97",
+     "ev_98"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t742_to_t802",
+     "W18706_t792_to_t852"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_102"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t792_to_t852",
+     "W18706_t842_to_t902"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_108",
+     "ev_109"
+    ],
+    "shares_event": true
+   },
+   {
+    "pair": [
+     "W18706_t842_to_t902",
+     "W18706_t899_to_t959"
+    ],
+    "tick_ranges_overlap": true,
+    "shared_event_ids": [
+     "ev_112"
+    ],
+    "shares_event": true
+   }
+  ],
+  "tick_ranges_overlapping_adjacent_pairs": 10,
+  "adjacent_pairs_sharing_event_ids": 9,
+  "event_positions": 81,
+  "unique_event_ids": 68,
+  "corrected_label": "windows whose starts are at least 45 ticks apart; NOT mutually exclusive"
+ },
+ "pre_registered_mutually_exclusive_selection": {
+  "rule": "Same frozen snapshot; enumerate all outcome-blind qualifying windows (t0>=320, t0<=max_tick-60, start stride>=45, >=3 events in (t0,t0+60]); sort by t0; greedily select only if future event ID set is disjoint AND tick interval (t0,t0+60] is disjoint from every already-selected window.",
+  "selected_count": 13,
+  "selected_windows": [
+   {
+    "window_id": "W18706_t322_to_t382",
+    "t0": 322,
+    "t_end": 382,
+    "future_event_ids": [
+     "ev_48",
+     "ev_49",
+     "ev_50",
+     "ev_51",
+     "ev_52",
+     "ev_53",
+     "ev_54",
+     "ev_55",
+     "ev_56",
+     "ev_57"
+    ],
+    "n_future_events": 10,
+    "t0_output": "雷总亲自送车，看来这次是真要搞事情了"
+   },
+   {
+    "window_id": "W18706_t392_to_t452",
+    "t0": 392,
+    "t_end": 452,
+    "future_event_ids": [
+     "ev_60",
+     "ev_61",
+     "ev_62",
+     "ev_63",
+     "ev_64",
+     "ev_65"
+    ],
+    "n_future_events": 6,
+    "t0_output": "这东西能用吗？"
+   },
+   {
+    "window_id": "W18706_t491_to_t551",
+    "t0": 491,
+    "t_end": 551,
+    "future_event_ids": [
+     "ev_71",
+     "ev_72",
+     "ev_73",
+     "ev_74",
+     "ev_75",
+     "ev_76",
+     "ev_77",
+     "ev_78",
+     "ev_79"
+    ],
+    "n_future_events": 9,
+    "t0_output": "这玩意儿能用吗？"
+   },
+   {
+    "window_id": "W18706_t592_to_t652",
+    "t0": 592,
+    "t_end": 652,
+    "future_event_ids": [
+     "ev_82",
+     "ev_83",
+     "ev_84",
+     "ev_85",
+     "ev_86",
+     "ev_87",
+     "ev_88"
+    ],
+    "n_future_events": 7,
+    "t0_output": "这波是真没想到"
+   },
+   {
+    "window_id": "W18706_t694_to_t754",
+    "t0": 694,
+    "t_end": 754,
+    "future_event_ids": [
+     "ev_93",
+     "ev_94",
+     "ev_95",
+     "ev_96",
+     "ev_97",
+     "ev_98"
+    ],
+    "n_future_events": 6,
+    "t0_output": "这 AI 也太牛了，直接报警抓人"
+   },
+   {
+    "window_id": "W18706_t792_to_t852",
+    "t0": 792,
+    "t_end": 852,
+    "future_event_ids": [
+     "ev_102",
+     "ev_103",
+     "ev_104",
+     "ev_105",
+     "ev_106",
+     "ev_107",
+     "ev_108",
+     "ev_109"
+    ],
+    "n_future_events": 8,
+    "t0_output": "这配置，不买是傻子"
+   },
+   {
+    "window_id": "W18706_t899_to_t959",
+    "t0": 899,
+    "t_end": 959,
+    "future_event_ids": [
+     "ev_112",
+     "ev_113",
+     "ev_114",
+     "ev_115",
+     "ev_116",
+     "ev_117"
+    ],
+    "n_future_events": 6,
+    "t0_output": "这技嘉显示器看着还行，就是价格有点高"
+   },
+   {
+    "window_id": "W18706_t1008_to_t1068",
+    "t0": 1008,
+    "t_end": 1068,
+    "future_event_ids": [
+     "ev_125",
+     "ev_126",
+     "ev_127",
+     "ev_128",
+     "ev_129",
+     "ev_130"
+    ],
+    "n_future_events": 6,
+    "t0_output": "这游戏本来就没什么人玩，这下更没人玩了"
+   },
+   {
+    "window_id": "W18706_t1112_to_t1172",
+    "t0": 1112,
+    "t_end": 1172,
+    "future_event_ids": [
+     "ev_140",
+     "ev_141",
+     "ev_142",
+     "ev_143",
+     "ev_144",
+     "ev_145",
+     "ev_146",
+     "ev_147",
+     "ev_148"
+    ],
+    "n_future_events": 9,
+    "t0_output": "这玩意儿能用么？"
+   },
+   {
+    "window_id": "W18706_t1232_to_t1292",
+    "t0": 1232,
+    "t_end": 1292,
+    "future_event_ids": [
+     "ev_155",
+     "ev_156",
+     "ev_157",
+     "ev_158",
+     "ev_159",
+     "ev_160",
+     "ev_161"
+    ],
+    "n_future_events": 7,
+    "t0_output": "这鼠标看着挺香的，不过 249 这个价格有点贵了"
+   },
+   {
+    "window_id": "W18706_t1332_to_t1392",
+    "t0": 1332,
+    "t_end": 1392,
+    "future_event_ids": [
+     "ev_165",
+     "ev_166",
+     "ev_167",
+     "ev_168",
+     "ev_169",
+     "ev_170"
+    ],
+    "n_future_events": 6,
+    "t0_output": "华为这东西看着不错，但感觉没啥用。"
+   },
+   {
+    "window_id": "W18706_t1442_to_t1502",
+    "t0": 1442,
+    "t_end": 1502,
+    "future_event_ids": [
+     "ev_175",
+     "ev_176",
+     "ev_177",
+     "ev_178",
+     "ev_179",
+     "ev_180"
+    ],
+    "n_future_events": 6,
+    "t0_output": "这手机看着挺大的，但是实际握持感应该还可以。"
+   },
+   {
+    "window_id": "W18706_t1552_to_t1612",
+    "t0": 1552,
+    "t_end": 1612,
+    "future_event_ids": [
+     "ev_187",
+     "ev_188",
+     "ev_189",
+     "ev_190",
+     "ev_191",
+     "ev_192",
+     "ev_193"
+    ],
+    "n_future_events": 7,
+    "t0_output": "这价格，真香"
+   }
+  ],
+  "total_selected_event_positions": 93,
+  "unique_event_ids_in_selected": 93,
+  "caveat": "Even mutually exclusive windows are repeated observations of the same individual, not independent individuals; new GPU executions on these windows are NOT started here pending budget-cap clarification."
+ },
+ "event_id_only_greedy_count": 15,
+ "event_id_only_window_ids": [
+  "W18706_t322_to_t382",
+  "W18706_t392_to_t452",
+  "W18706_t491_to_t551",
+  "W18706_t592_to_t652",
+  "W18706_t694_to_t754",
+  "W18706_t792_to_t852",
+  "W18706_t899_to_t959",
+  "W18706_t1008_to_t1068",
+  "W18706_t1062_to_t1122",
+  "W18706_t1162_to_t1222",
+  "W18706_t1232_to_t1292",
+  "W18706_t1332_to_t1392",
+  "W18706_t1442_to_t1502",
+  "W18706_t1502_to_t1562",
+  "W18706_t1602_to_t1662"
+ ],
+ "existing_results_subset": {
+  "selected_window_ids": [
+   "W18706_t322_to_t382",
+   "W18706_t392_to_t452",
+   "W18706_t491_to_t551",
+   "W18706_t592_to_t652",
+   "W18706_t694_to_t754",
+   "W18706_t792_to_t852",
+   "W18706_t899_to_t959",
+   "W18706_t1008_to_t1068",
+   "W18706_t1112_to_t1172",
+   "W18706_t1232_to_t1292",
+   "W18706_t1332_to_t1392",
+   "W18706_t1442_to_t1502",
+   "W18706_t1552_to_t1612"
+  ],
+  "existing_j1a_windows": [
+   "W18706_t322_to_t382",
+   "W18706_t392_to_t452",
+   "W18706_t491_to_t551",
+   "W18706_t592_to_t652",
+   "W18706_t694_to_t754",
+   "W18706_t792_to_t852",
+   "W18706_t899_to_t959"
+  ],
+  "existing_j1b_windows": [
+   "W18706_t322_to_t382",
+   "W18706_t392_to_t452",
+   "W18706_t491_to_t551",
+   "W18706_t592_to_t652",
+   "W18706_t694_to_t754",
+   "W18706_t792_to_t852",
+   "W18706_t899_to_t959"
+  ],
+  "existing_missing_exclusive_windows": [
+   "W18706_t1008_to_t1068",
+   "W18706_t1112_to_t1172",
+   "W18706_t1232_to_t1292",
+   "W18706_t1332_to_t1392",
+   "W18706_t1442_to_t1502",
+   "W18706_t1552_to_t1612"
+  ],
+  "j1a_existing_subset": {
+   "n": 7,
+   "t4_verified": 35,
+   "calls": 35,
+   "real_equals_delete_surfaced": 3,
+   "real_equals_lexical_surfaced": 2,
+   "real_vs_delete_output_differs": 4
+  },
+  "j1b_existing_subset": {
+   "n": 7,
+   "t4_verified": 63,
+   "calls": 63,
+   "default_equals_delete": 7,
+   "retain_equals_sham": 7,
+   "retain_equals_restore": 7,
+   "retain_differs_default": 6,
+   "live_replay_equals": 0
+  },
+  "note": "Subset uses already-existing J1 results only; 6 pre-registered exclusive windows have no GPU execution yet."
+ }
+}

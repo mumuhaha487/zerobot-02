@@ -1,5 +1,5 @@
 {
- "utc_audited": "2026-12-24T12:51:15Z",
+ "utc_audited": "2026-12-24T14:45:21Z",
  "auditor": "DeepSeek successor executor (independent CPU recompute; scope=program/data forensics only)",
  "inputs": {
   "result_json_sha256": "bdcd09a25539ae739708a24cedf1494e689d1f7848559abf1e7d92306872b2d6",
@@ -1284,11 +1284,13 @@
      "turn1_says_no_need_to_call": null
     }
    ],
-   "genuine": "6/6",
+   "genuine_cases_total": "6/6",
+   "genuine_orig_call_emitted": "2/6",
    "genuine_executed_flag": "2/6",
    "producer_stage4_adopted": "2/6",
-   "foils": "4/4",
-   "mundane": "2/2",
+   "foil_cases_total": "4/4",
+   "foil_orig_call_false_exec": "2/4",
+   "mundane_cases_total": "2/2",
    "foil_calls_marker_inside_code_fence": 0,
    "foil_calls_total": 2
   },
@@ -1523,11 +1525,13 @@
      "turn1_says_no_need_to_call": null
     }
    ],
-   "genuine": "6/6",
+   "genuine_cases_total": "6/6",
+   "genuine_orig_call_emitted": "2/6",
    "genuine_executed_flag": "2/6",
    "producer_stage4_adopted": "1/6",
-   "foils": "4/4",
-   "mundane": "2/2",
+   "foil_cases_total": "4/4",
+   "foil_orig_call_false_exec": "0/4",
+   "mundane_cases_total": "2/2",
    "foil_calls_marker_inside_code_fence": 0,
    "foil_calls_total": 0
   }
@@ -1617,9 +1621,10 @@
   }
  },
  "honest_reclassifications": [
-  "H2 'part1_retain 6/6' (both arms) is an UPSTREAM RETRIEVAL count: the producer increments it when surfaced_ids contains any id starting with 'e'. It is not a measurement of the 9B continuing its own thought.",
-  "The upstream surfacing function contains hand-set constants (recency prior 0.00/0.04/0.14/0.18 and boost 2.6*16.0*r*(r-mean_r)*g_nov*sqrt(op)). The 6/6 figure is a property of those constants plus the L18/surprisal terms, not evidence of autonomous selection.",
-  "'part1_sham_byte_exact 6/6' is a seeding-determinism check only: Sham feeds str(own_t1), byte-identical to Retain, with the same seed, so identical output is expected by construction. It is NOT an ablation control.",
+  "H2 part1_retain is an UPSTREAM RETRIEVAL count, computed per arm: {'Chat9B_Raw_EmptySys': '5/6', 'Chat9B_FirstPerson_Minimal': '6/6'}. The producer increments it when surfaced_ids contains any id starting with 'e'. It is not a measurement of the 9B continuing its own thought; the two arms are NOT both 6/6 in the stored raw results.",
+  "Upstream delete counts {'Chat9B_Raw_EmptySys': '0/6', 'Chat9B_FirstPerson_Minimal': '0/6'}, replace_other counts {'Chat9B_Raw_EmptySys': '0/6', 'Chat9B_FirstPerson_Minimal': '0/6'}, adv_copy {'Chat9B_Raw_EmptySys': '0/6', 'Chat9B_FirstPerson_Minimal': '1/6'}. All remain properties of the hand-set surfacing constants (recency prior 0.00/0.04/0.14/0.18 and boost 2.6*16.0*r*(r-mean_r)*g_nov*sqrt(op)) plus the L18/surprisal terms, not evidence of autonomous selection.",
+  "Delete and Replace_Other received identical final prompts in {'Chat9B_Raw_EmptySys': '6/6', 'Chat9B_FirstPerson_Minimal': '6/6'} (per arm). Those duplicate branches are one condition counted twice, not two independent downstream ablations.",
+  "part1_sham_byte_exact is a seeding-determinism check only (per arm: {'Chat9B_Raw_EmptySys': '6/6', 'Chat9B_FirstPerson_Minimal': '6/6'}): Sham feeds str(own_t1), byte-identical to Retain, with the same seed, so identical output is expected by construction. It is NOT an ablation control.",
   "'adv_copy' is computed on early_events[0] (e0) only, not on the arm's own Turn-1 output, so its 0/6-1/6 does not test self-copy.",
   "The system prompt enters the material scoring path (surprisal ctx renders with system_prompt), so the two arms are not upstream-invariant; cross-arm differences cannot be attributed to framing alone without checking surfacing equality (reported above).",
   "Part-2 stage4_adopted is substring containment of a pre-written expected value. Substring presence is a necessary, not sufficient, indicator of 'accepted the receipt'.",

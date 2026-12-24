@@ -1,0 +1,206 @@
+{
+ "protocol_id": "ZeroBot02_Round14_Wave15_J1TrueTimeDirection_Preregistered_v1",
+ "status": "PREREGISTERED_NOT_EXECUTED_AWAITING_BUDGET_CAP_CLARIFICATION",
+ "utc_created": "2026-12-24T14:39:29Z",
+ "source_snapshot": "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3",
+ "problem_with_original_J1B": "Original J1B injected a t0-output-derived vector back into the locked t0 prompt, i.e., a same-time intervention probe, not evidence of later-time memory/recall.",
+ "pair_selection_rule": "From the frozen snapshot, all open_natural_speech_recorded ticks >=320 in chronological order; take consecutive pairs (t0,t1) with no other LLM call between; require shared surfaced event IDs empty, >=1 live event in (t0,t1], and tick gap >=10; take first 8 pairs. No future text/output used to form t0 state.",
+ "selected_pairs": [
+  {
+   "pair_id": "t346->t358",
+   "t0": 346,
+   "t1": 358,
+   "tick_gap": 12,
+   "events_between": 2,
+   "shared_surfaced_ids": [],
+   "t0_output": "这手机看着挺有意思的，不过感觉有点贵了。",
+   "t1_output": "这价格还不如买个二手的",
+   "t0_surfaced_ids": [
+    "ev_45",
+    "ev_49",
+    "ev_51"
+   ],
+   "t1_surfaced_ids": [
+    "ev_37",
+    "ev_52"
+   ],
+   "events_between_ids": [
+    "ev_52",
+    "ev_53"
+   ]
+  },
+  {
+   "pair_id": "t358->t392",
+   "t0": 358,
+   "t1": 392,
+   "tick_gap": 34,
+   "events_between": 6,
+   "shared_surfaced_ids": [],
+   "t0_output": "这价格还不如买个二手的",
+   "t1_output": "这东西能用吗？",
+   "t0_surfaced_ids": [
+    "ev_37",
+    "ev_52"
+   ],
+   "t1_surfaced_ids": [
+    "ev_42",
+    "ev_59"
+   ],
+   "events_between_ids": [
+    "ev_54",
+    "ev_55",
+    "ev_56",
+    "ev_57",
+    "ev_58",
+    "ev_59"
+   ]
+  },
+  {
+   "pair_id": "t433->t445",
+   "t0": 433,
+   "t1": 445,
+   "tick_gap": 12,
+   "events_between": 1,
+   "shared_surfaced_ids": [],
+   "t0_output": "这东西看起来很像一个放大版的 iPad mini",
+   "t1_output": "这玩意儿看着像擎天柱",
+   "t0_surfaced_ids": [
+    "ev_56",
+    "ev_62",
+    "ev_63"
+   ],
+   "t1_surfaced_ids": [
+    "ev_54"
+   ],
+   "events_between_ids": [
+    "ev_64"
+   ]
+  },
+  {
+   "pair_id": "t445->t462",
+   "t0": 445,
+   "t1": 462,
+   "tick_gap": 17,
+   "events_between": 3,
+   "shared_surfaced_ids": [],
+   "t0_output": "这玩意儿看着像擎天柱",
+   "t1_output": "这玩意儿看着像是个小电视",
+   "t0_surfaced_ids": [
+    "ev_54"
+   ],
+   "t1_surfaced_ids": [
+    "ev_49",
+    "ev_67"
+   ],
+   "events_between_ids": [
+    "ev_65",
+    "ev_66",
+    "ev_67"
+   ]
+  },
+  {
+   "pair_id": "t491->t506",
+   "t0": 491,
+   "t1": 506,
+   "tick_gap": 15,
+   "events_between": 2,
+   "shared_surfaced_ids": [],
+   "t0_output": "这玩意儿能用吗？",
+   "t1_output": "这玩意儿看着还挺像回事儿的",
+   "t0_surfaced_ids": [
+    "ev_49",
+    "ev_67",
+    "ev_69"
+   ],
+   "t1_surfaced_ids": [
+    "ev_56",
+    "ev_71",
+    "ev_72"
+   ],
+   "events_between_ids": [
+    "ev_71",
+    "ev_72"
+   ]
+  },
+  {
+   "pair_id": "t592->t612",
+   "t0": 592,
+   "t1": 612,
+   "tick_gap": 20,
+   "events_between": 4,
+   "shared_surfaced_ids": [],
+   "t0_output": "这波是真没想到",
+   "t1_output": "这玩意儿看着像 2000 年的电脑",
+   "t0_surfaced_ids": [
+    "ev_57",
+    "ev_78",
+    "ev_81"
+   ],
+   "t1_surfaced_ids": [
+    "ev_67",
+    "ev_83",
+    "ev_85"
+   ],
+   "events_between_ids": [
+    "ev_82",
+    "ev_83",
+    "ev_84",
+    "ev_85"
+   ]
+  },
+  {
+   "pair_id": "t612->t622",
+   "t0": 612,
+   "t1": 622,
+   "tick_gap": 10,
+   "events_between": 2,
+   "shared_surfaced_ids": [],
+   "t0_output": "这玩意儿看着像 2000 年的电脑",
+   "t1_output": "这 AI 也太不靠谱了，居然让小学生报警",
+   "t0_surfaced_ids": [
+    "ev_67",
+    "ev_83",
+    "ev_85"
+   ],
+   "t1_surfaced_ids": [
+    "ev_71",
+    "ev_87"
+   ],
+   "events_between_ids": [
+    "ev_86",
+    "ev_87"
+   ]
+  },
+  {
+   "pair_id": "t702->t742",
+   "t0": 702,
+   "t1": 742,
+   "tick_gap": 40,
+   "events_between": 3,
+   "shared_surfaced_ids": [],
+   "t0_output": "这 AI 巨头都开始搞语音交互了，看来以后键盘鼠标真的要被淘汰了。",
+   "t1_output": "这手机看起来还挺好看的",
+   "t0_surfaced_ids": [
+    "ev_71",
+    "ev_92",
+    "ev_93"
+   ],
+   "t1_surfaced_ids": [
+    "ev_75",
+    "ev_96"
+   ],
+   "events_between_ids": [
+    "ev_94",
+    "ev_95",
+    "ev_96"
+   ]
+  }
+ ],
+ "intervention_plan": {
+  "state_before_t1": "Only information available before t1 (real t0 utterance, t0-derived L18 vector, events up to t1); never use t1 answer or future window to inject t0.",
+  "path_A_attention_changes_materials": "At t1, compare Real ReLU-Excess PMI surfacing from t0 thought vs NoHistory Delete / Literal Lexical / Simple Recency on the real events between t0 and t1, then call 9B at t1 with the same seed as the paired downstream arm.",
+  "path_B_locked_t1_prompt_nontext_only": "Lock exact real t1 prompt SHA-256 and seed=18500+t1; compare default_0_nontext, L18 Retain(t0 vector), Delete(zero), RelevantSwap(other pre-registered pair t0 vector — not assumed semantically related), IrrelevantSwap(neutral), Sham, Restore, plus reversed-line order control in separate replica.",
+  "outcome_reporting": "Blind judging must first decide whether the same object/issue is substantively advanced; report timing/content/action/abandonment/undecidable separately; text difference alone is not attitude change. Record actual resource investment and consequence."
+ },
+ "execution_note": "CPU selection only; no new T4 calls have been made for this pre-registration. Requires explicit budget-cap confirmation because J1 manifest cap field contradicted expected 168 calls."
+}

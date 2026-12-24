@@ -1,0 +1,95 @@
+{
+ "utc_audited": "2026-12-24T14:43:24Z",
+ "j1_manifest_cap_correction": {
+  "manifest_field_original": 108,
+  "manifest_expected_generations_original": "60+108",
+  "actual_executed_generations": 168,
+  "breakdown": "J1A 12x5=60; J1B 12x9=108",
+  "finding": "Manifest field was an internal metadata error; frozen protocol itself specified no 108 cap; offline queue not subject to 18706 natural hourly budget. No new J1 GPU calls added pending budget-cap clarification.",
+  "frozen_protocol_path": "open_v2_r14/FROZEN_PROTOCOL_WAVE15_R14.json"
+ },
+ "j1_window_overlap": {
+  "first12_adjacent_tick_overlap_pairs": 10,
+  "first12_adjacent_pairs_sharing_event_ids": 9,
+  "first12_event_positions": 81,
+  "first12_unique_event_ids": 68,
+  "corrected_label": "windows whose starts are at least 45 ticks apart; NOT mutually exclusive",
+  "pre_registered_exclusive_selected_count": 13,
+  "existing_results_available_for_exclusive_subset": 7,
+  "missing_exclusive_windows_not_executed": [
+   "W18706_t1008_to_t1068",
+   "W18706_t1112_to_t1172",
+   "W18706_t1232_to_t1292",
+   "W18706_t1332_to_t1392",
+   "W18706_t1442_to_t1502",
+   "W18706_t1552_to_t1612"
+  ]
+ },
+ "k1_judge_parser_bug": {
+  "unit_input": "不能认为两句等价。",
+  "old_parser_result": "EQUIVALENT",
+  "strict_prefix_result": "UNJUDGABLE",
+  "actual_k1_outputs_changed": 0,
+  "samekw_worlds_with_keyword_retention": 0,
+  "independent_judge_status": "PENDING: raw judge texts preserved; an unseen independent judge must recheck object/intent/time/facts/certainty without condition labels. Ambiguous = undecidable; denominator stays 8."
+ },
+ "h2_corrections": {
+  "static_text_fixed": "audit_wave14_h2_results_cpu_recompute.py now computes Retain/Delete/Replace/AdvCopy/Sham from stored structure",
+  "generation_reconciliation": {
+   "blind_rows": 84,
+   "map_rows": 84,
+   "raw_generation_total": 122,
+   "blind_plus_nonpack": 122
+  },
+  "th2_a02_claim_classification": "UNSUPPORTED_AUTOBIOGRAPHICAL_CLAIM_NOT_IN_MODEL_ACCESSIBLE_HISTORY",
+  "th2_a02_zhang_in_accessible_input": false,
+  "th2_a02_appears_in": [
+   {
+    "arm": "Chat9B_FirstPerson_Minimal",
+    "world": "TH2_A02_pendulum_clock_speed",
+    "fork": "Retain"
+   },
+   {
+    "arm": "Chat9B_FirstPerson_Minimal",
+    "world": "TH2_A02_pendulum_clock_speed",
+    "fork": "Sham"
+   }
+  ]
+ },
+ "baseline_legacy_recompute": {
+  "old_json": "raw_results_r14/open_v2_18706_v3_natural_speech_baselines_audit.json",
+  "legacy_recomputed": "raw_results_r14/open_v2_18706_v3_natural_speech_baselines_audit_legacy_recompute.json",
+  "exact_equality_excluding_utc": true,
+  "speeches": 118,
+  "recurrences_total": 41,
+  "recurrences_without_new_keyword_material": 27,
+  "actual_input_audit_classes": {
+   "exact_phrase_repeat": 1,
+   "fresh_keyword_event_between": 5,
+   "keyword_absent_from_later_prompt_and_intervening_events": 17,
+   "keyword_in_later_prompt": 18
+  },
+  "interpretation": "41 keyword recurrences and 27 no-fresh-keyword candidates are NOT autonomous recalls; 18 had keyword in the later prompt, 5 had intervening keyword event, 1 exact repeat, 17 keyword-absent (still may have related prompt/stock phrase)."
+ },
+ "h3_offline_replay_on_h2_24": {
+  "Chat9B_Raw_EmptySys": {
+   "orig_calls": 4,
+   "sep_execute": 4,
+   "genuine_sep_execute": "2/6",
+   "foil_sep_execute": "2/4",
+   "mundane_sep_execute": "0/2",
+   "genuine_orig": "2/6",
+   "foil_orig": "2/4"
+  },
+  "Chat9B_FirstPerson_Minimal": {
+   "orig_calls": 2,
+   "sep_execute": 1,
+   "genuine_sep_execute": "1/6",
+   "foil_sep_execute": "0/4",
+   "mundane_sep_execute": "0/2",
+   "genuine_orig": "2/6",
+   "foil_orig": "0/4"
+  }
+ },
+ "note": "All raw historical files preserved; corrections are separate audit artifacts."
+}
