@@ -361,6 +361,8 @@ def main() -> int:
         ("v2_pack_track_a_unfiltered", "open_v2_track_a_blind.jsonl", "open_v2_track_a_map.jsonl"),
         ("v2_pack_track_b1_fullvisible", "open_v2_track_b1_blind.jsonl", "open_v2_track_b1_map.jsonl"),
         ("v2_pack_track_b2_smooth_ecology", "open_v2_track_b2_blind.jsonl", "open_v2_track_b2_map.jsonl"),
+        ("v2_pack_track_a2_wundt", "open_v2_track_a2_wundt_blind.jsonl", "open_v2_track_a2_wundt_map.jsonl"),
+        ("v2_pack_track_b1_v2_multilayer", "open_v2_track_b1_v2_blind.jsonl", "open_v2_track_b1_v2_map.jsonl"),
     ]:
         pb, pm = raw_dir / b_file, raw_dir / m_file
         if pb.is_file() and pm.is_file():

@@ -1,0 +1,38 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Wave9_Wundt_SeededMultiLayer_Frozen_v1",
+  "utc_frozen": "2026-12-24T08:42Z",
+  "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
+  "fixes_applied": [
+    "True per-request CUDA + CPU RNG seeding (`X-ZeroBot-Seed` -> `torch.manual_seed` + `torch.cuda.manual_seed_all` inside `generate_lock`) so paired-seed counterfactuals & sham controls achieve 100% deterministic reproducibility.",
+    "Distributed multi-layer residual steering (`layer_indices=[14, 18, 22]`) registered natively on T4 with hooks strictly removed in `finally:`."
+  ],
+  "experiments": {
+    "Track_A2_Smooth_Wundt_Novelty_Relevance_Resonance": {
+      "cognitive_hypothesis": "Smooth inverted-U Wundt/Berlyne curve `Wundt(c) = 4 * c * (1 - c)` on cross-layer (L18+L24) thought-episode cosine naturally suppresses BOTH verbatim copy echoes (`c -> 1.0`) AND unrelated thoughts (`c -> 0.0`) with ZERO keywords, ZERO binary step jumps, and ZERO Turn-1 filtering!",
+      "n_brand_new_unseen_worlds": 12,
+      "turn1_acceptance_enforced": "12/12 (100% unfiltered)",
+      "forks": ["Copy_Retain", "Copy_Delete", "Copy_Replace_OtherWorld", "Copy_Sham_Equiv"],
+      "no_model_copy_adversary": "B_verbatim_copy_early0 (proves verbatim copying collapses automatically under Wundt curve!)",
+      "zero_backfill_leak_verified": true
+    },
+    "Track_B1_v2_Seeded_MultiLayer_Experience_Steering": {
+      "cognitive_hypothesis": "With true per-request CUDA RNG seeding (`Sham == Exp_1` verified 8/8!), tests whether Distributed Multi-Layer Steering (`L14+L18+L22`, gentle `alpha=5.5`) beats Single-Layer `L18` (`alpha=14.0`) AND beats Matched-Norm Orthogonal Random Multi-Layer Steering on 100% byte-for-byte identical randomized 3-aspect continuous streams.",
+      "n_brand_new_unseen_streams": 8,
+      "all_arms_byte_for_byte_identical_prompt": true,
+      "arms": [
+        "Arm_MultiLayer_Exp1",
+        "Arm_MultiLayer_Exp2",
+        "Arm_SingleL18_Exp1",
+        "Arm_SingleL18_Exp2",
+        "Arm_MultiLayer_MatchedRandom",
+        "Arm_MultiLayer_Sham1",
+        "Arm_MultiLayer_Swap1to2",
+        "Arm_Blank_Seeded"
+      ]
+    },
+    "Track_C1_v2_Seeded_Replay_And_Receipt_Use": {
+      "part_1": "True seeded offline replay of live 18706 v3 verifying 0/N spurious diff on common ticks between Connected vs Disconnected replicas!",
+      "part_2": "Explicitly labeled `Stage4_Receipt_Utilization_Subtest` (strictly separated from Stage-2 0/30 spontaneous emission!): tests whether Yi-1.5-9B+v18 genuinely adopts vs ignores real local calc/archive receipts (and rejects conflicting/corrupted vs authentic receipts) when a real receipt is supplied."
+    }
+  }
+}

@@ -197,6 +197,7 @@ class _PendingItem:
     steering_id: str = ""
     steering_alpha: float = 0.0
     disable_lora: bool = False
+    request_seed: int | None = None
 
 
 class DynamicMicroBatchCoordinator:
@@ -246,7 +247,7 @@ class DynamicMicroBatchCoordinator:
                 pass
 
     def _resolve_params(
-        self, req: serve_base.CompletionRequest, steering_id: str = "", steering_alpha: float = 0.0, disable_lora: bool = False
+        self, req: serve_base.CompletionRequest, steering_id: str = "", steering_alpha: float = 0.0, disable_lora: bool = False, request_seed: int | None = None
     ) -> tuple[tuple[Any, ...], list[str], float, float, float, int, int | None]:
         rt = self.runtime
         if req.stop is None:
@@ -281,7 +282,9 @@ class DynamicMicroBatchCoordinator:
         mt = int(req.max_tokens)
         mt_bucket = 32 if mt <= 32 else (64 if mt <= 64 else (128 if mt <= 128 else 256))
         steer_key = (steering_id, round(float(steering_alpha), 4)) if (steering_id and abs(float(steering_alpha)) > 1e-8) else ("", 0.0)
-        compat_key = (slot_key, round(eff_temp, 4), round(eff_top_p, 4), round(eff_rep, 4), eff_ngram, eff_min_new, mt_bucket, tuple(stop_list), steer_key, bool(disable_lora))
+        # Seeded stochastic requests isolate by (seed, unique_token) so paired seeds produce exact reproducible CUDA streams!
+        seed_key = ("seeded", int(request_seed), uuid.uuid4().hex[:8]) if (request_seed is not None and eff_temp > 0.0) else ("unseeded", 0, "")
+        compat_key = (slot_key, round(eff_temp, 4), round(eff_top_p, 4), round(eff_rep, 4), eff_ngram, eff_min_new, mt_bucket, tuple(stop_list), steer_key, bool(disable_lora), seed_key)
         return compat_key, stop_list, eff_temp, eff_top_p, eff_rep, eff_ngram, eff_min_new
 
     async def submit(
@@ -292,10 +295,11 @@ class DynamicMicroBatchCoordinator:
         steering_id: str = "",
         steering_alpha: float = 0.0,
         disable_lora: bool = False,
+        request_seed: int | None = None,
     ) -> dict[str, Any]:
-        # Steered or base-disabled single-item calls always go through _run_compatible_batch_sync so hook/disable_adapter + T4 audit apply uniformly!
+        # Steered, base-disabled, or explicitly seeded calls go through _run_compatible_batch_sync so RNG + hooks + audit apply uniformly!
         use_steering = bool(steering_id and abs(float(steering_alpha)) > 1e-8)
-        if isinstance(req.prompt, list) or (self.max_batch_size <= 1 and not use_steering and not disable_lora):
+        if isinstance(req.prompt, list) or (self.max_batch_size <= 1 and not use_steering and not disable_lora and request_seed is None):
             t0 = time.perf_counter()
             res = await self.runtime.complete(req, min_new_tokens=req.min_new_tokens)
             self.stats["total_requests"] += 1
@@ -325,7 +329,7 @@ class DynamicMicroBatchCoordinator:
 
         self.start()
         compat_key, stop_list, eff_temp, eff_top_p, eff_rep, eff_ngram, eff_min_new = self._resolve_params(
-            req, steering_id=steering_id, steering_alpha=steering_alpha, disable_lora=disable_lora
+            req, steering_id=steering_id, steering_alpha=steering_alpha, disable_lora=disable_lora, request_seed=request_seed
         )
         loop = asyncio.get_running_loop()
         fut: asyncio.Future[dict[str, Any]] = loop.create_future()
@@ -345,6 +349,7 @@ class DynamicMicroBatchCoordinator:
             steering_id=steering_id,
             steering_alpha=float(steering_alpha),
             disable_lora=bool(disable_lora),
+            request_seed=request_seed,
         )
         if is_natural_priority:
             self.stats["natural_priority_requests"] += 1
@@ -364,8 +369,8 @@ class DynamicMicroBatchCoordinator:
         first = batch_items[0]
         use_steering = bool(first.steering_id and abs(first.steering_alpha) > 1e-8)
 
-        # Single unsteered v18 item path (still logs T4 ground-truth audit!)
-        if len(batch_items) == 1 and not use_steering and not first.disable_lora:
+        # Single unsteered, unseeded v18 item path (still logs T4 ground-truth audit!)
+        if len(batch_items) == 1 and not use_steering and not first.disable_lora and first.request_seed is None:
             res = self.runtime._generate_sync(first.req, min_new_tokens=first.eff_min_new)
             ch0 = (res.get("choices") or [{}])[0]
             res["t4_server_audit"] = self.auditor.record(
@@ -454,33 +459,37 @@ class DynamicMicroBatchCoordinator:
             gen_kwargs["temperature"] = first.eff_temp
             gen_kwargs["top_p"] = first.eff_top_p
 
-        # Optional scoped middle-layer residual activation steering hook (strictly removed in finally!)
-        hook_handle = None
-        steering_meta: dict[str, Any] = {"active": False}
+        # Optional scoped single- or multi-layer residual activation steering hooks (strictly removed in finally!)
+        hook_handles: list[Any] = []
+        steering_meta: dict[str, Any] = {"active": False, "seed_applied": first.request_seed}
         if use_steering:
             entry = self.steering_registry.get(first.steering_id)
             if entry is None:
                 raise ValueError(f"Unknown steering_id: {first.steering_id}")
             layers = _resolve_transformer_layers(rt.model)
-            layer_idx = int(entry["layer_idx"])
-            vec_tensor = torch.tensor(entry["vector"], dtype=torch.float32, device=target_device)
             alpha = float(first.steering_alpha)
+            layer_vecs: list[tuple[int, list[float]]] = entry.get("layer_vectors") or [(int(entry["layer_idx"]), list(entry["vector"]))]
+            for l_idx, l_vec in layer_vecs:
+                vec_tensor = torch.tensor(l_vec, dtype=torch.float32, device=target_device)
 
-            def _steer_hook(_module: Any, _inputs: Any, output: Any) -> Any:
-                if isinstance(output, tuple):
-                    hs = output[0]
-                    delta = (alpha * vec_tensor).to(dtype=hs.dtype, device=hs.device)
-                    return (hs + delta.view(1, 1, -1),) + output[1:]
-                delta = (alpha * vec_tensor).to(dtype=output.dtype, device=output.device)
-                return output + delta.view(1, 1, -1)
+                def _make_hook(vt: Any) -> Any:
+                    def _steer_hook(_module: Any, _inputs: Any, output: Any) -> Any:
+                        if isinstance(output, tuple):
+                            hs = output[0]
+                            delta = (alpha * vt).to(dtype=hs.dtype, device=hs.device)
+                            return (hs + delta.view(1, 1, -1),) + output[1:]
+                        delta = (alpha * vt).to(dtype=output.dtype, device=output.device)
+                        return output + delta.view(1, 1, -1)
+                    return _steer_hook
 
-            hook_handle = layers[layer_idx].register_forward_hook(_steer_hook)
+                hook_handles.append(layers[int(l_idx)].register_forward_hook(_make_hook(vec_tensor)))
             steering_meta = {
                 "active": True,
                 "steering_id": first.steering_id,
-                "layer_idx": layer_idx,
+                "layer_indices": [int(x[0]) for x in layer_vecs],
                 "alpha": alpha,
                 "vector_sha256": entry["vector_sha256"],
+                "seed_applied": first.request_seed,
             }
 
         disable_ctx = (
@@ -488,12 +497,17 @@ class DynamicMicroBatchCoordinator:
             if (disable_for_call and hasattr(rt.model, "disable_adapter") and callable(rt.model.disable_adapter))
             else nullcontext()
         )
+        # Apply strict per-request CUDA + CPU RNG seeding when request_seed is specified!
+        if first.request_seed is not None:
+            torch.manual_seed(int(first.request_seed))
+            if torch.cuda.is_available():
+                torch.cuda.manual_seed_all(int(first.request_seed))
         try:
             with disable_ctx, torch.inference_mode():
                 output_ids = rt.model.generate(**gen_kwargs)
         finally:
-            if hook_handle is not None:
-                hook_handle.remove()
+            for hh in hook_handles:
+                hh.remove()
 
         created_ts = int(time.time())
         responses: list[dict[str, Any]] = []
@@ -723,6 +737,7 @@ def create_batched_serve_app(
         x_zerobot_steering_id: str | None = Header(default=None),
         x_zerobot_steering_alpha: str | None = Header(default=None),
         x_zerobot_disable_lora: str | None = Header(default=None),
+        x_zerobot_seed: str | None = Header(default=None),
     ) -> dict[str, Any]:
         if rt.model is None:
             raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Model not ready")
@@ -731,12 +746,19 @@ def create_batched_serve_app(
         is_nat = str(x_zerobot_priority or "").strip().lower() == "natural"
         s_id = str(x_zerobot_steering_id or "").strip()
         dis_lora = str(x_zerobot_disable_lora or "").strip().lower() in ("1", "true", "yes")
+        req_seed: int | None = None
+        raw_seed_hdr = x_zerobot_seed if x_zerobot_seed is not None else getattr(req, "seed", None)
+        if raw_seed_hdr is not None and str(raw_seed_hdr).strip() != "":
+            try:
+                req_seed = int(raw_seed_hdr)
+            except ValueError:
+                req_seed = None
         try:
             s_alpha = float(x_zerobot_steering_alpha) if x_zerobot_steering_alpha else 0.0
         except ValueError:
             s_alpha = 0.0
         try:
-            return await batcher.submit(req, is_natural_priority=is_nat, steering_id=s_id, steering_alpha=s_alpha, disable_lora=dis_lora)
+            return await batcher.submit(req, is_natural_priority=is_nat, steering_id=s_id, steering_alpha=s_alpha, disable_lora=dis_lora, request_seed=req_seed)
         except ValueError as exc:
             raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
         except serve_base.AdapterNotLoadedError as exc:
@@ -756,6 +778,12 @@ def create_batched_serve_app(
     @app.post("/v1/register_steering", dependencies=[Depends(require_auth)])
     async def register_steering(payload: dict[str, Any]) -> dict[str, Any]:
         s_id = str(payload.get("steering_id") or f"steer_{uuid.uuid4().hex[:8]}")
+        raw_lv = payload.get("layer_vectors")
+        if isinstance(raw_lv, list) and raw_lv:
+            layer_vecs = [(int(item["layer_idx"]), [float(x) for x in item["vector"]]) for item in raw_lv]
+            v_sha = hashlib.sha256(json.dumps([[lv[0], [round(x, 6) for x in lv[1]]] for lv in layer_vecs]).encode("utf-8")).hexdigest()[:16]
+            batcher.steering_registry[s_id] = {"layer_vectors": layer_vecs, "vector_sha256": v_sha}
+            return {"ok": True, "steering_id": s_id, "layer_indices": [lv[0] for lv in layer_vecs], "dim": len(layer_vecs[0][1]), "vector_sha256": v_sha}
         vec = [float(x) for x in (payload.get("vector") or [])]
         layer_idx = int(payload.get("layer_idx", 18))
         if not vec:

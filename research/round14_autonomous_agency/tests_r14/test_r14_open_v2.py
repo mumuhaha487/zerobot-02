@@ -202,6 +202,32 @@ class TestDecontaminatedOpenV2(unittest.TestCase):
             finally:
                 d.conn.close()
 
+    def test_wundt_surface_suppresses_verbatim_echo_and_unrelated_smoothly(self) -> None:
+        from open_v2_r14.track_a2_wundt_novelty_resonance import _wundt_surface
+
+        eps = [
+            ("early_0", "甲事件", [1.0, 0.0, 0.0, 0.0]),
+            ("early_1", "乙事件", [0.0, 1.0, 0.0, 0.0]),
+            ("late_0", "丙事件", [0.0, 0.0, 1.0, 0.0]),
+            ("late_1", "丁事件", [0.0, 0.0, 0.0, 1.0]),
+        ]
+        # 1. Exact verbatim copy of early_0 (cos=1.0 -> novelty=0.0, wundt=0.0): must NOT surface early_0!
+        r_copy = _wundt_surface(eps, [1.0, 0.0, 0.0, 0.0], beta_wundt=1.25, top_k=2)
+        self.assertEqual(r_copy["thought_novelty"], 0.0)
+        self.assertEqual(r_copy["scores"]["early_0"]["wundt_boost"], 0.0)
+        self.assertEqual(r_copy["surfaced_ids"], ["late_0", "late_1"])
+
+        # 2. Completely orthogonal/unrelated thought (cos=0.0 with early_0/early_1): must NOT boost early!
+        r_unrel = _wundt_surface(eps, [0.0, 0.0, 0.0, 0.0], beta_wundt=1.25, top_k=2)
+        self.assertEqual(r_unrel["scores"]["early_0"]["wundt_boost"], 0.0)
+        self.assertEqual(r_unrel["surfaced_ids"], ["late_0", "late_1"])
+
+        # 3. Novel yet relevant thought (cos~0.5 with early_0, novelty~0.5): smoothly surfaces early_0!
+        v_mid = [0.5, 0.0, 0.0, 0.8660254]
+        r_mid = _wundt_surface(eps, v_mid, beta_wundt=1.25, top_k=2)
+        self.assertGreater(r_mid["scores"]["early_0"]["wundt_boost"], 0.4)
+        self.assertIn("early_0", r_mid["surfaced_ids"])
+
 
 if __name__ == "__main__":
     unittest.main()

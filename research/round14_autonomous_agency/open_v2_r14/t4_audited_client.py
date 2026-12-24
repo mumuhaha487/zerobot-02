@@ -105,8 +105,13 @@ class T4AuditedYi9BClient:
         with urllib.request.urlopen(req, timeout=self.timeout_sec) as r:
             return json.loads(r.read().decode("utf-8"))
 
-    def register_steering(self, steering_id: str, vector: Sequence[float], *, layer_idx: int = 18) -> dict[str, Any]:
-        payload = {"steering_id": steering_id, "vector": list(vector), "layer_idx": int(layer_idx)}
+    def register_steering(self, steering_id: str, vector: Sequence[float] | None = None, *, layer_idx: int = 18, layer_vectors: list[dict[str, Any]] | None = None) -> dict[str, Any]:
+        payload: dict[str, Any] = {"steering_id": steering_id}
+        if layer_vectors is not None:
+            payload["layer_vectors"] = layer_vectors
+        else:
+            payload["vector"] = list(vector or [])
+            payload["layer_idx"] = int(layer_idx)
         req = urllib.request.Request(
             f"{self.root_url}/v1/register_steering",
             data=json.dumps(payload).encode("utf-8"),
@@ -152,6 +157,8 @@ class T4AuditedYi9BClient:
             extra_h["X-ZeroBot-Steering-Alpha"] = f"{float(steering_alpha):.6f}"
         if disable_lora:
             extra_h["X-ZeroBot-Disable-Lora"] = "1"
+        if seed is not None:
+            extra_h["X-ZeroBot-Seed"] = str(int(seed))
 
         req = urllib.request.Request(
             f"{self.root_url}/v1/completions",
