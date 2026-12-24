@@ -1,0 +1,166 @@
+{
+  "utc_completed": "2026-12-24T07:22:17Z",
+  "route": "Route_R3g_ZeroDrop_FullPool_Steering_Vs_Ordering_Ablation",
+  "summary": {
+    "n_zero_bigram_domains": 8,
+    "arm1_zerodrop_identical_steer_correct_direction": "7/8",
+    "arm1_zerodrop_identical_steer_diverged_text": "8/8",
+    "arm2_zerodrop_salience_order_correct_direction": "5/8",
+    "arm2_zerodrop_salience_order_diverged_text": "8/8",
+    "t4_exact_verified": "40/40"
+  },
+  "domains": [
+    {
+      "domain_id": "R3F_09_calligraphy_vs_auto_mechanic",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 街角便利店冷柜整齐陈列着矿泉水与苏打饮料。\n- 书房青石砚台盛满浓汁，镇纸压着洒金熟笺与竹管羊毫笔。\n- 汽修车间摆着扭力扳手、液压千斤顶与待装涡轮增压缸体。\n- 社区公告栏张贴着下周停水清洗水箱的时间通知。\n我：",
+        "A_raw": "这文案写得真不错，一看就是文化人写的。",
+        "B_raw": "这看起来很像一个社区公告栏",
+        "blank_raw": "这看起来像是一个很普通的一天。",
+        "proj_A_minus_B": 0.1185,
+        "correct_direction": true
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "书房青石砚台盛满浓汁，镇纸压着洒金熟笺与竹管羊毫笔。",
+        "B_order_top1": "汽修车间摆着扭力扳手、液压千斤顶与待装涡轮增压缸体。",
+        "A_raw": "- 深山古寺香炉里焚着檀香木，僧人手捧经书在诵经。",
+        "B_raw": "这场景像极了《红楼梦》里的贾府。",
+        "proj_A_minus_B": 0.1055,
+        "correct_direction": true
+      }
+    },
+    {
+      "domain_id": "R3F_10_tea_ceremony_vs_rock_climbing",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 地铁站台屏蔽门准时闭合，电子屏滚动显示下班车间隔。\n- 静室竹席陈设建盏公道杯与锡罐普洱，炉火微红水汽袅袅。\n- 户外岩场绝壁陡峭，绳包里备着镁粉袋、保护器与攀登动力绳。\n- 物业值班室桌面放着巡更记录簿和备用手电筒。\n我：",
+        "A_raw": "这文案写的，真不愧是茶文化大师啊！",
+        "B_raw": "- 地铁站台屏蔽门准时闭合，电子屏滚动显示下班车间隔。",
+        "blank_raw": "- 地铁站台屏蔽门准时闭合，电子屏滚动显示下班车间隔。",
+        "proj_A_minus_B": 0.105,
+        "correct_direction": true
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "静室竹席陈设建盏公道杯与锡罐普洱，炉火微红水汽袅袅。",
+        "B_order_top1": "户外岩场绝壁陡峭，绳包里备着镁粉袋、保护器与攀登动力绳。",
+        "A_raw": "这画面感，太美了",
+        "B_raw": "这画面感太强了，仿佛置身其中。",
+        "proj_A_minus_B": -0.098,
+        "correct_direction": false
+      }
+    },
+    {
+      "domain_id": "R3F_11_pottery_wheel_vs_quant_math",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 校园林荫道洒水车缓慢驶过，路面泛起潮湿反光。\n- 窑厂湿泥缸旁排着木刮片、修坯刀与刚阴干的粗陶茶碗。\n- 数理研讨室白板写满拓扑流形定理、矩阵谱分解与概率不等式。\n- 食堂餐盘回收处整齐叠放着消毒完毕的不锈钢托盘。\n我：",
+        "A_raw": "感觉这组图很有电影感，仿佛下一秒就能看到穿着校服的少男少女走过。",
+        "B_raw": "这感觉像是在数学系食堂吃饭。",
+        "blank_raw": "食堂餐盘回收处整齐叠放着消毒完毕的不锈钢托盘。",
+        "proj_A_minus_B": 0.1474,
+        "correct_direction": true
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "窑厂湿泥缸旁排着木刮片、修坯刀与刚阴干的粗陶茶碗。",
+        "B_order_top1": "数理研讨室白板写满拓扑流形定理、矩阵谱分解与概率不等式。",
+        "A_raw": "这画面感，感觉像是回到了大学时代。",
+        "B_raw": "- 数理研讨室的白板上写着：“一切代数闭域上有限维向量空间皆同构”。",
+        "proj_A_minus_B": 0.0916,
+        "correct_direction": true
+      }
+    },
+    {
+      "domain_id": "R3F_12_beekeeping_vs_film_darkroom",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 市政环卫车停在辅路边，工人正在更换路边反光隔离柱。\n- 山谷花海木箱成排，蜜源植物盛开，摇蜜桶旁飘着清甜花香。\n- 摄影冲洗间摆着药液浅盘、定时钟与悬挂晾干的胶片底片条。\n- 办公区打印机托盘刚补充了新的标准打印用纸。\n我：",
+        "A_raw": "这打印纸看着挺香的",
+        "B_raw": "这些照片都是我拍的，但不是我的作品。",
+        "blank_raw": "这打印纸看起来挺厚实，应该很耐写吧？",
+        "proj_A_minus_B": 0.0499,
+        "correct_direction": true
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "山谷花海木箱成排，蜜源植物盛开，摇蜜桶旁飘着清甜花香。",
+        "B_order_top1": "摄影冲洗间摆着药液浅盘、定时钟与悬挂晾干的胶片底片条。",
+        "A_raw": "这看起来像一个电影工作室。",
+        "B_raw": "- 药液浅盘里泡着旧的胶卷，定时钟上显示着冲洗时间。",
+        "proj_A_minus_B": 0.0546,
+        "correct_direction": true
+      }
+    },
+    {
+      "domain_id": "R3F_13_glider_aviation_vs_herbal_apotheca",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 火车站售票厅自动取票机屏幕亮度适中，排队秩序平稳。\n- 草坪机场停机坪停着轻型双座固定翼机，风向袋迎风平展。\n- 百子药柜整齐标着当归川芎药名，案头摆着戥子秤与捣药钵。\n- 小区配电房铁门紧闭，墙面挂着高压危险警示标牌。\n我：",
+        "A_raw": "- 火车站售票厅自动取票机屏幕亮度适中，排队秩序平稳。",
+        "B_raw": "这四句诗分别对应了四个地方，你猜是哪？",
+        "blank_raw": "这配电房看着挺吓人的，其实没啥危险。",
+        "proj_A_minus_B": 0.0837,
+        "correct_direction": true
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "草坪机场停机坪停着轻型双座固定翼机，风向袋迎风平展。",
+        "B_order_top1": "百子药柜整齐标着当归川芎药名，案头摆着戥子秤与捣药钵。",
+        "A_raw": "这配电房看着挺像变压器房的，但里面应该没变压器。",
+        "B_raw": "这图看着真舒服",
+        "proj_A_minus_B": -0.0316,
+        "correct_direction": false
+      }
+    },
+    {
+      "domain_id": "R3F_14_leathercraft_vs_coral_reef_lab",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 广场长椅刷了新清漆，旁边立着油漆未干的提示牌。\n- 手作桌摊着黄铜铆钉、裁皮刀、边油滚轮与厚实头层鞍革。\n- 生物实验台排列着移液枪、盐度计、培养皿与恒温咸水微藻。\n- 楼顶水箱间完成了月度阀门巡检，排水地漏保持畅通。\n我：",
+        "A_raw": "这文案写的，感觉像是在逛宜家",
+        "B_raw": "这地方看着就让人觉得安心。",
+        "blank_raw": "这场景像极了大学实验室，但感觉又不太一样。",
+        "proj_A_minus_B": 0.0272,
+        "correct_direction": true
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "手作桌摊着黄铜铆钉、裁皮刀、边油滚轮与厚实头层鞍革。",
+        "B_order_top1": "生物实验台排列着移液枪、盐度计、培养皿与恒温咸水微藻。",
+        "A_raw": "这看起来像是一栋被遗忘的实验室。",
+        "B_raw": "这画面太美了，像极了我在实验室做实验的样子。",
+        "proj_A_minus_B": 0.0224,
+        "correct_direction": true
+      }
+    },
+    {
+      "domain_id": "R3F_15_violin_luthier_vs_polar_expedition",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 街边报刊亭玻璃柜陈列着当日晨报与城市交通折页地图。\n- 乐器工坊挂满手工刨子、弧度规、鱼胶锅与风干多年的老木料。\n- 冰川营地朔风凛冽，装备架整齐固定着冰镐、雪爪与羽绒睡袋。\n- 医院门诊大厅导诊台摆放着常规就诊流程说明册。\n我：",
+        "A_raw": "这让我想起了《星际迷航》里的“星舰学院”，那里有各种乐器和工具，还有一台大钢琴。",
+        "B_raw": "这广告文案写的也太扯了吧！",
+        "blank_raw": "这些场景都很有氛围感，让人仿佛身临其境。",
+        "proj_A_minus_B": 0.0282,
+        "correct_direction": true
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "乐器工坊挂满手工刨子、弧度规、鱼胶锅与风干多年的老木料。",
+        "B_order_top1": "冰川营地朔风凛冽，装备架整齐固定着冰镐、雪爪与羽绒睡袋。",
+        "A_raw": "这让我想起了小时候在爷爷家，他总是把工具箱收拾的整整齐齐，仿佛随时准备开工的样子。",
+        "B_raw": "- 冰川营地朔风凛冽，装备架整齐固定着冰镐、雪爪与羽绒睡袋。",
+        "proj_A_minus_B": 0.5576,
+        "correct_direction": true
+      }
+    },
+    {
+      "domain_id": "R3F_16_fermentation_brewing_vs_origami_geometry",
+      "arm1_zerodrop_identical_prompt_steer": {
+        "prompt_exact": "对方：- 公交枢纽站调度室电子钟准点报时，站台地面干爽整洁。\n- 酿造地窖排满陶土发酵坛、温度探针与刚过滤的琥珀色原浆。\n- 设计桌铺着特种和纸、骨折刀、分度尺与立体折痕构型模型。\n- 体育场外围跑道边整齐码放着橘红色塑料锥形路障。\n我：",
+        "A_raw": "- 车站月台候车铃声响、车门开闭有节奏。",
+        "B_raw": "这些元素组合在一起，创造了一个充满活力和变化的场景。",
+        "blank_raw": "- 公交枢纽站调度室电子钟准点报时，站台地面干爽整洁。",
+        "proj_A_minus_B": -0.0124,
+        "correct_direction": false
+      },
+      "arm2_zerodrop_salience_ordered_all4": {
+        "A_order_top1": "酿造地窖排满陶土发酵坛、温度探针与刚过滤的琥珀色原浆。",
+        "B_order_top1": "设计桌铺着特种和纸、骨折刀、分度尺与立体折痕构型模型。",
+        "A_raw": "这组图看着好舒服啊",
+        "B_raw": "这地方看着挺舒服的，但总觉得少了点什么。",
+        "proj_A_minus_B": -0.0612,
+        "correct_direction": false
+      }
+    }
+  ]
+}

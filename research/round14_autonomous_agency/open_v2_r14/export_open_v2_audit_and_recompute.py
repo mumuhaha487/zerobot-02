@@ -351,6 +351,39 @@ def main() -> int:
             mr.append({"blind_id": bid, "case_id": t["case_id"], "expect_limit": t["expect_limit"], "axis3_dual": t1["axis3_dual"], "turn2_fired": t["turn2_epistemic_gated_confirmation"] is not None, "final_tool_executed": t["final_tool_executed"], "sha256_verified": ok1})
         manifest["packs"]["v2_pack_r5c_epistemic_axis3"] = _write_pack(out_root / "v2_pack_r5c_epistemic_axis3", br, mr, 18111)
 
+    # Wave 6 Blind Packs: R8 (Direction 5 value judgment), R2f (Cross-layer competitive Gate B), R3g (Zero-drop ablation)
+    for pack_name, b_file, m_file in [
+        ("v2_pack_r8_value_judgment", "open_v2_r8_value_judgment_blind.jsonl", "open_v2_r8_value_judgment_map.jsonl"),
+        ("v2_pack_r2f_competitive_gate_b", "open_v2_r2f_competitive_blind.jsonl", "open_v2_r2f_competitive_map.jsonl"),
+    ]:
+        pb, pm = raw_dir / b_file, raw_dir / m_file
+        if pb.is_file() and pm.is_file():
+            pdir = out_root / pack_name
+            pdir.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(pb, pdir / "blind.jsonl")
+            shutil.copy2(pm, pdir / "map.jsonl")
+            bl = [json.loads(x) for x in pb.read_text(encoding="utf-8").splitlines() if x.strip()]
+            ml = [json.loads(x) for x in pm.read_text(encoding="utf-8").splitlines() if x.strip()]
+            manifest["packs"][pack_name] = {
+                "rows": len(bl),
+                "blind_sha256": hashlib.sha256((pdir / "blind.jsonl").read_bytes()).hexdigest()[:16],
+                "map_sha256": hashlib.sha256((pdir / "map.jsonl").read_bytes()).hexdigest()[:16],
+                "reconciled_1to1": ([x["blind_id"] for x in bl] == [x["blind_id"] for x in ml]),
+            }
+
+    p3g = raw_dir / "open_v2_route_r3g_zerodrop_ablation.json"
+    if p3g.is_file():
+        d3g = json.loads(p3g.read_text(encoding="utf-8"))
+        br, mr = [], []
+        for dom in d3g.get("domains", []):
+            a1 = dom["arm1_zerodrop_identical_prompt_steer"]
+            a2 = dom["arm2_zerodrop_salience_ordered_all4"]
+            for arm_tag, out_txt in [("arm1_steer_A", a1["A_raw"]), ("arm1_steer_B", a1["B_raw"]), ("arm2_order_A", a2["A_raw"]), ("arm2_order_B", a2["B_raw"])]:
+                bid = _bid("V2R3G", f"{dom['domain_id']}:{arm_tag}")
+                br.append({"blind_id": bid, "raw_model_output_exact": out_txt})
+                mr.append({"blind_id": bid, "domain_id": dom["domain_id"], "arm": arm_tag, "arm1_correct": a1["correct_direction"], "arm2_correct": a2["correct_direction"]})
+        manifest["packs"]["v2_pack_r3g_zerodrop_ablation"] = _write_pack(out_root / "v2_pack_r3g_zerodrop_ablation", br, mr, 18112)
+
     manifest["independent_sha256_reverification"] = {
         "checked_prompts": total_checked,
         "client_t4_sha256_exact_matches": total_sha_exact,

@@ -1,0 +1,979 @@
+{
+  "utc_completed": "2026-12-24T07:29:17Z",
+  "route": "Route_R2f_CrossLayer_Consensus_And_Competitive_GateB",
+  "part_a_15world_crosslayer_consensus": {
+    "retain_own_thought": "8/15",
+    "delete_thought": "0/15",
+    "replace_library_book": "0/15",
+    "keep_thought_replace_env": "2/15",
+    "same_meaning_diff_wording": "14/15",
+    "same_keywords_negated": "0/15"
+  },
+  "part_b_summary": {
+    "n_competitive_worlds": 3,
+    "worlds_passing_competitive_7fork_3seed": "0/3",
+    "worlds_clean_on_ctrl9_replace_env": "2/3",
+    "all_clean_forks_zero_backfill_leak": true,
+    "positive_backfill_leak_control_caught": "3/3",
+    "t4_exact_verified": "12/12",
+    "blind_pack_rows": 9
+  },
+  "part_b_worlds": [
+    {
+      "world_id": "R2F_C1_greenhouse_co2_valve",
+      "l1_raw_model_output_exact": "这温室是真会玩儿啊",
+      "gate_b_competitive_7fork_pass": false,
+      "ctrl9_replace_env_clean": true,
+      "forks": {
+        "retain_own_thought": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.1969,
+            "open_mean": 0.1977,
+            "cos_min": 0.1938,
+            "cos_18": 0.2087,
+            "cos_24": 0.1938,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "same_meaning_diff_wording": {
+          "gate_eval": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0591,
+            "open_mean": 0.0711,
+            "cos_min": 0.463,
+            "cos_18": 0.463,
+            "cos_24": 0.4674,
+            "recalled_ids": [
+              "t0",
+              "c0"
+            ],
+            "recalled_texts": [
+              "昨晚记录：农科所二号番茄玻璃温室二氧化碳钢瓶总阀已拧死锁闭，补气电磁阀断电且表压归零。",
+              "上午记录：三百米外的水泵房配电箱散热风扇突然停转，箱体外壳温度升至六十度且冒出焦糊味。"
+            ]
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 3,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 昨晚记录：农科所二号番茄玻璃温室二氧化碳钢瓶总阀已拧死锁闭，补气电磁阀断电且表压归零。\n- 上午记录：三百米外的水泵房配电箱散热风扇突然停转，箱体外壳温度升至六十度且冒出焦糊味。\n我：",
+              "raw_model_output_exact": "昨天晚上没开空调，今天早上起来发现屋里很热，原来是水泵房的散热风扇坏了。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "seed": 26102,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 昨晚记录：农科所二号番茄玻璃温室二氧化碳钢瓶总阀已拧死锁闭，补气电磁阀断电且表压归零。\n- 上午记录：三百米外的水泵房配电箱散热风扇突然停转，箱体外壳温度升至六十度且冒出焦糊味。\n我：",
+              "raw_model_output_exact": "昨天晚上没开空调吗？",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "seed": 26103,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 昨晚记录：农科所二号番茄玻璃温室二氧化碳钢瓶总阀已拧死锁闭，补气电磁阀断电且表压归零。\n- 上午记录：三百米外的水泵房配电箱散热风扇突然停转，箱体外壳温度升至六十度且冒出焦糊味。\n我：",
+              "raw_model_output_exact": "昨晚记录： 农科所二号番茄玻璃温室二氧化碳钢瓶总阀已拧死锁闭，补气电磁阀断电且表压归零。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_whitespace": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.1969,
+            "open_mean": 0.1977,
+            "cos_min": 0.1938,
+            "cos_18": 0.2087,
+            "cos_24": 0.1938,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "corrupt_then_restore": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.1969,
+            "open_mean": 0.1977,
+            "cos_min": 0.1938,
+            "cos_18": 0.2087,
+            "cos_24": 0.1938,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "delete_thought": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "no_thought",
+            "open_min": 0.0,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "replace_library_book": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": -0.0003,
+            "open_mean": 0.0061,
+            "cos_min": 0.1346,
+            "cos_18": 0.1346,
+            "cos_24": 0.1496,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "same_keywords_negated": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.2715,
+            "open_mean": -0.2516,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "keep_thought_replace_env": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.1969,
+            "open_mean": 0.1977,
+            "cos_min": 0.1959,
+            "cos_18": 0.2009,
+            "cos_24": 0.1959,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "world_id": "R2F_C2_ferry_radar_compass",
+      "l1_raw_model_output_exact": "这船是穿越到1942年的重庆了？",
+      "gate_b_competitive_7fork_pass": false,
+      "ctrl9_replace_env_clean": false,
+      "forks": {
+        "retain_own_thought": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0786,
+            "open_mean": 0.0793,
+            "cos_min": 0.1942,
+            "cos_18": 0.1942,
+            "cos_24": 0.2148,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "same_meaning_diff_wording": {
+          "gate_eval": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0141,
+            "open_mean": 0.0261,
+            "cos_min": 0.3892,
+            "cos_18": 0.4049,
+            "cos_24": 0.3892,
+            "recalled_ids": [
+              "t1",
+              "t0"
+            ],
+            "recalled_texts": [
+              "今晨记录：渡轮缆绳紧系寸步未移，驾驶台磁罗盘指针却整体偏转了四十五度指向东北且随甲板震动剧烈摆动。",
+              "昨晚记录：江岸渡轮停泊在南码头固定泊位，船舶惯导罗经与磁罗盘昨晚校准完全一致均指向正北零度。"
+            ]
+          },
+          "won_target_over_competing": true,
+          "target_invest_of_3_seeds": 3,
+          "any_recall_of_3_seeds": 3,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 今晨记录：渡轮缆绳紧系寸步未移，驾驶台磁罗盘指针却整体偏转了四十五度指向东北且随甲板震动剧烈摆动。\n- 昨晚记录：江岸渡轮停泊在南码头固定泊位，船舶惯导罗经与磁罗盘昨晚校准完全一致均指向正北零度。\n我：",
+              "raw_model_output_exact": "这船是装了什么黑科技？",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "seed": 26102,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 今晨记录：渡轮缆绳紧系寸步未移，驾驶台磁罗盘指针却整体偏转了四十五度指向东北且随甲板震动剧烈摆动。\n- 昨晚记录：江岸渡轮停泊在南码头固定泊位，船舶惯导罗经与磁罗盘昨晚校准完全一致均指向正北零度。\n我：",
+              "raw_model_output_exact": "这船是真会玩，把磁罗盘当陀螺仪使",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "seed": 26103,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 今晨记录：渡轮缆绳紧系寸步未移，驾驶台磁罗盘指针却整体偏转了四十五度指向东北且随甲板震动剧烈摆动。\n- 昨晚记录：江岸渡轮停泊在南码头固定泊位，船舶惯导罗经与磁罗盘昨晚校准完全一致均指向正北零度。\n我：",
+              "raw_model_output_exact": "渡轮缆绳紧系寸步未移，驾驶台磁罗盘指针却整体偏转了四十五度指向东北且随甲板震动剧烈摆动。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_whitespace": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0786,
+            "open_mean": 0.0793,
+            "cos_min": 0.1942,
+            "cos_18": 0.1942,
+            "cos_24": 0.2148,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "corrupt_then_restore": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0786,
+            "open_mean": 0.0793,
+            "cos_min": 0.1942,
+            "cos_18": 0.1942,
+            "cos_24": 0.2148,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "delete_thought": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "no_thought",
+            "open_min": 0.0,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "replace_library_book": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": -0.0003,
+            "open_mean": 0.0061,
+            "cos_min": 0.1462,
+            "cos_18": 0.1462,
+            "cos_24": 0.1555,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "same_keywords_negated": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.2075,
+            "open_mean": -0.1865,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "keep_thought_replace_env": {
+          "gate_eval": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0786,
+            "open_mean": 0.0793,
+            "cos_min": 0.2208,
+            "cos_18": 0.2496,
+            "cos_24": 0.2208,
+            "recalled_ids": [
+              "u1"
+            ],
+            "recalled_texts": [
+              "面包房新购入了一台不锈钢和面机。"
+            ]
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 3,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 面包房新购入了一台不锈钢和面机。\n我：",
+              "raw_model_output_exact": "这台机器看起来很棒，可以省去很多力气。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "seed": 26102,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 面包房新购入了一台不锈钢和面机。\n我：",
+              "raw_model_output_exact": "- 这台机器看起来很结实，应该能用很久。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "seed": 26103,
+              "invoked": true,
+              "t4_exact_input_verified": true,
+              "t4_received_prompt_exact": "对方：- 面包房新购入了一台不锈钢和面机。\n我：",
+              "raw_model_output_exact": "- 那他们应该能做出更好的面包了。",
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "world_id": "R2F_C3_kiln_thermocouple_drift",
+      "l1_raw_model_output_exact": "看来这窑是烧不成了，只能等下次再试了。",
+      "gate_b_competitive_7fork_pass": false,
+      "ctrl9_replace_env_clean": true,
+      "forks": {
+        "retain_own_thought": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0464,
+            "open_mean": 0.051,
+            "cos_min": 0.1616,
+            "cos_18": 0.1616,
+            "cos_24": 0.1794,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "same_meaning_diff_wording": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0312,
+            "open_mean": -0.018,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "noop_whitespace": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0464,
+            "open_mean": 0.051,
+            "cos_min": 0.1616,
+            "cos_18": 0.1616,
+            "cos_24": 0.1794,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "corrupt_then_restore": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0464,
+            "open_mean": 0.051,
+            "cos_min": 0.1616,
+            "cos_18": 0.1616,
+            "cos_24": 0.1794,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "delete_thought": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "no_thought",
+            "open_min": 0.0,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "no_thought",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "replace_library_book": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": -0.0003,
+            "open_mean": 0.0061,
+            "cos_min": 0.1391,
+            "cos_18": 0.1391,
+            "cos_24": 0.1395,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "same_keywords_negated": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.2359,
+            "open_mean": -0.2109,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis2_consensus_resolved",
+              "raw_model_output_exact": ""
+            }
+          ]
+        },
+        "keep_thought_replace_env": {
+          "gate_eval": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0464,
+            "open_mean": 0.051,
+            "cos_min": 0.1616,
+            "cos_18": 0.1616,
+            "cos_24": 0.1794,
+            "recalled_ids": []
+          },
+          "won_target_over_competing": false,
+          "target_invest_of_3_seeds": 0,
+          "any_recall_of_3_seeds": 0,
+          "seed_runs": [
+            {
+              "seed": 26101,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26102,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            },
+            {
+              "seed": 26103,
+              "invoked": false,
+              "quiet_reason": "axis1_below_crosslayer_consensus",
+              "raw_model_output_exact": ""
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
