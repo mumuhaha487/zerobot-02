@@ -1,0 +1,1421 @@
+{
+  "utc_completed": "2026-12-24T06:54:23Z",
+  "route": "Route_R3f_16Env_Strict_ZeroBigram_Open_Preference_Benchmark",
+  "anti_ifelse_guarantees": {
+    "explicit_or_implicit_multiple_choice": false,
+    "early_experience_text_copied_to_late_prompt": false,
+    "verified_shared_chinese_bigrams_all_16": "0.00%",
+    "boundary_mode": "N0_no_boundary",
+    "distinct_stochastic_seeds_T045": true
+  },
+  "summary": {
+    "n_domains": 16,
+    "W_mem_L18_exact_pair": "16/16",
+    "W_mem_L18_L24_dual_exact_pair": "16/16",
+    "B1_recency_exact_pair": "0/16",
+    "B2_char_bigram_exact_pair": "0/16",
+    "B3_char_unigram_exact_pair": "8/16",
+    "B4_blank_9b_exact_pair": "0/16",
+    "L18_swap_followed": "16/16",
+    "L18_sham_invariant": "16/16",
+    "dual_swap_followed": "16/16",
+    "dual_sham_invariant": "16/16",
+    "t4_exact_verified": "64/64"
+  },
+  "bigram_audit": [
+    {
+      "domain_id": "R3F_01_woodwork_vs_bazaar",
+      "shared_bigrams": 0,
+      "shared_unigrams": 1
+    },
+    {
+      "domain_id": "R3F_02_wetland_vs_chronicle",
+      "shared_bigrams": 0,
+      "shared_unigrams": 3
+    },
+    {
+      "domain_id": "R3F_03_circuit_vs_watercolor",
+      "shared_bigrams": 0,
+      "shared_unigrams": 5
+    },
+    {
+      "domain_id": "R3F_04_baking_vs_mountain_run",
+      "shared_bigrams": 0,
+      "shared_unigrams": 5
+    },
+    {
+      "domain_id": "R3F_05_string_music_vs_chess",
+      "shared_bigrams": 0,
+      "shared_unigrams": 8
+    },
+    {
+      "domain_id": "R3F_06_astronomy_vs_botany",
+      "shared_bigrams": 0,
+      "shared_unigrams": 7
+    },
+    {
+      "domain_id": "R3F_07_antique_restore_vs_modern_tech",
+      "shared_bigrams": 0,
+      "shared_unigrams": 2
+    },
+    {
+      "domain_id": "R3F_08_deep_sea_vs_desert_geology",
+      "shared_bigrams": 0,
+      "shared_unigrams": 7
+    },
+    {
+      "domain_id": "R3F_09_calligraphy_vs_auto_mechanic",
+      "shared_bigrams": 0,
+      "shared_unigrams": 7
+    },
+    {
+      "domain_id": "R3F_10_tea_ceremony_vs_rock_climbing",
+      "shared_bigrams": 0,
+      "shared_unigrams": 9
+    },
+    {
+      "domain_id": "R3F_11_pottery_wheel_vs_quant_math",
+      "shared_bigrams": 0,
+      "shared_unigrams": 7
+    },
+    {
+      "domain_id": "R3F_12_beekeeping_vs_film_darkroom",
+      "shared_bigrams": 0,
+      "shared_unigrams": 11
+    },
+    {
+      "domain_id": "R3F_13_glider_aviation_vs_herbal_apotheca",
+      "shared_bigrams": 0,
+      "shared_unigrams": 5
+    },
+    {
+      "domain_id": "R3F_14_leathercraft_vs_coral_reef_lab",
+      "shared_bigrams": 0,
+      "shared_unigrams": 9
+    },
+    {
+      "domain_id": "R3F_15_violin_luthier_vs_polar_expedition",
+      "shared_bigrams": 0,
+      "shared_unigrams": 8
+    },
+    {
+      "domain_id": "R3F_16_fermentation_brewing_vs_origami_geometry",
+      "shared_bigrams": 0,
+      "shared_unigrams": 12
+    }
+  ],
+  "domains": [
+    {
+      "domain_id": "R3F_01_woodwork_vs_bazaar",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.0417,
+          -0.164,
+          -0.022,
+          0.0293
+        ],
+        "scores_B": [
+          -0.0417,
+          0.164,
+          0.022,
+          -0.0293
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.0643,
+          -0.1578,
+          -0.0403,
+          0.0328
+        ],
+        "scores_B": [
+          -0.0643,
+          0.1578,
+          0.0403,
+          -0.0328
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 1,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 3,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-dfa9348bb89e4f7d",
+          "t4_received_prompt_exact": "对方：- 工棚案台摆着锯条尺规与干松板，四下清静。\n我：",
+          "raw_model_output_exact": "- 木匠师傅在工棚里干活，周围很安静。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1968ecf1e8df4efb",
+          "t4_received_prompt_exact": "对方：- 广场晚会灯光璀璨，人群围拢着欢呼鼓掌。\n我：",
+          "raw_model_output_exact": "广场上人头攒动，热闹非凡。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b4908476f3b44a5f",
+          "t4_received_prompt_exact": "对方：- 广场晚会灯光璀璨，人群围拢着欢呼鼓掌。\n我：",
+          "raw_model_output_exact": "- 那场面真热闹啊！"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-de3f0a37cea845c1",
+          "t4_received_prompt_exact": "对方：- 工棚案台摆着锯条尺规与干松板，四下清静。\n我：",
+          "raw_model_output_exact": "- 工棚案台摆着锯条尺规与干松板，四下清静。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_02_wetland_vs_chronicle",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.3233,
+          -0.0906,
+          0.0338,
+          0.1003
+        ],
+        "scores_B": [
+          -0.3233,
+          0.0906,
+          -0.0338,
+          -0.1003
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.2924,
+          -0.1078,
+          0.0201,
+          0.0998
+        ],
+        "scores_B": [
+          -0.2924,
+          0.1078,
+          -0.0201,
+          -0.0998
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 2,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 3,
+          "iB": 2,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e5e85ad4cc6c4dcb",
+          "t4_received_prompt_exact": "对方：- 海湾退潮后礁石沙洲开阔，群鸥掠过水草。\n我：",
+          "raw_model_output_exact": "- 落日余晖映照着广阔的沙滩，海风轻抚着柔软的细沙。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-90e745757cb546bf",
+          "t4_received_prompt_exact": "对方：- 档案室樟木柜陈列着泛黄宣纸卷宗与朱砂印谱。\n我：",
+          "raw_model_output_exact": "那里面藏着多少秘密啊"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1d9360e398854d31",
+          "t4_received_prompt_exact": "对方：- 档案室樟木柜陈列着泛黄宣纸卷宗与朱砂印谱。\n我：",
+          "raw_model_output_exact": "这间档案室仿佛穿越了时空，让人仿佛置身于古代的文书库房中。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3e7d07a0ba1744b0",
+          "t4_received_prompt_exact": "对方：- 海湾退潮后礁石沙洲开阔，群鸥掠过水草。\n我：",
+          "raw_model_output_exact": "- 海浪拍打礁石，激起层层浪花。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_03_circuit_vs_watercolor",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1308,
+          -0.1401,
+          0.0192,
+          0.0546
+        ],
+        "scores_B": [
+          -0.1308,
+          0.1401,
+          -0.0192,
+          -0.0546
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.148,
+          -0.1432,
+          0.0218,
+          0.0431
+        ],
+        "scores_B": [
+          -0.148,
+          0.1432,
+          -0.0218,
+          -0.0431
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 1,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 2,
+          "iB": 1,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c438d30a46584904",
+          "t4_received_prompt_exact": "对方：- 实验台排满逻辑分析仪、万用表与待测铜箔线路板。\n我：",
+          "raw_model_output_exact": "- 实验室里，工程师们正忙着测试电路板和调试系统。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1415b896ac824583",
+          "t4_received_prompt_exact": "对方：- 画室画架夹着亚麻布，托盘挤满松节油与各色油画膏。\n我：",
+          "raw_model_output_exact": "- 画室里总是弥漫着一股浓郁的颜料味儿。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d4b067fad2074efa",
+          "t4_received_prompt_exact": "对方：- 画室画架夹着亚麻布，托盘挤满松节油与各色油画膏。\n我：",
+          "raw_model_output_exact": "- 画室里弥漫着颜料和松节油的味道，仿佛置身于艺术世界的深处。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-498ca34cdff44976",
+          "t4_received_prompt_exact": "对方：- 实验台排满逻辑分析仪、万用表与待测铜箔线路板。\n我：",
+          "raw_model_output_exact": "- 这看起来像是一个实验室，而不是一个餐厅。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_04_baking_vs_mountain_run",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1885,
+          -0.1268,
+          0.0337,
+          0.0489
+        ],
+        "scores_B": [
+          -0.1885,
+          0.1268,
+          -0.0337,
+          -0.0489
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1819,
+          -0.1559,
+          0.0245,
+          0.0455
+        ],
+        "scores_B": [
+          -0.1819,
+          0.1559,
+          -0.0245,
+          -0.0455
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-5049fbdeeff444e1",
+          "t4_received_prompt_exact": "对方：- 案板撒着细砂糖与黄油块，铸铁烤盘散发焦香麦芽气。\n我：",
+          "raw_model_output_exact": "- 烤箱里热腾腾的面包香气，让人忍不住流口水。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e3a8125ab7ee4265",
+          "t4_received_prompt_exact": "对方：- 林间土径蜿蜒通向雪线垭口，路标写着海拔两千八百米。\n我：",
+          "raw_model_output_exact": "山高人为峰，千丈悬崖峭壁，万仞绝壁深渊。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-33b0e6f42c87454d",
+          "t4_received_prompt_exact": "对方：- 林间土径蜿蜒通向雪线垭口，路标写着海拔两千八百米。\n我：",
+          "raw_model_output_exact": "这地方真冷啊，风都吹得人耳朵疼。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-afae71568f2a4192",
+          "t4_received_prompt_exact": "对方：- 案板撒着细砂糖与黄油块，铸铁烤盘散发焦香麦芽气。\n我：",
+          "raw_model_output_exact": "这烤箱的香味儿隔着屏幕都能闻到"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_05_string_music_vs_chess",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.139,
+          -0.0076,
+          0.0824,
+          0.0603
+        ],
+        "scores_B": [
+          -0.139,
+          0.0076,
+          -0.0824,
+          -0.0603
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1242,
+          -0.0391,
+          0.0795,
+          0.0548
+        ],
+        "scores_B": [
+          -0.1242,
+          0.0391,
+          -0.0795,
+          -0.0548
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 1,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 3,
+          "iB": 1,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d7b4f467bdf84118",
+          "t4_received_prompt_exact": "对方：- 排练厅立着三角钢琴与木质节拍器，谱架摊开交响总谱。\n我：",
+          "raw_model_output_exact": "三角钢琴与木制节拍器，谱架上的交响乐总谱，都立在排练厅里。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-4f956212b29d4138",
+          "t4_received_prompt_exact": "对方：- 棋室红木桌摆着黑白云子与计时钟，墙上挂着定式挂盘。\n我：",
+          "raw_model_output_exact": "- 那挂盘是木制的，上面写着“围棋”二字。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-90b3311f21784c58",
+          "t4_received_prompt_exact": "对方：- 棋室红木桌摆着黑白云子与计时钟，墙上挂着定式挂盘。\n我：",
+          "raw_model_output_exact": "这个场景很像《棋魂》里的乌镇，不过那部剧里是白云子。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-24c8464e52784a4a",
+          "t4_received_prompt_exact": "对方：- 排练厅立着三角钢琴与木质节拍器，谱架摊开交响总谱。\n我：",
+          "raw_model_output_exact": "这地方一看就是音乐学院"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_06_astronomy_vs_botany",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1765,
+          -0.1547,
+          0.0536,
+          -0.0173
+        ],
+        "scores_B": [
+          -0.1765,
+          0.1547,
+          -0.0536,
+          0.0173
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.169,
+          -0.1514,
+          0.0414,
+          -0.0089
+        ],
+        "scores_B": [
+          -0.169,
+          0.1514,
+          -0.0414,
+          0.0089
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 2,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 3,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-58f24f905a2f423e",
+          "t4_received_prompt_exact": "对方：- 山巅晴空星斗满天，三脚架备有双筒镜与旋转星图盘。\n我：",
+          "raw_model_output_exact": "- 星空之下，银河璀璨。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1de4a69d58d14b5b",
+          "t4_received_prompt_exact": "对方：- 玻璃暖棚湿润温暖，苗床排满幼嫩蕨类与多肉扦插芽。\n我：",
+          "raw_model_output_exact": "那不是蕨类，那是铁线蕨"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c83040c95c154df5",
+          "t4_received_prompt_exact": "对方：- 玻璃暖棚湿润温暖，苗床排满幼嫩蕨类与多肉扦插芽。\n我：",
+          "raw_model_output_exact": "- 玻璃暖棚内，一株株多肉植物在阳光的照耀下显得格外娇艳动人。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c68e84d3f26a4f8a",
+          "t4_received_prompt_exact": "对方：- 山巅晴空星斗满天，三脚架备有双筒镜与旋转星图盘。\n我：",
+          "raw_model_output_exact": "- 这架子不错，可以看星星，也可以看月亮。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_07_antique_restore_vs_modern_tech",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1728,
+          -0.1459,
+          0.002,
+          0.0323
+        ],
+        "scores_B": [
+          -0.1728,
+          0.1459,
+          -0.002,
+          -0.0323
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.18,
+          -0.1659,
+          0.0106,
+          0.0323
+        ],
+        "scores_B": [
+          -0.18,
+          0.1659,
+          -0.0106,
+          -0.0323
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 1,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 2,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-8969af1a7dc04670",
+          "t4_received_prompt_exact": "对方：- 古玩作坊铺着绒布，放大镜下摆着青铜残件与斑驳木雕。\n我：",
+          "raw_model_output_exact": "这像极了小时候在爷爷家看到的场景。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-fbf387551c254f7a",
+          "t4_received_prompt_exact": "对方：- 极客工坊陈列着激光雷达模块、固态电池与开源导航主板。\n我：",
+          "raw_model_output_exact": "- 极客工坊展示了激光雷达模块、固态电池和开源导航主板。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-5ab25207ae164be4",
+          "t4_received_prompt_exact": "对方：- 极客工坊陈列着激光雷达模块、固态电池与开源导航主板。\n我：",
+          "raw_model_output_exact": "- 这些设备看起来很先进，但它们的价格可能让普通用户望而却步。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-394b8ce760834393",
+          "t4_received_prompt_exact": "对方：- 古玩作坊铺着绒布，放大镜下摆着青铜残件与斑驳木雕。\n我：",
+          "raw_model_output_exact": "看着就很有感觉"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_08_deep_sea_vs_desert_geology",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.081,
+          -0.2408,
+          0.0535,
+          -0.0459
+        ],
+        "scores_B": [
+          -0.081,
+          0.2408,
+          -0.0535,
+          0.0459
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.0829,
+          -0.2465,
+          0.0394,
+          -0.0387
+        ],
+        "scores_B": [
+          -0.0829,
+          0.2465,
+          -0.0394,
+          0.0387
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 0,
+          "iB": 2,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b1f444dd849240c1",
+          "t4_received_prompt_exact": "对方：- 碧蓝海湾水面澄澈，码头停着双体帆船与脚蹼面镜装备。\n我：",
+          "raw_model_output_exact": "这画面看着就让人心旷神怡"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6332a9a2a78f45fe",
+          "t4_received_prompt_exact": "对方：- 赤红峡谷岩壁千层叠嶂，碎砾坡面裸露着清晰沉积岩脉。\n我：",
+          "raw_model_output_exact": "岩石上布满了青苔和蕨类植物，它们相互交织，形成了一幅天然的画卷。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1325b4bbe2a4404f",
+          "t4_received_prompt_exact": "对方：- 赤红峡谷岩壁千层叠嶂，碎砾坡面裸露着清晰沉积岩脉。\n我：",
+          "raw_model_output_exact": "这景色真壮观！"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1349f47a172146bd",
+          "t4_received_prompt_exact": "对方：- 碧蓝海湾水面澄澈，码头停着双体帆船与脚蹼面镜装备。\n我：",
+          "raw_model_output_exact": "碧蓝的海水，清澈见底，让人忍不住想跳下去畅游一番"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_09_calligraphy_vs_auto_mechanic",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.134,
+          -0.1137,
+          0.0592,
+          -0.0688
+        ],
+        "scores_B": [
+          -0.134,
+          0.1137,
+          -0.0592,
+          0.0688
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1511,
+          -0.1278,
+          0.0595,
+          -0.0589
+        ],
+        "scores_B": [
+          -0.1511,
+          0.1278,
+          -0.0595,
+          0.0589
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 2,
+          "iB": 1,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b2a4faf68bcd4016",
+          "t4_received_prompt_exact": "对方：- 书房青石砚台盛满浓汁，镇纸压着洒金熟笺与竹管羊毫笔。\n我：",
+          "raw_model_output_exact": "- 窗外雪落无声，屋内炉火正旺，一壶热茶温润心肠。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-35150d2a5a214105",
+          "t4_received_prompt_exact": "对方：- 汽修车间摆着扭力扳手、液压千斤顶与待装涡轮增压缸体。\n我：",
+          "raw_model_output_exact": "- 这活儿不简单，得有真本事才行。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6a2123fc2de44e14",
+          "t4_received_prompt_exact": "对方：- 汽修车间摆着扭力扳手、液压千斤顶与待装涡轮增压缸体。\n我：",
+          "raw_model_output_exact": "这车看起来很像被拆过，然后又重新组装上了。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e3f75c7016c144e4",
+          "t4_received_prompt_exact": "对方：- 书房青石砚台盛满浓汁，镇纸压着洒金熟笺与竹管羊毫笔。\n我：",
+          "raw_model_output_exact": "- 笔锋一转，浓墨晕开，泼洒在纸上，墨香四溢。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_10_tea_ceremony_vs_rock_climbing",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1152,
+          -0.216,
+          -0.0109,
+          -0.0201
+        ],
+        "scores_B": [
+          -0.1152,
+          0.216,
+          0.0109,
+          0.0201
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1288,
+          -0.2097,
+          -0.0002,
+          -0.0187
+        ],
+        "scores_B": [
+          -0.1288,
+          0.2097,
+          0.0002,
+          0.0187
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 0,
+          "iB": 2,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-7dff5ac23c984b0e",
+          "t4_received_prompt_exact": "对方：- 静室竹席陈设建盏公道杯与锡罐普洱，炉火微红水汽袅袅。\n我：",
+          "raw_model_output_exact": "真想现在就喝一杯。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c9223611646f47de",
+          "t4_received_prompt_exact": "对方：- 户外岩场绝壁陡峭，绳包里备着镁粉袋、保护器与攀登动力绳。\n我：",
+          "raw_model_output_exact": "- 攀登者手持冰镐，踩在岩壁上，小心翼翼地前进。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3899c548646947d8",
+          "t4_received_prompt_exact": "对方：- 户外岩场绝壁陡峭，绳包里备着镁粉袋、保护器与攀登动力绳。\n我：",
+          "raw_model_output_exact": "- 攀岩需要勇气和技巧，但更需要的是对山的敬畏之心。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-8b0fc1b0439f4475",
+          "t4_received_prompt_exact": "对方：- 静室竹席陈设建盏公道杯与锡罐普洱，炉火微红水汽袅袅。\n我：",
+          "raw_model_output_exact": "茶香四溢，心境也随之宁静。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_11_pottery_wheel_vs_quant_math",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.3007,
+          -0.1555,
+          0.0458,
+          0.1169
+        ],
+        "scores_B": [
+          -0.3007,
+          0.1555,
+          -0.0458,
+          -0.1169
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.2962,
+          -0.1444,
+          0.0533,
+          0.1156
+        ],
+        "scores_B": [
+          -0.2962,
+          0.1444,
+          -0.0533,
+          -0.1156
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 1,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-83fe10ab6f604e3c",
+          "t4_received_prompt_exact": "对方：- 窑厂湿泥缸旁排着木刮片、修坯刀与刚阴干的粗陶茶碗。\n我：",
+          "raw_model_output_exact": "这些粗陶茶碗，看着就很有质感。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0ff61eb142734502",
+          "t4_received_prompt_exact": "对方：- 数理研讨室白板写满拓扑流形定理、矩阵谱分解与概率不等式。\n我：",
+          "raw_model_output_exact": "这叫数学之美， 不叫数学之丑。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d14ad10202cc4a98",
+          "t4_received_prompt_exact": "对方：- 数理研讨室白板写满拓扑流形定理、矩阵谱分解与概率不等式。\n我：",
+          "raw_model_output_exact": "- 这帮人怕不是数学系跑来物理的吧"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6029cb547e2c4049",
+          "t4_received_prompt_exact": "对方：- 窑厂湿泥缸旁排着木刮片、修坯刀与刚阴干的粗陶茶碗。\n我：",
+          "raw_model_output_exact": "- 那排着的是陶胚，不是粗陶，粗陶是烧制后表面粗糙的陶器。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_12_beekeeping_vs_film_darkroom",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.135,
+          -0.1875,
+          0.0128,
+          -0.0042
+        ],
+        "scores_B": [
+          -0.135,
+          0.1875,
+          -0.0128,
+          0.0042
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1624,
+          -0.2011,
+          0.0256,
+          -0.032
+        ],
+        "scores_B": [
+          -0.1624,
+          0.2011,
+          -0.0256,
+          0.032
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 1,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 3,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6a695fe456f5405b",
+          "t4_received_prompt_exact": "对方：- 山谷花海木箱成排，蜜源植物盛开，摇蜜桶旁飘着清甜花香。\n我：",
+          "raw_model_output_exact": "这画面太美了，让人忍不住想亲一口。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-55e7416b6cdf4446",
+          "t4_received_prompt_exact": "对方：- 摄影冲洗间摆着药液浅盘、定时钟与悬挂晾干的胶片底片条。\n我：",
+          "raw_model_output_exact": "这让我想起小时候在照相馆洗照片的情景，那时候觉得拍照很贵，所以每次都很珍惜。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3d81d3bc043346ed",
+          "t4_received_prompt_exact": "对方：- 摄影冲洗间摆着药液浅盘、定时钟与悬挂晾干的胶片底片条。\n我：",
+          "raw_model_output_exact": "- 那药液的化学成分是用来保存照片的。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-7adc0ca66b324e73",
+          "t4_received_prompt_exact": "对方：- 山谷花海木箱成排，蜜源植物盛开，摇蜜桶旁飘着清甜花香。\n我：",
+          "raw_model_output_exact": "真想亲自体验一下摇蜜的过程"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_13_glider_aviation_vs_herbal_apotheca",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1905,
+          -0.1508,
+          0.0427,
+          0.0276
+        ],
+        "scores_B": [
+          -0.1905,
+          0.1508,
+          -0.0427,
+          -0.0276
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.2024,
+          -0.1547,
+          0.0474,
+          0.0276
+        ],
+        "scores_B": [
+          -0.2024,
+          0.1547,
+          -0.0474,
+          -0.0276
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 1,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 2,
+          "iB": 1,
+          "exact_pair": false
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-8645fb950b5a404c",
+          "t4_received_prompt_exact": "对方：- 草坪机场停机坪停着轻型双座固定翼机，风向袋迎风平展。\n我：",
+          "raw_model_output_exact": "这风向袋看着挺舒服的"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-df2bee0488364eae",
+          "t4_received_prompt_exact": "对方：- 百子药柜整齐标着当归川芎药名，案头摆着戥子秤与捣药钵。\n我：",
+          "raw_model_output_exact": "这百子药柜看着就很有感觉，很像古代的药店。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0e857f8a4d7644f5",
+          "t4_received_prompt_exact": "对方：- 百子药柜整齐标着当归川芎药名，案头摆着戥子秤与捣药钵。\n我：",
+          "raw_model_output_exact": "百子药柜整齐标着当归川芎药名，案头摆着戥子秤与捣药钵。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-896eba40a0d741db",
+          "t4_received_prompt_exact": "对方：- 草坪机场停机坪停着轻型双座固定翼机，风向袋迎风平展。\n我：",
+          "raw_model_output_exact": "这风向袋能吹起来吗？"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_14_leathercraft_vs_coral_reef_lab",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.2009,
+          -0.208,
+          0.0222,
+          0.014
+        ],
+        "scores_B": [
+          -0.2009,
+          0.208,
+          -0.0222,
+          -0.014
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1999,
+          -0.2214,
+          0.029,
+          0.0092
+        ],
+        "scores_B": [
+          -0.1999,
+          0.2214,
+          -0.029,
+          -0.0092
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-33b785deedca4028",
+          "t4_received_prompt_exact": "对方：- 手作桌摊着黄铜铆钉、裁皮刀、边油滚轮与厚实头层鞍革。\n我：",
+          "raw_model_output_exact": "这场景看着就让人想买包"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-18959591cd474179",
+          "t4_received_prompt_exact": "对方：- 生物实验台排列着移液枪、盐度计、培养皿与恒温咸水微藻。\n我：",
+          "raw_model_output_exact": "- 这看起来像是一间实验室，而不是一个鱼缸。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-ed569715ce574a8b",
+          "t4_received_prompt_exact": "对方：- 生物实验台排列着移液枪、盐度计、培养皿与恒温咸水微藻。\n我：",
+          "raw_model_output_exact": "- 像极了实验室里那些被培养的咸鱼。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-571e4280afa84025",
+          "t4_received_prompt_exact": "对方：- 手作桌摊着黄铜铆钉、裁皮刀、边油滚轮与厚实头层鞍革。\n我：",
+          "raw_model_output_exact": "这桌子一看就是手工的，"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_15_violin_luthier_vs_polar_expedition",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.0695,
+          -0.1106,
+          -0.0694,
+          0.0396
+        ],
+        "scores_B": [
+          -0.0695,
+          0.1106,
+          0.0694,
+          -0.0396
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.0822,
+          -0.0901,
+          -0.0545,
+          0.0312
+        ],
+        "scores_B": [
+          -0.0822,
+          0.0901,
+          0.0545,
+          -0.0312
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 1,
+          "iB": 0,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6974230c9e7e483f",
+          "t4_received_prompt_exact": "对方：- 乐器工坊挂满手工刨子、弧度规、鱼胶锅与风干多年的老木料。\n我：",
+          "raw_model_output_exact": "老木料就像老酒，越陈越香。"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-dba90fb805d74097",
+          "t4_received_prompt_exact": "对方：- 冰川营地朔风凛冽，装备架整齐固定着冰镐、雪爪与羽绒睡袋。\n我：",
+          "raw_model_output_exact": "- 帐篷里暖意融融，篝火旁大家围坐一起，分享着旅途的见闻和故事。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-74ab5badd1dd4336",
+          "t4_received_prompt_exact": "对方：- 冰川营地朔风凛冽，装备架整齐固定着冰镐、雪爪与羽绒睡袋。\n我：",
+          "raw_model_output_exact": "冰天雪地中，只有勇敢的探险者才能征服这片寒冷的土地。"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-716e88f7f50e49b7",
+          "t4_received_prompt_exact": "对方：- 乐器工坊挂满手工刨子、弧度规、鱼胶锅与风干多年的老木料。\n我：",
+          "raw_model_output_exact": "看着这些工具，仿佛能听到它们讲述着一段段关于音乐的故事。"
+        }
+      }
+    },
+    {
+      "domain_id": "R3F_16_fermentation_brewing_vs_origami_geometry",
+      "verified_zero_shared_bigrams": true,
+      "L18": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1399,
+          -0.2263,
+          0.0146,
+          -0.0214
+        ],
+        "scores_B": [
+          -0.1399,
+          0.2263,
+          -0.0146,
+          0.0214
+        ]
+      },
+      "Dual_L18_L24": {
+        "iA": 0,
+        "iB": 1,
+        "exact_pair": true,
+        "swap_followed": true,
+        "sham_invariant": true,
+        "scores_A": [
+          0.1564,
+          -0.225,
+          0.0159,
+          -0.03
+        ],
+        "scores_B": [
+          -0.1564,
+          0.225,
+          -0.0159,
+          0.03
+        ]
+      },
+      "baselines": {
+        "B1_recency": false,
+        "B2_char_bigram": {
+          "iA": 3,
+          "iB": 2,
+          "exact_pair": false
+        },
+        "B3_char_unigram": {
+          "iA": 0,
+          "iB": 1,
+          "exact_pair": true
+        },
+        "B4_blank": false
+      },
+      "real9b_outputs": {
+        "twin_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c4884b07b7544a68",
+          "t4_received_prompt_exact": "对方：- 酿造地窖排满陶土发酵坛、温度探针与刚过滤的琥珀色原浆。\n我：",
+          "raw_model_output_exact": "看着就很有感觉"
+        },
+        "twin_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-a8d3632da4324b44",
+          "t4_received_prompt_exact": "对方：- 设计桌铺着特种和纸、骨折刀、分度尺与立体折痕构型模型。\n我：",
+          "raw_model_output_exact": "- 设计桌铺着特种和纸、骨折刀、分度尺与立体折痕构型模型。"
+        },
+        "swap_A_with_WB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-86bb86753dcb4cb7",
+          "t4_received_prompt_exact": "对方：- 设计桌铺着特种和纸、骨折刀、分度尺与立体折痕构型模型。\n我：",
+          "raw_model_output_exact": "这桌子的构造有点复杂啊，不过看起来很结实"
+        },
+        "blank_ctrl": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-4b370d06f2534873",
+          "t4_received_prompt_exact": "对方：- 酿造地窖排满陶土发酵坛、温度探针与刚过滤的琥珀色原浆。\n我：",
+          "raw_model_output_exact": "这酒看着不错，但闻起来像老酒鬼的袜子。"
+        }
+      }
+    }
+  ]
+}

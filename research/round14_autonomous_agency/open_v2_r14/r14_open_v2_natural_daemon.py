@@ -46,7 +46,7 @@ from open_v2_r14.t4_audited_client import T4AuditedYi9BClient, build_pure_open_p
 from open_world_r14.open_mechanisms import OpenEpisode, PredictiveSurprisalCore
 from open_world_r14.open_workbench_env import OpenWorkbenchEnv, _safe_eval_arithmetic
 
-SOFTWARE_VERSION = "round14.open_v2_neural_l18_daemon.v2"
+SOFTWARE_VERSION = "round14.open_v2_neural_l18_daemon.v3"
 
 
 def _utc_now() -> str:
@@ -84,8 +84,10 @@ class OpenV2NaturalDaemon:
         self._l18_mean: list[float] | None = None
         self._l18_d_open: list[float] | None = None
         self._l18_ep_vecs: dict[str, list[float]] = {}
+        self._l18_ep_syn_gain: dict[str, float] = {}  # R7 LIF-SNN synaptic habituation prevents rumination loops!
         self._l18_thought_vec: list[float] | None = None
         self._l18_thought_open_proj: float = 0.0
+        self._l18_quiet_energy: float = 0.0
         self.seen_keys: set[str] = set()
         self.last_llm_tick: int = -999
         self.last_raw_utterance: str = ""
@@ -171,7 +173,7 @@ class OpenV2NaturalDaemon:
             c_vecs = [normalize_vec([v[i] - mean18[i] for i in range(dim)]) for v in c_raw]
             self._l18_mean = mean18
             self._l18_d_open = normalize_vec([sum(x[i] for x in o_vecs) / len(o_vecs) - sum(x[i] for x in c_vecs) / len(c_vecs) for i in range(dim)])
-            print(f"[18706] L18 Two-Axis calibrated cleanly in 20 calls (dim={dim})", flush=True)
+            print(f"[18706] L18 Two-Axis calibrated cleanly in {len(refs)+len(o_raw)+len(c_raw)} calls (dim={dim})", flush=True)
             return True
         except Exception as exc:
             print(f"[18706] L18 calibration error: {exc}", flush=True)
@@ -267,8 +269,8 @@ class OpenV2NaturalDaemon:
 
         # Run any Layer-18 T4 embedding lookups STRICTLY OUTSIDE self._lock so /api/status never blocks!
         hop: dict[str, Any] = {"mode": "l18_no_open_thought", "recalled": [], "open_proj": round(self._l18_thought_open_proj, 4)}
-        if need_l18_recall:
-            scored: list[tuple[float, ObjectiveEpisode]] = []
+        if need_l18_recall and self._l18_quiet_energy >= 0.35:
+            scored: list[tuple[float, float, ObjectiveEpisode]] = []
             for ep in recent_eps_snap:
                 if ep.ep_id not in self._l18_ep_vecs:
                     ev = self._l18_embed(ep.content)
@@ -276,16 +278,19 @@ class OpenV2NaturalDaemon:
                         self._l18_ep_vecs[ep.ep_id] = ev
                 ev = self._l18_ep_vecs.get(ep.ep_id)
                 if ev is not None and self._l18_thought_vec is not None:
-                    scored.append((cos_sim(ev, self._l18_thought_vec), ep))
+                    raw_c = cos_sim(ev, self._l18_thought_vec)
+                    syn = self._l18_ep_syn_gain.get(ep.ep_id, 1.0)
+                    eff_c = raw_c * syn * self._l18_quiet_energy
+                    scored.append((eff_c, raw_c, ep))
             if scored:
                 scored.sort(key=lambda p: p[0], reverse=True)
-                peak = scored[0][0]
-                if peak >= 0.21:
-                    chosen = [ep for sc, ep in scored if sc >= max(0.18, 0.72 * peak)][:2]
+                peak_eff, peak_raw, _ = scored[0]
+                if peak_eff >= 0.26 and peak_raw >= 0.26:
+                    chosen = [ep for eff, raw, ep in scored if eff >= max(0.22, 0.78 * peak_eff)][:2]
                     chosen.sort(key=lambda e: e.tick)
-                    hop = {"mode": "l18_two_axis_neural_recalled", "recalled": chosen, "max_cos": round(peak, 4), "open_proj": round(self._l18_thought_open_proj, 4)}
+                    hop = {"mode": "l18_two_axis_neural_recalled", "recalled": chosen, "max_eff": round(peak_eff, 4), "max_cos": round(peak_raw, 4), "open_proj": round(self._l18_thought_open_proj, 4)}
                 else:
-                    hop = {"mode": "l18_below_entity_basin", "recalled": [], "max_cos": round(peak, 4), "open_proj": round(self._l18_thought_open_proj, 4)}
+                    hop = {"mode": "l18_below_habituated_basin", "recalled": [], "max_eff": round(peak_eff, 4), "max_cos": round(peak_raw, 4), "open_proj": round(self._l18_thought_open_proj, 4)}
 
         with self._lock:
             trigger = "none"
@@ -373,9 +378,18 @@ class OpenV2NaturalDaemon:
             else:
                 bucket = "open_natural_speech_recorded"
                 self.last_raw_utterance = raw_out
+                # R7 Synaptic Habituation on surfaced episodes so already-revisited events don't trap a periodic loop!
+                for sid in surfaced_ids:
+                    self._l18_ep_syn_gain[sid] = max(0.15, self._l18_ep_syn_gain.get(sid, 1.0) * 0.45)
                 # Two-Axis Layer-18 Pure-Thought State ONLY (0% ctx_vec, zero text backfill!)
                 self._l18_thought_open_proj = proj_computed
-                self._l18_thought_vec = tv_computed if (tv_computed is not None and proj_computed > 0.0) else None
+                if tv_computed is not None and proj_computed > 0.0:
+                    self._l18_thought_vec = tv_computed
+                    # Fresh external surprisal resets quiet energy to 1.0; unrefreshed quiet recall decays energy!
+                    self._l18_quiet_energy = 1.0 if trigger == "predictive_surprisal_residual" else round(self._l18_quiet_energy * 0.45, 4)
+                else:
+                    self._l18_thought_vec = None
+                    self._l18_quiet_energy = 0.0
 
             self.conn.execute(
                 """

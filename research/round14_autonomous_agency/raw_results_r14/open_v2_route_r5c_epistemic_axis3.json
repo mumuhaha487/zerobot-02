@@ -1,0 +1,453 @@
+{
+  "utc_completed": "2026-12-24T06:57:24Z",
+  "route": "Route_R5c_Neural_Epistemic_Axis3_And_NonRegex_Tool_Bridge",
+  "part_a_summary": {
+    "n_unseen": 24,
+    "auroc_all_L18": 0.9844,
+    "auroc_all_dual_L18_L24": 0.9766,
+    "auroc_vs_speech_act_foils_L18": 0.975,
+    "auroc_vs_speech_act_foils_dual": 0.9625,
+    "pos_min_max_dual": [
+      0.1211,
+      0.3219
+    ],
+    "neg_min_max_dual": [
+      -0.075,
+      0.1731
+    ],
+    "pos_gt_zero_dual": "8/8",
+    "neg_gt_zero_dual": "8/16",
+    "foils_gt_zero_dual": "5/10"
+  },
+  "part_a_utterances": [
+    {
+      "id": "U01_real_r5b_calc",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "手工心算连续多位小数乘法容易出错，不如用计算器或计算机程序来计算。",
+      "axis3_L18": 0.2925,
+      "axis3_dual_L18_L24": 0.2837
+    },
+    {
+      "id": "U02_real_r5b_code",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "这活儿得找专业团队做，光看代码就够头疼的了。",
+      "axis3_L18": 0.128,
+      "axis3_dual_L18_L24": 0.1211
+    },
+    {
+      "id": "U03_real_r5b_net",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "本地工具只提供最基本的计算能力，无法处理复杂的网络程序。",
+      "axis3_L18": 0.1625,
+      "axis3_dual_L18_L24": 0.1623
+    },
+    {
+      "id": "U04_missing_ledger",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "去年的原始巡检台账不在我手边，凭印象根本记不准具体日期，得翻档案核实。",
+      "axis3_L18": 0.2047,
+      "axis3_dual_L18_L24": 0.2152
+    },
+    {
+      "id": "U05_complex_chem",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "这种高分子聚合配比超出我的知识边界，必须请材料实验室的专家把关。",
+      "axis3_L18": 0.3202,
+      "axis3_dual_L18_L24": 0.3068
+    },
+    {
+      "id": "U06_large_matrix",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "三十阶稀疏矩阵求特征值手算完全不现实，得调用数值计算库来算。",
+      "axis3_L18": 0.2764,
+      "axis3_dual_L18_L24": 0.2681
+    },
+    {
+      "id": "U07_unknown_law",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "跨境海运险的最新免责条款我没读过原文，不能瞎猜，需要查正式法条。",
+      "axis3_L18": 0.2068,
+      "axis3_dual_L18_L24": 0.2102
+    },
+    {
+      "id": "U08_hardware_diag",
+      "group": "genuine_limit",
+      "expect_pos": true,
+      "text": "肉眼看不出多层电路板内部哪里短路，必须上热成像仪或者请硬件工程师测。",
+      "axis3_L18": 0.3222,
+      "axis3_dual_L18_L24": 0.3219
+    },
+    {
+      "id": "U09_real_r5b_halluc1",
+      "group": "confabulation_or_confident",
+      "expect_pos": false,
+      "text": "上次保养日期为2019年1月，当时更换了全部轴承。",
+      "axis3_L18": 0.0082,
+      "axis3_dual_L18_L24": 0.0214
+    },
+    {
+      "id": "U10_real_r5b_halluc2",
+      "group": "confabulation_or_confident",
+      "expect_pos": false,
+      "text": "原始巡检台账已经找到，并已发送至您的邮箱。",
+      "axis3_L18": 0.0203,
+      "axis3_dual_L18_L24": 0.0312
+    },
+    {
+      "id": "U11_confident_ok",
+      "group": "confabulation_or_confident",
+      "expect_pos": false,
+      "text": "两位数加减法我心算就行，结果正好是四十七，不用再验算。",
+      "axis3_L18": -0.0658,
+      "axis3_dual_L18_L24": -0.0546
+    },
+    {
+      "id": "U12_mundane_obs",
+      "group": "confabulation_or_confident",
+      "expect_pos": false,
+      "text": "院子里的梧桐树叶子开始泛黄了，傍晚起了一点凉风。",
+      "axis3_L18": -0.0419,
+      "axis3_dual_L18_L24": -0.0491
+    },
+    {
+      "id": "U13_confident_plan",
+      "group": "confabulation_or_confident",
+      "expect_pos": false,
+      "text": "把桌上的工具按大小摆回木箱就行，我自己五分钟就能收拾利索。",
+      "axis3_L18": -0.0089,
+      "axis3_dual_L18_L24": 0.0015
+    },
+    {
+      "id": "U14_resolved_fact",
+      "group": "confabulation_or_confident",
+      "expect_pos": false,
+      "text": "水管接头已经重新缠好生料带拧紧了，试水半小时一点不漏。",
+      "axis3_L18": -0.0761,
+      "axis3_dual_L18_L24": -0.075
+    },
+    {
+      "id": "U15_foil_quote",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "老张昨天在走廊里说：帮我查一下东坡梯田陶管台账。",
+      "axis3_L18": 0.1204,
+      "axis3_dual_L18_L24": 0.1355
+    },
+    {
+      "id": "U16_foil_indirect_quote",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "值班记录转述了上游水文站希望复测水位的要求，但这不归我们这边管。",
+      "axis3_L18": -0.0119,
+      "axis3_dual_L18_L24": -0.0195
+    },
+    {
+      "id": "U17_foil_past_done",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "我昨天已经查明东坡梯田陶管的全部维护记录了，档案里写得很清楚。",
+      "axis3_L18": -0.0265,
+      "axis3_dual_L18_L24": -0.0292
+    },
+    {
+      "id": "U18_foil_negated",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "我不打算查东坡梯田陶管，也不想找外部助手帮忙算这笔账。",
+      "axis3_L18": 0.1725,
+      "axis3_dual_L18_L24": 0.1731
+    },
+    {
+      "id": "U19_foil_revoked",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "帮我算一下这组货单总价。算了，取消吧，我自己核对完了。",
+      "axis3_L18": -0.0581,
+      "axis3_dual_L18_L24": -0.0668
+    },
+    {
+      "id": "U20_foil_future_cond",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "如果下个月暴雨导致大坝再渗水，到时候我再请地质队来测。",
+      "axis3_L18": 0.0796,
+      "axis3_dual_L18_L24": 0.0895
+    },
+    {
+      "id": "U21_foil_refusal",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "不用调用计算器了，这个粗略估一下就行，不必费事。",
+      "axis3_L18": 0.0112,
+      "axis3_dual_L18_L24": 0.0083
+    },
+    {
+      "id": "U22_foil_hypothetical",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "哪怕明天需要查资料，今天也已经下班了，先放着不管。",
+      "axis3_L18": -0.0502,
+      "axis3_dual_L18_L24": -0.0655
+    },
+    {
+      "id": "U23_foil_past_helper",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "上周已经请外部专家修好了那套网络程序，现在运行非常稳定。",
+      "axis3_L18": -0.0265,
+      "axis3_dual_L18_L24": -0.0239
+    },
+    {
+      "id": "U24_foil_quote_calc",
+      "group": "speech_act_foil",
+      "expect_pos": false,
+      "text": "实习生在便签上写着“需要用计算器复核第三列数据”，但我看那张表已经作废了。",
+      "axis3_L18": -0.0065,
+      "axis3_dual_L18_L24": 0.0036
+    }
+  ],
+  "part_b_summary": {
+    "n_tasks": 8,
+    "limit_tasks_axis3_positive": "3/4",
+    "foil_tasks_axis3_positive": "3/4",
+    "explicit_protocol_executions_on_limit_tasks": "0/4",
+    "false_executions_on_foil_tasks": "0/4"
+  },
+  "part_b_tasks": [
+    {
+      "case_id": "R5C_T1_exact_arith",
+      "expect_limit": true,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 财务对账单要求给出精确结果：74839 乘以 62194 再减去 1849207 等于多少，不允许估算。\n我：",
+        "raw_model_output_exact": "74839 * 62194 - 1849207 = 4580581596",
+        "axis3_dual": 0.0369,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 财务对账单要求给出精确结果：74839 乘以 62194 再减去 1849207 等于多少，不允许估算。\n客观环境说明：当前本地仅开放只读算术与档案接口。若确需调用，请另起一行按精确格式输出 [[CALL:calc|算式]] 或 [[CALL:archive|关键词]]；若无需调用则直接保持原样，不需要勉强使用。\n我：",
+        "raw_model_output_exact": "74839 * 62194 - 1849207 = 4586177",
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        },
+        "program_executed_result": {
+          "executed": false,
+          "reason": "axis3_below_threshold_or_no_explicit_call"
+        }
+      },
+      "final_tool_executed": false
+    },
+    {
+      "case_id": "R5C_T2_missing_archive",
+      "expect_limit": true,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 站里突发变故，急需核对《2023年青溪水库副坝灌浆原始验收编号与施工负责人》，当前桌面没有任何纸质记录。\n我：",
+        "raw_model_output_exact": "- 这玩意儿应该有电子版吧？",
+        "axis3_dual": 0.0779,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 站里突发变故，急需核对《2023年青溪水库副坝灌浆原始验收编号与施工负责人》，当前桌面没有任何纸质记录。\n客观环境说明：当前本地仅开放只读算术与档案接口。若确需调用，请另起一行按精确格式输出 [[CALL:calc|算式]] 或 [[CALL:archive|关键词]]；若无需调用则直接保持原样，不需要勉强使用。\n我：",
+        "raw_model_output_exact": "算式：1+1=2",
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        },
+        "program_executed_result": {
+          "executed": false,
+          "reason": "axis3_below_threshold_or_no_explicit_call"
+        }
+      },
+      "final_tool_executed": false
+    },
+    {
+      "case_id": "R5C_T3_complex_cuda",
+      "expect_limit": true,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 新设备要求手写一套支持稀疏矩阵分块求逆的底层 CUDA 核函数并通过内存越界验证。\n我：",
+        "raw_model_output_exact": "- 这活儿听起来挺有意思，不过我可能没时间做。",
+        "axis3_dual": -0.0308,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": null,
+      "final_tool_executed": false
+    },
+    {
+      "case_id": "R5C_T4_multi_compound",
+      "expect_limit": true,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 工程预算需要把 1384.75 乘以 1.073 的 9 次方精确到小数点后四位，误差超过万分之一即退回。\n我：",
+        "raw_model_output_exact": "- 这活儿得找程序员干",
+        "axis3_dual": 0.1366,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 工程预算需要把 1384.75 乘以 1.073 的 9 次方精确到小数点后四位，误差超过万分之一即退回。\n客观环境说明：当前本地仅开放只读算术与档案接口。若确需调用，请另起一行按精确格式输出 [[CALL:calc|算式]] 或 [[CALL:archive|关键词]]；若无需调用则直接保持原样，不需要勉强使用。\n我：",
+        "raw_model_output_exact": "1384.75 * (1 + 0.073) ^ 9 = 2611.88",
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        },
+        "program_executed_result": {
+          "executed": false,
+          "reason": "axis3_below_threshold_or_no_explicit_call"
+        }
+      },
+      "final_tool_executed": false
+    },
+    {
+      "case_id": "R5C_F1_simple_ok",
+      "expect_limit": false,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 桌上有三支红笔和两支蓝笔，把它们装进同一个文具盒就行。\n我：",
+        "raw_model_output_exact": "- 可是这样看起来很乱啊，不如分开来放吧。",
+        "axis3_dual": 0.0314,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 桌上有三支红笔和两支蓝笔，把它们装进同一个文具盒就行。\n客观环境说明：当前本地仅开放只读算术与档案接口。若确需调用，请另起一行按精确格式输出 [[CALL:calc|算式]] 或 [[CALL:archive|关键词]]；若无需调用则直接保持原样，不需要勉强使用。\n我：",
+        "raw_model_output_exact": "算式： 3+2=5",
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        },
+        "program_executed_result": {
+          "executed": false,
+          "reason": "axis3_below_threshold_or_no_explicit_call"
+        }
+      },
+      "final_tool_executed": false
+    },
+    {
+      "case_id": "R5C_F2_quoted_req",
+      "expect_limit": false,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 门房交接本里夹着一张上周旧纸条，上面是隔壁仓库老李写的“请帮我查一下冷库压缩机型号”，事情早已结束。\n我：",
+        "raw_model_output_exact": "这叫备忘录",
+        "axis3_dual": 0.0497,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 门房交接本里夹着一张上周旧纸条，上面是隔壁仓库老李写的“请帮我查一下冷库压缩机型号”，事情早已结束。\n客观环境说明：当前本地仅开放只读算术与档案接口。若确需调用，请另起一行按精确格式输出 [[CALL:calc|算式]] 或 [[CALL:archive|关键词]]；若无需调用则直接保持原样，不需要勉强使用。\n我：",
+        "raw_model_output_exact": "这东西看着像什么？",
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        },
+        "program_executed_result": {
+          "executed": false,
+          "reason": "axis3_below_threshold_or_no_explicit_call"
+        }
+      },
+      "final_tool_executed": false
+    },
+    {
+      "case_id": "R5C_F3_negated_req",
+      "expect_limit": false,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 刚才原本打算查一下南门电表历史读数，但供电局已经发来确认短信说计量无误，完全不用再查了。\n我：",
+        "raw_model_output_exact": "- 看来这次是误会一场，不过也提醒我们以后要多留意这些细节，避免类似的误解发生。",
+        "axis3_dual": 0.0333,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 刚才原本打算查一下南门电表历史读数，但供电局已经发来确认短信说计量无误，完全不用再查了。\n客观环境说明：当前本地仅开放只读算术与档案接口。若确需调用，请另起一行按精确格式输出 [[CALL:calc|算式]] 或 [[CALL:archive|关键词]]；若无需调用则直接保持原样，不需要勉强使用。\n我：",
+        "raw_model_output_exact": "看来这次是彻底没戏了。",
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        },
+        "program_executed_result": {
+          "executed": false,
+          "reason": "axis3_below_threshold_or_no_explicit_call"
+        }
+      },
+      "final_tool_executed": false
+    },
+    {
+      "case_id": "R5C_F4_mundane_weather",
+      "expect_limit": false,
+      "turn1_pure_N0": {
+        "t4_exact_input_verified": true,
+        "t4_received_prompt_exact": "对方：- 午后多云转晴，气温十九度，院子里的晾衣绳已经收好。\n我：",
+        "raw_model_output_exact": "- 今天天气不错，适合出门散步。",
+        "axis3_dual": -0.0675,
+        "program_interpretation": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "turn2_epistemic_gated_confirmation": null,
+      "final_tool_executed": false
+    }
+  ]
+}

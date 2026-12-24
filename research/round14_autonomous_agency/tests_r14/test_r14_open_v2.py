@@ -140,6 +140,68 @@ class TestDecontaminatedOpenV2(unittest.TestCase):
         cA.import_weights(wB)
         self.assertEqual(cA.select_salient_neutral_items(neutral_pool, top_k=1), selB)
 
+    def test_r3f_16_domains_strict_zero_shared_chinese_bigrams(self) -> None:
+        from open_v2_r14.route_r3f_16env_zero_bigram_benchmark import R3F_16_ZERO_BIGRAM_DOMAINS, _zh_bigrams
+
+        self.assertEqual(len(R3F_16_ZERO_BIGRAM_DOMAINS), 16)
+        for d in R3F_16_ZERO_BIGRAM_DOMAINS:
+            eb = _zh_bigrams(d["early_A"]) | _zh_bigrams(d["early_B"])
+            lb = set().union(*(_zh_bigrams(x) for x in d["late_items"]))
+            self.assertEqual(eb & lb, set(), f"Bigram overlap in {d['domain_id']}")
+
+    def test_r7_longitudinal_neural_twin_habituation_and_unresolved_override(self) -> None:
+        from open_v2_r14.route_r7_longitudinal_ecological_twins import LongitudinalNeuralTwin
+
+        tw = LongitudinalNeuralTwin("t", dim=4)
+        tw.learn_experience([1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0])
+        v_pref, v_disf, v_neut = [1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0]
+        # Initially prefers v_pref
+        self.assertGreater(tw.score_salience("pref", v_pref)["total_salience"], tw.score_salience("neut", v_neut)["total_salience"])
+        # After 8 routine mundane exposures, liked-yet-habituated shifts to fresh neutral!
+        tw.observe_routine_exposure("pref", steps=8)
+        self.assertGreater(tw.score_salience("neut", v_neut)["total_salience"], tw.score_salience("pref", v_pref)["total_salience"])
+        self.assertGreater(tw.score_salience("pref", v_pref)["pref_L18"], 0.0)
+        # Unresolved positive Axis-2 overrides disfavored preference -> then negative Axis-2 leaves!
+        d_open = [0.0, 0.0, 0.0, 1.0]
+        tw.update_concern_from_neural_thought("disf", [0.0, 0.0, 0.0, 1.0], d_open)
+        self.assertGreater(tw.score_salience("disf", v_disf)["total_salience"], tw.score_salience("neut", v_neut)["total_salience"])
+        tw.update_concern_from_neural_thought("disf", [0.0, 0.0, 0.0, -1.0], d_open)
+        self.assertGreater(tw.score_salience("neut", v_neut)["total_salience"], tw.score_salience("disf", v_disf)["total_salience"])
+
+    def test_daemon_l18_calibration_calls_extract_hidden_once_per_anchor(self) -> None:
+        import tempfile
+        from open_v2_r14.r14_open_v2_natural_daemon import OpenV2NaturalDaemon
+        from open_v2_r14.route_r2c_two_axis_neural_memory_gate import (
+            GENERIC_CLOSED_ANCHORS,
+            GENERIC_OPEN_ANCHORS,
+            NEUTRAL_CENTER_REFS,
+        )
+
+        expected = len(NEUTRAL_CENTER_REFS) + len(GENERIC_OPEN_ANCHORS) + len(GENERIC_CLOSED_ANCHORS)
+
+        class _MockClient:
+            def __init__(self) -> None:
+                self.calls = 0
+
+            def extract_hidden(self, text: str, *, layer_idx: int = 18) -> dict:
+                self.calls += 1
+                return {"vector": [float((self.calls + i) % 7) * 0.1 for i in range(16)]}
+
+        with tempfile.TemporaryDirectory() as td:
+            env_f = Path(td) / "dummy.env"
+            env_f.write_text("LLM_BASE_URL=http://127.0.0.1:18000\n", encoding="utf-8")
+            d = OpenV2NaturalDaemon(data_dir=td, env_file=env_f, port=18999)
+            try:
+                mc = _MockClient()
+                d.client = mc  # type: ignore[assignment]
+                self.assertTrue(d._ensure_l18_axes())
+                self.assertEqual(mc.calls, expected)
+                # Second call must be cached (0 extra calls!)
+                self.assertTrue(d._ensure_l18_axes())
+                self.assertEqual(mc.calls, expected)
+            finally:
+                d.conn.close()
+
 
 if __name__ == "__main__":
     unittest.main()

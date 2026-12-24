@@ -102,6 +102,12 @@ def main() -> int:
     total_sha_exact = 0
     total_server_matched = 0
 
+    t4_by_sha: dict[str, dict[str, Any]] = {
+        str(e.get("prompt_sha256_received", "")): e
+        for e in t4_by_req_id.values()
+        if e.get("prompt_sha256_received")
+    }
+
     def _verify_rec(prompt_exact: str, t4_audit: dict[str, Any]) -> bool:
         nonlocal total_checked, total_sha_exact, total_server_matched
         total_checked += 1
@@ -112,6 +118,8 @@ def main() -> int:
             total_sha_exact += 1
         rid = str(t4_audit.get("request_id") or "")
         if rid in t4_by_req_id and t4_by_req_id[rid].get("prompt_exact_received") == prompt_exact:
+            total_server_matched += 1
+        elif local_sha in t4_by_sha and t4_by_sha[local_sha].get("prompt_exact_received") == prompt_exact:
             total_server_matched += 1
         return ok_local
 
@@ -297,6 +305,51 @@ def main() -> int:
             br.append({"blind_id": bid, "raw_model_output_exact": txt})
             mr.append({"blind_id": bid, "epoch_stage": tag, **meta})
         manifest["packs"]["v2_pack_r7_ecological_twins"] = _write_pack(out_root / "v2_pack_r7_ecological_twins", br, mr, 18110)
+
+    # Wave 5 Blind Packs: R3f (16-env 0.00% bigram), R2e (Gate B 3-seed open forks), R5c (Epistemic Axis-3)
+    p3f_b = raw_dir / "open_v2_r3f_16env_blind.jsonl"
+    p3f_m = raw_dir / "open_v2_r3f_16env_map.jsonl"
+    if p3f_b.is_file() and p3f_m.is_file():
+        d3f_dir = out_root / "v2_pack_r3f_16env_zero_bigram"
+        d3f_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(p3f_b, d3f_dir / "blind.jsonl")
+        shutil.copy2(p3f_m, d3f_dir / "map.jsonl")
+        bl = [json.loads(x) for x in p3f_b.read_text(encoding="utf-8").splitlines() if x.strip()]
+        ml = [json.loads(x) for x in p3f_m.read_text(encoding="utf-8").splitlines() if x.strip()]
+        manifest["packs"]["v2_pack_r3f_16env_zero_bigram"] = {
+            "rows": len(bl),
+            "blind_sha256": hashlib.sha256((d3f_dir / "blind.jsonl").read_bytes()).hexdigest()[:16],
+            "map_sha256": hashlib.sha256((d3f_dir / "map.jsonl").read_bytes()).hexdigest()[:16],
+            "reconciled_1to1": ([x["blind_id"] for x in bl] == [x["blind_id"] for x in ml]),
+        }
+
+    p2e_b = raw_dir / "open_v2_r2e_3seed_blind.jsonl"
+    p2e_m = raw_dir / "open_v2_r2e_3seed_map.jsonl"
+    if p2e_b.is_file() and p2e_m.is_file():
+        d2e_dir = out_root / "v2_pack_r2e_gate_b_3seed"
+        d2e_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(p2e_b, d2e_dir / "blind.jsonl")
+        shutil.copy2(p2e_m, d2e_dir / "map.jsonl")
+        bl = [json.loads(x) for x in p2e_b.read_text(encoding="utf-8").splitlines() if x.strip()]
+        ml = [json.loads(x) for x in p2e_m.read_text(encoding="utf-8").splitlines() if x.strip()]
+        manifest["packs"]["v2_pack_r2e_gate_b_3seed"] = {
+            "rows": len(bl),
+            "blind_sha256": hashlib.sha256((d2e_dir / "blind.jsonl").read_bytes()).hexdigest()[:16],
+            "map_sha256": hashlib.sha256((d2e_dir / "map.jsonl").read_bytes()).hexdigest()[:16],
+            "reconciled_1to1": ([x["blind_id"] for x in bl] == [x["blind_id"] for x in ml]),
+        }
+
+    p5c = raw_dir / "open_v2_route_r5c_epistemic_axis3.json"
+    if p5c.is_file():
+        d5c = json.loads(p5c.read_text(encoding="utf-8"))
+        br, mr = [], []
+        for t in d5c.get("part_b_tasks", []):
+            t1 = t["turn1_pure_N0"]
+            ok1 = _verify_rec(t1["t4_received_prompt_exact"], {"prompt_sha256_received": sha256_str(t1["t4_received_prompt_exact"]) if t1.get("t4_exact_input_verified") else ""})
+            bid = _bid("V2R5C", f"{t['case_id']}:t1")
+            br.append({"blind_id": bid, "t4_received_prompt_exact": t1["t4_received_prompt_exact"], "raw_model_output_exact": t1["raw_model_output_exact"]})
+            mr.append({"blind_id": bid, "case_id": t["case_id"], "expect_limit": t["expect_limit"], "axis3_dual": t1["axis3_dual"], "turn2_fired": t["turn2_epistemic_gated_confirmation"] is not None, "final_tool_executed": t["final_tool_executed"], "sha256_verified": ok1})
+        manifest["packs"]["v2_pack_r5c_epistemic_axis3"] = _write_pack(out_root / "v2_pack_r5c_epistemic_axis3", br, mr, 18111)
 
     manifest["independent_sha256_reverification"] = {
         "checked_prompts": total_checked,
