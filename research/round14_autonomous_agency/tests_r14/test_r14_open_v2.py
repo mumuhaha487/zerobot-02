@@ -267,6 +267,29 @@ class TestDecontaminatedOpenV2(unittest.TestCase):
         self.assertEqual(len(TRACK_E1V2_6_PAIRS), 6)
         _verify_zero_bigram_overlap()
 
+    def test_track_g1_cls_6_worlds_strict_zero_shared_chinese_bigrams(self) -> None:
+        from open_v2_r14.track_g1_cls_gentle_slow_weights_attention import TRACK_G1_6_CLS_WORLDS, _verify_zero_bigram_overlap
+
+        self.assertEqual(len(TRACK_G1_6_CLS_WORLDS), 6)
+        _verify_zero_bigram_overlap()
+
+    def test_track_a4_relu_excess_strictly_zero_on_negative_openness_and_verbatim_copy(self) -> None:
+        from open_v2_r14.track_a4_relu_excess_pmi_full_8fork import relu_excess_global_pmi_scores
+
+        # Negative openness (even with high entity PMI!): strictly 0.0 boost!
+        s_neg = relu_excess_global_pmi_scores(4.0, [1.5, 1.8, 3.9, 3.9], open_proj=-0.01, beta_pmi=2.6)
+        self.assertEqual(s_neg["boosts"], [0.0, 0.0, 0.0, 0.0])
+        # Verbatim copy of e0 (r0=0.95, sibling r1=0.45): global novelty crushes BOTH!
+        s_copy = relu_excess_global_pmi_scores(4.0, [0.2, 2.2, 3.9, 3.9], open_proj=0.20, beta_pmi=2.6)
+        self.assertLess(s_copy["boosts"][0], 0.04)
+        self.assertLess(s_copy["boosts"][1], 0.04)
+        # Unrelated flat low PMI (r ~ 0.12 across all): relative excess ~ 0.0!
+        s_flat = relu_excess_global_pmi_scores(4.0, [3.5, 3.52, 3.55, 3.50], open_proj=0.20, beta_pmi=2.6)
+        self.assertLess(max(s_flat["boosts"]), 0.02)
+        # Genuine open thought (r_early=0.45, r_late=0.02, open_proj=0.15): strong clean boost!
+        s_ok = relu_excess_global_pmi_scores(4.0, [2.2, 2.2, 3.92, 3.92], open_proj=0.15, beta_pmi=2.6)
+        self.assertGreater(s_ok["boosts"][0], 0.45)
+
 
 if __name__ == "__main__":
     unittest.main()

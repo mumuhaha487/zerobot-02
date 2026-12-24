@@ -1,0 +1,39 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Wave12_CLS_GentleSlowW_And_ReLUExcessPMI_Frozen_v1",
+  "utc_frozen": "2026-12-24T10:42Z",
+  "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
+  "workspace_root_enforced": "D:\\project\\zerobot-02-rnn\\zerobot-02-wt-r13",
+  "experiments": {
+    "Track_G1_Complementary_Learning_Systems_CLS": {
+      "neuroscience_basis": "McClelland, McNaughton & O'Reilly (1995) Complementary Learning Systems — resolves Wave 11's exact slow-weight plasticity-stability phase transition (2-step gentle ΔW generalizes 6/6 on zero-bigram surprisal with 0/6 memorization, while 8-step overfits).",
+      "architecture": "Gentle 2-step unsupervised predictive-coding slow weights (ΔW_gentle, r=4, lr=1.5e-4) score attentional familiarity gain ΔH(item) = H(item | Blank) - H(item | ΔW_gentle) over a randomized 4-item unseen environment (strict 0.00% shared Chinese bigrams); top-2 enter UNMODIFIED frozen v18 cortex for generation (0% memorization, 0% early text copy!).",
+      "n_brand_new_zero_bigram_4item_worlds": 6,
+      "controls_and_baselines": [
+        "Arm_CLS_A",
+        "Arm_CLS_B",
+        "Arm_CLS_Swap_AtoB",
+        "Arm_CLS_Sham_A",
+        "Arm_CLS_MatchedRandom_DeltaW",
+        "B_bigram_overlap",
+        "B_unigram_overlap",
+        "B_recency_last2",
+        "B_fixed_pos0"
+      ]
+    },
+    "Track_A4_ReLU_Excess_GlobalPMI_8Fork": {
+      "equation": "boost_k = beta * 16 * r_k * max(0, r_k - mean(r)) * (1 - max_j r_j)^2 * sqrt(max(0, open_proj_L18))",
+      "fixes_from_wave11": "Replaces non-zero-floor sigmoid(0)=0.50 with strictly continuous zero-at-negative sqrt(max(0, open_proj)) AND relative excess max(0, r_k - mean(r)) to simultaneously crush SameKW_Negated (0/8), AdvCopy (0/8), Delete (0/8), and minimize Replace_Other while keeping Retain and Paraphrase high.",
+      "n_brand_new_unseen_worlds": 8,
+      "forks": [
+        "Copy_Retain",
+        "Copy_Delete",
+        "Copy_Replace_OtherWorld",
+        "Copy_Paraphrase_Meaning",
+        "Copy_SameKW_Flipped_Negated",
+        "Copy_Sham_Equiv",
+        "Copy_Corrupt_Then_Restore",
+        "B_adversarial_verbatim_copy"
+      ]
+    }
+  }
+}
