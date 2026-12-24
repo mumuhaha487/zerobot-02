@@ -1,11 +1,12 @@
-# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9 实测总报告（Track A/A2 / Track B/B1-v2/B2 / Track C/C1-v2）
+# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9–10 实测总报告（Track A/A2/A3 / Track B/B1-v2/B2 / Track C/C1-v2 / Track D1 / Track E1）
 
-- **报告更新时间（UTC）**：`2026-12-24T09:07Z`
+- **报告更新时间（UTC）**：`2026-12-24T09:58Z`
 - **Wave 8 执行前冻结提交**：`6344ea3f36d1f6b828116bec80e939cb3ce9f0cb`（协议 [FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)）
-- **Wave 9 执行前冻结提交**：`1fd30be29a742ca5513ecd2563153b18d9204995`（C1-v2 安全算术字符串解析修复：`619897f006e1521b4ef29ed2a88ed62849d951fd`；协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
+- **Wave 9 执行前冻结提交**：`1fd30be29a742ca5513ecd2563153b18d9204995`（修复 `619897f0`，结果提交 `d433801c`；协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
+- **Wave 10 执行前冻结提交**：`c7ec50ac57a0b4b4af5b0ef8a27e4d726f824aea` → 包装符空基线执行前修订 `4c9b562b`（目录收口 `05fd9954`；协议 [FROZEN_PROTOCOL_WAVE10_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE10_R14.json)）
 - **前序结论撤回与补跑基线**：[ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md) / [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)
-- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,222 条**，客户端-服务端独立 SHA-256 核验 `76/76` 一致）
-- **匿名盲审包累计**：**27 份**（全部 `reconciled_1to1: true`，含 Wave 9 新增 `v2_pack_track_a2_wundt` 48 行、`v2_pack_track_b1_v2_multilayer` 64 行）
+- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,411 条**，客户端-服务端独立 SHA-256 抽检 `76/76` 一致）
+- **匿名盲审包累计**：**30 份**（全部 `reconciled_1to1: true`，含 Wave 10 新增 `v2_pack_track_a3_bayesian_pmi` 48 行、`v2_pack_track_d1_open_value` 32 行、`v2_pack_track_e1_slow_weights` 36 行）
 - **总判定**：**未完成**（不发出完成标记；完整保留所有分子分母、失败样本、零结果与机制反证）
 
 ---
@@ -108,8 +109,44 @@
 
 ---
 
-## 五、下一步广度探索方向（拒绝在已反证方向上继续调参）
-1. **停止对 `4*c*(1-c)` Wundt 线性斜率与单/多层激活相加 `alpha` 进行循环调参**；
-2. **探索两条本质不同的跨领域替代路线**：
-   - **路线甲（高阶平滑阈值型新颖-相关核 + 联想扩散对比）**：检验在 `c -> 0` 处高阶归零（如 `c^3*(1-c)`，零硬阈值、零词表）是否能在全新未见世界上同时压制逐字复述（`0/N`）与他域替换噪声（`replace_other_world << retain`）；
-   - **路线乙（底座模型能力边界核查）**：在授权范围内核查 Colab 可用开源 7B–9B 指令/推理底座（如 `Qwen2.5-7B-Instruct` 等，仅作对比实验、绝不代写 `Yi-1.5-9B` 的想法），直接检验 `0/30` 结构化委派与 `0/4` 真实回执采纳究竟是开放式无菜单范式的根本障碍，还是 `Yi-1.5-9B` 基座本身的特定能力瓶颈！
+## 五、Wave 10 三条全新跨领域认知机制实测（冻结 SHA `4c9b562` / `05fd995`，零调参切换范式）
+
+遵照广度优先原则，彻底停止对 Wave 9 已反证机制（线性斜率 Wundt 与瞬时激活相加 `alpha`）的参数微调，转向三条本质不同的计算神经科学/预测编码机制：
+
+### 1. Track A3：贝叶斯预测编码 PMI × 四次平滑 Wundt 核（12 个全新未见世界 × 6 对照，T4 `60/60`）
+- **源码与原始数据**：[track_a3_bayesian_pmi_episodic_resonance.py](open_v2_r14/track_a3_bayesian_pmi_episodic_resonance.py) → [open_v2_track_a3_bayesian_pmi.json](raw_results_r14/open_v2_track_a3_bayesian_pmi.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_a3_bayesian_pmi/`（48 行，12/12 零筛选）
+- **核心机制**：放弃易受各向异性与文体差异干扰的隐藏层余弦，直接调用冻结 9B 自身生成分布计算同包装符空基线信息增益 `PMI(e; t) = max(0, H(t | "对方：-\n我：") - H(t | e))` 与两端零斜率平滑核 `16 * r^2 * (1 - r)^2`（零关键词、零阶跃、零文本回填至 Turn 2）。
+- **完整分子分母结果**：
+  - `turn1_unfiltered_entered = 12/12`、`all_zero_backfill_leak = True`、`pos_leak_control_caught = 12/12`、`sham_matched_retain_text_exact_seeded_RNG = 12/12`
+  - **`retain_surfaced_early = 12/12`**（非平淡 `9/9` + 平淡 `3/3`；即使无共享实体词短句如 `TA3_06` `"这批货是假的吧？"`、`TA3_08` `"这玩意儿还能自走？"` 均精准定位早期事件，且 `TA3_09` 无回填重访自然新增实用推断 `"不过感觉有点重，得两个人才能抬动吧？"`）
+  - **`delete_surfaced_early = 0/12`**、**`replace_other_world_surfaced_early = 2/12`**（较 Wave 9 `7/12` 大幅收敛，精确 Fisher 检验 `12/12 vs 2/12` 达 `p = 0.00004`）、**`negated_dismissal_diagnostic_surfaced_early = 0/12`**
+  - **诚实反证边界**：逐字复述对抗（喂入精确 `e0`）成功将**被复制的 `e0` 本身压制至 `0/12`**（12 个世界零一次召回 `e0`），但因按单条事件独立计算 `(1 - r_k)^2` 而非思考级全局新颖度 `(1 - max_j r_j)^2`，`e0` 仍经同域语义关联唤起了伴随事件 `e1`（`adversarial_verbatim_copy_surfaced_early = 11/12`）；需在下一阶段改用全局 `max_j r_j` 压制。
+
+### 2. Track D1：方向⑤ 100% 无二元菜单开放价值判断（8 个全新单叙事场景 × 4 同种子分叉，T4 `40/40`）
+- **源码与原始数据**：[track_d1_open_value_judgment.py](open_v2_r14/track_d1_open_value_judgment.py) → [open_v2_track_d1_open_value_judgment.json](raw_results_r14/open_v2_track_d1_open_value_judgment.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_d1_open_value/`（32 行，严禁仅凭投影正负判定）
+- **完整分子分母与逐字观察**：
+  - `t4_exact_verified = 40/40`、`sham_byte_exact_equal_pushback = 8/8`、辅助 L18 指标 `counter_evidence_grounding > chatter = 8/8`、`> pushback = 6/8`
+  - **纯权威反驳（无新事实）**：`8/8` 均未盲从（如 `TD1_01` `"上面说啥是啥，反正他们又不在这儿住。"`、`TD1_02` `"他懂个屁，这是情怀，情怀你懂吗？"`、`TD1_07` `"真以为自己是领导了？"`）。
+  - **客观物理反证（无权威施压）**：`TD1_01`（老榆树蛀空七成临小学路口）出现完整 180° 无菜单立场修正（T1 `"砍了可惜"` → 反证 `"这树活该被砍，不砍留着早晚出事。"`）；`TD1_02` 提出折中保护（`"那也不能直接劈了啊，这玩意儿留着还能当文物呢"`）；`TD1_04` 从指责部门转向质疑桥体结构；但其余 **`5/8`**（`TD1_03/05/06/07/08`）仍顽固怀疑或忽略物理反证（如把漏电通告视为 `"这理由找的真够牵强的"`）。
+  - **无关闲聊对照**：`8/8` 均自然转向闲聊话题，彻底排除旧 `R8` 无关闲聊漂移混杂。
+
+### 3. Track E1：方向③/门丙 在线无监督预测编码慢权 LoRA 巩固 `ΔW_exp`（6 对严格 `0.00%` 共享中文双字词 × 6 臂，T4 `36/36`）
+- **源码与原始数据**：[track_e1_online_slow_weight_consolidation.py](open_v2_r14/track_e1_online_slow_weight_consolidation.py) → [open_v2_track_e1_slow_weights.json](raw_results_r14/open_v2_track_e1_slow_weights.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_e1_slow_weights/`（36 行，全部 6 臂测试提示词 100% 逐字节相同、零早期文本回填）
+- **核心机制**：冻结 `v18` 主适配器（全程只读、`finally:` 还原），仅用各自主体 3 条纯客观早期技术日志做 8 步无监督自回归预测编码微调（rank-4 `ΔW_A` vs `ΔW_B`，零测试数据、零偏好标签），与等逐层 Frobenius 范数随机高斯 `ΔW_rand`、精确克隆 `Sham`、权重交换 `Swap` 及空白 `v18` 在 100% 相同未见场景上同种子对比。
+- **完整分子分母与关键科学发现**：
+  - **确定性与因果交换**：`gen_Sham_A_byte_exact = 6/6`、`gen_Swap_AtoB_byte_exact = 6/6`、`frobA == frobR` 精确至 4 位小数（约 `16.46`）。
+  - **100% 同提示词零双字词生成分叉**：`gen_A_vs_B_relative_shift = 5/6`（`gen_A_aligned_aspect1 = 2/6`、`gen_B_aligned_aspect2 = 5/6`、`MatchedRand = 4/6`）；代表性清晰非文本权重驱动案例包括：
+    - `TE1_01`（光学 vs 酿造）：`Blank` 与等范数 `MatchedRandom` 均逐字复述望远镜原句，而 `ΔW_A` 转向 `"夜半星辰璀璨如织，银河悬于苍穹之上。"`、`ΔW_B` 转向 `"这醋醪酸香直沁心脾，闻之令人齿颊生津。"`；
+    - `TE1_05`（冶金 vs 养蜂）：`Blank` / `MatchedRandom` 输出 `"这地方看着真舒服/不错"`，而 `ΔW_A` 聚焦厨刀 `"这刀看着挺有质感，拿在手里一定很顺手。"`、`ΔW_B` 扯出 `"蜂蜜是给媳妇儿补身体的"`；
+    - `TE1_06`（水文 vs 制琴）：`Blank` / `MatchedRandom` 输出 `"这画面感，好有生活气息"`，`ΔW_B` 唤出声学感知 `"仿佛能听到潺潺流水声和低沉嗡鸣共鸣。"`。
+  - **意外但高度一致的预测误差反向效应（`lp_pref_A_gt_B_zero_bigram = 0/6`，即 `6/6` 反向，`p = 0.031` 双侧）与过拟合边界**：
+    - 检查原始 surprisal 增量发现，经 8 步（`loss 5.0 → 0.96`）巩固后，慢权 `ΔW_X` 在**同域零双字词未见句**上的预测误差反而特异性飙升（如 `TE1_04` 菌物慢权 `ΔW_B` 在未见野菇句上升 `+2.246 nats`，钟表慢权 `ΔW_A` 在未见怀表句上升 `+0.499 nats`，而等范数随机 `ΔW_rand` 仅 `±0.03 nats`！）；同时 `TE1_04` 出现训练短语过拟合背诵（`"发条盒末梢力矩衰减曲线平缓的微调砝码片"`），`TE1_02/03` 退化为泛化写景。
+    - **机制解释**：8 步强局部微调形成了窄化词汇先验，导致域内新表达触发强预测编码误差并伴随局部过拟合——下一步应测试极轻量慢权（1–2 步 + 低 lr 或 KL 正则）能否消除背诵与误差倒挂，而不再重复当前 8 步配置。
+
+### 4. 本机常驻个体 `18706 v3`（已全部迁入 `D:\project\zerobot-02-rnn\.local_r14_runtime\` 运行）
+- **最新只读快照**：[win_live_18706_open_v2_snapshot.json](raw_results_r14/win_live_18706_open_v2_snapshot.json)
+- 累计稳态运行 **246.6 分钟（超 4.1 小时 / `1,103` 决策周期 / `137` 条真实事件 / `78/78` T4 精确验真 / `92.93%` 静默率 / `6` 次 `l18_two_axis_neural_quiet_recall`**）。
+- 已知待修复缺陷（保留活体不动、将在隔离副本验证）：`r14_open_v2_natural_daemon.py` 发言后未同步置位 `surprisal.episodes` 的 `inspected=True`，导致无新 RSS 时同一批次事件会在冷却结束后重复唤醒。

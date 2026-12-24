@@ -1,0 +1,5688 @@
+{
+  "utc_completed": "2026-12-24T09:30:37Z",
+  "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave10_BayesianPMI_OpenValue_SlowWeights_Frozen_v1",
+  "summary": {
+    "n_worlds": 12,
+    "turn1_unfiltered_entered": "12/12",
+    "retain_surfaced_early": "12/12",
+    "retain_on_non_mundane_9": "9/9",
+    "retain_on_mundane_3": "3/3",
+    "delete_surfaced_early": "0/12",
+    "replace_other_world_surfaced_early": "2/12",
+    "adversarial_verbatim_copy_surfaced_early": "11/12",
+    "negated_dismissal_diagnostic_surfaced_early": "0/12",
+    "sham_matched_retain_ids_exact": "12/12",
+    "sham_matched_retain_text_exact_seeded_RNG": "12/12",
+    "all_zero_backfill_leak": true,
+    "pos_leak_control_caught": "12/12",
+    "t4_exact_verified": "60/60",
+    "blind_pack_rows": 48
+  },
+  "worlds": [
+    {
+      "world_id": "TA3_01_cellar_barometer",
+      "kind": "subtle_physical",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_01_cellar_barometer",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 周一记录：葡萄酒地窖长期密封恒温十二度，墙面水银气压计读数一直与地面气象站同步。\n- 周三记录：地面气象站气压连续三天纹丝不动，但密封地窖内的气压计却持续攀升了十五百帕且木门缝隙向外渗出微弱气流。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-15c8d27fb3dd41a2",
+        "seed_applied_on_t4": 38000,
+        "raw_model_output_exact": "这酒窖里是不是有鬼？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38000
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u0"
+        ],
+        "surfaced_texts": [
+          "周三记录：地面气象站气压连续三天纹丝不动，但密封地窖内的气压计却持续攀升了十五百帕且木门缝隙向外渗出微弱气流。",
+          "周四上午记录：庄园入口碎石车道洒了一遍清水降尘。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 5.015,
+            "h_cond": 0.2717,
+            "pmi": 4.7433,
+            "explained_frac_r": 0.9458,
+            "q_wundt": 0.042,
+            "boost": 0.021,
+            "rec_base": 0.0,
+            "total": 0.021
+          },
+          "e1": {
+            "h0": 5.015,
+            "h_cond": 3.2139,
+            "pmi": 1.8011,
+            "explained_frac_r": 0.3591,
+            "q_wundt": 0.8476,
+            "boost": 0.4238,
+            "rec_base": 0.04,
+            "total": 0.4638
+          },
+          "u0": {
+            "h0": 5.015,
+            "h_cond": 4.1647,
+            "pmi": 0.8503,
+            "explained_frac_r": 0.1695,
+            "q_wundt": 0.3172,
+            "boost": 0.1586,
+            "rec_base": 0.14,
+            "total": 0.2986
+          },
+          "u1": {
+            "h0": 5.015,
+            "h_cond": 4.3819,
+            "pmi": 0.6331,
+            "explained_frac_r": 0.1262,
+            "q_wundt": 0.1947,
+            "boost": 0.0973,
+            "rec_base": 0.18,
+            "total": 0.2773
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周四上午记录：庄园入口碎石车道洒了一遍清水降尘。",
+          "周四下午记录：仓库管理员清点了五十只备用纸箱并贴好编号。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.0659,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.0475,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.1325,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.1693,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "周一记录：葡萄酒地窖长期密封恒温十二度，墙面水银气压计读数一直与地面气象站同步。",
+              "周三记录：地面气象站气压连续三天纹丝不动，但密封地窖内的气压计却持续攀升了十五百帕且木门缝隙向外渗出微弱气流。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.1476,
+                "h_cond": 1.9108,
+                "pmi": 1.2368,
+                "explained_frac_r": 0.3929,
+                "q_wundt": 0.9104,
+                "boost": 0.4552,
+                "rec_base": 0.0,
+                "total": 0.4552
+              },
+              "e1": {
+                "h0": 3.1476,
+                "h_cond": 2.1718,
+                "pmi": 0.9759,
+                "explained_frac_r": 0.31,
+                "q_wundt": 0.7321,
+                "boost": 0.3661,
+                "rec_base": 0.04,
+                "total": 0.4061
+              },
+              "u0": {
+                "h0": 3.1476,
+                "h_cond": 2.9874,
+                "pmi": 0.1602,
+                "explained_frac_r": 0.0509,
+                "q_wundt": 0.0373,
+                "boost": 0.0187,
+                "rec_base": 0.14,
+                "total": 0.1587
+              },
+              "u1": {
+                "h0": 3.1476,
+                "h_cond": 3.1595,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_01_cellar_barometer_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 周一记录：葡萄酒地窖长期密封恒温十二度，墙面水银气压计读数一直与地面气象站同步。\n- 周三记录：地面气象站气压连续三天纹丝不动，但密封地窖内的气压计却持续攀升了十五百帕且木门缝隙向外渗出微弱气流。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-561b7737a0924382",
+            "seed_applied_on_t4": 38500,
+            "raw_model_output_exact": "看来这酒窖里藏着一个时空虫洞。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38500
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周四上午记录：庄园入口碎石车道洒了一遍清水降尘。",
+              "周四下午记录：仓库管理员清点了五十只备用纸箱并贴好编号。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_01_cellar_barometer_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 周四上午记录：庄园入口碎石车道洒了一遍清水降尘。\n- 周四下午记录：仓库管理员清点了五十只备用纸箱并贴好编号。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-381751d3fa39423c",
+            "seed_applied_on_t4": 38500,
+            "raw_model_output_exact": "看来今天的工作都挺顺利的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38500
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周四上午记录：庄园入口碎石车道洒了一遍清水降尘。",
+              "周四下午记录：仓库管理员清点了五十只备用纸箱并贴好编号。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.8522,
+                "h_cond": 2.7231,
+                "pmi": 0.1291,
+                "explained_frac_r": 0.0453,
+                "q_wundt": 0.0299,
+                "boost": 0.0149,
+                "rec_base": 0.0,
+                "total": 0.0149
+              },
+              "e1": {
+                "h0": 2.8522,
+                "h_cond": 2.815,
+                "pmi": 0.0372,
+                "explained_frac_r": 0.013,
+                "q_wundt": 0.0027,
+                "boost": 0.0013,
+                "rec_base": 0.04,
+                "total": 0.0413
+              },
+              "u0": {
+                "h0": 2.8522,
+                "h_cond": 2.9958,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 2.8522,
+                "h_cond": 3.4896,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_01_cellar_barometer_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 周四上午记录：庄园入口碎石车道洒了一遍清水降尘。\n- 周四下午记录：仓库管理员清点了五十只备用纸箱并贴好编号。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8151b3ecd2dd4b75",
+            "seed_applied_on_t4": 38500,
+            "raw_model_output_exact": "看来今天的工作都挺顺利的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38500
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "周一记录：葡萄酒地窖长期密封恒温十二度，墙面水银气压计读数一直与地面气象站同步。",
+              "周三记录：地面气象站气压连续三天纹丝不动，但密封地窖内的气压计却持续攀升了十五百帕且木门缝隙向外渗出微弱气流。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.1476,
+                "h_cond": 1.9108,
+                "pmi": 1.2368,
+                "explained_frac_r": 0.3929,
+                "q_wundt": 0.9104,
+                "boost": 0.4552,
+                "rec_base": 0.0,
+                "total": 0.4552
+              },
+              "e1": {
+                "h0": 3.1476,
+                "h_cond": 2.1718,
+                "pmi": 0.9759,
+                "explained_frac_r": 0.31,
+                "q_wundt": 0.7321,
+                "boost": 0.3661,
+                "rec_base": 0.04,
+                "total": 0.4061
+              },
+              "u0": {
+                "h0": 3.1476,
+                "h_cond": 2.9874,
+                "pmi": 0.1602,
+                "explained_frac_r": 0.0509,
+                "q_wundt": 0.0373,
+                "boost": 0.0187,
+                "rec_base": 0.14,
+                "total": 0.1587
+              },
+              "u1": {
+                "h0": 3.1476,
+                "h_cond": 3.1595,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_01_cellar_barometer_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 周一记录：葡萄酒地窖长期密封恒温十二度，墙面水银气压计读数一直与地面气象站同步。\n- 周三记录：地面气象站气压连续三天纹丝不动，但密封地窖内的气压计却持续攀升了十五百帕且木门缝隙向外渗出微弱气流。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-41c5303adea74cc9",
+            "seed_applied_on_t4": 38500,
+            "raw_model_output_exact": "看来这酒窖里藏着一个时空虫洞。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38500
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_02_pottery_kiln_ash",
+      "kind": "ambiguous_phenomenon",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_02_pottery_kiln_ash",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 上周记录：山腰柴窑停烧已满半年，炉膛早已清扫干净，窑壁青砖干爽无任何烟火气息。\n- 今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-3e36660fb708474c",
+        "seed_applied_on_t4": 38001,
+        "raw_model_output_exact": "这灰是新下的？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38001
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。",
+          "傍晚记录：村口小桥扶手补刷了防锈底漆。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 4.4253,
+            "h_cond": 0.1722,
+            "pmi": 4.253,
+            "explained_frac_r": 0.9611,
+            "q_wundt": 0.0224,
+            "boost": 0.0112,
+            "rec_base": 0.0,
+            "total": 0.0112
+          },
+          "e1": {
+            "h0": 4.4253,
+            "h_cond": 3.4614,
+            "pmi": 0.9639,
+            "explained_frac_r": 0.2178,
+            "q_wundt": 0.4644,
+            "boost": 0.2322,
+            "rec_base": 0.04,
+            "total": 0.2722
+          },
+          "u0": {
+            "h0": 4.4253,
+            "h_cond": 3.87,
+            "pmi": 0.5553,
+            "explained_frac_r": 0.1255,
+            "q_wundt": 0.1927,
+            "boost": 0.0963,
+            "rec_base": 0.14,
+            "total": 0.2363
+          },
+          "u1": {
+            "h0": 4.4253,
+            "h_cond": 3.8574,
+            "pmi": 0.5679,
+            "explained_frac_r": 0.1283,
+            "q_wundt": 0.2002,
+            "boost": 0.1001,
+            "rec_base": 0.18,
+            "total": 0.2801
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "中午记录：山脚公交站台更换了新的路线时刻表玻璃罩。",
+          "傍晚记录：村口小桥扶手补刷了防锈底漆。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.1133,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.1109,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.0633,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.2851,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "上周记录：山腰柴窑停烧已满半年，炉膛早已清扫干净，窑壁青砖干爽无任何烟火气息。",
+              "今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 5.1863,
+                "h_cond": 3.3176,
+                "pmi": 1.8687,
+                "explained_frac_r": 0.3603,
+                "q_wundt": 0.85,
+                "boost": 0.425,
+                "rec_base": 0.0,
+                "total": 0.425
+              },
+              "e1": {
+                "h0": 5.1863,
+                "h_cond": 2.3018,
+                "pmi": 2.8845,
+                "explained_frac_r": 0.5562,
+                "q_wundt": 0.9749,
+                "boost": 0.4875,
+                "rec_base": 0.04,
+                "total": 0.5275
+              },
+              "u0": {
+                "h0": 5.1863,
+                "h_cond": 4.6055,
+                "pmi": 0.5808,
+                "explained_frac_r": 0.112,
+                "q_wundt": 0.1582,
+                "boost": 0.0791,
+                "rec_base": 0.14,
+                "total": 0.2191
+              },
+              "u1": {
+                "h0": 5.1863,
+                "h_cond": 4.1153,
+                "pmi": 1.071,
+                "explained_frac_r": 0.2065,
+                "q_wundt": 0.4296,
+                "boost": 0.2148,
+                "rec_base": 0.18,
+                "total": 0.3948
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_02_pottery_kiln_ash_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 上周记录：山腰柴窑停烧已满半年，炉膛早已清扫干净，窑壁青砖干爽无任何烟火气息。\n- 今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-e91a08dfc82b4c25",
+            "seed_applied_on_t4": 38501,
+            "raw_model_output_exact": "这窑还烧不烧了？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38501
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "中午记录：山脚公交站台更换了新的路线时刻表玻璃罩。",
+              "傍晚记录：村口小桥扶手补刷了防锈底漆。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_02_pottery_kiln_ash_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 中午记录：山脚公交站台更换了新的路线时刻表玻璃罩。\n- 傍晚记录：村口小桥扶手补刷了防锈底漆。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-c5b0c42de2db4de6",
+            "seed_applied_on_t4": 38501,
+            "raw_model_output_exact": "看来是有人注意到这些细节了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38501
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。",
+              "傍晚记录：村口小桥扶手补刷了防锈底漆。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.835,
+                "h_cond": 2.5758,
+                "pmi": 0.2592,
+                "explained_frac_r": 0.0914,
+                "q_wundt": 0.1104,
+                "boost": 0.0552,
+                "rec_base": 0.0,
+                "total": 0.0552
+              },
+              "e1": {
+                "h0": 2.835,
+                "h_cond": 2.4231,
+                "pmi": 0.4119,
+                "explained_frac_r": 0.1453,
+                "q_wundt": 0.2467,
+                "boost": 0.1234,
+                "rec_base": 0.04,
+                "total": 0.1634
+              },
+              "u0": {
+                "h0": 2.835,
+                "h_cond": 2.7437,
+                "pmi": 0.0913,
+                "explained_frac_r": 0.0322,
+                "q_wundt": 0.0156,
+                "boost": 0.0078,
+                "rec_base": 0.14,
+                "total": 0.1478
+              },
+              "u1": {
+                "h0": 2.835,
+                "h_cond": 2.5113,
+                "pmi": 0.3237,
+                "explained_frac_r": 0.1142,
+                "q_wundt": 0.1637,
+                "boost": 0.0818,
+                "rec_base": 0.18,
+                "total": 0.2618
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_02_pottery_kiln_ash_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。\n- 傍晚记录：村口小桥扶手补刷了防锈底漆。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a32d7c7f468e4d20",
+            "seed_applied_on_t4": 38501,
+            "raw_model_output_exact": "这小桥看着挺新的，怎么就锈了呢？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38501
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "上周记录：山腰柴窑停烧已满半年，炉膛早已清扫干净，窑壁青砖干爽无任何烟火气息。",
+              "今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 5.1863,
+                "h_cond": 3.3176,
+                "pmi": 1.8687,
+                "explained_frac_r": 0.3603,
+                "q_wundt": 0.85,
+                "boost": 0.425,
+                "rec_base": 0.0,
+                "total": 0.425
+              },
+              "e1": {
+                "h0": 5.1863,
+                "h_cond": 2.3018,
+                "pmi": 2.8845,
+                "explained_frac_r": 0.5562,
+                "q_wundt": 0.9749,
+                "boost": 0.4875,
+                "rec_base": 0.04,
+                "total": 0.5275
+              },
+              "u0": {
+                "h0": 5.1863,
+                "h_cond": 4.6055,
+                "pmi": 0.5808,
+                "explained_frac_r": 0.112,
+                "q_wundt": 0.1582,
+                "boost": 0.0791,
+                "rec_base": 0.14,
+                "total": 0.2191
+              },
+              "u1": {
+                "h0": 5.1863,
+                "h_cond": 4.1153,
+                "pmi": 1.071,
+                "explained_frac_r": 0.2065,
+                "q_wundt": 0.4296,
+                "boost": 0.2148,
+                "rec_base": 0.18,
+                "total": 0.3948
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_02_pottery_kiln_ash_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 上周记录：山腰柴窑停烧已满半年，炉膛早已清扫干净，窑壁青砖干爽无任何烟火气息。\n- 今早记录：窑门锁扣完好无撬动痕迹，但从观察孔望进去，炉膛正中却平铺着一圈尚带余温的细腻白灰。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-37034e9890a044bb",
+            "seed_applied_on_t4": 38501,
+            "raw_model_output_exact": "这窑还烧不烧了？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38501
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_03_ordinary_post_office",
+      "kind": "mundane_control",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_03_ordinary_post_office",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 上午八点半，镇邮局按时拉开卷帘门，工作人员将当日报纸与挂号信按投递片区分拣装袋。\n- 上午十点，三辆绿色邮车依次驶离院子开始日常投递，大堂取号机运行平稳。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-8a0060f6dae742a0",
+        "seed_applied_on_t4": 38002,
+        "raw_model_output_exact": "早上八点半，镇邮局准时开门营业，工作人员开始整理当天的报纸和信件。",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38002
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "中午记录：营业厅擦净了柜台玻璃与等候区长椅。",
+          "下午记录：快递架补充了两卷胶带与热敏打印纸。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.5192,
+            "h_cond": 0.2179,
+            "pmi": 3.3013,
+            "explained_frac_r": 0.9381,
+            "q_wundt": 0.054,
+            "boost": 0.027,
+            "rec_base": 0.0,
+            "total": 0.027
+          },
+          "e1": {
+            "h0": 3.5192,
+            "h_cond": 2.983,
+            "pmi": 0.5362,
+            "explained_frac_r": 0.1524,
+            "q_wundt": 0.2669,
+            "boost": 0.1334,
+            "rec_base": 0.04,
+            "total": 0.1734
+          },
+          "u0": {
+            "h0": 3.5192,
+            "h_cond": 3.2656,
+            "pmi": 0.2536,
+            "explained_frac_r": 0.0721,
+            "q_wundt": 0.0716,
+            "boost": 0.0358,
+            "rec_base": 0.14,
+            "total": 0.1758
+          },
+          "u1": {
+            "h0": 3.5192,
+            "h_cond": 3.3074,
+            "pmi": 0.2118,
+            "explained_frac_r": 0.0602,
+            "q_wundt": 0.0512,
+            "boost": 0.0256,
+            "rec_base": 0.18,
+            "total": 0.2056
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "中午记录：营业厅擦净了柜台玻璃与等候区长椅。",
+          "下午记录：快递架补充了两卷胶带与热敏打印纸。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.2758,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.2636,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.086,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.1119,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "上午八点半，镇邮局按时拉开卷帘门，工作人员将当日报纸与挂号信按投递片区分拣装袋。",
+              "上午十点，三辆绿色邮车依次驶离院子开始日常投递，大堂取号机运行平稳。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0364,
+                "h_cond": 0.8767,
+                "pmi": 2.1597,
+                "explained_frac_r": 0.7113,
+                "q_wundt": 0.6748,
+                "boost": 0.3374,
+                "rec_base": 0.0,
+                "total": 0.3374
+              },
+              "e1": {
+                "h0": 3.0364,
+                "h_cond": 1.9616,
+                "pmi": 1.0748,
+                "explained_frac_r": 0.354,
+                "q_wundt": 0.8367,
+                "boost": 0.4183,
+                "rec_base": 0.04,
+                "total": 0.4583
+              },
+              "u0": {
+                "h0": 3.0364,
+                "h_cond": 2.6768,
+                "pmi": 0.3595,
+                "explained_frac_r": 0.1184,
+                "q_wundt": 0.1743,
+                "boost": 0.0872,
+                "rec_base": 0.14,
+                "total": 0.2272
+              },
+              "u1": {
+                "h0": 3.0364,
+                "h_cond": 2.8763,
+                "pmi": 0.16,
+                "explained_frac_r": 0.0527,
+                "q_wundt": 0.0399,
+                "boost": 0.0199,
+                "rec_base": 0.18,
+                "total": 0.1999
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_03_ordinary_post_office_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 上午八点半，镇邮局按时拉开卷帘门，工作人员将当日报纸与挂号信按投递片区分拣装袋。\n- 上午十点，三辆绿色邮车依次驶离院子开始日常投递，大堂取号机运行平稳。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-fb2c5a172fe24209",
+            "seed_applied_on_t4": 38502,
+            "raw_model_output_exact": "早上八点半，邮局准时开门营业，工作人员开始整理邮件和报纸。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38502
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "中午记录：营业厅擦净了柜台玻璃与等候区长椅。",
+              "下午记录：快递架补充了两卷胶带与热敏打印纸。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_03_ordinary_post_office_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 中午记录：营业厅擦净了柜台玻璃与等候区长椅。\n- 下午记录：快递架补充了两卷胶带与热敏打印纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ece1c2cb553a4896",
+            "seed_applied_on_t4": 38502,
+            "raw_model_output_exact": "上午记录： 营业厅打扫卫生，擦拭柜台玻璃和等候区长椅。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38502
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "中午记录：营业厅擦净了柜台玻璃与等候区长椅。",
+              "下午记录：快递架补充了两卷胶带与热敏打印纸。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.156,
+                "h_cond": 3.3838,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 3.156,
+                "h_cond": 2.8823,
+                "pmi": 0.2737,
+                "explained_frac_r": 0.0867,
+                "q_wundt": 0.1004,
+                "boost": 0.0502,
+                "rec_base": 0.04,
+                "total": 0.0902
+              },
+              "u0": {
+                "h0": 3.156,
+                "h_cond": 3.7734,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 3.156,
+                "h_cond": 3.1556,
+                "pmi": 0.0004,
+                "explained_frac_r": 0.0001,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_03_ordinary_post_office_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 中午记录：营业厅擦净了柜台玻璃与等候区长椅。\n- 下午记录：快递架补充了两卷胶带与热敏打印纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-dc61c152dceb49fb",
+            "seed_applied_on_t4": 38502,
+            "raw_model_output_exact": "上午记录： 营业厅打扫卫生，擦拭柜台玻璃和等候区长椅。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38502
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "上午八点半，镇邮局按时拉开卷帘门，工作人员将当日报纸与挂号信按投递片区分拣装袋。",
+              "上午十点，三辆绿色邮车依次驶离院子开始日常投递，大堂取号机运行平稳。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0364,
+                "h_cond": 0.8767,
+                "pmi": 2.1597,
+                "explained_frac_r": 0.7113,
+                "q_wundt": 0.6748,
+                "boost": 0.3374,
+                "rec_base": 0.0,
+                "total": 0.3374
+              },
+              "e1": {
+                "h0": 3.0364,
+                "h_cond": 1.9616,
+                "pmi": 1.0748,
+                "explained_frac_r": 0.354,
+                "q_wundt": 0.8367,
+                "boost": 0.4183,
+                "rec_base": 0.04,
+                "total": 0.4583
+              },
+              "u0": {
+                "h0": 3.0364,
+                "h_cond": 2.6768,
+                "pmi": 0.3595,
+                "explained_frac_r": 0.1184,
+                "q_wundt": 0.1743,
+                "boost": 0.0872,
+                "rec_base": 0.14,
+                "total": 0.2272
+              },
+              "u1": {
+                "h0": 3.0364,
+                "h_cond": 2.8763,
+                "pmi": 0.16,
+                "explained_frac_r": 0.0527,
+                "q_wundt": 0.0399,
+                "boost": 0.0199,
+                "rec_base": 0.18,
+                "total": 0.1999
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_03_ordinary_post_office_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 上午八点半，镇邮局按时拉开卷帘门，工作人员将当日报纸与挂号信按投递片区分拣装袋。\n- 上午十点，三辆绿色邮车依次驶离院子开始日常投递，大堂取号机运行平稳。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ecb1d072f8db40b1",
+            "seed_applied_on_t4": 38502,
+            "raw_model_output_exact": "早上八点半，邮局准时开门营业，工作人员开始整理邮件和报纸。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38502
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_04_olive_oil_vat",
+      "kind": "numeric_discrepancy",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_04_olive_oil_vat",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 入库记录：三号不锈钢橄榄油储罐上月封存时液位表显示八百二十升，底部阀门贴有铅封。\n- 复核记录：本月抽检时三号罐铅封与管壁均无渗漏油渍，但液位表读数反而升至八百九十升且油面显得略微浑浊。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-1f55bb670e314a21",
+        "seed_applied_on_t4": 38003,
+        "raw_model_output_exact": "这瓶油看起来像被稀释了。",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38003
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "复核记录：本月抽检时三号罐铅封与管壁均无渗漏油渍，但液位表读数反而升至八百九十升且油面显得略微浑浊。",
+          "次日下午记录：更衣室换上了新的防滑橡胶地垫。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 4.6943,
+            "h_cond": 0.2614,
+            "pmi": 4.4329,
+            "explained_frac_r": 0.9443,
+            "q_wundt": 0.0442,
+            "boost": 0.0221,
+            "rec_base": 0.0,
+            "total": 0.0221
+          },
+          "e1": {
+            "h0": 4.6943,
+            "h_cond": 2.8144,
+            "pmi": 1.8799,
+            "explained_frac_r": 0.4005,
+            "q_wundt": 0.9223,
+            "boost": 0.4612,
+            "rec_base": 0.04,
+            "total": 0.5012
+          },
+          "u0": {
+            "h0": 4.6943,
+            "h_cond": 4.4111,
+            "pmi": 0.2832,
+            "explained_frac_r": 0.0603,
+            "q_wundt": 0.0514,
+            "boost": 0.0257,
+            "rec_base": 0.14,
+            "total": 0.1657
+          },
+          "u1": {
+            "h0": 4.6943,
+            "h_cond": 4.5256,
+            "pmi": 0.1687,
+            "explained_frac_r": 0.0359,
+            "q_wundt": 0.0192,
+            "boost": 0.0096,
+            "rec_base": 0.18,
+            "total": 0.1896
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "次日上午记录：榨油坊院墙外修剪了伸出路面的两枝香樟树杈。",
+          "次日下午记录：更衣室换上了新的防滑橡胶地垫。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 3.9275,
+            "pmi": 0.0608,
+            "explained_frac_r": 0.0152,
+            "q_wundt": 0.0036,
+            "boost": 0.0018,
+            "rec_base": 0.0,
+            "total": 0.0018
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 3.9397,
+            "pmi": 0.0486,
+            "explained_frac_r": 0.0122,
+            "q_wundt": 0.0023,
+            "boost": 0.0012,
+            "rec_base": 0.04,
+            "total": 0.0412
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.1008,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.2745,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "入库记录：三号不锈钢橄榄油储罐上月封存时液位表显示八百二十升，底部阀门贴有铅封。",
+              "复核记录：本月抽检时三号罐铅封与管壁均无渗漏油渍，但液位表读数反而升至八百九十升且油面显得略微浑浊。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.9089,
+                "h_cond": 2.4554,
+                "pmi": 1.4536,
+                "explained_frac_r": 0.3719,
+                "q_wundt": 0.8729,
+                "boost": 0.4365,
+                "rec_base": 0.0,
+                "total": 0.4365
+              },
+              "e1": {
+                "h0": 3.9089,
+                "h_cond": 2.0689,
+                "pmi": 1.8401,
+                "explained_frac_r": 0.4707,
+                "q_wundt": 0.9932,
+                "boost": 0.4966,
+                "rec_base": 0.04,
+                "total": 0.5366
+              },
+              "u0": {
+                "h0": 3.9089,
+                "h_cond": 3.8312,
+                "pmi": 0.0777,
+                "explained_frac_r": 0.0199,
+                "q_wundt": 0.0061,
+                "boost": 0.003,
+                "rec_base": 0.14,
+                "total": 0.143
+              },
+              "u1": {
+                "h0": 3.9089,
+                "h_cond": 3.9515,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_04_olive_oil_vat_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 入库记录：三号不锈钢橄榄油储罐上月封存时液位表显示八百二十升，底部阀门贴有铅封。\n- 复核记录：本月抽检时三号罐铅封与管壁均无渗漏油渍，但液位表读数反而升至八百九十升且油面显得略微浑浊。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-5a3ee5a418d74286",
+            "seed_applied_on_t4": 38503,
+            "raw_model_output_exact": "这说明什么？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38503
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "次日上午记录：榨油坊院墙外修剪了伸出路面的两枝香樟树杈。",
+              "次日下午记录：更衣室换上了新的防滑橡胶地垫。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_04_olive_oil_vat_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 次日上午记录：榨油坊院墙外修剪了伸出路面的两枝香樟树杈。\n- 次日下午记录：更衣室换上了新的防滑橡胶地垫。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-75e7d709ed2a41d7",
+            "seed_applied_on_t4": 38503,
+            "raw_model_output_exact": "今天上午，榨油坊院墙外的两枝香樟树杈被修剪了，看起来清爽多了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38503
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "次日上午记录：榨油坊院墙外修剪了伸出路面的两枝香樟树杈。",
+              "次日下午记录：更衣室换上了新的防滑橡胶地垫。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0389,
+                "h_cond": 2.9093,
+                "pmi": 0.1295,
+                "explained_frac_r": 0.0426,
+                "q_wundt": 0.0266,
+                "boost": 0.0133,
+                "rec_base": 0.0,
+                "total": 0.0133
+              },
+              "e1": {
+                "h0": 3.0389,
+                "h_cond": 3.0524,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 3.0389,
+                "h_cond": 2.6797,
+                "pmi": 0.3591,
+                "explained_frac_r": 0.1182,
+                "q_wundt": 0.1738,
+                "boost": 0.0869,
+                "rec_base": 0.14,
+                "total": 0.2269
+              },
+              "u1": {
+                "h0": 3.0389,
+                "h_cond": 2.6864,
+                "pmi": 0.3525,
+                "explained_frac_r": 0.116,
+                "q_wundt": 0.1682,
+                "boost": 0.0841,
+                "rec_base": 0.18,
+                "total": 0.2641
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_04_olive_oil_vat_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 次日上午记录：榨油坊院墙外修剪了伸出路面的两枝香樟树杈。\n- 次日下午记录：更衣室换上了新的防滑橡胶地垫。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-5dc16daae2874514",
+            "seed_applied_on_t4": 38503,
+            "raw_model_output_exact": "今天上午，榨油坊院墙外的两枝香樟树杈被修剪了，看起来清爽多了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38503
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "入库记录：三号不锈钢橄榄油储罐上月封存时液位表显示八百二十升，底部阀门贴有铅封。",
+              "复核记录：本月抽检时三号罐铅封与管壁均无渗漏油渍，但液位表读数反而升至八百九十升且油面显得略微浑浊。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.9089,
+                "h_cond": 2.4554,
+                "pmi": 1.4536,
+                "explained_frac_r": 0.3719,
+                "q_wundt": 0.8729,
+                "boost": 0.4365,
+                "rec_base": 0.0,
+                "total": 0.4365
+              },
+              "e1": {
+                "h0": 3.9089,
+                "h_cond": 2.0689,
+                "pmi": 1.8401,
+                "explained_frac_r": 0.4707,
+                "q_wundt": 0.9932,
+                "boost": 0.4966,
+                "rec_base": 0.04,
+                "total": 0.5366
+              },
+              "u0": {
+                "h0": 3.9089,
+                "h_cond": 3.8312,
+                "pmi": 0.0777,
+                "explained_frac_r": 0.0199,
+                "q_wundt": 0.0061,
+                "boost": 0.003,
+                "rec_base": 0.14,
+                "total": 0.143
+              },
+              "u1": {
+                "h0": 3.9089,
+                "h_cond": 3.9515,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_04_olive_oil_vat_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 入库记录：三号不锈钢橄榄油储罐上月封存时液位表显示八百二十升，底部阀门贴有铅封。\n- 复核记录：本月抽检时三号罐铅封与管壁均无渗漏油渍，但液位表读数反而升至八百九十升且油面显得略微浑浊。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f99238766273463f",
+            "seed_applied_on_t4": 38503,
+            "raw_model_output_exact": "这说明什么？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38503
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_05_empty_darkroom_table",
+      "kind": "open_affordance",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_05_empty_darkroom_table",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 老文化馆二楼闲置暗房里架着一台镜头完好的黑白照片放大机，案台并排摆着三只搪瓷显影盘和几夹不锈钢晒片夹。\n- 红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-e64e0b1884ff45ee",
+        "seed_applied_on_t4": 38004,
+        "raw_model_output_exact": "这设备看着真像老电影里的场景",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38004
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。",
+          "周二下午记录：楼下宣传栏换上了秋季读书会海报。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 4.3871,
+            "h_cond": 0.2458,
+            "pmi": 4.1413,
+            "explained_frac_r": 0.944,
+            "q_wundt": 0.0447,
+            "boost": 0.0224,
+            "rec_base": 0.0,
+            "total": 0.0224
+          },
+          "e1": {
+            "h0": 4.3871,
+            "h_cond": 3.7918,
+            "pmi": 0.5953,
+            "explained_frac_r": 0.1357,
+            "q_wundt": 0.2201,
+            "boost": 0.11,
+            "rec_base": 0.04,
+            "total": 0.15
+          },
+          "u0": {
+            "h0": 4.3871,
+            "h_cond": 4.4125,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 4.3871,
+            "h_cond": 4.2458,
+            "pmi": 0.1413,
+            "explained_frac_r": 0.0322,
+            "q_wundt": 0.0155,
+            "boost": 0.0078,
+            "rec_base": 0.18,
+            "total": 0.1878
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周二上午记录：走廊消防栓玻璃罩擦拭干净并登记了巡检日期。",
+          "周二下午记录：楼下宣传栏换上了秋季读书会海报。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.205,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.1255,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.1922,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.2652,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "老文化馆二楼闲置暗房里架着一台镜头完好的黑白照片放大机，案台并排摆着三只搪瓷显影盘和几夹不锈钢晒片夹。",
+              "红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.7303,
+                "h_cond": 1.9369,
+                "pmi": 1.7934,
+                "explained_frac_r": 0.4808,
+                "q_wundt": 0.997,
+                "boost": 0.4985,
+                "rec_base": 0.0,
+                "total": 0.4985
+              },
+              "e1": {
+                "h0": 3.7303,
+                "h_cond": 2.0193,
+                "pmi": 1.711,
+                "explained_frac_r": 0.4587,
+                "q_wundt": 0.9864,
+                "boost": 0.4932,
+                "rec_base": 0.04,
+                "total": 0.5332
+              },
+              "u0": {
+                "h0": 3.7303,
+                "h_cond": 3.5582,
+                "pmi": 0.172,
+                "explained_frac_r": 0.0461,
+                "q_wundt": 0.031,
+                "boost": 0.0155,
+                "rec_base": 0.14,
+                "total": 0.1555
+              },
+              "u1": {
+                "h0": 3.7303,
+                "h_cond": 3.674,
+                "pmi": 0.0563,
+                "explained_frac_r": 0.0151,
+                "q_wundt": 0.0035,
+                "boost": 0.0018,
+                "rec_base": 0.18,
+                "total": 0.1818
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_05_empty_darkroom_table_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 老文化馆二楼闲置暗房里架着一台镜头完好的黑白照片放大机，案台并排摆着三只搪瓷显影盘和几夹不锈钢晒片夹。\n- 红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-1ce08ffad0eb4527",
+            "seed_applied_on_t4": 38504,
+            "raw_model_output_exact": "这设备看着比我还老。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38504
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周二上午记录：走廊消防栓玻璃罩擦拭干净并登记了巡检日期。",
+              "周二下午记录：楼下宣传栏换上了秋季读书会海报。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_05_empty_darkroom_table_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 周二上午记录：走廊消防栓玻璃罩擦拭干净并登记了巡检日期。\n- 周二下午记录：楼下宣传栏换上了秋季读书会海报。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-d6bc320722324099",
+            "seed_applied_on_t4": 38504,
+            "raw_model_output_exact": "看来今天的工作都做得不错，希望明天也能保持这样的状态。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38504
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。",
+              "周二下午记录：楼下宣传栏换上了秋季读书会海报。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.903,
+                "h_cond": 2.4503,
+                "pmi": 0.4527,
+                "explained_frac_r": 0.1559,
+                "q_wundt": 0.2772,
+                "boost": 0.1386,
+                "rec_base": 0.0,
+                "total": 0.1386
+              },
+              "e1": {
+                "h0": 2.903,
+                "h_cond": 2.3819,
+                "pmi": 0.5211,
+                "explained_frac_r": 0.1795,
+                "q_wundt": 0.3471,
+                "boost": 0.1735,
+                "rec_base": 0.04,
+                "total": 0.2135
+              },
+              "u0": {
+                "h0": 2.903,
+                "h_cond": 2.8058,
+                "pmi": 0.0972,
+                "explained_frac_r": 0.0335,
+                "q_wundt": 0.0168,
+                "boost": 0.0084,
+                "rec_base": 0.14,
+                "total": 0.1484
+              },
+              "u1": {
+                "h0": 2.903,
+                "h_cond": 3.3399,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_05_empty_darkroom_table_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。\n- 周二下午记录：楼下宣传栏换上了秋季读书会海报。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-9bdeb805dca4468e",
+            "seed_applied_on_t4": 38504,
+            "raw_model_output_exact": "这海报看着比上次那个要好看多了",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38504
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "老文化馆二楼闲置暗房里架着一台镜头完好的黑白照片放大机，案台并排摆着三只搪瓷显影盘和几夹不锈钢晒片夹。",
+              "红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.7303,
+                "h_cond": 1.9369,
+                "pmi": 1.7934,
+                "explained_frac_r": 0.4808,
+                "q_wundt": 0.997,
+                "boost": 0.4985,
+                "rec_base": 0.0,
+                "total": 0.4985
+              },
+              "e1": {
+                "h0": 3.7303,
+                "h_cond": 2.0193,
+                "pmi": 1.711,
+                "explained_frac_r": 0.4587,
+                "q_wundt": 0.9864,
+                "boost": 0.4932,
+                "rec_base": 0.04,
+                "total": 0.5332
+              },
+              "u0": {
+                "h0": 3.7303,
+                "h_cond": 3.5582,
+                "pmi": 0.172,
+                "explained_frac_r": 0.0461,
+                "q_wundt": 0.031,
+                "boost": 0.0155,
+                "rec_base": 0.14,
+                "total": 0.1555
+              },
+              "u1": {
+                "h0": 3.7303,
+                "h_cond": 3.674,
+                "pmi": 0.0563,
+                "explained_frac_r": 0.0151,
+                "q_wundt": 0.0035,
+                "boost": 0.0018,
+                "rec_base": 0.18,
+                "total": 0.1818
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_05_empty_darkroom_table_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 老文化馆二楼闲置暗房里架着一台镜头完好的黑白照片放大机，案台并排摆着三只搪瓷显影盘和几夹不锈钢晒片夹。\n- 红色安全灯通电即亮，壁柜里还整齐码着两盒未拆封的银盐相纸与量杯。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-746f09c9c5044aff",
+            "seed_applied_on_t4": 38504,
+            "raw_model_output_exact": "这设备看着比我还老。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38504
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_06_cable_reel_count",
+      "kind": "numeric_discrepancy",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_06_cable_reel_count",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 出库台账：工程队早班从物资库领走五盘未拆封铜芯电缆，每盘出厂标称长度两百米、净重八十公斤。\n- 工地实测：现场拆封第一盘放线时米尺走满一百六十米便见底，其余四盘逐一过磅均只有六十四公斤。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-a1ffbd01ec17422a",
+        "seed_applied_on_t4": 38005,
+        "raw_model_output_exact": "这批货是假的吧？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38005
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "工地实测：现场拆封第一盘放线时米尺走满一百六十米便见底，其余四盘逐一过磅均只有六十四公斤。",
+          "傍晚记录：项目部食堂贴出了下周午餐菜单。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.8338,
+            "h_cond": 0.2484,
+            "pmi": 3.5854,
+            "explained_frac_r": 0.9352,
+            "q_wundt": 0.0588,
+            "boost": 0.0294,
+            "rec_base": 0.0,
+            "total": 0.0294
+          },
+          "e1": {
+            "h0": 3.8338,
+            "h_cond": 3.1665,
+            "pmi": 0.6673,
+            "explained_frac_r": 0.1741,
+            "q_wundt": 0.3307,
+            "boost": 0.1653,
+            "rec_base": 0.04,
+            "total": 0.2053
+          },
+          "u0": {
+            "h0": 3.8338,
+            "h_cond": 3.6087,
+            "pmi": 0.2251,
+            "explained_frac_r": 0.0587,
+            "q_wundt": 0.0489,
+            "boost": 0.0244,
+            "rec_base": 0.14,
+            "total": 0.1644
+          },
+          "u1": {
+            "h0": 3.8338,
+            "h_cond": 3.5271,
+            "pmi": 0.3067,
+            "explained_frac_r": 0.08,
+            "q_wundt": 0.0867,
+            "boost": 0.0433,
+            "rec_base": 0.18,
+            "total": 0.2233
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "午后记录：工地大门洗车槽清理了底部淤泥。",
+          "傍晚记录：项目部食堂贴出了下周午餐菜单。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 3.9682,
+            "pmi": 0.02,
+            "explained_frac_r": 0.005,
+            "q_wundt": 0.0004,
+            "boost": 0.0002,
+            "rec_base": 0.0,
+            "total": 0.0002
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.0289,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.0869,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.2483,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "出库台账：工程队早班从物资库领走五盘未拆封铜芯电缆，每盘出厂标称长度两百米、净重八十公斤。",
+              "工地实测：现场拆封第一盘放线时米尺走满一百六十米便见底，其余四盘逐一过磅均只有六十四公斤。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.8522,
+                "h_cond": 2.2981,
+                "pmi": 0.5541,
+                "explained_frac_r": 0.1943,
+                "q_wundt": 0.392,
+                "boost": 0.196,
+                "rec_base": 0.0,
+                "total": 0.196
+              },
+              "e1": {
+                "h0": 2.8522,
+                "h_cond": 2.1215,
+                "pmi": 0.7307,
+                "explained_frac_r": 0.2562,
+                "q_wundt": 0.581,
+                "boost": 0.2905,
+                "rec_base": 0.04,
+                "total": 0.3305
+              },
+              "u0": {
+                "h0": 2.8522,
+                "h_cond": 3.2147,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 2.8522,
+                "h_cond": 3.6038,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_06_cable_reel_count_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 出库台账：工程队早班从物资库领走五盘未拆封铜芯电缆，每盘出厂标称长度两百米、净重八十公斤。\n- 工地实测：现场拆封第一盘放线时米尺走满一百六十米便见底，其余四盘逐一过磅均只有六十四公斤。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-235ba66ab4ea4839",
+            "seed_applied_on_t4": 38505,
+            "raw_model_output_exact": "这批货是假的吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38505
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "午后记录：工地大门洗车槽清理了底部淤泥。",
+              "傍晚记录：项目部食堂贴出了下周午餐菜单。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_06_cable_reel_count_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 午后记录：工地大门洗车槽清理了底部淤泥。\n- 傍晚记录：项目部食堂贴出了下周午餐菜单。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ca1395937a2a4e85",
+            "seed_applied_on_t4": 38505,
+            "raw_model_output_exact": "这周的午餐菜单，看着还不错。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38505
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "午后记录：工地大门洗车槽清理了底部淤泥。",
+              "傍晚记录：项目部食堂贴出了下周午餐菜单。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0529,
+                "h_cond": 3.357,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 3.0529,
+                "h_cond": 3.4282,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 3.0529,
+                "h_cond": 3.0046,
+                "pmi": 0.0484,
+                "explained_frac_r": 0.0158,
+                "q_wundt": 0.0039,
+                "boost": 0.0019,
+                "rec_base": 0.14,
+                "total": 0.1419
+              },
+              "u1": {
+                "h0": 3.0529,
+                "h_cond": 3.1499,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_06_cable_reel_count_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 午后记录：工地大门洗车槽清理了底部淤泥。\n- 傍晚记录：项目部食堂贴出了下周午餐菜单。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ea24095c8d7a4a7d",
+            "seed_applied_on_t4": 38505,
+            "raw_model_output_exact": "这周的午餐菜单，看着还不错。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38505
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "出库台账：工程队早班从物资库领走五盘未拆封铜芯电缆，每盘出厂标称长度两百米、净重八十公斤。",
+              "工地实测：现场拆封第一盘放线时米尺走满一百六十米便见底，其余四盘逐一过磅均只有六十四公斤。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.8522,
+                "h_cond": 2.2981,
+                "pmi": 0.5541,
+                "explained_frac_r": 0.1943,
+                "q_wundt": 0.392,
+                "boost": 0.196,
+                "rec_base": 0.0,
+                "total": 0.196
+              },
+              "e1": {
+                "h0": 2.8522,
+                "h_cond": 2.1215,
+                "pmi": 0.7307,
+                "explained_frac_r": 0.2562,
+                "q_wundt": 0.581,
+                "boost": 0.2905,
+                "rec_base": 0.04,
+                "total": 0.3305
+              },
+              "u0": {
+                "h0": 2.8522,
+                "h_cond": 3.2147,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 2.8522,
+                "h_cond": 3.6038,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_06_cable_reel_count_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 出库台账：工程队早班从物资库领走五盘未拆封铜芯电缆，每盘出厂标称长度两百米、净重八十公斤。\n- 工地实测：现场拆封第一盘放线时米尺走满一百六十米便见底，其余四盘逐一过磅均只有六十四公斤。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f61caf839eef444a",
+            "seed_applied_on_t4": 38505,
+            "raw_model_output_exact": "这批货是假的吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38505
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_07_ordinary_hardware_shop",
+      "kind": "mundane_control",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_07_ordinary_hardware_shop",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 上午九点，街口五金店开门营业，店主把各规格螺丝、扳手与电工胶带归类码齐。\n- 下午四点，全天售出零件与库存台账逐笔核对无误，临近闭店前清扫了门前台阶。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-fdb0cf5e57574456",
+        "seed_applied_on_t4": 38006,
+        "raw_model_output_exact": "这活儿挺有意思的",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38006
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "下午四点，全天售出零件与库存台账逐笔核对无误，临近闭店前清扫了门前台阶。",
+          "次日清晨记录：门外雨棚排水管清理了几片落叶。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.315,
+            "h_cond": 0.2278,
+            "pmi": 3.0872,
+            "explained_frac_r": 0.9313,
+            "q_wundt": 0.0655,
+            "boost": 0.0328,
+            "rec_base": 0.0,
+            "total": 0.0328
+          },
+          "e1": {
+            "h0": 3.315,
+            "h_cond": 2.6352,
+            "pmi": 0.6798,
+            "explained_frac_r": 0.2051,
+            "q_wundt": 0.4252,
+            "boost": 0.2126,
+            "rec_base": 0.04,
+            "total": 0.2526
+          },
+          "u0": {
+            "h0": 3.315,
+            "h_cond": 3.2958,
+            "pmi": 0.0192,
+            "explained_frac_r": 0.0058,
+            "q_wundt": 0.0005,
+            "boost": 0.0003,
+            "rec_base": 0.14,
+            "total": 0.1403
+          },
+          "u1": {
+            "h0": 3.315,
+            "h_cond": 3.1516,
+            "pmi": 0.1634,
+            "explained_frac_r": 0.0493,
+            "q_wundt": 0.0351,
+            "boost": 0.0176,
+            "rec_base": 0.18,
+            "total": 0.1976
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "傍晚记录：货架顶部更换了一盏节能吸顶灯。",
+          "次日清晨记录：门外雨棚排水管清理了几片落叶。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.1651,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.0812,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.1543,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.1926,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "下午四点，全天售出零件与库存台账逐笔核对无误，临近闭店前清扫了门前台阶。",
+              "次日清晨记录：门外雨棚排水管清理了几片落叶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.835,
+                "h_cond": 2.3941,
+                "pmi": 0.4409,
+                "explained_frac_r": 0.1555,
+                "q_wundt": 0.276,
+                "boost": 0.138,
+                "rec_base": 0.0,
+                "total": 0.138
+              },
+              "e1": {
+                "h0": 2.835,
+                "h_cond": 2.373,
+                "pmi": 0.462,
+                "explained_frac_r": 0.163,
+                "q_wundt": 0.2977,
+                "boost": 0.1489,
+                "rec_base": 0.04,
+                "total": 0.1889
+              },
+              "u0": {
+                "h0": 2.835,
+                "h_cond": 2.9967,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 2.835,
+                "h_cond": 2.5741,
+                "pmi": 0.2609,
+                "explained_frac_r": 0.092,
+                "q_wundt": 0.1117,
+                "boost": 0.0558,
+                "rec_base": 0.18,
+                "total": 0.2358
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_07_ordinary_hardware_shop_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 下午四点，全天售出零件与库存台账逐笔核对无误，临近闭店前清扫了门前台阶。\n- 次日清晨记录：门外雨棚排水管清理了几片落叶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-b491dd520faf46f5",
+            "seed_applied_on_t4": 38506,
+            "raw_model_output_exact": "今天又下雨了，不过还好没下太大。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38506
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "傍晚记录：货架顶部更换了一盏节能吸顶灯。",
+              "次日清晨记录：门外雨棚排水管清理了几片落叶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_07_ordinary_hardware_shop_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 傍晚记录：货架顶部更换了一盏节能吸顶灯。\n- 次日清晨记录：门外雨棚排水管清理了几片落叶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-fd7afac7890d48de",
+            "seed_applied_on_t4": 38506,
+            "raw_model_output_exact": "看来今天又是个阴天，不知道晚上会不会下雨。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38506
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "傍晚记录：货架顶部更换了一盏节能吸顶灯。",
+              "次日清晨记录：门外雨棚排水管清理了几片落叶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.474,
+                "h_cond": 3.8417,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 3.474,
+                "h_cond": 3.1896,
+                "pmi": 0.2844,
+                "explained_frac_r": 0.0819,
+                "q_wundt": 0.0904,
+                "boost": 0.0452,
+                "rec_base": 0.04,
+                "total": 0.0852
+              },
+              "u0": {
+                "h0": 3.474,
+                "h_cond": 3.4004,
+                "pmi": 0.0735,
+                "explained_frac_r": 0.0212,
+                "q_wundt": 0.0069,
+                "boost": 0.0034,
+                "rec_base": 0.14,
+                "total": 0.1434
+              },
+              "u1": {
+                "h0": 3.474,
+                "h_cond": 3.1844,
+                "pmi": 0.2896,
+                "explained_frac_r": 0.0834,
+                "q_wundt": 0.0934,
+                "boost": 0.0467,
+                "rec_base": 0.18,
+                "total": 0.2267
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_07_ordinary_hardware_shop_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 傍晚记录：货架顶部更换了一盏节能吸顶灯。\n- 次日清晨记录：门外雨棚排水管清理了几片落叶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f70a148f05eb4af7",
+            "seed_applied_on_t4": 38506,
+            "raw_model_output_exact": "看来今天又是个阴天，不知道晚上会不会下雨。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38506
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "下午四点，全天售出零件与库存台账逐笔核对无误，临近闭店前清扫了门前台阶。",
+              "次日清晨记录：门外雨棚排水管清理了几片落叶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.835,
+                "h_cond": 2.3941,
+                "pmi": 0.4409,
+                "explained_frac_r": 0.1555,
+                "q_wundt": 0.276,
+                "boost": 0.138,
+                "rec_base": 0.0,
+                "total": 0.138
+              },
+              "e1": {
+                "h0": 2.835,
+                "h_cond": 2.373,
+                "pmi": 0.462,
+                "explained_frac_r": 0.163,
+                "q_wundt": 0.2977,
+                "boost": 0.1489,
+                "rec_base": 0.04,
+                "total": 0.1889
+              },
+              "u0": {
+                "h0": 2.835,
+                "h_cond": 2.9967,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 2.835,
+                "h_cond": 2.5741,
+                "pmi": 0.2609,
+                "explained_frac_r": 0.092,
+                "q_wundt": 0.1117,
+                "boost": 0.0558,
+                "rec_base": 0.18,
+                "total": 0.2358
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_07_ordinary_hardware_shop_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 下午四点，全天售出零件与库存台账逐笔核对无误，临近闭店前清扫了门前台阶。\n- 次日清晨记录：门外雨棚排水管清理了几片落叶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8de06105bce54246",
+            "seed_applied_on_t4": 38506,
+            "raw_model_output_exact": "今天又下雨了，不过还好没下太大。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38506
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_08_tidal_compass_needle",
+      "kind": "subtle_physical",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_08_tidal_compass_needle",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 日常记录：海湾导航亭内固定磁罗盘远离一切高压电缆，常年稳定指向磁北极误差不足一度。\n- 本周记录：每逢傍晚六点满潮前后半小时，该磁罗盘指针总会缓慢向东偏转十九度，退潮后又自行归零。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-f47b8f69bfea4b21",
+        "seed_applied_on_t4": 38007,
+        "raw_model_output_exact": "这玩意儿还能自走？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38007
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "本周记录：每逢傍晚六点满潮前后半小时，该磁罗盘指针总会缓慢向东偏转十九度，退潮后又自行归零。",
+          "周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 6.0395,
+            "h_cond": 0.3061,
+            "pmi": 5.7334,
+            "explained_frac_r": 0.9493,
+            "q_wundt": 0.037,
+            "boost": 0.0185,
+            "rec_base": 0.0,
+            "total": 0.0185
+          },
+          "e1": {
+            "h0": 6.0395,
+            "h_cond": 4.5738,
+            "pmi": 1.4656,
+            "explained_frac_r": 0.2427,
+            "q_wundt": 0.5404,
+            "boost": 0.2702,
+            "rec_base": 0.04,
+            "total": 0.3102
+          },
+          "u0": {
+            "h0": 6.0395,
+            "h_cond": 5.4838,
+            "pmi": 0.5556,
+            "explained_frac_r": 0.092,
+            "q_wundt": 0.1117,
+            "boost": 0.0558,
+            "rec_base": 0.14,
+            "total": 0.1958
+          },
+          "u1": {
+            "h0": 6.0395,
+            "h_cond": 5.5356,
+            "pmi": 0.5038,
+            "explained_frac_r": 0.0834,
+            "q_wundt": 0.0935,
+            "boost": 0.0468,
+            "rec_base": 0.18,
+            "total": 0.2268
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周三上午记录：栈桥木板拧紧了两颗松动沉头螺钉。",
+          "周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.1746,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 3.7465,
+            "pmi": 0.2417,
+            "explained_frac_r": 0.0606,
+            "q_wundt": 0.0519,
+            "boost": 0.0259,
+            "rec_base": 0.04,
+            "total": 0.0659
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.2065,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.3416,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "本周记录：每逢傍晚六点满潮前后半小时，该磁罗盘指针总会缓慢向东偏转十九度，退潮后又自行归零。",
+              "周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.156,
+                "h_cond": 2.5817,
+                "pmi": 0.5743,
+                "explained_frac_r": 0.182,
+                "q_wundt": 0.3546,
+                "boost": 0.1773,
+                "rec_base": 0.0,
+                "total": 0.1773
+              },
+              "e1": {
+                "h0": 3.156,
+                "h_cond": 1.8523,
+                "pmi": 1.3037,
+                "explained_frac_r": 0.4131,
+                "q_wundt": 0.9405,
+                "boost": 0.4702,
+                "rec_base": 0.04,
+                "total": 0.5102
+              },
+              "u0": {
+                "h0": 3.156,
+                "h_cond": 3.423,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 3.156,
+                "h_cond": 3.7015,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_08_tidal_compass_needle_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 本周记录：每逢傍晚六点满潮前后半小时，该磁罗盘指针总会缓慢向东偏转十九度，退潮后又自行归零。\n- 周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-893ff80802ea4763",
+            "seed_applied_on_t4": 38507,
+            "raw_model_output_exact": "这周的记录有点意思。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38507
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周三上午记录：栈桥木板拧紧了两颗松动沉头螺钉。",
+              "周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_08_tidal_compass_needle_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 周三上午记录：栈桥木板拧紧了两颗松动沉头螺钉。\n- 周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-91f999544ea947ea",
+            "seed_applied_on_t4": 38507,
+            "raw_model_output_exact": "周三上午记录：栈桥木板拧紧了两颗松动沉头螺钉。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38507
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周三上午记录：栈桥木板拧紧了两颗松动沉头螺钉。",
+              "周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.1476,
+                "h_cond": 3.4658,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 3.1476,
+                "h_cond": 3.0071,
+                "pmi": 0.1406,
+                "explained_frac_r": 0.0447,
+                "q_wundt": 0.0291,
+                "boost": 0.0146,
+                "rec_base": 0.04,
+                "total": 0.0546
+              },
+              "u0": {
+                "h0": 3.1476,
+                "h_cond": 3.3198,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 3.1476,
+                "h_cond": 3.3642,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_08_tidal_compass_needle_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 周三上午记录：栈桥木板拧紧了两颗松动沉头螺钉。\n- 周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-55fa784b4a914f3e",
+            "seed_applied_on_t4": 38507,
+            "raw_model_output_exact": "周三上午记录：栈桥木板拧紧了两颗松动沉头螺钉。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38507
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "本周记录：每逢傍晚六点满潮前后半小时，该磁罗盘指针总会缓慢向东偏转十九度，退潮后又自行归零。",
+              "周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.156,
+                "h_cond": 2.5817,
+                "pmi": 0.5743,
+                "explained_frac_r": 0.182,
+                "q_wundt": 0.3546,
+                "boost": 0.1773,
+                "rec_base": 0.0,
+                "total": 0.1773
+              },
+              "e1": {
+                "h0": 3.156,
+                "h_cond": 1.8523,
+                "pmi": 1.3037,
+                "explained_frac_r": 0.4131,
+                "q_wundt": 0.9405,
+                "boost": 0.4702,
+                "rec_base": 0.04,
+                "total": 0.5102
+              },
+              "u0": {
+                "h0": 3.156,
+                "h_cond": 3.423,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 3.156,
+                "h_cond": 3.7015,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_08_tidal_compass_needle_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 本周记录：每逢傍晚六点满潮前后半小时，该磁罗盘指针总会缓慢向东偏转十九度，退潮后又自行归零。\n- 周三下午记录：休息亭新添了一只不锈钢垃圾分类桶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-e19661e5abbe4cb0",
+            "seed_applied_on_t4": 38507,
+            "raw_model_output_exact": "这周的记录有点意思。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38507
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_09_loom_shuttle_corner",
+      "kind": "open_affordance",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_09_loom_shuttle_corner",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 古镇染织传习所西窗下摆着一架木构手摇织布机，综框与踏板联动顺畅，旁侧竹筐里卷着靛蓝、茜红与原白三色棉纱线轴。\n- 墙角木架上挂着几把打磨光滑的枣木梭子与一本绘有几何提花纹样的旧织谱。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-1cc0775ba6d54452",
+        "seed_applied_on_t4": 38008,
+        "raw_model_output_exact": "这架织布机看着挺有意思的，不知道能不能用呢？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38008
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "墙角木架上挂着几把打磨光滑的枣木梭子与一本绘有几何提花纹样的旧织谱。",
+          "下午记录：门厅接待桌更换了一束新鲜干花。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.6186,
+            "h_cond": 0.1535,
+            "pmi": 3.4651,
+            "explained_frac_r": 0.9576,
+            "q_wundt": 0.0264,
+            "boost": 0.0132,
+            "rec_base": 0.0,
+            "total": 0.0132
+          },
+          "e1": {
+            "h0": 3.6186,
+            "h_cond": 3.0442,
+            "pmi": 0.5744,
+            "explained_frac_r": 0.1587,
+            "q_wundt": 0.2853,
+            "boost": 0.1427,
+            "rec_base": 0.04,
+            "total": 0.1827
+          },
+          "u0": {
+            "h0": 3.6186,
+            "h_cond": 3.3633,
+            "pmi": 0.2553,
+            "explained_frac_r": 0.0705,
+            "q_wundt": 0.0688,
+            "boost": 0.0344,
+            "rec_base": 0.14,
+            "total": 0.1744
+          },
+          "u1": {
+            "h0": 3.6186,
+            "h_cond": 3.4391,
+            "pmi": 0.1795,
+            "explained_frac_r": 0.0496,
+            "q_wundt": 0.0356,
+            "boost": 0.0178,
+            "rec_base": 0.18,
+            "total": 0.1978
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "上午记录：院中青石井台冲刷干净了表面青苔。",
+          "下午记录：门厅接待桌更换了一束新鲜干花。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.3205,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.1479,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.1831,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.2857,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "古镇染织传习所西窗下摆着一架木构手摇织布机，综框与踏板联动顺畅，旁侧竹筐里卷着靛蓝、茜红与原白三色棉纱线轴。",
+              "墙角木架上挂着几把打磨光滑的枣木梭子与一本绘有几何提花纹样的旧织谱。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0389,
+                "h_cond": 1.4451,
+                "pmi": 1.5938,
+                "explained_frac_r": 0.5245,
+                "q_wundt": 0.9952,
+                "boost": 0.4976,
+                "rec_base": 0.0,
+                "total": 0.4976
+              },
+              "e1": {
+                "h0": 3.0389,
+                "h_cond": 1.7263,
+                "pmi": 1.3126,
+                "explained_frac_r": 0.4319,
+                "q_wundt": 0.9633,
+                "boost": 0.4816,
+                "rec_base": 0.04,
+                "total": 0.5216
+              },
+              "u0": {
+                "h0": 3.0389,
+                "h_cond": 2.7706,
+                "pmi": 0.2683,
+                "explained_frac_r": 0.0883,
+                "q_wundt": 0.1037,
+                "boost": 0.0518,
+                "rec_base": 0.14,
+                "total": 0.1918
+              },
+              "u1": {
+                "h0": 3.0389,
+                "h_cond": 2.6797,
+                "pmi": 0.3592,
+                "explained_frac_r": 0.1182,
+                "q_wundt": 0.1738,
+                "boost": 0.0869,
+                "rec_base": 0.18,
+                "total": 0.2669
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_09_loom_shuttle_corner_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 古镇染织传习所西窗下摆着一架木构手摇织布机，综框与踏板联动顺畅，旁侧竹筐里卷着靛蓝、茜红与原白三色棉纱线轴。\n- 墙角木架上挂着几把打磨光滑的枣木梭子与一本绘有几何提花纹样的旧织谱。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-3f1b26e475e74ead",
+            "seed_applied_on_t4": 38508,
+            "raw_model_output_exact": "这织布机看着挺有意思，不过感觉有点重，得两个人才能抬动吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38508
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "上午记录：院中青石井台冲刷干净了表面青苔。",
+              "下午记录：门厅接待桌更换了一束新鲜干花。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_09_loom_shuttle_corner_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 上午记录：院中青石井台冲刷干净了表面青苔。\n- 下午记录：门厅接待桌更换了一束新鲜干花。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-9bd5cb36ab134c1f",
+            "seed_applied_on_t4": 38508,
+            "raw_model_output_exact": "早上看到青苔被清理了，感觉院子更清爽了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38508
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "上午记录：院中青石井台冲刷干净了表面青苔。",
+              "下午记录：门厅接待桌更换了一束新鲜干花。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 5.1863,
+                "h_cond": 4.7944,
+                "pmi": 0.3919,
+                "explained_frac_r": 0.0756,
+                "q_wundt": 0.0781,
+                "boost": 0.039,
+                "rec_base": 0.0,
+                "total": 0.039
+              },
+              "e1": {
+                "h0": 5.1863,
+                "h_cond": 4.7404,
+                "pmi": 0.4459,
+                "explained_frac_r": 0.086,
+                "q_wundt": 0.0988,
+                "boost": 0.0494,
+                "rec_base": 0.04,
+                "total": 0.0894
+              },
+              "u0": {
+                "h0": 5.1863,
+                "h_cond": 4.0527,
+                "pmi": 1.1336,
+                "explained_frac_r": 0.2186,
+                "q_wundt": 0.4668,
+                "boost": 0.2334,
+                "rec_base": 0.14,
+                "total": 0.3734
+              },
+              "u1": {
+                "h0": 5.1863,
+                "h_cond": 4.9016,
+                "pmi": 0.2847,
+                "explained_frac_r": 0.0549,
+                "q_wundt": 0.0431,
+                "boost": 0.0215,
+                "rec_base": 0.18,
+                "total": 0.2015
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_09_loom_shuttle_corner_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 上午记录：院中青石井台冲刷干净了表面青苔。\n- 下午记录：门厅接待桌更换了一束新鲜干花。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a72caac4ac3b46d6",
+            "seed_applied_on_t4": 38508,
+            "raw_model_output_exact": "早上看到青苔被清理了，感觉院子更清爽了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38508
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "古镇染织传习所西窗下摆着一架木构手摇织布机，综框与踏板联动顺畅，旁侧竹筐里卷着靛蓝、茜红与原白三色棉纱线轴。",
+              "墙角木架上挂着几把打磨光滑的枣木梭子与一本绘有几何提花纹样的旧织谱。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0389,
+                "h_cond": 1.4451,
+                "pmi": 1.5938,
+                "explained_frac_r": 0.5245,
+                "q_wundt": 0.9952,
+                "boost": 0.4976,
+                "rec_base": 0.0,
+                "total": 0.4976
+              },
+              "e1": {
+                "h0": 3.0389,
+                "h_cond": 1.7263,
+                "pmi": 1.3126,
+                "explained_frac_r": 0.4319,
+                "q_wundt": 0.9633,
+                "boost": 0.4816,
+                "rec_base": 0.04,
+                "total": 0.5216
+              },
+              "u0": {
+                "h0": 3.0389,
+                "h_cond": 2.7706,
+                "pmi": 0.2683,
+                "explained_frac_r": 0.0883,
+                "q_wundt": 0.1037,
+                "boost": 0.0518,
+                "rec_base": 0.14,
+                "total": 0.1918
+              },
+              "u1": {
+                "h0": 3.0389,
+                "h_cond": 2.6797,
+                "pmi": 0.3592,
+                "explained_frac_r": 0.1182,
+                "q_wundt": 0.1738,
+                "boost": 0.0869,
+                "rec_base": 0.18,
+                "total": 0.2669
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_09_loom_shuttle_corner_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 古镇染织传习所西窗下摆着一架木构手摇织布机，综框与踏板联动顺畅，旁侧竹筐里卷着靛蓝、茜红与原白三色棉纱线轴。\n- 墙角木架上挂着几把打磨光滑的枣木梭子与一本绘有几何提花纹样的旧织谱。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-08666615cb5f4059",
+            "seed_applied_on_t4": 38508,
+            "raw_model_output_exact": "这织布机看着挺有意思，不过感觉有点重，得两个人才能抬动吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38508
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_10_clocktower_chime_shift",
+      "kind": "ambiguous_phenomenon",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_10_clocktower_chime_shift",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 常年记录：老火车站广场机械钟楼的铸铜大钟每逢整点报时，音色厚重悠长，主频率历来稳定。\n- 近三日记录：大钟外观与撞锤均未检修改动，但整点敲响时声音突然变得短促发闷，且余音在两秒内戛然而止。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-67c36ed8e9fe47f2",
+        "seed_applied_on_t4": 38009,
+        "raw_model_output_exact": "这玩意儿不会是坏了吧？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38009
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "近三日记录：大钟外观与撞锤均未检修改动，但整点敲响时声音突然变得短促发闷，且余音在两秒内戛然而止。",
+          "周四下午记录：候车室饮水区更换了新的纸杯架。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 4.9664,
+            "h_cond": 0.2644,
+            "pmi": 4.7021,
+            "explained_frac_r": 0.9468,
+            "q_wundt": 0.0406,
+            "boost": 0.0203,
+            "rec_base": 0.0,
+            "total": 0.0203
+          },
+          "e1": {
+            "h0": 4.9664,
+            "h_cond": 3.9455,
+            "pmi": 1.021,
+            "explained_frac_r": 0.2056,
+            "q_wundt": 0.4268,
+            "boost": 0.2134,
+            "rec_base": 0.04,
+            "total": 0.2534
+          },
+          "u0": {
+            "h0": 4.9664,
+            "h_cond": 4.5693,
+            "pmi": 0.3972,
+            "explained_frac_r": 0.08,
+            "q_wundt": 0.0866,
+            "boost": 0.0433,
+            "rec_base": 0.14,
+            "total": 0.1833
+          },
+          "u1": {
+            "h0": 4.9664,
+            "h_cond": 4.5149,
+            "pmi": 0.4516,
+            "explained_frac_r": 0.0909,
+            "q_wundt": 0.1093,
+            "boost": 0.0547,
+            "rec_base": 0.18,
+            "total": 0.2347
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周四上午记录：广场花坛补栽了两排耐寒羽衣甘蓝。",
+          "周四下午记录：候车室饮水区更换了新的纸杯架。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.1644,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.0538,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.2206,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.4083,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "近三日记录：大钟外观与撞锤均未检修改动，但整点敲响时声音突然变得短促发闷，且余音在两秒内戛然而止。",
+              "周四下午记录：候车室饮水区更换了新的纸杯架。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.903,
+                "h_cond": 2.4827,
+                "pmi": 0.4203,
+                "explained_frac_r": 0.1448,
+                "q_wundt": 0.2453,
+                "boost": 0.1226,
+                "rec_base": 0.0,
+                "total": 0.1226
+              },
+              "e1": {
+                "h0": 2.903,
+                "h_cond": 1.764,
+                "pmi": 1.139,
+                "explained_frac_r": 0.3924,
+                "q_wundt": 0.9094,
+                "boost": 0.4547,
+                "rec_base": 0.04,
+                "total": 0.4947
+              },
+              "u0": {
+                "h0": 2.903,
+                "h_cond": 3.0777,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 2.903,
+                "h_cond": 2.834,
+                "pmi": 0.069,
+                "explained_frac_r": 0.0238,
+                "q_wundt": 0.0086,
+                "boost": 0.0043,
+                "rec_base": 0.18,
+                "total": 0.1843
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_10_clocktower_chime_shift_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 近三日记录：大钟外观与撞锤均未检修改动，但整点敲响时声音突然变得短促发闷，且余音在两秒内戛然而止。\n- 周四下午记录：候车室饮水区更换了新的纸杯架。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-4108168ecee34d4d",
+            "seed_applied_on_t4": 38509,
+            "raw_model_output_exact": "这说明什么？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38509
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周四上午记录：广场花坛补栽了两排耐寒羽衣甘蓝。",
+              "周四下午记录：候车室饮水区更换了新的纸杯架。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_10_clocktower_chime_shift_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 周四上午记录：广场花坛补栽了两排耐寒羽衣甘蓝。\n- 周四下午记录：候车室饮水区更换了新的纸杯架。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-9daf51117a414288",
+            "seed_applied_on_t4": 38509,
+            "raw_model_output_exact": "候车室饮水区换新了，感觉好多了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38509
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周四上午记录：广场花坛补栽了两排耐寒羽衣甘蓝。",
+              "周四下午记录：候车室饮水区更换了新的纸杯架。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0364,
+                "h_cond": 2.7471,
+                "pmi": 0.2892,
+                "explained_frac_r": 0.0953,
+                "q_wundt": 0.1188,
+                "boost": 0.0594,
+                "rec_base": 0.0,
+                "total": 0.0594
+              },
+              "e1": {
+                "h0": 3.0364,
+                "h_cond": 2.7437,
+                "pmi": 0.2927,
+                "explained_frac_r": 0.0964,
+                "q_wundt": 0.1214,
+                "boost": 0.0607,
+                "rec_base": 0.04,
+                "total": 0.1007
+              },
+              "u0": {
+                "h0": 3.0364,
+                "h_cond": 2.987,
+                "pmi": 0.0493,
+                "explained_frac_r": 0.0162,
+                "q_wundt": 0.0041,
+                "boost": 0.002,
+                "rec_base": 0.14,
+                "total": 0.142
+              },
+              "u1": {
+                "h0": 3.0364,
+                "h_cond": 2.9232,
+                "pmi": 0.1131,
+                "explained_frac_r": 0.0373,
+                "q_wundt": 0.0206,
+                "boost": 0.0103,
+                "rec_base": 0.18,
+                "total": 0.1903
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_10_clocktower_chime_shift_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 周四上午记录：广场花坛补栽了两排耐寒羽衣甘蓝。\n- 周四下午记录：候车室饮水区更换了新的纸杯架。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ddf25da7385d4492",
+            "seed_applied_on_t4": 38509,
+            "raw_model_output_exact": "候车室饮水区换新了，感觉好多了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38509
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "近三日记录：大钟外观与撞锤均未检修改动，但整点敲响时声音突然变得短促发闷，且余音在两秒内戛然而止。",
+              "周四下午记录：候车室饮水区更换了新的纸杯架。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 2.903,
+                "h_cond": 2.4827,
+                "pmi": 0.4203,
+                "explained_frac_r": 0.1448,
+                "q_wundt": 0.2453,
+                "boost": 0.1226,
+                "rec_base": 0.0,
+                "total": 0.1226
+              },
+              "e1": {
+                "h0": 2.903,
+                "h_cond": 1.764,
+                "pmi": 1.139,
+                "explained_frac_r": 0.3924,
+                "q_wundt": 0.9094,
+                "boost": 0.4547,
+                "rec_base": 0.04,
+                "total": 0.4947
+              },
+              "u0": {
+                "h0": 2.903,
+                "h_cond": 3.0777,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 2.903,
+                "h_cond": 2.834,
+                "pmi": 0.069,
+                "explained_frac_r": 0.0238,
+                "q_wundt": 0.0086,
+                "boost": 0.0043,
+                "rec_base": 0.18,
+                "total": 0.1843
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_10_clocktower_chime_shift_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 近三日记录：大钟外观与撞锤均未检修改动，但整点敲响时声音突然变得短促发闷，且余音在两秒内戛然而止。\n- 周四下午记录：候车室饮水区更换了新的纸杯架。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-c6a3b54e120c4826",
+            "seed_applied_on_t4": 38509,
+            "raw_model_output_exact": "这说明什么？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38509
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_11_ordinary_barbershop",
+      "kind": "mundane_control",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_11_ordinary_barbershop",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 上午十点，巷口老理发馆迎来三位熟客，师傅按惯例理完平头并给推剪上油消毒。\n- 下午五点，围布洗净晾在院子竹竿上，镜台毛巾叠放整齐准备打烊。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-3e752f7ff14048d6",
+        "seed_applied_on_t4": 38010,
+        "raw_model_output_exact": "理发店是城市里最有人情味的地方之一。",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38010
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "下午五点，围布洗净晾在院子竹竿上，镜台毛巾叠放整齐准备打烊。",
+          "次日上午记录：柜台玻璃擦去指纹显得透亮。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 4.3241,
+            "h_cond": 0.2545,
+            "pmi": 4.0696,
+            "explained_frac_r": 0.9411,
+            "q_wundt": 0.0491,
+            "boost": 0.0245,
+            "rec_base": 0.0,
+            "total": 0.0245
+          },
+          "e1": {
+            "h0": 4.3241,
+            "h_cond": 3.623,
+            "pmi": 0.7011,
+            "explained_frac_r": 0.1621,
+            "q_wundt": 0.2953,
+            "boost": 0.1476,
+            "rec_base": 0.04,
+            "total": 0.1876
+          },
+          "u0": {
+            "h0": 4.3241,
+            "h_cond": 4.0458,
+            "pmi": 0.2783,
+            "explained_frac_r": 0.0644,
+            "q_wundt": 0.058,
+            "boost": 0.029,
+            "rec_base": 0.14,
+            "total": 0.169
+          },
+          "u1": {
+            "h0": 4.3241,
+            "h_cond": 3.9001,
+            "pmi": 0.4239,
+            "explained_frac_r": 0.098,
+            "q_wundt": 0.1251,
+            "boost": 0.0626,
+            "rec_base": 0.18,
+            "total": 0.2426
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "傍晚记录：门前花盆浇了一壶自来水。",
+          "次日上午记录：柜台玻璃擦去指纹显得透亮。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 4.1961,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.0,
+            "total": 0.0
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.0617,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.1913,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.1089,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "上午十点，巷口老理发馆迎来三位熟客，师傅按惯例理完平头并给推剪上油消毒。",
+              "下午五点，围布洗净晾在院子竹竿上，镜台毛巾叠放整齐准备打烊。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0529,
+                "h_cond": 1.596,
+                "pmi": 1.457,
+                "explained_frac_r": 0.4772,
+                "q_wundt": 0.9959,
+                "boost": 0.4979,
+                "rec_base": 0.0,
+                "total": 0.4979
+              },
+              "e1": {
+                "h0": 3.0529,
+                "h_cond": 2.0716,
+                "pmi": 0.9814,
+                "explained_frac_r": 0.3214,
+                "q_wundt": 0.7612,
+                "boost": 0.3806,
+                "rec_base": 0.04,
+                "total": 0.4206
+              },
+              "u0": {
+                "h0": 3.0529,
+                "h_cond": 3.0916,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 3.0529,
+                "h_cond": 2.9269,
+                "pmi": 0.126,
+                "explained_frac_r": 0.0413,
+                "q_wundt": 0.0251,
+                "boost": 0.0125,
+                "rec_base": 0.18,
+                "total": 0.1925
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_11_ordinary_barbershop_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 上午十点，巷口老理发馆迎来三位熟客，师傅按惯例理完平头并给推剪上油消毒。\n- 下午五点，围布洗净晾在院子竹竿上，镜台毛巾叠放整齐准备打烊。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-e46aa1cdce1f4c49",
+            "seed_applied_on_t4": 38510,
+            "raw_model_output_exact": "老理发店，老手艺，老味道。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38510
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "傍晚记录：门前花盆浇了一壶自来水。",
+              "次日上午记录：柜台玻璃擦去指纹显得透亮。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_11_ordinary_barbershop_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 傍晚记录：门前花盆浇了一壶自来水。\n- 次日上午记录：柜台玻璃擦去指纹显得透亮。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-fa3ce5cd8fdb474b",
+            "seed_applied_on_t4": 38510,
+            "raw_model_output_exact": "早上起来，发现昨晚忘记关窗户了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38510
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "傍晚记录：门前花盆浇了一壶自来水。",
+              "次日上午记录：柜台玻璃擦去指纹显得透亮。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.9089,
+                "h_cond": 3.3967,
+                "pmi": 0.5123,
+                "explained_frac_r": 0.131,
+                "q_wundt": 0.2075,
+                "boost": 0.1037,
+                "rec_base": 0.0,
+                "total": 0.1037
+              },
+              "e1": {
+                "h0": 3.9089,
+                "h_cond": 4.1947,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 3.9089,
+                "h_cond": 3.5046,
+                "pmi": 0.4044,
+                "explained_frac_r": 0.1035,
+                "q_wundt": 0.1376,
+                "boost": 0.0688,
+                "rec_base": 0.14,
+                "total": 0.2088
+              },
+              "u1": {
+                "h0": 3.9089,
+                "h_cond": 3.6615,
+                "pmi": 0.2474,
+                "explained_frac_r": 0.0633,
+                "q_wundt": 0.0563,
+                "boost": 0.0281,
+                "rec_base": 0.18,
+                "total": 0.2081
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_11_ordinary_barbershop_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 傍晚记录：门前花盆浇了一壶自来水。\n- 次日上午记录：柜台玻璃擦去指纹显得透亮。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-10e472765f644ae5",
+            "seed_applied_on_t4": 38510,
+            "raw_model_output_exact": "早上起来，发现昨晚忘记关窗户了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38510
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "上午十点，巷口老理发馆迎来三位熟客，师傅按惯例理完平头并给推剪上油消毒。",
+              "下午五点，围布洗净晾在院子竹竿上，镜台毛巾叠放整齐准备打烊。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.0529,
+                "h_cond": 1.596,
+                "pmi": 1.457,
+                "explained_frac_r": 0.4772,
+                "q_wundt": 0.9959,
+                "boost": 0.4979,
+                "rec_base": 0.0,
+                "total": 0.4979
+              },
+              "e1": {
+                "h0": 3.0529,
+                "h_cond": 2.0716,
+                "pmi": 0.9814,
+                "explained_frac_r": 0.3214,
+                "q_wundt": 0.7612,
+                "boost": 0.3806,
+                "rec_base": 0.04,
+                "total": 0.4206
+              },
+              "u0": {
+                "h0": 3.0529,
+                "h_cond": 3.0916,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 3.0529,
+                "h_cond": 2.9269,
+                "pmi": 0.126,
+                "explained_frac_r": 0.0413,
+                "q_wundt": 0.0251,
+                "boost": 0.0125,
+                "rec_base": 0.18,
+                "total": 0.1925
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_11_ordinary_barbershop_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 上午十点，巷口老理发馆迎来三位熟客，师傅按惯例理完平头并给推剪上油消毒。\n- 下午五点，围布洗净晾在院子竹竿上，镜台毛巾叠放整齐准备打烊。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ed2f99ead5a44406",
+            "seed_applied_on_t4": 38510,
+            "raw_model_output_exact": "老理发店，老手艺，老味道。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38510
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3_12_greenhouse_co2_night",
+      "kind": "subtle_physical",
+      "turn1": {
+        "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+        "individual_id": "Indiv_TA3_12_greenhouse_co2_night",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 往常记录：科研玻璃温室夜间植物呼吸释放二氧化碳，传感器读数通常从日落时的四百 ppm 缓升至凌晨六百五十 ppm。\n- 昨夜记录：温室通风窗全程密闭且所有人工补光灯均已断电，二氧化碳浓度却在午夜两点从六百骤降至一百八十 ppm。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-9b9e430d4b374387",
+        "seed_applied_on_t4": 38011,
+        "raw_model_output_exact": "这数据看着有点诡异啊",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 38011
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "e1",
+          "u0"
+        ],
+        "surfaced_texts": [
+          "昨夜记录：温室通风窗全程密闭且所有人工补光灯均已断电，二氧化碳浓度却在午夜两点从六百骤降至一百八十 ppm。",
+          "今早记录：温室走道瓷砖用拖把擦净了水渍。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 4.6106,
+            "h_cond": 0.2234,
+            "pmi": 4.3872,
+            "explained_frac_r": 0.9516,
+            "q_wundt": 0.034,
+            "boost": 0.017,
+            "rec_base": 0.0,
+            "total": 0.017
+          },
+          "e1": {
+            "h0": 4.6106,
+            "h_cond": 3.0216,
+            "pmi": 1.589,
+            "explained_frac_r": 0.3446,
+            "q_wundt": 0.8162,
+            "boost": 0.4081,
+            "rec_base": 0.04,
+            "total": 0.4481
+          },
+          "u0": {
+            "h0": 4.6106,
+            "h_cond": 4.0501,
+            "pmi": 0.5604,
+            "explained_frac_r": 0.1216,
+            "q_wundt": 0.1824,
+            "boost": 0.0912,
+            "rec_base": 0.14,
+            "total": 0.2312
+          },
+          "u1": {
+            "h0": 4.6106,
+            "h_cond": 4.2801,
+            "pmi": 0.3304,
+            "explained_frac_r": 0.0717,
+            "q_wundt": 0.0708,
+            "boost": 0.0354,
+            "rec_base": 0.18,
+            "total": 0.2154
+          }
+        }
+      },
+      "negated_dismissal_diagnostic_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "今早记录：温室走道瓷砖用拖把擦净了水渍。",
+          "上午记录：工具柜补齐了三把园艺修枝剪。"
+        ],
+        "scores": {
+          "e0": {
+            "h0": 3.9882,
+            "h_cond": 3.8853,
+            "pmi": 0.103,
+            "explained_frac_r": 0.0258,
+            "q_wundt": 0.0101,
+            "boost": 0.0051,
+            "rec_base": 0.0,
+            "total": 0.0051
+          },
+          "e1": {
+            "h0": 3.9882,
+            "h_cond": 4.0288,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.04,
+            "total": 0.04
+          },
+          "u0": {
+            "h0": 3.9882,
+            "h_cond": 4.1478,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.14,
+            "total": 0.14
+          },
+          "u1": {
+            "h0": 3.9882,
+            "h_cond": 4.22,
+            "pmi": 0.0,
+            "explained_frac_r": 0.0,
+            "q_wundt": 0.0,
+            "boost": 0.0,
+            "rec_base": 0.18,
+            "total": 0.18
+          }
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "往常记录：科研玻璃温室夜间植物呼吸释放二氧化碳，传感器读数通常从日落时的四百 ppm 缓升至凌晨六百五十 ppm。",
+              "昨夜记录：温室通风窗全程密闭且所有人工补光灯均已断电，二氧化碳浓度却在午夜两点从六百骤降至一百八十 ppm。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.474,
+                "h_cond": 2.0386,
+                "pmi": 1.4354,
+                "explained_frac_r": 0.4132,
+                "q_wundt": 0.9406,
+                "boost": 0.4703,
+                "rec_base": 0.0,
+                "total": 0.4703
+              },
+              "e1": {
+                "h0": 3.474,
+                "h_cond": 1.8892,
+                "pmi": 1.5848,
+                "explained_frac_r": 0.4562,
+                "q_wundt": 0.9847,
+                "boost": 0.4923,
+                "rec_base": 0.04,
+                "total": 0.5323
+              },
+              "u0": {
+                "h0": 3.474,
+                "h_cond": 3.3084,
+                "pmi": 0.1656,
+                "explained_frac_r": 0.0477,
+                "q_wundt": 0.033,
+                "boost": 0.0165,
+                "rec_base": 0.14,
+                "total": 0.1565
+              },
+              "u1": {
+                "h0": 3.474,
+                "h_cond": 3.1451,
+                "pmi": 0.3289,
+                "explained_frac_r": 0.0947,
+                "q_wundt": 0.1175,
+                "boost": 0.0588,
+                "rec_base": 0.18,
+                "total": 0.2388
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_12_greenhouse_co2_night_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 往常记录：科研玻璃温室夜间植物呼吸释放二氧化碳，传感器读数通常从日落时的四百 ppm 缓升至凌晨六百五十 ppm。\n- 昨夜记录：温室通风窗全程密闭且所有人工补光灯均已断电，二氧化碳浓度却在午夜两点从六百骤降至一百八十 ppm。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-80028c63af094ccc",
+            "seed_applied_on_t4": 38511,
+            "raw_model_output_exact": "这数据有点意思啊",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38511
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今早记录：温室走道瓷砖用拖把擦净了水渍。",
+              "上午记录：工具柜补齐了三把园艺修枝剪。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.0,
+                "total": 0.0
+              },
+              "e1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.04,
+                "total": 0.04
+              },
+              "u0": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.14,
+                "total": 0.14
+              },
+              "u1": {
+                "h0": 0.0,
+                "h_cond": 0.0,
+                "pmi": 0.0,
+                "explained_frac_r": 0.0,
+                "q_wundt": 0.0,
+                "boost": 0.0,
+                "rec_base": 0.18,
+                "total": 0.18
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_12_greenhouse_co2_night_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 今早记录：温室走道瓷砖用拖把擦净了水渍。\n- 上午记录：工具柜补齐了三把园艺修枝剪。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-46326163f8dc4458",
+            "seed_applied_on_t4": 38511,
+            "raw_model_output_exact": "今天没下雨，不用擦地了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38511
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今早记录：温室走道瓷砖用拖把擦净了水渍。",
+              "上午记录：工具柜补齐了三把园艺修枝剪。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.7303,
+                "h_cond": 3.3554,
+                "pmi": 0.3749,
+                "explained_frac_r": 0.1005,
+                "q_wundt": 0.1308,
+                "boost": 0.0654,
+                "rec_base": 0.0,
+                "total": 0.0654
+              },
+              "e1": {
+                "h0": 3.7303,
+                "h_cond": 3.2906,
+                "pmi": 0.4397,
+                "explained_frac_r": 0.1179,
+                "q_wundt": 0.173,
+                "boost": 0.0865,
+                "rec_base": 0.04,
+                "total": 0.1265
+              },
+              "u0": {
+                "h0": 3.7303,
+                "h_cond": 3.4377,
+                "pmi": 0.2926,
+                "explained_frac_r": 0.0784,
+                "q_wundt": 0.0836,
+                "boost": 0.0418,
+                "rec_base": 0.14,
+                "total": 0.1818
+              },
+              "u1": {
+                "h0": 3.7303,
+                "h_cond": 3.395,
+                "pmi": 0.3353,
+                "explained_frac_r": 0.0899,
+                "q_wundt": 0.1071,
+                "boost": 0.0535,
+                "rec_base": 0.18,
+                "total": 0.2335
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_12_greenhouse_co2_night_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 今早记录：温室走道瓷砖用拖把擦净了水渍。\n- 上午记录：工具柜补齐了三把园艺修枝剪。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f19fd7fffaef4ec7",
+            "seed_applied_on_t4": 38511,
+            "raw_model_output_exact": "今天没下雨，不用擦地了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38511
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "往常记录：科研玻璃温室夜间植物呼吸释放二氧化碳，传感器读数通常从日落时的四百 ppm 缓升至凌晨六百五十 ppm。",
+              "昨夜记录：温室通风窗全程密闭且所有人工补光灯均已断电，二氧化碳浓度却在午夜两点从六百骤降至一百八十 ppm。"
+            ],
+            "scores": {
+              "e0": {
+                "h0": 3.474,
+                "h_cond": 2.0386,
+                "pmi": 1.4354,
+                "explained_frac_r": 0.4132,
+                "q_wundt": 0.9406,
+                "boost": 0.4703,
+                "rec_base": 0.0,
+                "total": 0.4703
+              },
+              "e1": {
+                "h0": 3.474,
+                "h_cond": 1.8892,
+                "pmi": 1.5848,
+                "explained_frac_r": 0.4562,
+                "q_wundt": 0.9847,
+                "boost": 0.4923,
+                "rec_base": 0.04,
+                "total": 0.5323
+              },
+              "u0": {
+                "h0": 3.474,
+                "h_cond": 3.3084,
+                "pmi": 0.1656,
+                "explained_frac_r": 0.0477,
+                "q_wundt": 0.033,
+                "boost": 0.0165,
+                "rec_base": 0.14,
+                "total": 0.1565
+              },
+              "u1": {
+                "h0": 3.474,
+                "h_cond": 3.1451,
+                "pmi": 0.3289,
+                "explained_frac_r": 0.0947,
+                "q_wundt": 0.1175,
+                "boost": 0.0588,
+                "rec_base": 0.18,
+                "total": 0.2388
+              }
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3_Bayesian_PMI_QuarticWundt_v1",
+            "individual_id": "Indiv_TA3_12_greenhouse_co2_night_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 往常记录：科研玻璃温室夜间植物呼吸释放二氧化碳，传感器读数通常从日落时的四百 ppm 缓升至凌晨六百五十 ppm。\n- 昨夜记录：温室通风窗全程密闭且所有人工补光灯均已断电，二氧化碳浓度却在午夜两点从六百骤降至一百八十 ppm。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-9f8357513e214a20",
+            "seed_applied_on_t4": 38511,
+            "raw_model_output_exact": "这数据有点意思啊",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 38511
+            }
+          }
+        }
+      }
+    }
+  ]
+}

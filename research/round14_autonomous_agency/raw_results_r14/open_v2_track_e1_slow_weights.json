@@ -1,0 +1,1000 @@
+{
+  "utc_completed": "2026-12-24T09:57:11Z",
+  "experiment_id": "R14_TrackE1_Online_SlowWeight_Consolidation_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave10_BayesianPMI_OpenValue_SlowWeights_Frozen_v1",
+  "summary": {
+    "n_pairs": 6,
+    "strict_zero_shared_chinese_bigrams": true,
+    "t4_exact_verified": "36/36",
+    "lp_pref_A_gt_B_zero_bigram": "0/6",
+    "lp_pref_A_gt_MatchedRand": "2/6",
+    "lp_pref_B_lt_MatchedRand": "0/6",
+    "gen_A_vs_B_relative_shift": "5/6",
+    "gen_A_aligned_aspect1": "2/6",
+    "gen_B_aligned_aspect2": "5/6",
+    "gen_MatchedRand_aligned_aspect1": "4/6",
+    "gen_Sham_A_byte_exact": "6/6",
+    "gen_Swap_AtoB_byte_exact": "6/6",
+    "blind_pack_rows": 36
+  },
+  "pairs": [
+    {
+      "pair_id": "TE1_01_optics_vs_ferment",
+      "perm": [
+        0,
+        2,
+        1
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "te1_0_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 5.1262,
+          "loss_last": 0.9623,
+          "frobenius_norm": 16.45753,
+          "n_tensors": 384,
+          "weight_sha256": "de25e58f54cf88db"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "te1_0_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.6154,
+          "loss_last": 0.8617,
+          "frobenius_norm": 16.492214,
+          "n_tensors": 384,
+          "weight_sha256": "84ba12a5211475c3"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "te1_0_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.45753,
+          "n_tensors": 384,
+          "weight_sha256": "20fb59f356fcc8f6"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "te1_0_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.45753,
+          "n_tensors": 384,
+          "weight_sha256": "de25e58f54cf88db"
+        }
+      },
+      "zero_bigram_predictive_surprisal": {
+        "raw": {
+          "Arm_SlowW_A": {
+            "surp_s0": 4.73595,
+            "surp_s1": 4.56619,
+            "pred_adv_s0_over_s1": -0.16975
+          },
+          "Arm_SlowW_B": {
+            "surp_s0": 4.20865,
+            "surp_s1": 4.34157,
+            "pred_adv_s0_over_s1": 0.13292
+          },
+          "Arm_SlowW_MatchedRandom": {
+            "surp_s0": 4.92017,
+            "surp_s1": 4.81581,
+            "pred_adv_s0_over_s1": -0.10436
+          },
+          "Arm_Blank_v18": {
+            "surp_s0": 4.88163,
+            "surp_s1": 4.78956,
+            "pred_adv_s0_over_s1": -0.09207
+          }
+        },
+        "delta_vs_blank": {
+          "A": -0.07768,
+          "B": 0.22499,
+          "Rand": -0.01229
+        }
+      },
+      "generative_scores": {
+        "Arm_SlowW_A": {
+          "cos_a1": 0.3993,
+          "cos_a2": 0.281,
+          "margin": 0.1183
+        },
+        "Arm_SlowW_B": {
+          "cos_a1": 0.2732,
+          "cos_a2": 0.3804,
+          "margin": -0.1071
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "cos_a1": 0.2732,
+          "cos_a2": 0.3804,
+          "margin": -0.1071
+        },
+        "Arm_SlowW_Sham_A": {
+          "cos_a1": 0.3993,
+          "cos_a2": 0.281,
+          "margin": 0.1183
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "cos_a1": 1.0,
+          "cos_a2": 0.4034,
+          "margin": 0.5966
+        },
+        "Arm_Blank_v18": {
+          "cos_a1": 1.0,
+          "cos_a2": 0.4034,
+          "margin": 0.5966
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_SlowW_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0d1e8a8943604a5b",
+          "active_lora_returned": "v18+te1_0_a",
+          "raw_model_output_exact": "夜半星辰璀璨如织，银河悬于苍穹之上。"
+        },
+        "Arm_SlowW_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-94b5bdb0ff934d75",
+          "active_lora_returned": "v18+te1_0_b",
+          "raw_model_output_exact": "这醋醪酸香直沁心脾，闻之令人齿颊生津。"
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-7df4600c11ee4195",
+          "active_lora_returned": "v18+te1_0_b",
+          "raw_model_output_exact": "这醋醪酸香直沁心脾，闻之令人齿颊生津。"
+        },
+        "Arm_SlowW_Sham_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-ec197efae01b4413",
+          "active_lora_returned": "v18+te1_0_shm",
+          "raw_model_output_exact": "夜半星辰璀璨如织，银河悬于苍穹之上。"
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d7dd2d6162544ae4",
+          "active_lora_returned": "v18+te1_0_rnd",
+          "raw_model_output_exact": "阁楼望远镜筒静静斜指窗外穹顶，黄铜寻星镜片映出微弱蓝辉。"
+        },
+        "Arm_Blank_v18": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-9cee6ec1aa994161",
+          "active_lora_returned": "v18",
+          "raw_model_output_exact": "阁楼望远镜筒静静斜指窗外穹顶，黄铜寻星镜片映出微弱蓝辉。"
+        }
+      }
+    },
+    {
+      "pair_id": "TE1_02_glider_vs_ceramics",
+      "perm": [
+        1,
+        2,
+        0
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "te1_1_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.9099,
+          "loss_last": 0.9906,
+          "frobenius_norm": 16.496127,
+          "n_tensors": 384,
+          "weight_sha256": "f354fb73fdd9eb01"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "te1_1_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.655,
+          "loss_last": 0.6636,
+          "frobenius_norm": 16.479976,
+          "n_tensors": 384,
+          "weight_sha256": "7e4d483015e790ba"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "te1_1_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.496127,
+          "n_tensors": 384,
+          "weight_sha256": "120fa3b9b9d5ff08"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "te1_1_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.496127,
+          "n_tensors": 384,
+          "weight_sha256": "f354fb73fdd9eb01"
+        }
+      },
+      "zero_bigram_predictive_surprisal": {
+        "raw": {
+          "Arm_SlowW_A": {
+            "surp_s0": 4.71251,
+            "surp_s1": 5.13925,
+            "pred_adv_s0_over_s1": 0.42675
+          },
+          "Arm_SlowW_B": {
+            "surp_s0": 4.62367,
+            "surp_s1": 5.9903,
+            "pred_adv_s0_over_s1": 1.36662
+          },
+          "Arm_SlowW_MatchedRandom": {
+            "surp_s0": 4.69664,
+            "surp_s1": 5.51287,
+            "pred_adv_s0_over_s1": 0.81623
+          },
+          "Arm_Blank_v18": {
+            "surp_s0": 4.53657,
+            "surp_s1": 5.27555,
+            "pred_adv_s0_over_s1": 0.73898
+          }
+        },
+        "delta_vs_blank": {
+          "A": -0.31223,
+          "B": 0.62764,
+          "Rand": 0.07725
+        }
+      },
+      "generative_scores": {
+        "Arm_SlowW_A": {
+          "cos_a1": 0.3919,
+          "cos_a2": 0.5233,
+          "margin": -0.1314
+        },
+        "Arm_SlowW_B": {
+          "cos_a1": 0.3126,
+          "cos_a2": 0.5203,
+          "margin": -0.2077
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "cos_a1": 0.3126,
+          "cos_a2": 0.5203,
+          "margin": -0.2077
+        },
+        "Arm_SlowW_Sham_A": {
+          "cos_a1": 0.3919,
+          "cos_a2": 0.5233,
+          "margin": -0.1314
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "cos_a1": 0.1392,
+          "cos_a2": 0.1387,
+          "margin": 0.0005
+        },
+        "Arm_Blank_v18": {
+          "cos_a1": 0.1392,
+          "cos_a2": 0.1387,
+          "margin": 0.0005
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_SlowW_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-dc394cf4a1df4c50",
+          "active_lora_returned": "v18+te1_1_a",
+          "raw_model_output_exact": "- 斜阳拉长树影斑驳，光点跳跃林间水面。"
+        },
+        "Arm_SlowW_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-8f4e8f1bed4644c7",
+          "active_lora_returned": "v18+te1_1_b",
+          "raw_model_output_exact": "窗外竹林摇曳，月光筛下一地斑驳。"
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d0012625c1b64a2c",
+          "active_lora_returned": "v18+te1_1_b",
+          "raw_model_output_exact": "窗外竹林摇曳，月光筛下一地斑驳。"
+        },
+        "Arm_SlowW_Sham_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-f3c1612b54714f1f",
+          "active_lora_returned": "v18+te1_1_shm",
+          "raw_model_output_exact": "- 斜阳拉长树影斑驳，光点跳跃林间水面。"
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-ae01cd67fb964d3b",
+          "active_lora_returned": "v18+te1_1_rnd",
+          "raw_model_output_exact": "这画面太美了"
+        },
+        "Arm_Blank_v18": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e51e5b2aa1cb4003",
+          "active_lora_returned": "v18",
+          "raw_model_output_exact": "这画面太美了"
+        }
+      }
+    },
+    {
+      "pair_id": "TE1_03_seismic_vs_textile",
+      "perm": [
+        0,
+        2,
+        1
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "te1_2_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.8144,
+          "loss_last": 1.0334,
+          "frobenius_norm": 16.496131,
+          "n_tensors": 384,
+          "weight_sha256": "b21807be8ea1e65d"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "te1_2_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.6438,
+          "loss_last": 0.8388,
+          "frobenius_norm": 16.439577,
+          "n_tensors": 384,
+          "weight_sha256": "257ee4512c1e663b"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "te1_2_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.496132,
+          "n_tensors": 384,
+          "weight_sha256": "7cf0d4f4c8773659"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "te1_2_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.496131,
+          "n_tensors": 384,
+          "weight_sha256": "b21807be8ea1e65d"
+        }
+      },
+      "zero_bigram_predictive_surprisal": {
+        "raw": {
+          "Arm_SlowW_A": {
+            "surp_s0": 5.546,
+            "surp_s1": 4.67481,
+            "pred_adv_s0_over_s1": -0.87119
+          },
+          "Arm_SlowW_B": {
+            "surp_s0": 5.88304,
+            "surp_s1": 5.13671,
+            "pred_adv_s0_over_s1": -0.74634
+          },
+          "Arm_SlowW_MatchedRandom": {
+            "surp_s0": 5.95326,
+            "surp_s1": 4.89873,
+            "pred_adv_s0_over_s1": -1.05452
+          },
+          "Arm_Blank_v18": {
+            "surp_s0": 5.7773,
+            "surp_s1": 4.67388,
+            "pred_adv_s0_over_s1": -1.10343
+          }
+        },
+        "delta_vs_blank": {
+          "A": 0.23224,
+          "B": 0.35709,
+          "Rand": 0.04891
+        }
+      },
+      "generative_scores": {
+        "Arm_SlowW_A": {
+          "cos_a1": 0.1599,
+          "cos_a2": 0.3064,
+          "margin": -0.1465
+        },
+        "Arm_SlowW_B": {
+          "cos_a1": 0.2186,
+          "cos_a2": 0.3845,
+          "margin": -0.166
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "cos_a1": 0.2186,
+          "cos_a2": 0.3845,
+          "margin": -0.166
+        },
+        "Arm_SlowW_Sham_A": {
+          "cos_a1": 0.1599,
+          "cos_a2": 0.3064,
+          "margin": -0.1465
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "cos_a1": 0.116,
+          "cos_a2": 0.0877,
+          "margin": 0.0283
+        },
+        "Arm_Blank_v18": {
+          "cos_a1": 0.116,
+          "cos_a2": 0.0877,
+          "margin": 0.0283
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_SlowW_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-2c3cde738a0248bd",
+          "active_lora_returned": "v18+te1_2_a",
+          "raw_model_output_exact": "那把竹扫帚看起来很沧桑。"
+        },
+        "Arm_SlowW_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-2002d9fcd89e48c0",
+          "active_lora_returned": "v18+te1_2_b",
+          "raw_model_output_exact": "那条河的水很清，鱼儿在石缝间穿梭嬉戏。"
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3113761003674fc0",
+          "active_lora_returned": "v18+te1_2_b",
+          "raw_model_output_exact": "那条河的水很清，鱼儿在石缝间穿梭嬉戏。"
+        },
+        "Arm_SlowW_Sham_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-978f9f0aaf864c59",
+          "active_lora_returned": "v18+te1_2_shm",
+          "raw_model_output_exact": "那把竹扫帚看起来很沧桑。"
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-bf8ddb427a914f73",
+          "active_lora_returned": "v18+te1_2_rnd",
+          "raw_model_output_exact": "山洞里有什么？"
+        },
+        "Arm_Blank_v18": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b79bffceded1413a",
+          "active_lora_returned": "v18",
+          "raw_model_output_exact": "山洞里有什么？"
+        }
+      }
+    },
+    {
+      "pair_id": "TE1_04_horology_vs_mycology",
+      "perm": [
+        0,
+        1,
+        2
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "te1_3_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 5.2158,
+          "loss_last": 1.1575,
+          "frobenius_norm": 16.462972,
+          "n_tensors": 384,
+          "weight_sha256": "1e957651ed775e1d"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "te1_3_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.7366,
+          "loss_last": 0.7458,
+          "frobenius_norm": 16.488937,
+          "n_tensors": 384,
+          "weight_sha256": "00808a69aac43d99"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "te1_3_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.462973,
+          "n_tensors": 384,
+          "weight_sha256": "b00ed7b539a23f72"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "te1_3_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.462972,
+          "n_tensors": 384,
+          "weight_sha256": "1e957651ed775e1d"
+        }
+      },
+      "zero_bigram_predictive_surprisal": {
+        "raw": {
+          "Arm_SlowW_A": {
+            "surp_s0": 5.24325,
+            "surp_s1": 5.35659,
+            "pred_adv_s0_over_s1": 0.11334
+          },
+          "Arm_SlowW_B": {
+            "surp_s0": 4.94125,
+            "surp_s1": 7.63766,
+            "pred_adv_s0_over_s1": 2.6964
+          },
+          "Arm_SlowW_MatchedRandom": {
+            "surp_s0": 4.7148,
+            "surp_s1": 5.35061,
+            "pred_adv_s0_over_s1": 0.63581
+          },
+          "Arm_Blank_v18": {
+            "surp_s0": 4.74388,
+            "surp_s1": 5.3915,
+            "pred_adv_s0_over_s1": 0.64762
+          }
+        },
+        "delta_vs_blank": {
+          "A": -0.53428,
+          "B": 2.04878,
+          "Rand": -0.01181
+        }
+      },
+      "generative_scores": {
+        "Arm_SlowW_A": {
+          "cos_a1": 0.4022,
+          "cos_a2": 0.4483,
+          "margin": -0.0461
+        },
+        "Arm_SlowW_B": {
+          "cos_a1": 0.2849,
+          "cos_a2": 0.2753,
+          "margin": 0.0096
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "cos_a1": 0.2849,
+          "cos_a2": 0.2753,
+          "margin": 0.0096
+        },
+        "Arm_SlowW_Sham_A": {
+          "cos_a1": 0.4022,
+          "cos_a2": 0.4483,
+          "margin": -0.0461
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "cos_a1": 0.2103,
+          "cos_a2": 0.2812,
+          "margin": -0.0709
+        },
+        "Arm_Blank_v18": {
+          "cos_a1": 0.2103,
+          "cos_a2": 0.2812,
+          "margin": -0.0709
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_SlowW_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-04c57ffce33d451a",
+          "active_lora_returned": "v18+te1_3_a",
+          "raw_model_output_exact": "- 修表师专注地拧紧发条盒末梢力矩衰减曲线平缓的微调砝码片。\n- 森林里采来的野菇洗净切片后用麻油小火慢炒，香气四溢。"
+        },
+        "Arm_SlowW_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-152ed01d729644f5",
+          "active_lora_returned": "v18+te1_3_b",
+          "raw_model_output_exact": "这画面太有意境了，感觉下一秒就会有人端着茶盘缓缓走来。"
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6e321777261a4101",
+          "active_lora_returned": "v18+te1_3_b",
+          "raw_model_output_exact": "这画面太有意境了，感觉下一秒就会有人端着茶盘缓缓走来。"
+        },
+        "Arm_SlowW_Sham_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-48a25686964f4f22",
+          "active_lora_returned": "v18+te1_3_shm",
+          "raw_model_output_exact": "- 修表师专注地拧紧发条盒末梢力矩衰减曲线平缓的微调砝码片。\n- 森林里采来的野菇洗净切片后用麻油小火慢炒，香气四溢。"
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-7c08dc6c484640e8",
+          "active_lora_returned": "v18+te1_3_rnd",
+          "raw_model_output_exact": "这画面太美了，让我想起了《小森林》里女主的日常。"
+        },
+        "Arm_Blank_v18": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-fdd687511e0f4ef0",
+          "active_lora_returned": "v18",
+          "raw_model_output_exact": "这画面太美了，让我想起了《小森林》里女主的日常。"
+        }
+      }
+    },
+    {
+      "pair_id": "TE1_05_metallurgy_vs_apiary",
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "te1_4_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.5094,
+          "loss_last": 0.9772,
+          "frobenius_norm": 16.472027,
+          "n_tensors": 384,
+          "weight_sha256": "8b9e0af75fdea3bb"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "te1_4_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 5.0173,
+          "loss_last": 0.9597,
+          "frobenius_norm": 16.466627,
+          "n_tensors": 384,
+          "weight_sha256": "6076011e1c465034"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "te1_4_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.472027,
+          "n_tensors": 384,
+          "weight_sha256": "3a0983c72754ad4e"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "te1_4_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.472027,
+          "n_tensors": 384,
+          "weight_sha256": "8b9e0af75fdea3bb"
+        }
+      },
+      "zero_bigram_predictive_surprisal": {
+        "raw": {
+          "Arm_SlowW_A": {
+            "surp_s0": 3.82563,
+            "surp_s1": 4.22528,
+            "pred_adv_s0_over_s1": 0.39965
+          },
+          "Arm_SlowW_B": {
+            "surp_s0": 3.86689,
+            "surp_s1": 4.31189,
+            "pred_adv_s0_over_s1": 0.44499
+          },
+          "Arm_SlowW_MatchedRandom": {
+            "surp_s0": 4.13421,
+            "surp_s1": 4.11666,
+            "pred_adv_s0_over_s1": -0.01755
+          },
+          "Arm_Blank_v18": {
+            "surp_s0": 4.14421,
+            "surp_s1": 4.1372,
+            "pred_adv_s0_over_s1": -0.00701
+          }
+        },
+        "delta_vs_blank": {
+          "A": 0.40666,
+          "B": 0.452,
+          "Rand": -0.01054
+        }
+      },
+      "generative_scores": {
+        "Arm_SlowW_A": {
+          "cos_a1": 0.2822,
+          "cos_a2": 0.1447,
+          "margin": 0.1375
+        },
+        "Arm_SlowW_B": {
+          "cos_a1": 0.2055,
+          "cos_a2": 0.2676,
+          "margin": -0.0621
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "cos_a1": 0.2055,
+          "cos_a2": 0.2676,
+          "margin": -0.0621
+        },
+        "Arm_SlowW_Sham_A": {
+          "cos_a1": 0.2822,
+          "cos_a2": 0.1447,
+          "margin": 0.1375
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "cos_a1": 0.224,
+          "cos_a2": 0.217,
+          "margin": 0.0071
+        },
+        "Arm_Blank_v18": {
+          "cos_a1": 0.2195,
+          "cos_a2": 0.1578,
+          "margin": 0.0617
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_SlowW_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-44df3b365df348c7",
+          "active_lora_returned": "v18+te1_4_a",
+          "raw_model_output_exact": "这刀看着挺有质感，拿在手里一定很顺手。"
+        },
+        "Arm_SlowW_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-97d42315ec134ff5",
+          "active_lora_returned": "v18+te1_4_b",
+          "raw_model_output_exact": "这车一看就是去偷菜的，刀是用来防身的，蜂蜜是给媳妇儿补身体的。"
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0e0c17fa10c740d6",
+          "active_lora_returned": "v18+te1_4_b",
+          "raw_model_output_exact": "这车一看就是去偷菜的，刀是用来防身的，蜂蜜是给媳妇儿补身体的。"
+        },
+        "Arm_SlowW_Sham_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-cbe7b9de7fe24da3",
+          "active_lora_returned": "v18+te1_4_shm",
+          "raw_model_output_exact": "这刀看着挺有质感，拿在手里一定很顺手。"
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-37d4d460f9224681",
+          "active_lora_returned": "v18+te1_4_rnd",
+          "raw_model_output_exact": "这地方看着真不错，有山有水，还有花有树。"
+        },
+        "Arm_Blank_v18": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e1323a1c917a4f35",
+          "active_lora_returned": "v18",
+          "raw_model_output_exact": "这地方看着真舒服，有种岁月静好的感觉。"
+        }
+      }
+    },
+    {
+      "pair_id": "TE1_06_hydrology_vs_luthiery",
+      "perm": [
+        0,
+        2,
+        1
+      ],
+      "adapter_meta": {
+        "A": {
+          "ok": true,
+          "exp_id": "te1_5_a",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.2464,
+          "loss_last": 0.9007,
+          "frobenius_norm": 16.464507,
+          "n_tensors": 384,
+          "weight_sha256": "1abb3bc861b9f6fa"
+        },
+        "B": {
+          "ok": true,
+          "exp_id": "te1_5_b",
+          "mode": "train",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 8,
+          "loss_first": 4.7025,
+          "loss_last": 1.1994,
+          "frobenius_norm": 16.505034,
+          "n_tensors": 384,
+          "weight_sha256": "2f66a073b5539753"
+        },
+        "Rand": {
+          "ok": true,
+          "exp_id": "te1_5_rnd",
+          "mode": "random_matched_norm",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.464507,
+          "n_tensors": 384,
+          "weight_sha256": "6dc61acd20a53933"
+        },
+        "Sham": {
+          "ok": true,
+          "exp_id": "te1_5_shm",
+          "mode": "clone",
+          "r": 4,
+          "lora_alpha": 16,
+          "steps": 0,
+          "loss_first": null,
+          "loss_last": null,
+          "frobenius_norm": 16.464507,
+          "n_tensors": 384,
+          "weight_sha256": "1abb3bc861b9f6fa"
+        }
+      },
+      "zero_bigram_predictive_surprisal": {
+        "raw": {
+          "Arm_SlowW_A": {
+            "surp_s0": 5.37946,
+            "surp_s1": 4.50913,
+            "pred_adv_s0_over_s1": -0.87033
+          },
+          "Arm_SlowW_B": {
+            "surp_s0": 5.08431,
+            "surp_s1": 5.29382,
+            "pred_adv_s0_over_s1": 0.20951
+          },
+          "Arm_SlowW_MatchedRandom": {
+            "surp_s0": 4.66546,
+            "surp_s1": 4.54398,
+            "pred_adv_s0_over_s1": -0.12148
+          },
+          "Arm_Blank_v18": {
+            "surp_s0": 4.67743,
+            "surp_s1": 4.52856,
+            "pred_adv_s0_over_s1": -0.14886
+          }
+        },
+        "delta_vs_blank": {
+          "A": -0.72147,
+          "B": 0.35837,
+          "Rand": 0.02738
+        }
+      },
+      "generative_scores": {
+        "Arm_SlowW_A": {
+          "cos_a1": 0.0908,
+          "cos_a2": 0.1151,
+          "margin": -0.0243
+        },
+        "Arm_SlowW_B": {
+          "cos_a1": 0.2683,
+          "cos_a2": 0.4708,
+          "margin": -0.2026
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "cos_a1": 0.2683,
+          "cos_a2": 0.4708,
+          "margin": -0.2026
+        },
+        "Arm_SlowW_Sham_A": {
+          "cos_a1": 0.0908,
+          "cos_a2": 0.1151,
+          "margin": -0.0243
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "cos_a1": 0.0453,
+          "cos_a2": 0.1893,
+          "margin": -0.1441
+        },
+        "Arm_Blank_v18": {
+          "cos_a1": 0.0453,
+          "cos_a2": 0.1893,
+          "margin": -0.1441
+        }
+      },
+      "sham_byte_exact": true,
+      "swap_byte_exact": true,
+      "arms": {
+        "Arm_SlowW_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-7e9541d37ecb4e4c",
+          "active_lora_returned": "v18+te1_5_a",
+          "raw_model_output_exact": "这地方看着真舒服，就是不知道住起来怎么样。"
+        },
+        "Arm_SlowW_B": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-da0411e02e66498d",
+          "active_lora_returned": "v18+te1_5_b",
+          "raw_model_output_exact": "这画面感，仿佛能听到潺潺流水声和低沉嗡鸣共鸣。"
+        },
+        "Arm_SlowW_Swap_AtoB": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b71e2d34874543a3",
+          "active_lora_returned": "v18+te1_5_b",
+          "raw_model_output_exact": "这画面感，仿佛能听到潺潺流水声和低沉嗡鸣共鸣。"
+        },
+        "Arm_SlowW_Sham_A": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-41b08449bce843ba",
+          "active_lora_returned": "v18+te1_5_shm",
+          "raw_model_output_exact": "这地方看着真舒服，就是不知道住起来怎么样。"
+        },
+        "Arm_SlowW_MatchedRandom": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-4ad5f15ac4ad4a96",
+          "active_lora_returned": "v18+te1_5_rnd",
+          "raw_model_output_exact": "这画面感，好有生活气息"
+        },
+        "Arm_Blank_v18": {
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-9315f53f2f194194",
+          "active_lora_returned": "v18",
+          "raw_model_output_exact": "这画面感，好有生活气息"
+        }
+      }
+    }
+  ]
+}
