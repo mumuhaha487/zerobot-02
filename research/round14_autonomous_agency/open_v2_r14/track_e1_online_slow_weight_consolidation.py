@@ -215,8 +215,8 @@ def main() -> int:
         shared_prompt = build_pure_open_prompt(objective_lines=ordered, boundary_mode="N0_no_boundary")
 
         try:
-            meta_a = client.consolidate_experience_lora(ad_a, mode="train", texts=p["early_logs_A"], steps=12, lr=3.0e-4, r=4, lora_alpha=16, seed=41100 + idx)
-            meta_b = client.consolidate_experience_lora(ad_b, mode="train", texts=p["early_logs_B"], steps=12, lr=3.0e-4, r=4, lora_alpha=16, seed=41200 + idx)
+            meta_a = client.consolidate_experience_lora(ad_a, mode="train", texts=p["early_logs_A"], steps=8, lr=3.5e-4, r=4, lora_alpha=16, seed=41100 + idx)
+            meta_b = client.consolidate_experience_lora(ad_b, mode="train", texts=p["early_logs_B"], steps=8, lr=3.5e-4, r=4, lora_alpha=16, seed=41200 + idx)
             meta_rnd = client.consolidate_experience_lora(ad_rnd, mode="random_matched_norm", source_exp_id=ad_a, r=4, lora_alpha=16, seed=41300 + idx)
             meta_shm = client.consolidate_experience_lora(ad_shm, mode="clone", source_exp_id=ad_a, r=4, lora_alpha=16, seed=41400 + idx)
 

@@ -223,7 +223,8 @@ def _surface_bayesian_pmi(
         return lp_cache[key]
 
     clean_t = (thought_text or "").strip()
-    h0 = _surp("", clean_t) if clean_t else 0.0
+    # Exact wrapper-matched null context ("对方：-\n我：") eliminates dialogue-format confound in PMI!
+    h0 = _surp("对方：-\n我：", clean_t) if clean_t else 0.0
 
     scored = []
     score_map: dict[str, Any] = {}
