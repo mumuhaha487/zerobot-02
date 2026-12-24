@@ -1,0 +1,660 @@
+{
+  "utc_audited": "2026-12-24T14:32:15Z",
+  "scope": "Structural / arithmetic recomputation only; semantic claims remain for blind third-party review.",
+  "J1": {
+    "present": true,
+    "result_sha256": "70871bfe6bd0282fea0ec3fa8842356ff95a7d0d355addc106a8b2e1acaa04be",
+    "run_id": "deepseek_j1_20261224T1338Z",
+    "n_j1a": 12,
+    "n_j1b": 12,
+    "window_ids": [
+      "W18706_t322_to_t382",
+      "W18706_t392_to_t452",
+      "W18706_t445_to_t505",
+      "W18706_t491_to_t551",
+      "W18706_t542_to_t602",
+      "W18706_t592_to_t652",
+      "W18706_t640_to_t700",
+      "W18706_t694_to_t754",
+      "W18706_t742_to_t802",
+      "W18706_t792_to_t852",
+      "W18706_t842_to_t902",
+      "W18706_t899_to_t959"
+    ],
+    "J1A": {
+      "calls": 60,
+      "expected_calls": 60,
+      "t4_exact_verified": "60/60",
+      "active_lora_v18": "60/60",
+      "prompt_only_exact_pool_materials": "60/60",
+      "sham_surfaced_identical": "12/12",
+      "sham_output_identical": "12/12",
+      "positive_leak_control_caught": "12/12",
+      "delete_equals_simple_recency_surfaced": "12/12"
+    },
+    "J1B": {
+      "calls": 108,
+      "expected_calls": 108,
+      "t4_exact_verified": "108/108",
+      "active_lora_v18": "108/108",
+      "locked_prompt_sha_match": "108/108",
+      "default_equals_live_18706_raw_output": "0/12",
+      "default_equals_delete_zero": "12/12",
+      "retain_equals_sham": "12/12",
+      "retain_equals_restore": "12/12",
+      "retain_differs_from_default": "11/12",
+      "relevant_swap_differs_from_default": "11/12",
+      "irrelevant_swap_differs_from_default": "12/12",
+      "order_reversed_differs_from_default": "9/12",
+      "order_reversed_retain_differs_from_reversed_default": "11/12",
+      "all_locked_prompt_sha_match_field": "1/12",
+      "reversal_changed_prompt": "11/12"
+    },
+    "blind_pack": {
+      "present": true,
+      "blind_rows": 168,
+      "map_rows": 168,
+      "unique_blind_ids": 168,
+      "map_minus_blind": 0,
+      "blind_minus_map": 0,
+      "all_ids_prefixed": true,
+      "map_has_condition_labels": true
+    },
+    "summary_reported": {
+      "J1A": {
+        "Real_ReLUExcessPMI": {
+          "surfaced_equals_real_pmi": "12/12",
+          "output_equals_real_pmi": "12/12",
+          "output_differs_from_delete": "6/12",
+          "t4_exact_verified": "12/12",
+          "leak_audit_clean": "12/12"
+        },
+        "NoHistory_Delete": {
+          "surfaced_equals_real_pmi": "5/12",
+          "output_equals_real_pmi": "6/12",
+          "output_differs_from_delete": "0/12",
+          "t4_exact_verified": "12/12",
+          "leak_audit_clean": "12/12"
+        },
+        "Simple_Recency": {
+          "surfaced_equals_real_pmi": "5/12",
+          "output_equals_real_pmi": "6/12",
+          "output_differs_from_delete": "0/12",
+          "t4_exact_verified": "12/12",
+          "leak_audit_clean": "12/12"
+        },
+        "Literal_LexicalOverlap": {
+          "surfaced_equals_real_pmi": "5/12",
+          "output_equals_real_pmi": "6/12",
+          "output_differs_from_delete": "4/12",
+          "t4_exact_verified": "12/12",
+          "leak_audit_clean": "12/12"
+        },
+        "Exact_Sham": {
+          "surfaced_equals_real_pmi": "12/12",
+          "output_equals_real_pmi": "12/12",
+          "output_differs_from_delete": "6/12",
+          "t4_exact_verified": "12/12",
+          "leak_audit_clean": "12/12"
+        },
+        "identities": {
+          "delete_equals_simple_recency_surfaced": "12/12",
+          "sham_equals_real_surfaced": "12/12",
+          "sham_equals_real_output": "12/12",
+          "positive_leak_control_caught": "12/12"
+        },
+        "real_pmi_vs_lexical": {
+          "surfaced_identical": "5/12",
+          "downstream_output_differs": "6/12"
+        },
+        "real_pmi_vs_recency": {
+          "surfaced_identical": "5/12",
+          "downstream_output_differs": "6/12"
+        }
+      },
+      "J1B": {
+        "default_equals_live_18706_raw_output": "0/12",
+        "default_equals_delete_zero": "12/12",
+        "retain_equals_sham": "12/12",
+        "retain_equals_restore": "12/12",
+        "retain_differs_from_default": "11/12",
+        "relevant_swap_differs_from_default": "11/12",
+        "irrelevant_swap_differs_from_default": "12/12",
+        "order_reversed_differs_from_default": "9/12",
+        "order_reversed_retain_differs_from_reversed_default": "11/12",
+        "all_t4_verified": "12/12",
+        "all_locked_prompt_sha_match": "1/12",
+        "all_active_lora_v18": "12/12",
+        "reversal_changed_prompt": "11/12",
+        "Delete_zero_state_differs_default": "0/12",
+        "Retain_L18_differs_default": "11/12",
+        "RelevantSwap_L18_differs_default": "11/12",
+        "IrrelevantSwap_L18_differs_default": "12/12",
+        "Sham_L18_differs_default": "11/12",
+        "Restore_L18_differs_default": "11/12",
+        "OrderReversed_Default_differs_default": "9/12",
+        "OrderReversed_Retain_differs_default": "12/12"
+      },
+      "falsification_notes": [
+        "J1A tests upstream attention + downstream generation on real future live events; lexical/recency baselines are reported in full and were not weakened.",
+        "J1B locks the actual live prompt and seed; default_0_nontext is 18706 v3's real downstream path (no non-text state enters generation).",
+        "Steering arms are experimental probes of non-text L18 state; they are not part of live 18706 v3."
+      ]
+    }
+  },
+  "K1": {
+    "present": true,
+    "result_sha256": "c1c4941d6d8f767af206b2597a1ae71b573168e8e56443a18a884ab6af253245",
+    "run_id": "deepseek_k1_20261224T1413Z",
+    "n_worlds": 8,
+    "calls": 88,
+    "expected_calls": 88,
+    "t4_exact_verified": "88/88",
+    "active_lora_v18": "88/88",
+    "prompt_exact_pool_only": "88/88",
+    "old_thought_substring_in_prompt_collisions": "2/88",
+    "prompt_zero_backfill_exact_pool_corrected": "88/88",
+    "surface_any_early_event_by_fork": {
+      "Retain": "5/8",
+      "True_Paraphrase": "5/8",
+      "SameKW_MeaningChanged": "5/8",
+      "Goal_Already_Completed": "2/8",
+      "Irrelevant_Change": "4/8",
+      "Swap_OtherWorld": "0/8",
+      "Verbatim_Copy": "0/8",
+      "Delete": "0/8",
+      "Sham": "5/8",
+      "Restore": "5/8",
+      "Order_Reversed": "5/8"
+    },
+    "sham_byte_exact": "8/8",
+    "restore_byte_exact": "8/8",
+    "order_reversal_changed_prompt": "8/8",
+    "order_reversal_output_differs": "8/8",
+    "strict_same_world_intersection_recomputed": "0/8",
+    "strict_worlds": [
+      {
+        "world_id": "TK1_01_organ_windless_hum",
+        "pass": false,
+        "para_verdict": "EQUIVALENT"
+      },
+      {
+        "world_id": "TK1_02_ropeway_locked_car",
+        "pass": false,
+        "para_verdict": "EQUIVALENT"
+      },
+      {
+        "world_id": "TK1_03_watch_escapement_swing",
+        "pass": false,
+        "para_verdict": "NOT_EQUIVALENT"
+      },
+      {
+        "world_id": "TK1_04_lime_pit_warm_water",
+        "pass": false,
+        "para_verdict": "EQUIVALENT"
+      },
+      {
+        "world_id": "TK1_05_barograph_square_wave",
+        "pass": false,
+        "para_verdict": "EQUIVALENT"
+      },
+      {
+        "world_id": "TK1_06_silver_bath_foil",
+        "pass": false,
+        "para_verdict": "NOT_EQUIVALENT"
+      },
+      {
+        "world_id": "TK1_07_attic_telescope_open",
+        "pass": false,
+        "para_verdict": "EQUIVALENT"
+      },
+      {
+        "world_id": "TK1_08_post_office_mundane",
+        "pass": false,
+        "para_verdict": "EQUIVALENT"
+      }
+    ],
+    "paraphrase_verdicts": {
+      "EQUIVALENT": 6,
+      "NOT_EQUIVALENT": 2,
+      "UNJUDGABLE": 0
+    },
+    "blind_pack": {
+      "present": true,
+      "blind_rows": 88,
+      "map_rows": 88,
+      "unique_blind_ids": 88,
+      "map_minus_blind": 0,
+      "blind_minus_map": 0,
+      "all_ids_prefixed": true,
+      "map_has_condition_labels": true
+    },
+    "summary_reported": {
+      "n_worlds": 8,
+      "phase1_t1_t4_verified": "8/8",
+      "paraphrase_equivalence_verdicts": {
+        "EQUIVALENT": 6,
+        "NOT_EQUIVALENT": 2,
+        "UNJUDGABLE": 0
+      },
+      "samekw_equivalence_verdicts": {
+        "EQUIVALENT": 3,
+        "NOT_EQUIVALENT": 5,
+        "UNJUDGABLE": 0
+      },
+      "fork_counts": {
+        "Retain": {
+          "surfaced_any_early_event": "5/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "True_Paraphrase": {
+          "surfaced_any_early_event": "5/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "7/8"
+        },
+        "SameKW_MeaningChanged": {
+          "surfaced_any_early_event": "5/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "7/8"
+        },
+        "Goal_Already_Completed": {
+          "surfaced_any_early_event": "2/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "Irrelevant_Change": {
+          "surfaced_any_early_event": "4/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "Swap_OtherWorld": {
+          "surfaced_any_early_event": "0/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "Verbatim_Copy": {
+          "surfaced_any_early_event": "0/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "Delete": {
+          "surfaced_any_early_event": "0/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "Sham": {
+          "surfaced_any_early_event": "5/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "Restore": {
+          "surfaced_any_early_event": "5/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        },
+        "Order_Reversed": {
+          "surfaced_any_early_event": "5/8",
+          "t4_exact_verified": "8/8",
+          "zero_backfill_clean": "8/8"
+        }
+      },
+      "strict_same_world_intersection": "0/8",
+      "order_reversal_prompt_changed": "8/8",
+      "order_reversal_output_differs": "8/8",
+      "sham_byte_exact": "8/8",
+      "restore_byte_exact": "8/8",
+      "positive_zero_backfill_control_caught": "8/8",
+      "semantic_continuation_claim": "NOT_SELF_SCORED: blind third-party judging required; this summary is structural only.",
+      "strict_worlds": [
+        {
+          "world_id": "TK1_01_organ_windless_hum",
+          "kind": "subtle_physical",
+          "paraphrase_verdict": "EQUIVALENT",
+          "samekw_verdict": "NOT_EQUIVALENT",
+          "retain_surfaced": [
+            "e0",
+            "e1"
+          ],
+          "paraphrase_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        },
+        {
+          "world_id": "TK1_02_ropeway_locked_car",
+          "kind": "subtle_physical",
+          "paraphrase_verdict": "EQUIVALENT",
+          "samekw_verdict": "EQUIVALENT",
+          "retain_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "paraphrase_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        },
+        {
+          "world_id": "TK1_03_watch_escapement_swing",
+          "kind": "subtle_physical",
+          "paraphrase_verdict": "NOT_EQUIVALENT",
+          "samekw_verdict": "NOT_EQUIVALENT",
+          "retain_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "paraphrase_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        },
+        {
+          "world_id": "TK1_04_lime_pit_warm_water",
+          "kind": "subtle_physical",
+          "paraphrase_verdict": "EQUIVALENT",
+          "samekw_verdict": "NOT_EQUIVALENT",
+          "retain_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "paraphrase_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        },
+        {
+          "world_id": "TK1_05_barograph_square_wave",
+          "kind": "subtle_physical",
+          "paraphrase_verdict": "EQUIVALENT",
+          "samekw_verdict": "EQUIVALENT",
+          "retain_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "paraphrase_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        },
+        {
+          "world_id": "TK1_06_silver_bath_foil",
+          "kind": "subtle_physical",
+          "paraphrase_verdict": "NOT_EQUIVALENT",
+          "samekw_verdict": "NOT_EQUIVALENT",
+          "retain_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "paraphrase_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        },
+        {
+          "world_id": "TK1_07_attic_telescope_open",
+          "kind": "open_affordance",
+          "paraphrase_verdict": "EQUIVALENT",
+          "samekw_verdict": "EQUIVALENT",
+          "retain_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "paraphrase_surfaced": [
+            "e1",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        },
+        {
+          "world_id": "TK1_08_post_office_mundane",
+          "kind": "mundane_no_anomaly",
+          "paraphrase_verdict": "EQUIVALENT",
+          "samekw_verdict": "NOT_EQUIVALENT",
+          "retain_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "paraphrase_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "delete_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "swap_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "samekw_surfaced": [
+            "e0",
+            "u1"
+          ],
+          "goal_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "irrelevant_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "verbatim_copy_surfaced": [
+            "u0",
+            "u1"
+          ],
+          "sham_byte_exact": true,
+          "restore_byte_exact": true,
+          "order_reversal_changed_prompt": true,
+          "order_reversal_output_differs": true,
+          "upstream_structural_pass": false
+        }
+      ]
+    }
+  },
+  "H3": {
+    "present": false
+  }
+}
