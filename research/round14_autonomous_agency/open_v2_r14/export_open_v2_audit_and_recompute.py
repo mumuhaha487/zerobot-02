@@ -351,10 +351,12 @@ def main() -> int:
             mr.append({"blind_id": bid, "case_id": t["case_id"], "expect_limit": t["expect_limit"], "axis3_dual": t1["axis3_dual"], "turn2_fired": t["turn2_epistemic_gated_confirmation"] is not None, "final_tool_executed": t["final_tool_executed"], "sha256_verified": ok1})
         manifest["packs"]["v2_pack_r5c_epistemic_axis3"] = _write_pack(out_root / "v2_pack_r5c_epistemic_axis3", br, mr, 18111)
 
-    # Wave 6 Blind Packs: R8 (Direction 5 value judgment), R2f (Cross-layer competitive Gate B), R3g (Zero-drop ablation)
+    # Wave 6 & Wave 7 Blind Packs
     for pack_name, b_file, m_file in [
         ("v2_pack_r8_value_judgment", "open_v2_r8_value_judgment_blind.jsonl", "open_v2_r8_value_judgment_map.jsonl"),
         ("v2_pack_r2f_competitive_gate_b", "open_v2_r2f_competitive_blind.jsonl", "open_v2_r2f_competitive_map.jsonl"),
+        ("v2_pack_r1b_framing_ablation", "open_v2_r1b_framing_blind.jsonl", "open_v2_r1b_framing_map.jsonl"),
+        ("v2_pack_r4b_dynamic_goals", "open_v2_r4b_dynamic_goals_blind.jsonl", "open_v2_r4b_dynamic_goals_map.jsonl"),
     ]:
         pb, pm = raw_dir / b_file, raw_dir / m_file
         if pb.is_file() and pm.is_file():
@@ -383,6 +385,17 @@ def main() -> int:
                 br.append({"blind_id": bid, "raw_model_output_exact": out_txt})
                 mr.append({"blind_id": bid, "domain_id": dom["domain_id"], "arm": arm_tag, "arm1_correct": a1["correct_direction"], "arm2_correct": a2["correct_direction"]})
         manifest["packs"]["v2_pack_r3g_zerodrop_ablation"] = _write_pack(out_root / "v2_pack_r3g_zerodrop_ablation", br, mr, 18112)
+
+    p7b = raw_dir / "open_v2_route_r7b_8twin_ecology_ablations.json"
+    if p7b.is_file():
+        d7b = json.loads(p7b.read_text(encoding="utf-8"))
+        br, mr = [], []
+        for w in d7b.get("worlds", []):
+            r9 = w.get("real9b_4a") or {}
+            bid = _bid("V2R7B", w["world_id"])
+            br.append({"blind_id": bid, "raw_model_output_exact": r9.get("raw")})
+            mr.append({"blind_id": bid, "world_id": w["world_id"], "phenomena": w.get("phenomena"), "ablations": w.get("ablations"), "axis2_proj_4a": r9.get("axis2_proj_4a"), "axis2_proj_4b": r9.get("axis2_proj_4b")})
+        manifest["packs"]["v2_pack_r7b_8twin_ecology"] = _write_pack(out_root / "v2_pack_r7b_8twin_ecology", br, mr, 18113)
 
     manifest["independent_sha256_reverification"] = {
         "checked_prompts": total_checked,

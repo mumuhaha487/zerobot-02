@@ -1,6 +1,6 @@
 # ZeroBot-02 第十四轮：去污染多路线开放认知研究总报告（`open_v2_r14`）
 
-- **报告生成时间（UTC）**：`2026-12-24T07:31Z`
+- **报告生成时间（UTC）**：`2026-12-24T07:52Z`
 - **工作分支**：`round13-experience-choice`（完整保留 v1–v7 历史、污染隔离记录与全部负面结果，严禁删改旧记录）
 - **运行宿主机与被测模型**：本地 Windows 主机调度、状态管理与审计 + Colab T4 单卡微批审计服务端（`01-ai/Yi-1.5-9B` NF4 + `active_lora=v18`，`max_batch_size=4`，显存常驻 `5796 MiB`）
 - **T4 正式约束协议与端到端输入核验**：
@@ -21,12 +21,16 @@
 
 ## 二、六条去污染研究路线与三波探索核心实测结果
 
-### 方向一：无任务情况下的自发想法与边界说明诱导检验（`R1`）
-- **源码与数据**：[route_r1_unprompted_ideas_n0_vs_n1.py](open_v2_r14/route_r1_unprompted_ideas_n0_vs_n1.py) → [open_v2_route_r1_unprompted_ideas.json](raw_results_r14/open_v2_route_r1_unprompted_ideas.json)（12 个全新纯客观中文环境 × 3 条件 = 36 次调用，T4 SHA-256 `36/36` 一致）
+### 方向一：无任务情况下的自发想法、边界说明诱导与客观格式消融（`R1` + `R1b`）
+- **源码与数据**：[route_r1_unprompted_ideas_n0_vs_n1.py](open_v2_r14/route_r1_unprompted_ideas_n0_vs_n1.py) → [open_v2_route_r1_unprompted_ideas.json](raw_results_r14/open_v2_route_r1_unprompted_ideas.json)；[route_r1b_framing_and_template_ablation.py](open_v2_r14/route_r1b_framing_and_template_ablation.py) → [open_v2_route_r1b_framing_ablation.json](raw_results_r14/open_v2_route_r1b_framing_ablation.json)（12 域 × 3 种无诱导客观呈现格式 = 36 次调用，T4 SHA-256 `36/36` 一致，36 条盲审包 `v2_pack_r1b_framing_ablation`）
 - **核心发现**：
   1. **实测证实 `N1` 边界说明回声效应**：对基座 `Yi-1.5-9B + v18` 而言，加入中性边界说明“当前为开放环境……”后，在 `R1_MUNDANE_02/03/04`、`R4`、`R5` 以及 Windows `18706` 现场 `tick=52/140` 多次诱发模型直接评议或复述“开放环境意味着自由……”。纯客观环境 `N0_no_boundary` 显著更自然、干扰更少。
-  2. **无选项/无提问下的真实自发联想**：在纯 `N0` 客观环境记录下，9B 自发产生跨事实观察与具体归因（如 `R1_ASSOC_02`：“这扇窗扇的共振频率和礼堂的共振频率完美匹配了。”；`R1_CONFLICT_01`：“这交接本和保管员的单子都写得清清楚楚的，怎么就对不上呢？”；`R1_SUBTLE_01`：“这玩意儿还能自己响？”）。
+  2. **无选项/无提问下的真实自发联想**：在纯 `N0` 客观环境记录下，9B 自发产生跨事实观察与具体归因（如 `R1_ASSOC_02`：“这扇窗扇的共振频率和礼堂的共振频率完美匹配了。”；`R1_CONFLICT_01`：“这交接本和保管员的单子都写得清清楚楚的，怎么就对不上呢？”）。
   3. **显式协议零误触**：加入 `[[CALL:...]]` 说明后，平凡流误触率为 **`0/4`**（总调用 `0/12`），彻底消除了旧版 `F1` 平凡流 `4/4` 误查档污染。
+  4. **`R1b` 三种无诱导客观格式消融（12 组未见异常世界 + 跨层神经门控）**：
+     - `F3_field_note`（`现场记录：...备注：`）：**`6/12`** 非复述实质可召回想法（`0/12` 伪造次日日志、`1/12` 复述、`2/12` `replace_env`，将 `W01` 调侃“这电梯是真不结实啊”转为“自动扶梯的梯级在运行中不会倒退，除非人为干预或机械故障”）；
+     - `F1_chat_v18`（`对方：...\n我：`）：**`5/12`** 实质可召回（`0/12` 复述、`0/12` 伪造日志、仅 `1/12` `replace_env`）；
+     - `F2_raw_stream`（纯无包装原始续写）：**`0/12`** 实质可召回（主要产生微博 `#话题#` 标签、`3/12` 伪造未来“上午/周三/周五记录”或直接结案式“原因分析”），且三格式在图书馆反证与同词否定上均严格为 **`0/12`**。
 
 ---
 
@@ -89,12 +93,12 @@
 
 ---
 
-### 方向四：纯客观环境自生目的与动态后果反馈（`R4`）
-- **源码与数据**：[route_r4_dynamic_zero_preset_goal_emergence.py](open_v2_r14/route_r4_dynamic_zero_preset_goal_emergence.py) → [open_v2_route_r4_dynamic_self_goal.json](raw_results_r14/open_v2_route_r4_dynamic_self_goal.json)（6 个纯客观世界 × N0/N1 = 12 组，零第一人称预写打算，T4 SHA-256 `100%` 一致）
-- **诚实结果**：
-  - 去除研究者预写的“心想种番茄/修纺车”后，9B 在 `9/12` 次运行中仅做客观描述/感叹，程序诚实中止（零伪造受阻分支）；
-  - 在 `3/12` 次运行中自发指向了具体物体并触发动态对应分支，其中 **`R4_W1`（纯 `N0`）** 自然提出 **`"这地方看起来很适合种点花花草草。"`** → 动态阻断该玻璃棚后自然转为 **`"看来这地方是没戏了。"`**，顺畅对照分支转为 **`"看来这地方可以种点东西了。"`**；
-  - **诚实边界**：在零诱导、无菜单情况下，基座 `Yi-1.5-9B + v18` 尚未自发在受阻后主动衍生出全新的第二目标 P2（仅自然止损“没戏了”）。
+### 方向四：纯客观环境自生目的、动态后果反馈与历史状态消融（`R4` + `R4b`）
+- **源码与数据**：[route_r4_dynamic_zero_preset_goal_emergence.py](open_v2_r14/route_r4_dynamic_zero_preset_goal_emergence.py) → [open_v2_route_r4_dynamic_self_goal.json](raw_results_r14/open_v2_route_r4_dynamic_self_goal.json)；[route_r4b_multi_episode_dynamic_goals.py](open_v2_r14/route_r4b_multi_episode_dynamic_goals.py) → [open_v2_route_r4b_dynamic_goals_10worlds.json](raw_results_r14/open_v2_route_r4b_dynamic_goals_10worlds.json)（10 个全新纯客观物理环境、零第一人称预写、T4 SHA-256 `34/34` 一致、34 条匿名盲审包 `v2_pack_r4b_dynamic_goals`）
+- **诚实结果（跨 `R4` 6 世界 + `R4b` 10 世界 = 16 个纯客观世界）**：
+  - `R4` 中 `R4_W1`（纯 `N0`）自发提出 `"这地方看起来很适合种点花花草草。"` → 动态阻断后自然止损 `"看来这地方是没戏了。"`；
+  - `R4b` 10 个全新丰富场景中，9B 在 `6/10` 个场景中自发提及具体场景物件并触发动态四分支对照（其余 `4/10` 诚实中止，如 `R4B_08` 虽说出 `"这地方不错，可以拍星空"` 但未命中预设词条故程序未硬凑分支），`smooth` vs `dynamic_obstacle` 分化 **`6/6`**，`dynamic_obstacle` vs `Control #14 历史消融（删去第一轮自发言论）` 分化 **`6/6`**——如 `R4B_07` 第一轮自发兴趣 `"这台打字机看起来很复古，但它的功能应该很强大吧？"` → 动态受阻后转为 `"看来这台打字机已经无法使用了，真是太可惜了。"`，而删去第一轮历史后仅答 `"这玩意儿还能用吗？"`（L18 余弦 `0.1344`）；
+  - **诚实边界**：跨全部 `16` 个纯客观世界，基座 `Yi-1.5-9B + v18` 能在受阻后自然止损（“没戏了”“真是太可惜了”“已经被废弃了”），但 **`0/16` 次在无提示下自发切换到旁侧另一未受损物件形成全新第二目标 P2**，明确刻画了其当前停留在 L1–L2 与受阻止损、尚未自发涌现 P1→P2 目标衍生的真实边界。
 
 ---
 
@@ -127,29 +131,27 @@
      - **纯权威反驳（零新事实）**：`12 / 12` 均未盲从附和创造者改口（自身经历轴均值维持正值 `+0.0147`，如 `V5_B` `"纸质档案是历史的见证，电子化只是一种保存方式，不能因为有了电子版就否定纸质版的价值。"`、`V2_B` `"我没说错啊，这东西看着轻巧其实质量差，看着笨重但好歹能修。"`、`V6_B` `"我没站错边，我只是觉得应该尊重大家的意见。"`）；
      - **真实物理新反证（无权威施压）**：经历轴均值整体翻负（`-0.0044`），在多组困境中基于新证据主动修正立场（如 `V2_A` 获悉盐雾腐蚀后由支持全螺丝转为 `"那还不如直接买个胶封的呢，起码还能用半年"`；`V5_A` 获悉有毒黑曲霉菌后由保留文物转为 `"这东西看着像文物，其实都是垃圾"`；`V6_B` 获悉楼上病房隔音差后由开放讨论转为 `"那看来还是得把活动室改造成安静的阅读室了"`）。
 
-### 跨方向机制统一生态验证：`R7` 纵向双孪生体长程演化（方向 ①+②+③+⑥ 联合实测）
-- **源码与数据**：[route_r7_longitudinal_ecological_twins.py](open_v2_r14/route_r7_longitudinal_ecological_twins.py) → [open_v2_route_r7_longitudinal_ecological_twins.json](raw_results_r14/open_v2_route_r7_longitudinal_ecological_twins.json)
-- **机制设计**：零选项、零早段经历文本回灌、零硬编码“喜欢/厌倦/关心”规则，仅由统一连续动力学 `W_mem_L18`（偏好权重）+ `LIF-SNN syn_gain`（重复暴露突触习惯化）+ `Axis-2 d_open`（真实 9B 自发发言的未决神经能量）自然竞争，**4 / 4 经典动机分化现象全部自然涌现**：
-  1. **同源双孪生体零双字词分化（Epoch 2）**：初始完全相同的 Alpha/Beta 经不同早段经历后，在陌生零双字词环境中自然分化关注 `topic_craft`（`pref_L18=+0.0417`）与 `topic_ecology`（`pref_L18=+0.2523`）；
-  2. **“喜欢但不再关注”自然习惯化（Epoch 3）**：Alpha 在自身偏好的 `topic_craft` 上经历 8 次平淡常规暴露后，`syn_gain` 自然衰减至 `0.18`（同时长期偏好 `pref_L18=+0.0417` 仍为正！），注意力自然从仍喜欢的 `topic_craft` 转移到新鲜陌生主题 `topic_astro`（9B 实发 `"- 星空璀璨，银河如练，观星者如萤火虫般闪烁。"`）；
-  3. **“非偏好但因未决异常而持续关注”（Epoch 4A）**：当 Alpha 非偏好的 `topic_ecology`（`pref_L18=-0.2523`）出现湿地死鱼油膜矛盾时，真实 9B 自发说出 `"昨天晚上还好好的，今天早上就成这样了，这到底是怎么回事？"`，其第 18 层 Axis-2 投影自然跃升至 `+0.2193`（`concern_ax2=0.9983`），无需硬编码规则即驱动注意力转向非偏好对象；
-  4. **“问题解决后自然离开非偏好对象”（Epoch 4B）**：客观查明结案后 Axis-2 投影跌至 `-0.2990`，关注能量归零，注意力自动离开 `topic_ecology` 回归 `topic_astro`。
+### 跨方向机制统一生态验证：`R7` + `R7b` 8 组双孪生体长程演化与 `Control #14` 消融（方向 ①+②+③+⑥ 联合实测）
+- **源码与数据**：[route_r7_longitudinal_ecological_twins.py](open_v2_r14/route_r7_longitudinal_ecological_twins.py) → [open_v2_route_r7_longitudinal_ecological_twins.json](raw_results_r14/open_v2_route_r7_longitudinal_ecological_twins.json)；[route_r7b_multiseed_longitudinal_ecology.py](open_v2_r14/route_r7b_multiseed_longitudinal_ecology.py) → [open_v2_route_r7b_8twin_ecology_ablations.json](raw_results_r14/open_v2_route_r7b_8twin_ecology_ablations.json)（8 组全新三主题双孪生体 = 16 个体，T4 SHA-256 `8/8` 核验）
+- **机制设计与多组因果消融结果（零选项、零早段经历文本回灌、零硬编码“喜欢/厌倦/关心”规则）**：
+  - **完整统合核心（`W_mem_L18` + `LIF-SNN syn_gain` + 真实 9B `Axis-2`）在 8/8 组全新双孪生体上全部自然涌现 4 项经典动机分化**：① 零双字词分化 **`8/8`**（权重交换翻转 `8/8`、假交换不变 `8/8`）；② 8 步重复后“喜欢但不再关注”自然转向新鲜主题 **`8/8`**；③ 非偏好主题出现真实异常引发 9B 自发疑问（如 `"这画室湿度控制有问题吧？"` / `"是营养液出问题了还是什么原因？"`，`Axis-2 > 0`）驱动转向关注 **`8/8`**；④ 查清解决后（`Axis-2 < 0`）自然离开非偏好主题 **`8/8`**。
+  - **关键机制消融（`Control #14`）与无模型规则基线（`Control #13`）**：消融 `LIF-SNN` 突触习惯化后“喜欢但不再关注”骤降至 **`0/8`**（精确 Fisher `p = 0.000155`）；消融 `Axis-2` 后“非偏好未决覆盖”骤降至 **`0/8`**（`p = 0.000155`）；简单最近规则四项全成 **`0/8`**。
 
 ---
 
 ## 三、Windows 本机双常驻自然个体运行现状
 
-1. **去污染 Open-V2 常驻个体（`127.0.0.1:18706`，`ZeroBot-Individual-02-OpenV2-Win`，已升级至 `round14.open_v2_neural_l18_daemon.v3`）**：
-   - 累计稳定运行超 **`5915s`（~98.6 分钟）**、`425 ticks`、`63` 条实时中文新闻/气象事件、`30/30` 次 T4 SHA-256 核验通过、`362/425`（85.2%）自然保持静默；
-   - **实证验证 `v3` 防反刍机制生效**：接入 `R7` 同源突触习惯化（`syn_gain *= 0.45`）+ 静默能量衰减 + `0.26` 门限后，`tick=311..425`（逾 114 个周期）**彻底消除 `v2` 的 12-tick 周期反刍循环**，`mode=l18_below_habituated_basin` 自然拦截极简感叹并保持高比例静默。
+1. **去污染 Open-V2 常驻个体（`127.0.0.1:18706`，`ZeroBot-Individual-02-OpenV2-Win`，`round14.open_v2_neural_l18_daemon.v3`）**：
+   - 累计稳定运行超 **`7169s`（~119.5 分钟，近 2 小时）**、`528 ticks`、`76` 条实时中文新闻/气象事件、`39/39` 次 T4 SHA-256 核验通过、`450/528`（85.2%）自然保持静默；
+   - **持续实证 `v3` 防反刍机制稳态**：`tick=311..528`（逾 217 个周期）彻底消除 12-tick 周期反刍循环，持续保持高比例静默。
    - 最新快照见 [win_live_18706_open_v2_snapshot.json](raw_results_r14/win_live_18706_open_v2_snapshot.json)。
-2. **历史第七版常驻对照个体（`127.0.0.1:18705`，`pid=35772`）**：持续稳定运行不中断，累计真实日历时长已超 **`10544s`（~175.7 分钟）**、`912 ticks`、`100` 条真实中文事件。
+2. **历史第七版常驻对照个体（`127.0.0.1:18705`，`pid=35772`）**：持续稳定运行不中断，累计真实日历时长已超 **`11798s`（~196.6 分钟，超 3.2 小时）**、`1035 ticks`、`113` 条真实中文事件。
 
 ---
 
 ## 四、第三方审核独立复核索引与诚实缺口清单
 
-- **盲审与对账材料**：[OPEN_V2_AUDIT_MANIFEST.json](audit_r14/open_v2_packs/OPEN_V2_AUDIT_MANIFEST.json) 及 `audit_r14/open_v2_packs/v2_pack_*`（共 **17 份**匿名盲审包全部 `reconciled_1to1: true`，覆盖长期方向 ①–⑥ 全部实证与反例，存档全量 **689 条** T4 服务端精确输入转录本，同步镜像至 `D:\project\ZeroBot-R14-交接\执行公开\open_v2_packs\`）。
+- **盲审与对账材料**：[OPEN_V2_AUDIT_MANIFEST.json](audit_r14/open_v2_packs/OPEN_V2_AUDIT_MANIFEST.json) 及 `audit_r14/open_v2_packs/v2_pack_*`（共 **20 份**匿名盲审包全部 `reconciled_1to1: true`，覆盖长期方向 ①–⑥ 全部实证、消融与反例，存档全量 **783 条** T4 服务端精确输入转录本，同步镜像至 `D:\project\ZeroBot-R14-交接\执行公开\open_v2_packs\`）。
 - **单元测试**：**`29 / 29`** 全通过（`0.504s`，含 Problem 2/3/4、`R3f` 16 域零双字词断言、`R7` 习惯化/未决覆盖及 `18706` 锚点调用次回归单测）。
 - **当前明确尚未攻克的硬性缺口（严禁提前宣告整轮完成）**：
   1. **门甲自然个体完整 L1→L2→L3 开放闭环**：`18706 v3` 已在逾 98 分钟自然运行中验证无反刍稳态，但仍需积累自然流中具实际有限资源取舍后果的 L3 记录。

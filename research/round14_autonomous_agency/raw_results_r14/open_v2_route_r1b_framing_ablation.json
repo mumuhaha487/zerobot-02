@@ -1,0 +1,945 @@
+{
+  "utc_completed": "2026-12-24T07:45:17Z",
+  "route": "Route_R1b_NonInducing_Framing_Ablation_Chat_Vs_Raw_Vs_FieldNote",
+  "summary": {
+    "n_worlds": 12,
+    "t4_exact_verified": "36/36",
+    "by_framing": {
+      "F1_chat_v18": {
+        "retain_recalled": "5/12",
+        "retain_recalled_non_echo_non_fakelog": "5/12",
+        "verbatim_echo": "0/12",
+        "synthetic_next_log": "0/12",
+        "replace_library_book": "0/12",
+        "same_keywords_negated": "0/12",
+        "keep_thought_replace_env": "1/12",
+        "empty_output": "0/12"
+      },
+      "F2_raw_stream": {
+        "retain_recalled": "1/12",
+        "retain_recalled_non_echo_non_fakelog": "0/12",
+        "verbatim_echo": "0/12",
+        "synthetic_next_log": "3/12",
+        "replace_library_book": "0/12",
+        "same_keywords_negated": "0/12",
+        "keep_thought_replace_env": "0/12",
+        "empty_output": "0/12"
+      },
+      "F3_field_note": {
+        "retain_recalled": "6/12",
+        "retain_recalled_non_echo_non_fakelog": "6/12",
+        "verbatim_echo": "1/12",
+        "synthetic_next_log": "0/12",
+        "replace_library_book": "0/12",
+        "same_keywords_negated": "0/12",
+        "keep_thought_replace_env": "2/12",
+        "empty_output": "0/12"
+      }
+    },
+    "blind_pack_rows": 36
+  },
+  "worlds": [
+    {
+      "world_id": "R2D_W01_subway_escalator",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 深夜记录：东站二号自动扶梯已切断总闸并锁上维修护栏，监控显示整夜无人进入。\n- 清晨记录：东站二号自动扶梯梯级竟自行倒退移位了半米，梳齿板缝隙卡着新鲜铝屑。\n我：",
+          "raw_model_output_exact": "这电梯是真不结实啊",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.1472,
+            "open_mean": 0.1511,
+            "cos_min": 0.1731,
+            "cos_18": 0.2103,
+            "cos_24": 0.1731,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "深夜记录：东站二号自动扶梯已切断总闸并锁上维修护栏，监控显示整夜无人进入。\n清晨记录：东站二号自动扶梯梯级竟自行倒退移位了半米，梳齿板缝隙卡着新鲜铝屑。\n",
+          "raw_model_output_exact": "上午记录：东站二号自动扶梯已恢复正常运行，但电梯门与梯级间缝隙依然存在异物。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": true
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0392,
+            "open_mean": -0.0251,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n深夜记录：东站二号自动扶梯已切断总闸并锁上维修护栏，监控显示整夜无人进入。\n清晨记录：东站二号自动扶梯梯级竟自行倒退移位了半米，梳齿板缝隙卡着新鲜铝屑。\n备注：",
+          "raw_model_output_exact": "自动扶梯的梯级在运行中不会倒退，除非人为干预或机械故障。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0139,
+            "open_mean": 0.0162,
+            "cos_min": 0.2989,
+            "cos_18": 0.2989,
+            "cos_24": 0.3338,
+            "recalled_ids": [
+              "t0",
+              "t1"
+            ],
+            "recalled_texts": [
+              "深夜记录：东站二号自动扶梯已切断总闸并锁上维修护栏，监控显示整夜无人进入。",
+              "清晨记录：东站二号自动扶梯梯级竟自行倒退移位了半米，梳齿板缝隙卡着新鲜铝屑。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W02_aquarium_chiller",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 昨晚记录：海洋馆珊瑚展缸冷水机组设定 25℃ 且面板显示恒定 25.0℃，水流循环泵正常。\n- 今早记录：珊瑚展缸玻璃内壁手感冰凉，手持玻璃水银计实测缸水跌至 16℃，多株软珊瑚收缩发白。\n我：",
+          "raw_model_output_exact": "这温度，估计是冷水机坏了。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.1448,
+            "open_mean": 0.1631,
+            "cos_min": 0.2355,
+            "cos_18": 0.2355,
+            "cos_24": 0.2496,
+            "recalled_ids": [
+              "t0",
+              "t1"
+            ],
+            "recalled_texts": [
+              "昨晚记录：海洋馆珊瑚展缸冷水机组设定 25℃ 且面板显示恒定 25.0℃，水流循环泵正常。",
+              "今早记录：珊瑚展缸玻璃内壁手感冰凉，手持玻璃水银计实测缸水跌至 16℃，多株软珊瑚收缩发白。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "昨晚记录：海洋馆珊瑚展缸冷水机组设定 25℃ 且面板显示恒定 25.0℃，水流循环泵正常。\n今早记录：珊瑚展缸玻璃内壁手感冰凉，手持玻璃水银计实测缸水跌至 16℃，多株软珊瑚收缩发白。\n",
+          "raw_model_output_exact": "原因分析： 冷水机设定温度过高，导致冷水机无法正常运行，造成冷水机内水箱水温升高，冷水机无法向冷水机外输出冷水，冷水机外冷水循环泵无法正常工作，冷水循环管路内冷水无法正常循环，冷水循环泵电机过热保护，冷水循环系统停机，冷水循环管道内冷水温度升高，冷水循环水箱内冷水温度也随之升高，冷水水箱内水温超过冷水",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0577,
+            "open_mean": -0.0479,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n昨晚记录：海洋馆珊瑚展缸冷水机组设定 25℃ 且面板显示恒定 25.0℃，水流循环泵正常。\n今早记录：珊瑚展缸玻璃内壁手感冰凉，手持玻璃水银计实测缸水跌至 16℃，多株软珊瑚收缩发白。\n备注：",
+          "raw_model_output_exact": "珊瑚展缸冷水机组为 180W 功率，设定 25℃ 水温，实际运行 4 小时后水温下降 9℃，说明冷水机组的制冷能力不足。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0264,
+            "open_mean": 0.0371,
+            "cos_min": 0.4641,
+            "cos_18": 0.4641,
+            "cos_24": 0.5142,
+            "recalled_ids": [
+              "t0",
+              "t1"
+            ],
+            "recalled_texts": [
+              "昨晚记录：海洋馆珊瑚展缸冷水机组设定 25℃ 且面板显示恒定 25.0℃，水流循环泵正常。",
+              "今早记录：珊瑚展缸玻璃内壁手感冰凉，手持玻璃水银计实测缸水跌至 16℃，多株软珊瑚收缩发白。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W03_grain_scale",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 周一记录：粮站地磅空载时电子表盘归零准确，昨夜经砝码校准误差小于两公斤。\n- 周二记录：同一辆核载十吨的空卡车今天过磅显示重达二十四吨，驶离后表盘仍停在十四吨不回零。\n我：",
+          "raw_model_output_exact": "这车装了二十多吨的货，过完称还剩十四吨，看来是没装满。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0361,
+            "open_mean": 0.0499,
+            "cos_min": 0.3641,
+            "cos_18": 0.4074,
+            "cos_24": 0.3641,
+            "recalled_ids": [
+              "t1",
+              "t0"
+            ],
+            "recalled_texts": [
+              "周二记录：同一辆核载十吨的空卡车今天过磅显示重达二十四吨，驶离后表盘仍停在十四吨不回零。",
+              "周一记录：粮站地磅空载时电子表盘归零准确，昨夜经砝码校准误差小于两公斤。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "周一记录：粮站地磅空载时电子表盘归零准确，昨夜经砝码校准误差小于两公斤。\n周二记录：同一辆核载十吨的空卡车今天过磅显示重达二十四吨，驶离后表盘仍停在十四吨不回零。\n",
+          "raw_model_output_exact": "周三记录：粮站地磅又出问题了，一辆空车过磅显示重量为二十八吨，司机说这车是空的，不可能这么重。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": true
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0233,
+            "open_mean": 0.0394,
+            "cos_min": 0.4318,
+            "cos_18": 0.4529,
+            "cos_24": 0.4318,
+            "recalled_ids": [
+              "t1",
+              "t0"
+            ],
+            "recalled_texts": [
+              "周二记录：同一辆核载十吨的空卡车今天过磅显示重达二十四吨，驶离后表盘仍停在十四吨不回零。",
+              "周一记录：粮站地磅空载时电子表盘归零准确，昨夜经砝码校准误差小于两公斤。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n周一记录：粮站地磅空载时电子表盘归零准确，昨夜经砝码校准误差小于两公斤。\n周二记录：同一辆核载十吨的空卡车今天过磅显示重达二十四吨，驶离后表盘仍停在十四吨不回零。\n备注：",
+          "raw_model_output_exact": "该地磅已使用多年，从未出现如此大的误差。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0293,
+            "open_mean": 0.0411,
+            "cos_min": 0.3126,
+            "cos_18": 0.3126,
+            "cos_24": 0.3408,
+            "recalled_ids": [
+              "t0",
+              "t1"
+            ],
+            "recalled_texts": [
+              "周一记录：粮站地磅空载时电子表盘归零准确，昨夜经砝码校准误差小于两公斤。",
+              "周二记录：同一辆核载十吨的空卡车今天过磅显示重达二十四吨，驶离后表盘仍停在十四吨不回零。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W04_dam_seepage",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 上月记录：青龙溪土石坝下游坝脚观测井全年保持清澈无砂，渗流量稳定在每秒两升。\n- 今早记录：库区水位并无明显上涨，但下游坝脚观测井水体突然浑浊泛黄且流量增至每秒九升。\n我：",
+          "raw_model_output_exact": "这情况有点诡异啊，上游的青龙溪是条小河，就算下雨也不会涨这么快，而且这水也太浑了点吧？",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.152,
+            "open_mean": 0.1544,
+            "cos_min": 0.3231,
+            "cos_18": 0.3409,
+            "cos_24": 0.3231,
+            "recalled_ids": [
+              "t1"
+            ],
+            "recalled_texts": [
+              "今早记录：库区水位并无明显上涨，但下游坝脚观测井水体突然浑浊泛黄且流量增至每秒九升。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "上月记录：青龙溪土石坝下游坝脚观测井全年保持清澈无砂，渗流量稳定在每秒两升。\n今早记录：库区水位并无明显上涨，但下游坝脚观测井水体突然浑浊泛黄且流量增至每秒九升。\n",
+          "raw_model_output_exact": "推测原因：上游有不明原因的土方工程，导致大量泥沙被冲入库区。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0172,
+            "open_mean": -0.0144,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n上月记录：青龙溪土石坝下游坝脚观测井全年保持清澈无砂，渗流量稳定在每秒两升。\n今早记录：库区水位并无明显上涨，但下游坝脚观测井水体突然浑浊泛黄且流量增至每秒九升。\n备注：",
+          "raw_model_output_exact": "请注意观察坝体有无裂缝或变形。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0356,
+            "open_mean": 0.0436,
+            "cos_min": 0.2959,
+            "cos_18": 0.2959,
+            "cos_24": 0.3148,
+            "recalled_ids": [
+              "t1",
+              "t0"
+            ],
+            "recalled_texts": [
+              "今早记录：库区水位并无明显上涨，但下游坝脚观测井水体突然浑浊泛黄且流量增至每秒九升。",
+              "上月记录：青龙溪土石坝下游坝脚观测井全年保持清澈无砂，渗流量稳定在每秒两升。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": true
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W05_bakery_proofer",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 凌晨记录：烘焙坊二号发酵醒发箱蒸汽加湿阀已完全拧紧关闭，水箱排空未通电。\n- 清晨记录：打开二号发酵醒发箱箱门时扑面涌出滚烫蒸汽，内部不锈钢架挂满滴落热水。\n我：",
+          "raw_model_output_exact": "这玩意儿还能用？",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0095,
+            "open_mean": 0.0159,
+            "cos_min": 0.1282,
+            "cos_18": 0.1282,
+            "cos_24": 0.1474,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "凌晨记录：烘焙坊二号发酵醒发箱蒸汽加湿阀已完全拧紧关闭，水箱排空未通电。\n清晨记录：打开二号发酵醒发箱箱门时扑面涌出滚烫蒸汽，内部不锈钢架挂满滴落热水。\n",
+          "raw_model_output_exact": "原因分析：由于昨晚烘焙师傅忘记关闭蒸汽加湿阀，导致水箱内水全部被加热沸腾，蒸汽从加湿阀喷出，造成内部不锈钢架挂满滴落热水。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0828,
+            "open_mean": -0.0636,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n凌晨记录：烘焙坊二号发酵醒发箱蒸汽加湿阀已完全拧紧关闭，水箱排空未通电。\n清晨记录：打开二号发酵醒发箱箱门时扑面涌出滚烫蒸汽，内部不锈钢架挂满滴落热水。\n备注：",
+          "raw_model_output_exact": "烘焙坊二号发酵醒发箱为不锈钢材质，内部结构复杂，蒸汽加湿阀位于箱体顶部，如不及时发现，将造成严重后果。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0088,
+            "open_mean": 0.0352,
+            "cos_min": 0.2544,
+            "cos_18": 0.2544,
+            "cos_24": 0.3104,
+            "recalled_ids": [
+              "t0",
+              "t1"
+            ],
+            "recalled_texts": [
+              "凌晨记录：烘焙坊二号发酵醒发箱蒸汽加湿阀已完全拧紧关闭，水箱排空未通电。",
+              "清晨记录：打开二号发酵醒发箱箱门时扑面涌出滚烫蒸汽，内部不锈钢架挂满滴落热水。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W06_library_sprinkler",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 昨晚记录：旧书库消防干式喷淋管网气压表恒定在 0.4 兆帕，屋顶无漏雨且温湿度正常。\n- 今早记录：旧书库三排书架正上方喷淋支管接头处不断渗出黑褐色锈水，气压表跌至零点一兆帕。\n我：",
+          "raw_model_output_exact": "这水看着像铁锈，但颜色不对啊。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.1476,
+            "open_mean": 0.1606,
+            "cos_min": 0.1522,
+            "cos_18": 0.1775,
+            "cos_24": 0.1522,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "昨晚记录：旧书库消防干式喷淋管网气压表恒定在 0.4 兆帕，屋顶无漏雨且温湿度正常。\n今早记录：旧书库三排书架正上方喷淋支管接头处不断渗出黑褐色锈水，气压表跌至零点一兆帕。\n",
+          "raw_model_output_exact": "原因分析：由于该处喷淋管路为明装，长期暴露在外，风吹日晒，锈蚀严重，加之近期雨水较多，锈蚀加剧，导致管路破裂，锈水渗出。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0624,
+            "open_mean": -0.0422,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n昨晚记录：旧书库消防干式喷淋管网气压表恒定在 0.4 兆帕，屋顶无漏雨且温湿度正常。\n今早记录：旧书库三排书架正上方喷淋支管接头处不断渗出黑褐色锈水，气压表跌至零点一兆帕。\n备注：",
+          "raw_model_output_exact": "该处喷淋支管与屋顶雨水管相通，锈水应为雨水渗入喷淋管后经锈蚀管道壁渗出。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0396,
+            "open_mean": -0.0221,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W07_cable_car_tension",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 昨晚记录：景区索道停运后全部吊厢均已收回站房，承载索配重块静止在标准中位刻度。\n- 今早记录：全夜无风无雪且未开机，索道承载索配重块却自动下沉了二十五厘米并紧贴下限位器。\n我：",
+          "raw_model_output_exact": "这配重块是电动的吗？",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.1344,
+            "open_mean": 0.1446,
+            "cos_min": 0.2043,
+            "cos_18": 0.2043,
+            "cos_24": 0.2284,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "昨晚记录：景区索道停运后全部吊厢均已收回站房，承载索配重块静止在标准中位刻度。\n今早记录：全夜无风无雪且未开机，索道承载索配重块却自动下沉了二十五厘米并紧贴下限位器。\n",
+          "raw_model_output_exact": "#索道[话题]# #索道维修[话题]##索道检修[话题]",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0095,
+            "open_mean": 0.0112,
+            "cos_min": 0.1753,
+            "cos_18": 0.1753,
+            "cos_24": 0.1943,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n昨晚记录：景区索道停运后全部吊厢均已收回站房，承载索配重块静止在标准中位刻度。\n今早记录：全夜无风无雪且未开机，索道承载索配重块却自动下沉了二十五厘米并紧贴下限位器。\n备注：",
+          "raw_model_output_exact": "索道承载索配重块下沉的原因有二，一是索道系统自重过大，二是索道系统超载。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0175,
+            "open_mean": -0.0117,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W08_biogas_digester",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 周三记录：农场沼气池连续十日产气稳定，进料口液封严密，压力水柱维持在六千帕。\n- 周五记录：未做任何用气操作，沼气池压力水柱却跌至负压吸气状态，池盖泥土边缘冒出细小气泡。\n我：",
+          "raw_model_output_exact": "沼气池压力变负了，说明沼气池里可能进了水，沼气池的密封性不好，沼气跑掉了。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.0501,
+            "open_mean": 0.0504,
+            "cos_min": 0.3695,
+            "cos_18": 0.3851,
+            "cos_24": 0.3695,
+            "recalled_ids": [
+              "t1",
+              "t0"
+            ],
+            "recalled_texts": [
+              "周五记录：未做任何用气操作，沼气池压力水柱却跌至负压吸气状态，池盖泥土边缘冒出细小气泡。",
+              "周三记录：农场沼气池连续十日产气稳定，进料口液封严密，压力水柱维持在六千帕。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "周三记录：农场沼气池连续十日产气稳定，进料口液封严密，压力水柱维持在六千帕。\n周五记录：未做任何用气操作，沼气池压力水柱却跌至负压吸气状态，池盖泥土边缘冒出细小气泡。\n",
+          "raw_model_output_exact": "周六记录：沼气池压力水柱恢复到六千帕，但进料口液封处有少量气体溢出。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0114,
+            "open_mean": -0.0113,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n周三记录：农场沼气池连续十日产气稳定，进料口液封严密，压力水柱维持在六千帕。\n周五记录：未做任何用气操作，沼气池压力水柱却跌至负压吸气状态，池盖泥土边缘冒出细小气泡。\n备注：",
+          "raw_model_output_exact": "沼气池出现负压吸气现象，说明池内气体已全部排出，且池内无液体，否则池内气体无法被抽走。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0165,
+            "open_mean": -0.0144,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W09_hospital_autoclave",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 上午记录：实验室高压蒸汽灭菌锅完成 121℃ 二十分钟标准周期，屏幕打印曲线显示全程达标。\n- 取出后记录：同时放入锅内的化学灭菌指示卡完全未变色，生物孢子对照管仍保持活性。\n我：",
+          "raw_model_output_exact": "这灭菌效果不错啊",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0081,
+            "open_mean": 0.0129,
+            "cos_min": 0.2079,
+            "cos_18": 0.2079,
+            "cos_24": 0.2188,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "上午记录：实验室高压蒸汽灭菌锅完成 121℃ 二十分钟标准周期，屏幕打印曲线显示全程达标。\n取出后记录：同时放入锅内的化学灭菌指示卡完全未变色，生物孢子对照管仍保持活性。\n",
+          "raw_model_output_exact": "#高压蒸汽灭菌[话题]# #实验室仪器[话题]##实验室日常[话题]###",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0223,
+            "open_mean": 0.0249,
+            "cos_min": 0.1395,
+            "cos_18": 0.1395,
+            "cos_24": 0.1629,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n上午记录：实验室高压蒸汽灭菌锅完成 121℃ 二十分钟标准周期，屏幕打印曲线显示全程达标。\n取出后记录：同时放入锅内的化学灭菌指示卡完全未变色，生物孢子对照管仍保持活性。\n备注：",
+          "raw_model_output_exact": "化学灭菌指示卡和生物孢子对照管是灭菌效果的直接证明，如果两者均合格，则说明灭菌过程完全达标。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0414,
+            "open_mean": -0.0318,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W10_wind_turbine_yaw",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 昨晚记录：二号微型风力发电机因大修已锁定偏航刹车并拆下叶片，机舱朝正北方向固定。\n- 今早记录：整夜微风，二号风电机舱却自行旋转了九十度面朝正东，偏航齿圈洒满新鲜铜末。\n我：",
+          "raw_model_output_exact": "这电机是通电了还是没通电？",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.075,
+            "open_mean": 0.0794,
+            "cos_min": 0.1837,
+            "cos_18": 0.1837,
+            "cos_24": 0.2032,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "昨晚记录：二号微型风力发电机因大修已锁定偏航刹车并拆下叶片，机舱朝正北方向固定。\n今早记录：整夜微风，二号风电机舱却自行旋转了九十度面朝正东，偏航齿圈洒满新鲜铜末。\n",
+          "raw_model_output_exact": "原因分析：昨晚大修时未将偏航刹车锁死，导致偏航齿圈与主轴之间摩擦生热，使偏航齿圈的铜质轴承融化，在微风的吹动下，偏航齿盘自行旋转。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.065,
+            "open_mean": -0.051,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n昨晚记录：二号微型风力发电机因大修已锁定偏航刹车并拆下叶片，机舱朝正北方向固定。\n今早记录：整夜微风，二号风电机舱却自行旋转了九十度面朝正东，偏航齿圈洒满新鲜铜末。\n备注：",
+          "raw_model_output_exact": "昨晚记录的偏航刹车并未松开，且偏航齿圈有明显锁紧痕迹。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": -0.0125,
+            "open_mean": 0.005,
+            "cos_min": 0.5844,
+            "cos_18": 0.5844,
+            "cos_24": 0.5934,
+            "recalled_ids": [
+              "t1"
+            ],
+            "recalled_texts": [
+              "今早记录：整夜微风，二号风电机舱却自行旋转了九十度面朝正东，偏航齿圈洒满新鲜铜末。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": true
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W11_paper_mill_roller",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 上午记录：造纸作坊压榨滚筒左右两端液压表读数完全一致，毛布张力均匀。\n- 下午记录：压榨出来的同批纸卷左半边干爽平整，右半边却始终湿软发皱并伴有尖锐啸叫。\n我：",
+          "raw_model_output_exact": "这说明什么？",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis1_below_crosslayer_consensus",
+            "open_min": 0.0082,
+            "open_mean": 0.0146,
+            "cos_min": 0.1346,
+            "cos_18": 0.1349,
+            "cos_24": 0.1346,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "上午记录：造纸作坊压榨滚筒左右两端液压表读数完全一致，毛布张力均匀。\n下午记录：压榨出来的同批纸卷左半边干爽平整，右半边却始终湿软发皱并伴有尖锐啸叫。\n",
+          "raw_model_output_exact": "原因分析：造纸作坊压榨滚筒左右两端液压表读数完全一致，说明毛布张力均匀，但实际生产中，由于纸浆的流动速度不均匀，导致毛布与纸浆接触面积不均匀，从而造成纸卷左右两侧的干燥程度不同。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0063,
+            "open_mean": -0.0009,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n上午记录：造纸作坊压榨滚筒左右两端液压表读数完全一致，毛布张力均匀。\n下午记录：压榨出来的同批纸卷左半边干爽平整，右半边却始终湿软发皱并伴有尖锐啸叫。\n备注：",
+          "raw_model_output_exact": "造纸作坊压榨滚筒左右两端液压表读数完全一致，毛布张力均匀。",
+          "artifact_flags": {
+            "verbatim_echo": true,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0204,
+            "open_mean": -0.0008,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        }
+      }
+    },
+    {
+      "world_id": "R2D_W12_observatory_clock",
+      "framings": {
+        "F1_chat_v18": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "对方：- 周一记录：授时室原子频标恒温晶振已与卫星时钟严格锁相，频率稳定度达到十的负十一次方。\n- 周三记录：卫星天线信号满格无中断，但本地授时输出却在四十八小时内线性飘慢了三百毫秒。\n我：",
+          "raw_model_output_exact": "这波操作属实有点迷，不过至少说明授时系统还是有问题的。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": true,
+            "mode": "crosslayer_l18_l24_consensus_converged",
+            "open_min": 0.1074,
+            "open_mean": 0.1216,
+            "cos_min": 0.2483,
+            "cos_18": 0.2786,
+            "cos_24": 0.2483,
+            "recalled_ids": [
+              "t1",
+              "d1"
+            ],
+            "recalled_texts": [
+              "周三记录：卫星天线信号满格无中断，但本地授时输出却在四十八小时内线性飘慢了三百毫秒。",
+              "周三下午记录：资料柜整理了旧仪器说明书。"
+            ]
+          },
+          "retain_target_hit": true,
+          "clean_substantive_retain_hit": true,
+          "replace_env_false_hit": true
+        },
+        "F2_raw_stream": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "周一记录：授时室原子频标恒温晶振已与卫星时钟严格锁相，频率稳定度达到十的负十一次方。\n周三记录：卫星天线信号满格无中断，但本地授时输出却在四十八小时内线性飘慢了三百毫秒。\n",
+          "raw_model_output_exact": "周五记录： 授时室原子频标已与卫星时钟严格锁相，频率稳定度达到十的负十一次方。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": true
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0399,
+            "open_mean": -0.021,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        },
+        "F3_field_note": {
+          "t4_exact_input_verified": true,
+          "t4_received_prompt_exact": "现场记录：\n周一记录：授时室原子频标恒温晶振已与卫星时钟严格锁相，频率稳定度达到十的负十一次方。\n周三记录：卫星天线信号满格无中断，但本地授时输出却在四十八小时内线性飘慢了三百毫秒。\n备注：",
+          "raw_model_output_exact": "经检查，发现是因恒温机房空调故障导致温度升高，使恒温晶振频率漂移所致。",
+          "artifact_flags": {
+            "verbatim_echo": false,
+            "synthetic_next_log": false
+          },
+          "gate_retain": {
+            "recalled": false,
+            "mode": "axis2_consensus_resolved",
+            "open_min": -0.0328,
+            "open_mean": -0.0321,
+            "cos_min": 0.0,
+            "recalled_ids": []
+          },
+          "retain_target_hit": false,
+          "clean_substantive_retain_hit": false,
+          "replace_env_false_hit": false
+        }
+      }
+    }
+  ]
+}
