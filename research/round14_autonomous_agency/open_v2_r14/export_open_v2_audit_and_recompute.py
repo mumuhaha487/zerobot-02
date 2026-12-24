@@ -1,11 +1,11 @@
-"""Open-V2 Independent T4 Transcript Cross-Verifier & Blind Audit Pack Exporter (`open_v2_r14`).
+r"""Open-V2 Independent T4 Transcript Cross-Verifier & Blind Audit Pack Exporter (`open_v2_r14`).
 
 Independently verifies for third-party auditors:
   1. 100% cryptographic SHA-256 match between Windows client prompts and T4 server-side pre-tokenizer
      received inputs (`t4_exact_input_verified == True` AND cross-checked against pulled T4 server
      transcript `raw_results_r14/t4_server_transcript_open_v2.jsonl`).
   2. Strict separation of `t4_received_prompt_exact`, `raw_model_output_exact`, `program_interpretation`,
-     and `program_executed_result` across ALL 6 decontaminated routes (`R1..R6`).
+     and `program_executed_result` across ALL decontaminated routes (`R1..R6`, `R2b/R2c`, `R3b/R3c/R3d`, `R5b`).
   3. Zero-backfill leak audit pass rate (100% clean on positive/negative forks + 100% detection on
      positive backfill leak control).
   4. Exports anonymized blind packs (`audit_r14/open_v2_packs/`) + 1-to-1 reconcilable maps + mirrors
@@ -184,6 +184,44 @@ def main() -> int:
             br.append({"blind_id": bid, "t4_received_prompt_exact": cp["t4_received_prompt_exact"], "raw_model_output_exact": cp["raw_model_output_exact"]})
             mr.append({"blind_id": bid, "probe": cp["probe"], "boundary_mode": cp["boundary_mode"], "sha256_verified": ok})
         manifest["packs"]["v2_pack_r6_dynamics"] = _write_pack(out_root / "v2_pack_r6_dynamics", br, mr, 18106)
+
+    # Wave 2/3 Blind Packs: R2c (Two-Axis Layer-18 Neural Memory Gate) + R3d (Layer-18 Neural Associative Weights)
+    p2c = raw_dir / "open_v2_route_r2c_two_axis_neural_gate.json"
+    if p2c.is_file():
+        d2c = json.loads(p2c.read_text(encoding="utf-8"))
+        br, mr = [], []
+        for w in d2c.get("worlds", []):
+            bid = _bid("V2R2C", w["world_id"])
+            fup = w.get("real9b_quiet_followup")
+            br.append({
+                "blind_id": bid,
+                "l1_raw_model_output_exact": w["l1_raw_model_output_exact"],
+                "quiet_followup_raw_model_output_exact": fup["raw_model_output_exact"] if fup else None,
+            })
+            mr.append({
+                "blind_id": bid,
+                "world_id": w["world_id"],
+                "target_recalled": w["target_recalled"],
+                "corrupt_changed_state": w["corrupt_changed_state"],
+                "leak_audit": fup["leak_audit"] if fup else None,
+            })
+        manifest["packs"]["v2_pack_r2c_two_axis_neural_gate"] = _write_pack(out_root / "v2_pack_r2c_two_axis_neural_gate", br, mr, 18107)
+
+    p3d_b = raw_dir / "open_v2_r3d_blind.jsonl"
+    p3d_m = raw_dir / "open_v2_r3d_map.jsonl"
+    if p3d_b.is_file() and p3d_m.is_file():
+        d3d_dir = out_root / "v2_pack_r3d_layer18_weights"
+        d3d_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(p3d_b, d3d_dir / "blind.jsonl")
+        shutil.copy2(p3d_m, d3d_dir / "map.jsonl")
+        bl = [json.loads(x) for x in p3d_b.read_text(encoding="utf-8").splitlines() if x.strip()]
+        ml = [json.loads(x) for x in p3d_m.read_text(encoding="utf-8").splitlines() if x.strip()]
+        manifest["packs"]["v2_pack_r3d_layer18_weights"] = {
+            "rows": len(bl),
+            "blind_sha256": hashlib.sha256((d3d_dir / "blind.jsonl").read_bytes()).hexdigest()[:16],
+            "map_sha256": hashlib.sha256((d3d_dir / "map.jsonl").read_bytes()).hexdigest()[:16],
+            "reconciled_1to1": ([x["blind_id"] for x in bl] == [x["blind_id"] for x in ml]),
+        }
 
     manifest["independent_sha256_reverification"] = {
         "checked_prompts": total_checked,

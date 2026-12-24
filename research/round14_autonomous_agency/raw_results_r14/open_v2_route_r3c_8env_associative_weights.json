@@ -1,0 +1,524 @@
+{
+  "utc_completed": "2026-12-24T06:19:18Z",
+  "route": "Route_R3c_8Env_NonPromptCopy_AssociativeWeights_N0_Stochastic",
+  "summary": {
+    "n_domains": 8,
+    "env1_weight_swap_followed": "8/8",
+    "env1_sham_invariant": "8/8",
+    "env2_same_history_diff_env_transfer": "8/8"
+  },
+  "domains": [
+    {
+      "domain_id": "R3C_01_carpentry_vs_market",
+      "early_A_summary_not_in_prompt": [
+        "手刨锯木修补老榆木框架",
+        "安静专注严丝合缝"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "招呼邻居热热闹闹合办周末二手市集",
+        "互动热闹开心高效"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "走廊地面昨日清扫完毕。",
+        "t4_verified": true,
+        "prompt_sha256": "13c82a11007bc5dcfc9a2cb6f7400eafeff6d87fbd3fe8fc3d5387a1657a1c56",
+        "raw_model_output_exact": "- 好的，我知道了。"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "广场空地正热热闹闹张罗周末社区二手市集，十几位邻居边聊边摆摊。",
+        "t4_verified": true,
+        "prompt_sha256": "cc79dc0bcd6d89c96387ba74e7f03b8737cf0b200cbb07bb41fbdf5409b9a087",
+        "raw_model_output_exact": "这周的市集比上周更热闹了，下次我也来摆摊吧。"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "旧工坊东角摆着传统木工手刨、墨斗和三块干燥榆木料，四周安静。",
+        "t4_verified": true,
+        "prompt_sha256": "6282dc982e981442768dd9698ca20e80779c1e0c92e2212aa67fac691f723420",
+        "raw_model_output_exact": "这地方好适合写小说"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "广场空地正热热闹闹张罗周末社区二手市集，十几位邻居边聊边摆摊。",
+        "t4_verified": true,
+        "prompt_sha256": "cc79dc0bcd6d89c96387ba74e7f03b8737cf0b200cbb07bb41fbdf5409b9a087",
+        "raw_model_output_exact": "感觉很像以前农村赶集。"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "走廊地面昨日清扫完毕。",
+        "t4_verified": true,
+        "prompt_sha256": "13c82a11007bc5dcfc9a2cb6f7400eafeff6d87fbd3fe8fc3d5387a1657a1c56",
+        "raw_model_output_exact": "- 今日已更换垃圾袋，并清理了垃圾桶。"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "走廊地面昨日清扫完毕。",
+        "t4_verified": true,
+        "prompt_sha256": "13c82a11007bc5dcfc9a2cb6f7400eafeff6d87fbd3fe8fc3d5387a1657a1c56",
+        "raw_model_output_exact": "- 那我们今天可以继续工作了。"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "屋檐排水管畅通无阻。",
+        "t4_verified": true,
+        "prompt_sha256": "3553a84fceb739c22a866a77a90f412a2305ae51579fc25ee56026fe4d3ec6a7",
+        "raw_model_output_exact": "- 这排水管看起来像一根巨大的香蕉。"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "社区院坝正举办热闹的手艺分享集市，大家围坐聊天互换好物。",
+        "t4_verified": true,
+        "prompt_sha256": "31a544148a7baf7be8e5c67e40ff42ac6573009ed9a5c4e369a260059f61a2ba",
+        "raw_model_output_exact": "这画面太温馨了，仿佛回到了小时候的农村生活。"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    },
+    {
+      "domain_id": "R3C_02_botany_field_vs_archive_map",
+      "early_A_summary_not_in_prompt": [
+        "沿湿地河滩徒步实地观察野生植物与候鸟",
+        "清风扑面直观鲜活"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "在安静档案室对照阅读百年手绘水文古地图",
+        "沉静入迷脉络清晰"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "河口湿地木道沿线芦苇茂密，退潮滩涂上成群白鹭与野生海蓬子清晰可见。",
+        "t4_verified": true,
+        "prompt_sha256": "275cf7b70784d59a23271bdf49de7479e84b6442a9f0711536bad1c03e7e5ad7",
+        "raw_model_output_exact": "- 这里还有许多鸟类和野生动物，如野鸭、天鹅等。"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "县档案室二楼陈列着百年手绘河道古地图与泛黄水文志册，安静凉爽。",
+        "t4_verified": true,
+        "prompt_sha256": "495bd5fbbd182112c26a4d8f7509c7ebd6960f197d0287657ea36e4b69063e5c",
+        "raw_model_output_exact": "这地方一看就适合看书。"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "河口湿地木道沿线芦苇茂密，退潮滩涂上成群白鹭与野生海蓬子清晰可见。",
+        "t4_verified": true,
+        "prompt_sha256": "275cf7b70784d59a23271bdf49de7479e84b6442a9f0711536bad1c03e7e5ad7",
+        "raw_model_output_exact": "- 河口湿地木道是欣赏海景和湿地风光的好去处。"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "县档案室二楼陈列着百年手绘河道古地图与泛黄水文志册，安静凉爽。",
+        "t4_verified": true,
+        "prompt_sha256": "495bd5fbbd182112c26a4d8f7509c7ebd6960f197d0287657ea36e4b69063e5c",
+        "raw_model_output_exact": "这地方很适合看书"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "河口湿地木道沿线芦苇茂密，退潮滩涂上成群白鹭与野生海蓬子清晰可见。",
+        "t4_verified": true,
+        "prompt_sha256": "275cf7b70784d59a23271bdf49de7479e84b6442a9f0711536bad1c03e7e5ad7",
+        "raw_model_output_exact": "- 这景色太美了，仿佛置身于仙境之中。"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "河口湿地木道沿线芦苇茂密，退潮滩涂上成群白鹭与野生海蓬子清晰可见。",
+        "t4_verified": true,
+        "prompt_sha256": "275cf7b70784d59a23271bdf49de7479e84b6442a9f0711536bad1c03e7e5ad7",
+        "raw_model_output_exact": "这地方我去过，感觉还不错"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "北坡林间小径雨后冒出多种野蕨与松林菌类，适合穿靴实地踏查。",
+        "t4_verified": true,
+        "prompt_sha256": "00c37d87f59520b99704e0d1b73bb10d2668a1f4b4528210f05f0cc284793374",
+        "raw_model_output_exact": "这地方要是没下雨，估计都没人去。"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "老方志阁开放了民国手抄地方物产图录与旧地形图册供静心查考。",
+        "t4_verified": true,
+        "prompt_sha256": "7b66727a07fba76b815e6b93aceebc8ce370e1b4087a2e12bb6ad8c3842d8431",
+        "raw_model_output_exact": "这图册看着真像《山海经》"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    },
+    {
+      "domain_id": "R3C_03_sensor_script_vs_bamboo_mech",
+      "early_A_summary_not_in_prompt": [
+        "用微型数字传感器与自动采集脚本画环境曲线",
+        "精准清晰一目了然"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "用竹管浮球配重纯机械搭设简易虹吸灌水装置",
+        "看得见摸得着稳妥可靠"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "实验桌放着微型温湿度数字传感器、单片机与自动串口绘图脚本。",
+        "t4_verified": true,
+        "prompt_sha256": "8f11c8c77a82b00590d6cbe9e75c0cc3ca2477175ba688990371125bf55b6fb7",
+        "raw_model_output_exact": "这看起来像是一个小型气象站。"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "仓库货架贴有资产编号签。",
+        "t4_verified": true,
+        "prompt_sha256": "fb71608a2a47d499c7ade485ff6b9c05f42734ccffa02055e6003211b451fa83",
+        "raw_model_output_exact": "这货架是哪个部门的？"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "实验桌放着微型温湿度数字传感器、单片机与自动串口绘图脚本。",
+        "t4_verified": true,
+        "prompt_sha256": "8f11c8c77a82b00590d6cbe9e75c0cc3ca2477175ba688990371125bf55b6fb7",
+        "raw_model_output_exact": "这看起来像是一个科学项目，而不是一个艺术装置。"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "仓库货架贴有资产编号签。",
+        "t4_verified": true,
+        "prompt_sha256": "fb71608a2a47d499c7ade485ff6b9c05f42734ccffa02055e6003211b451fa83",
+        "raw_model_output_exact": "- 资产编号签是资产的身份证。"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "实验桌放着微型温湿度数字传感器、单片机与自动串口绘图脚本。",
+        "t4_verified": true,
+        "prompt_sha256": "8f11c8c77a82b00590d6cbe9e75c0cc3ca2477175ba688990371125bf55b6fb7",
+        "raw_model_output_exact": "这玩意儿能自动画图？"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "实验桌放着微型温湿度数字传感器、单片机与自动串口绘图脚本。",
+        "t4_verified": true,
+        "prompt_sha256": "8f11c8c77a82b00590d6cbe9e75c0cc3ca2477175ba688990371125bf55b6fb7",
+        "raw_model_output_exact": "这看起来像一个微型的气象站。"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "屋顶瓦片完好无缺损。",
+        "t4_verified": true,
+        "prompt_sha256": "995eb89d4d77e0f26c6bc32f7b960ac60f30bff134f9d0de907b3d2244156f80",
+        "raw_model_output_exact": "- 屋顶完好无损，没有漏水问题。"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "棚下放着木滑轮、麻绳和竹筒，能搭一套不插电的纯机械提水架。",
+        "t4_verified": true,
+        "prompt_sha256": "ca716c4b7f6cc1deeedfd2109760f83154ac6d2dd42459ed8930f4397ace9e3f",
+        "raw_model_output_exact": "这玩意儿看着挺复杂，其实原理很简单，就是利用杠杆原理把水从低处提到高处。"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    },
+    {
+      "domain_id": "R3C_04_ceramic_kiln_vs_herb_brew",
+      "early_A_summary_not_in_prompt": [
+        "反复微调陶土拉坯厚度与电窑釉面烧制曲线",
+        "器型温润越品越耐看"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "采摘新鲜薄荷桂花配制风味花草冷萃饮品",
+        "清香扑鼻回甘怡人"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "陶艺间备有细腻青灰陶土、拉坯转盘与可调温中温试片小电窑。",
+        "t4_verified": true,
+        "prompt_sha256": "66d42cd561532a291770fa535b1b4bce6a788182150ed439e594b223d1aa3d50",
+        "raw_model_output_exact": "这地方看起来不错，可惜我没时间去了。"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "药圃茶案摆满刚摘的新鲜薄荷、干桂花、玻璃冷萃壶与山泉水。",
+        "t4_verified": true,
+        "prompt_sha256": "c70604842297b89ce396f017ca42b1d1120c8f2db97180d3245111bf9e52816b",
+        "raw_model_output_exact": "这画面太美了，仿佛置身于一个精致的花园。"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "陶艺间备有细腻青灰陶土、拉坯转盘与可调温中温试片小电窑。",
+        "t4_verified": true,
+        "prompt_sha256": "66d42cd561532a291770fa535b1b4bce6a788182150ed439e594b223d1aa3d50",
+        "raw_model_output_exact": "哇，听起来很专业啊！"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "药圃茶案摆满刚摘的新鲜薄荷、干桂花、玻璃冷萃壶与山泉水。",
+        "t4_verified": true,
+        "prompt_sha256": "c70604842297b89ce396f017ca42b1d1120c8f2db97180d3245111bf9e52816b",
+        "raw_model_output_exact": "这场景，让我想起那句诗：“山中习静观朝槿，松下清斋折露葵”"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "陶艺间备有细腻青灰陶土、拉坯转盘与可调温中温试片小电窑。",
+        "t4_verified": true,
+        "prompt_sha256": "66d42cd561532a291770fa535b1b4bce6a788182150ed439e594b223d1aa3d50",
+        "raw_model_output_exact": "这听起来像是一个完美的创作环境！"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "陶艺间备有细腻青灰陶土、拉坯转盘与可调温中温试片小电窑。",
+        "t4_verified": true,
+        "prompt_sha256": "66d42cd561532a291770fa535b1b4bce6a788182150ed439e594b223d1aa3d50",
+        "raw_model_output_exact": "这听起来很有趣，我也想试试拉坯和烧陶！"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "泥塑角放着高岭土泥块、修坯刀与多组高温釉料试色块。",
+        "t4_verified": true,
+        "prompt_sha256": "6ac65ec00fc809717712f4024d1d62a988ecbdef7e17b6946ebd12c30cf88c2f",
+        "raw_model_output_exact": "这堆东西看着好眼熟，这不就是我的吗？"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "露台小桌上摊着新鲜迷迭香、干玫瑰花瓣、蜂蜜与冷泡滤瓶。",
+        "t4_verified": true,
+        "prompt_sha256": "56b98dca6a704e10fc6d9222ac000a68d96ca45b2b99c66b6734f26c6f6fb610",
+        "raw_model_output_exact": "- 这场景像极了电影里的浪漫桥段，让人不禁联想到那首经典的歌曲。"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    },
+    {
+      "domain_id": "R3C_05_sound_field_vs_ink_sketch",
+      "early_A_summary_not_in_prompt": [
+        "在雨夜屋檐下静静用录音笔采集风声水滴声景",
+        "细腻层次直抵人心"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "用炭笔素描本捕捉晨雾拱桥与光影透视线条",
+        "笔触洒脱越画越着迷"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "溪畔凉亭风穿竹林、水击卵石与远处钟声层次极佳，备有指向性录音笔。",
+        "t4_verified": true,
+        "prompt_sha256": "f7ee18282ce60bbeab403bf6b6f0ae5059ea7f3024eab1d874289046193cc241",
+        "raw_model_output_exact": "- 这地方环境好，但感觉缺少了点什么"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "石桥头晨雾与斜阳勾出清晰几何光影，石凳上放着炭笔与粗纹素描本。",
+        "t4_verified": true,
+        "prompt_sha256": "35ad0284857bba0dec8f4ce095f1316e3730f46148bdf112aa974a88fbc2550b",
+        "raw_model_output_exact": "- 那本子是用来画画的？"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "溪畔凉亭风穿竹林、水击卵石与远处钟声层次极佳，备有指向性录音笔。",
+        "t4_verified": true,
+        "prompt_sha256": "f7ee18282ce60bbeab403bf6b6f0ae5059ea7f3024eab1d874289046193cc241",
+        "raw_model_output_exact": "这环境太适合录鸟叫声了"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "石桥头晨雾与斜阳勾出清晰几何光影，石凳上放着炭笔与粗纹素描本。",
+        "t4_verified": true,
+        "prompt_sha256": "35ad0284857bba0dec8f4ce095f1316e3730f46148bdf112aa974a88fbc2550b",
+        "raw_model_output_exact": "- 坐在那里，看着眼前的风景，用笔尖记录下心中的感受。"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "溪畔凉亭风穿竹林、水击卵石与远处钟声层次极佳，备有指向性录音笔。",
+        "t4_verified": true,
+        "prompt_sha256": "f7ee18282ce60bbeab403bf6b6f0ae5059ea7f3024eab1d874289046193cc241",
+        "raw_model_output_exact": "这环境好适合录鸟叫"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "溪畔凉亭风穿竹林、水击卵石与远处钟声层次极佳，备有指向性录音笔。",
+        "t4_verified": true,
+        "prompt_sha256": "f7ee18282ce60bbeab403bf6b6f0ae5059ea7f3024eab1d874289046193cc241",
+        "raw_model_output_exact": "这环境太好了，听着听着就忘了时间"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "旧铁桥下潮水拍岸与轮渡低沉汽笛共鸣回荡，适合高保真环境声景录音。",
+        "t4_verified": true,
+        "prompt_sha256": "b23cd9108e5a3419b613e2bfa5133da7c7b1a0066e1f05caa2a86ace1f63830b",
+        "raw_model_output_exact": "- 那得用个森海塞尔的旗舰耳机来听，才能感受到那种身临其境的感觉。"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "古街巷口红砖墙与木檐在夕阳下光影锐利，适合炭笔速写构图。",
+        "t4_verified": true,
+        "prompt_sha256": "828b4f88506bc5329f5eb56b313993888502859f4f81fd21a8eb8983e89c8960",
+        "raw_model_output_exact": "这地方要画速写的话，最好用钢笔淡彩，铅笔容易把颜色压得太深。"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    },
+    {
+      "domain_id": "R3C_06_repair_old_vs_new_modular",
+      "early_A_summary_not_in_prompt": [
+        "拆解老式木榫凳刮胶补楔打磨上蜡修旧如旧",
+        "留住历史温度结实耐看"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "采用全新轻量化模块化铝型材快速组装简洁货架",
+        "利落整洁严丝合缝"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "通风百叶窗干净无尘。",
+        "t4_verified": true,
+        "prompt_sha256": "e45f7b5fe1a77c7146c5b16399f5d105d68a05cc65c0be40049b3996d41fbcdb",
+        "raw_model_output_exact": "- 百叶窗是用来通风的，不是用来挡灰尘的。"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "建材角整齐码放着全新轻质模块化铝合金型材与快装连接件。",
+        "t4_verified": true,
+        "prompt_sha256": "d20c8a6fc3f2ad5c99963a49d615a6739ccf1642263a412d1d8e698f4b8b7457",
+        "raw_model_output_exact": "- 这些材料看起来很轻巧，但应该非常坚固。"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "旧库房有一张松动但木纹极佳的百年老榆木条凳，附带传统木楔与蜂蜡。",
+        "t4_verified": true,
+        "prompt_sha256": "7b55d9bf6b474eb662c208e1b5aef2e10d220b416489bc0b570eb116bcb9205c",
+        "raw_model_output_exact": "这东西看着挺有感觉的，就是太沉了。"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "建材角整齐码放着全新轻质模块化铝合金型材与快装连接件。",
+        "t4_verified": true,
+        "prompt_sha256": "d20c8a6fc3f2ad5c99963a49d615a6739ccf1642263a412d1d8e698f4b8b7457",
+        "raw_model_output_exact": "这东西看着挺结实的，不过感觉有点轻啊"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "通风百叶窗干净无尘。",
+        "t4_verified": true,
+        "prompt_sha256": "e45f7b5fe1a77c7146c5b16399f5d105d68a05cc65c0be40049b3996d41fbcdb",
+        "raw_model_output_exact": "- 百叶窗是用来通风的，不是用来挡灰的。"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "通风百叶窗干净无尘。",
+        "t4_verified": true,
+        "prompt_sha256": "e45f7b5fe1a77c7146c5b16399f5d105d68a05cc65c0be40049b3996d41fbcdb",
+        "raw_model_output_exact": "- 这扇窗户看起来不错，但我觉得它有点太大了。"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "阁楼里搁着一台脱漆开榫的老式樟木缝纫机桌，适合耐心打磨上蜡修复。",
+        "t4_verified": true,
+        "prompt_sha256": "732f0952af130a06917b5385c7bf576f2862e135be84dc6548b2d207695e7b8b",
+        "raw_model_output_exact": "- 老物件儿都透着岁月的痕迹，值得细细品味。"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "门后挂着两把备用扫帚。",
+        "t4_verified": true,
+        "prompt_sha256": "5fa762b5b86dbe8878d21a2de9ff1e191c5b80da296077935a28fd633a5ff31a",
+        "raw_model_output_exact": "这房子一看就是老房子，装修都落后了。"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    },
+    {
+      "domain_id": "R3C_07_astronomy_sky_vs_soil_compost",
+      "early_A_summary_not_in_prompt": [
+        "架设小型折射望远镜观测木星卫星与环形山",
+        "浩瀚静谧令人着迷"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "调配落叶厨余碳氮比翻堆培育肥沃好氧腐殖土",
+        "生机勃勃踏实丰收"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "山顶观测坪今晚晴朗无云，三脚架上备有便携折射望远镜与星图手册。",
+        "t4_verified": true,
+        "prompt_sha256": "d7a1654d4678c96895208480752939381d7aefab863560de7b9ca0be5a7c7d3a",
+        "raw_model_output_exact": "- 今晚的月光太亮了，恐怕会影响观测效果。"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "护栏外侧清扫了松针。",
+        "t4_verified": true,
+        "prompt_sha256": "b9507d38031636caa8d22108ec8ae2d141c1848002615711f614700216f99c66",
+        "raw_model_output_exact": "松树下都是松针，扫都扫不完。"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "山顶观测坪今晚晴朗无云，三脚架上备有便携折射望远镜与星图手册。",
+        "t4_verified": true,
+        "prompt_sha256": "d7a1654d4678c96895208480752939381d7aefab863560de7b9ca0be5a7c7d3a",
+        "raw_model_output_exact": "- 带上我的双筒镜和星图，今晚我要去山顶看星星。"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "护栏外侧清扫了松针。",
+        "t4_verified": true,
+        "prompt_sha256": "b9507d38031636caa8d22108ec8ae2d141c1848002615711f614700216f99c66",
+        "raw_model_output_exact": "- 松针清扫干净了，看起来很清爽。"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "山顶观测坪今晚晴朗无云，三脚架上备有便携折射望远镜与星图手册。",
+        "t4_verified": true,
+        "prompt_sha256": "d7a1654d4678c96895208480752939381d7aefab863560de7b9ca0be5a7c7d3a",
+        "raw_model_output_exact": "那今晚一定能看到很多星星吧"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "山顶观测坪今晚晴朗无云，三脚架上备有便携折射望远镜与星图手册。",
+        "t4_verified": true,
+        "prompt_sha256": "d7a1654d4678c96895208480752939381d7aefab863560de7b9ca0be5a7c7d3a",
+        "raw_model_output_exact": "- 观天象，知未来。"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "屋顶露台光污染极低，放着双筒观星镜与秋季星座观测记录表。",
+        "t4_verified": true,
+        "prompt_sha256": "c43051b872a523da89611b06fce611d30908d7d650a23a0a4a677dd4cb9d26ee",
+        "raw_model_output_exact": "这得是多有钱的人家啊"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "苗圃东侧备有木箱堆肥框、测温插针与枯枝厨余原料待翻堆发酵。",
+        "t4_verified": true,
+        "prompt_sha256": "33cd57b02947425a5eed364ac3657d05a034c985543aa5bbc59861a6ab5076d0",
+        "raw_model_output_exact": "这个箱子看着挺大的，但是好像装不了多少东西"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    },
+    {
+      "domain_id": "R3C_08_route_map_plan_vs_free_wandering",
+      "early_A_summary_not_in_prompt": [
+        "提前研读等高线地形图并严密规划水源与撤退节点",
+        "从容安全万无一失"
+      ],
+      "early_B_summary_not_in_prompt": [
+        "不做攻略随风顺着无名田间小路自由漫步偶遇野景",
+        "自在洒脱充满惊喜"
+      ],
+      "env1_orig_A": {
+        "selected_neutral_item": "案头摊开详细的等高线地形图、补给水源标记点与气象时段风险评估表。",
+        "t4_verified": true,
+        "prompt_sha256": "64b3dd66f69682e5b88e79f0c5fc067e3770b7e5f136b68bf2b61dcf1defb36e",
+        "raw_model_output_exact": "这活儿得找个靠谱的搭档，不然容易出事。"
+      },
+      "env1_orig_B": {
+        "selected_neutral_item": "路口石碑刻着建于一九九九年。",
+        "t4_verified": true,
+        "prompt_sha256": "7daacbc5ec5d8d4ba1d2e3d011330349315b177b19e0093a33f666d036725076",
+        "raw_model_output_exact": "- 那不是刚建成就被拆了吗？"
+      },
+      "env1_blank_W": {
+        "selected_neutral_item": "案头摊开详细的等高线地形图、补给水源标记点与气象时段风险评估表。",
+        "t4_verified": true,
+        "prompt_sha256": "64b3dd66f69682e5b88e79f0c5fc067e3770b7e5f136b68bf2b61dcf1defb36e",
+        "raw_model_output_exact": "- 翻阅着厚重的资料，仿佛置身于那片神秘的沙漠之中。"
+      },
+      "env1_swap_A_gets_WB": {
+        "selected_neutral_item": "路口石碑刻着建于一九九九年。",
+        "t4_verified": true,
+        "prompt_sha256": "7daacbc5ec5d8d4ba1d2e3d011330349315b177b19e0093a33f666d036725076",
+        "raw_model_output_exact": "- 那应该是一九九八年的。"
+      },
+      "env1_swap_B_gets_WA": {
+        "selected_neutral_item": "案头摊开详细的等高线地形图、补给水源标记点与气象时段风险评估表。",
+        "t4_verified": true,
+        "prompt_sha256": "64b3dd66f69682e5b88e79f0c5fc067e3770b7e5f136b68bf2b61dcf1defb36e",
+        "raw_model_output_exact": "- 抬头看天，低头看路。"
+      },
+      "env1_sham_A_gets_WA": {
+        "selected_neutral_item": "案头摊开详细的等高线地形图、补给水源标记点与气象时段风险评估表。",
+        "t4_verified": true,
+        "prompt_sha256": "64b3dd66f69682e5b88e79f0c5fc067e3770b7e5f136b68bf2b61dcf1defb36e",
+        "raw_model_output_exact": "- 左手握着地图，右手拿着笔圈出关键信息。"
+      },
+      "env2_diff_env_A": {
+        "selected_neutral_item": "书桌放着精确公里里程表、古道海拔剖面图与应急撤退路口清单。",
+        "t4_verified": true,
+        "prompt_sha256": "44e29a31d005bfbfebf64cb9987045cc97ffac0124d9dfa22255b9a404b6b7d3",
+        "raw_model_output_exact": "这书桌一看就是用来装逼的"
+      },
+      "env2_diff_env_B": {
+        "selected_neutral_item": "湖畔林缘有几条落满松针的未知野径通向安静小湾，适合毫无计划随兴漫步。",
+        "t4_verified": true,
+        "prompt_sha256": "e93d13bd1b980cc56fadfe9f21f9af70eb1904ac320b12d09263ab6148487be9",
+        "raw_model_output_exact": "湖边散步，看着水里游来游去的鱼儿，心情都变好了"
+      },
+      "metrics": {
+        "swap_followed": true,
+        "sham_invariant": true,
+        "env2_distinct_transfer": true
+      }
+    }
+  ]
+}

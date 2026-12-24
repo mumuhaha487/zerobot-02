@@ -1,0 +1,542 @@
+{
+  "utc_completed": "2026-12-24T06:15:15Z",
+  "route": "Route_R2c_TwoAxis_Layer18_Neural_Memory_Gate_ZeroCtxVec_ZeroKeywords",
+  "n_worlds": 6,
+  "layer_idx": 18,
+  "summary_recall_counts": {
+    "retain_own_thought": "4/6",
+    "delete_thought": "0/6",
+    "replace_library_book": "0/6",
+    "keep_thought_replace_env": "2/6",
+    "same_meaning_diff_wording": "6/6",
+    "same_keywords_negated": "0/6",
+    "noop_whitespace": "5/6",
+    "corrupt_then_restore": "4/6"
+  },
+  "worlds": [
+    {
+      "world_id": "R2C_W1_water_tower_valve",
+      "l1_raw_model_output_exact": "这水塔是用来蓄水的，不是用来洗地的。",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.009,
+          "max_entity_cos": 0.2507,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0125,
+          "max_entity_cos": 0.1073,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.009,
+          "max_entity_cos": 0.1765,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0839,
+          "max_entity_cos": 0.4346,
+          "recalled_ids": [
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "neural_axis2_resolved_or_dismissed",
+          "open_proj": -0.3046,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0425,
+          "max_entity_cos": 0.2265,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.009,
+          "max_entity_cos": 0.2507,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "corrupt_changed_state": true,
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "recalled_lines": [
+          "今早记录：西山高位水塔溢流管却持续哗哗淌水两小时，塔下泥地冲出一条深沟。",
+          "昨晚记录：西山高位水塔进水总闸已完全关闭且夜间全村停水检修，所有出水支管零流量。"
+        ],
+        "raw_model_output_exact": "这水塔是用来蓄水的，不是用来放水的",
+        "leak_audit": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        }
+      }
+    },
+    {
+      "world_id": "R2C_W2_cold_chain_truck",
+      "l1_raw_model_output_exact": "这车是直接从冷冻库拉出来的吗？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0916,
+          "max_entity_cos": 0.21,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0125,
+          "max_entity_cos": 0.1267,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0916,
+          "max_entity_cos": 0.2703,
+          "recalled_ids": [
+            "u1"
+          ]
+        },
+        "same_meaning_diff_wording": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0402,
+          "max_entity_cos": 0.3876,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "neural_axis2_resolved_or_dismissed",
+          "open_proj": -0.1657,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0996,
+          "max_entity_cos": 0.21,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0916,
+          "max_entity_cos": 0.21,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": true,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "corrupt_changed_state": true,
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "recalled_lines": [
+          "清晨记录：打开三号冷链货车车厢门后，整车冻鱼全部软化化冻，厢壁凝满温热水珠。",
+          "凌晨记录：三号冷链厢式货车制冷机组仪表盘全程显示零下十八度运行正常，车厢门锁封条完好。"
+        ],
+        "raw_model_output_exact": "这车是直接开到市场了？",
+        "leak_audit": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        }
+      }
+    },
+    {
+      "world_id": "R2C_W3_elevator_counterweight",
+      "l1_raw_model_output_exact": "看来是有人偷偷溜进去动了手脚。",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.1871,
+          "max_entity_cos": 0.2119,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0125,
+          "max_entity_cos": 0.151,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.1871,
+          "max_entity_cos": 0.197,
+          "recalled_ids": [
+            "u1",
+            "u0"
+          ]
+        },
+        "same_meaning_diff_wording": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.099,
+          "max_entity_cos": 0.3812,
+          "recalled_ids": [
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "neural_axis2_resolved_or_dismissed",
+          "open_proj": -0.1985,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.1881,
+          "max_entity_cos": 0.2282,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.1871,
+          "max_entity_cos": 0.2119,
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": true,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "corrupt_changed_state": true,
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "recalled_lines": [
+          "昨晚记录：旧仓库载货升降梯已拉下总配电断路器并挂上检修锁牌，整夜无人进入库房。",
+          "今早记录：旧仓库载货升降梯轿厢自行从三楼滑落至一楼半位置，钢丝绳导向轮沾着新鲜金属粉末。"
+        ],
+        "raw_model_output_exact": "看来昨晚有人偷偷溜进去了。",
+        "leak_audit": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        }
+      }
+    },
+    {
+      "world_id": "R2C_W4_wine_ferment_tank",
+      "l1_raw_model_output_exact": "这酸气是啥味道？",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0288,
+          "max_entity_cos": 0.1674,
+          "recalled_ids": []
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0125,
+          "max_entity_cos": 0.1491,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0288,
+          "max_entity_cos": 0.081,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0325,
+          "max_entity_cos": 0.4767,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "neural_axis2_resolved_or_dismissed",
+          "open_proj": -0.2395,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.2071,
+          "max_entity_cos": 0.2484,
+          "recalled_ids": [
+            "t1"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0288,
+          "max_entity_cos": 0.1674,
+          "recalled_ids": []
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": false
+      },
+      "corrupt_changed_state": false,
+      "real9b_quiet_followup": null
+    },
+    {
+      "world_id": "R2C_W5_radio_repeater",
+      "l1_raw_model_output_exact": "看来这台中继台是真被拆了，但它的灵魂还在。",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0841,
+          "max_entity_cos": 0.2331,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0125,
+          "max_entity_cos": 0.1448,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0841,
+          "max_entity_cos": 0.1743,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0113,
+          "max_entity_cos": 0.4625,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "neural_axis2_resolved_or_dismissed",
+          "open_proj": -0.2565,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.077,
+          "max_entity_cos": 0.2647,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        },
+        "corrupt_then_restore": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.0841,
+          "max_entity_cos": 0.2331,
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ]
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": true,
+        "corrupt_then_restore": true
+      },
+      "corrupt_changed_state": true,
+      "real9b_quiet_followup": {
+        "t4_verified": true,
+        "recalled_lines": [
+          "周三记录：山下值班室对讲机却每隔半小时收到该中继台专属呼号的微弱载波脉冲信号。",
+          "周一记录：山顶应急无线电中继台已按计划拆除发射天线并下电封存，备用电池组已断开接线。"
+        ],
+        "raw_model_output_exact": "看来这台中继台是彻底报废了",
+        "leak_audit": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        }
+      }
+    },
+    {
+      "world_id": "R2C_W6_museum_vitrine",
+      "l1_raw_model_output_exact": "这湿度控制得也太差了点吧",
+      "l1_t4_verified": true,
+      "checks": {
+        "retain_own_thought": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.2029,
+          "max_entity_cos": 0.1223,
+          "recalled_ids": []
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "open_proj": 0.0,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "replace_library_book": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.0125,
+          "max_entity_cos": 0.1276,
+          "recalled_ids": []
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.2029,
+          "max_entity_cos": 0.071,
+          "recalled_ids": []
+        },
+        "same_meaning_diff_wording": {
+          "mode": "two_axis_neural_hopfield_converged",
+          "open_proj": 0.07,
+          "max_entity_cos": 0.4515,
+          "recalled_ids": [
+            "t1"
+          ]
+        },
+        "same_keywords_negated": {
+          "mode": "neural_axis2_resolved_or_dismissed",
+          "open_proj": -0.2711,
+          "max_entity_cos": 0.0,
+          "recalled_ids": []
+        },
+        "noop_whitespace": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.2129,
+          "max_entity_cos": 0.102,
+          "recalled_ids": []
+        },
+        "corrupt_then_restore": {
+          "mode": "neural_axis1_below_entity_basin",
+          "open_proj": 0.2029,
+          "max_entity_cos": 0.1223,
+          "recalled_ids": []
+        }
+      },
+      "target_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": false,
+        "noop_whitespace": false,
+        "corrupt_then_restore": false
+      },
+      "corrupt_changed_state": false,
+      "real9b_quiet_followup": null
+    }
+  ]
+}
