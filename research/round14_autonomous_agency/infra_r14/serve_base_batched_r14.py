@@ -36,7 +36,8 @@ import uuid
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Request, status
 
-_REPO_ROOT = Path(__file__).resolve().parents[3]
+_PARENTS = Path(__file__).resolve().parents
+_REPO_ROOT = _PARENTS[3] if len(_PARENTS) > 3 else _PARENTS[-1]
 for _cand in (_REPO_ROOT / "colab", Path("/content/work/colab"), Path(r"D:\project\zerobot-02\colab")):
     if _cand.is_dir() and str(_cand) not in sys.path:
         sys.path.insert(0, str(_cand))
@@ -53,10 +54,12 @@ def _sha256_text(text: str) -> str:
 
 
 def _load_t4_protocol() -> tuple[dict[str, Any], str]:
+    _p_list = Path(__file__).resolve().parents
+    _p_r14 = (_p_list[1] / "open_v2_r14" / "T4_FORMAL_PROTOCOL_R14.json") if len(_p_list) > 1 else None
     candidates = [
         Path(os.environ["R14_T4_PROTOCOL_PATH"]) if os.environ.get("R14_T4_PROTOCOL_PATH") else None,
         Path("/content/r14_t4_formal_protocol.json"),
-        Path(__file__).resolve().parents[1] / "open_v2_r14" / "T4_FORMAL_PROTOCOL_R14.json",
+        _p_r14,
     ]
     for p in candidates:
         if p is not None and p.is_file():
