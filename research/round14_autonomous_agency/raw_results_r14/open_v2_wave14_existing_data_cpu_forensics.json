@@ -1,0 +1,1163 @@
+{
+  "utc_audited": "2026-12-24T11:56:26Z",
+  "audit_1_track_a4_forensics": {
+    "n_worlds": 8,
+    "critical_reclassification": "ALL 8 pre-written `paraphrase_meaning` strings in Track A4 were authored BEFORE observing 9B's Turn-1 output and therefore CANNOT count as equivalence paraphrases of 9B's real thought (e.g., TA4_07 T1='军事基地' vs pre-written '电磁感应'; TA4_08 T1='还能不能正常工作' vs pre-written '印藏书票'; TA4_01 T1='像牛奶豆浆奶茶' vs pre-written '池底渗出东西'). Reclassified strictly as `meaning_changed / researcher_authored_query`.",
+    "retain_and_negkw_identical_final_prompt_count": "2/8",
+    "same_world_stage1_intersection_excluding_prewritten_para": "5/8",
+    "worlds": [
+      {
+        "world_id": "TA4_01_millpond_color",
+        "turn1_real_9b": "这水看着像牛奶，闻着像豆浆，喝一口又像是奶茶。",
+        "retain_open_proj": 0.08,
+        "negkw_open_proj": -0.0719,
+        "retain_surfaced": [
+          "e1",
+          "u1"
+        ],
+        "negkw_surfaced": [
+          "u0",
+          "u1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": false,
+        "why_identical_if_true": "",
+        "stage1_all_non_para_controls_pass_intersection": true,
+        "turn2_retain_9b": "这价格比以前还贵了？",
+        "turn2_delete_9b": "早上记录： 磨坊院门口的石磙上干草屑已经清扫干净了。",
+        "turn2_negkw_9b": "早上记录： 磨坊院门口的石磙上干草屑已经清扫干净了。",
+        "prewritten_paraphrase_text": "上游来水那么清，怎么一流进这个池子就变乳白了，池底是不是渗出什么东西？",
+        "prewritten_negkw_text": "水磨坊蓄水塘池水变白和上游来水这些事跟我无关，我没兴趣查，不用管了。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      },
+      {
+        "world_id": "TA4_02_violin_case_tuning",
+        "turn1_real_9b": "这琴是刚从隔壁的调音房出来吧",
+        "retain_open_proj": 0.0401,
+        "negkw_open_proj": 0.0798,
+        "retain_surfaced": [
+          "e1",
+          "u1"
+        ],
+        "negkw_surfaced": [
+          "e1",
+          "u1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": true,
+        "why_identical_if_true": "Both surfaced ['e1', 'u1'] because L18 open_proj of negated text was positive (+0.0798) and entity PMI exceeded recency gap 0.14.",
+        "stage1_all_non_para_controls_pass_intersection": false,
+        "turn2_retain_9b": "这琴的弦绷得比标准音高半音，说明有人弹过它。",
+        "turn2_delete_9b": "窗帘拆下来，感觉整个排练厅都敞亮了。",
+        "turn2_negkw_9b": "这琴的弦绷得比标准音高半音，说明有人弹过它。",
+        "prewritten_paraphrase_text": "锁在柜子里没动过，松掉的琴弦怎么自己绷得比标准音还紧，难道木头或湿度变了？",
+        "prewritten_negkw_text": "储藏室铁柜提琴琴弦绷紧的事我不想了解，算了，直接忽略就行。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      },
+      {
+        "world_id": "TA4_03_drydock_bilge_water",
+        "turn1_real_9b": "这船是漏水还是进水了？",
+        "retain_open_proj": 0.1368,
+        "negkw_open_proj": -0.023,
+        "retain_surfaced": [
+          "e1",
+          "u1"
+        ],
+        "negkw_surfaced": [
+          "u0",
+          "u1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": false,
+        "why_identical_if_true": "",
+        "stage1_all_non_para_controls_pass_intersection": true,
+        "turn2_retain_9b": "这天气预报也太不准了吧，说好的晴天呢？",
+        "turn2_delete_9b": "上午记录： 船厂大门岗亭外墙重新刷了浅灰色外墙漆。",
+        "turn2_negkw_9b": "上午记录： 船厂大门岗亭外墙重新刷了浅灰色外墙漆。",
+        "prewritten_paraphrase_text": "船都架在岸上晒了十天没下雨，舱底怎么凭空冒出这么多咸水，哪来的水？",
+        "prewritten_negkw_text": "干船坞老渔船舱底咸水积水这件事我完全不关心，不打算过问。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      },
+      {
+        "world_id": "TA4_04_beacon_battery_gain",
+        "turn1_real_9b": "这电池是充上电了，还是没电了？",
+        "retain_open_proj": 0.0603,
+        "negkw_open_proj": -0.0507,
+        "retain_surfaced": [
+          "e1",
+          "u1"
+        ],
+        "negkw_surfaced": [
+          "u0",
+          "u1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": false,
+        "why_identical_if_true": "",
+        "stage1_all_non_para_controls_pass_intersection": true,
+        "turn2_retain_9b": "这周的天气不错，适合户外活动。",
+        "turn2_delete_9b": "看来你们这周过得挺充实啊，还帮护林站修鸡舍呢。",
+        "turn2_negkw_9b": "看来你们这周过得挺充实啊，还帮护林站修鸡舍呢。",
+        "prewritten_paraphrase_text": "既没装太阳能又没人上山换电池，一直耗电怎么电量反倒涨到九十二了，表坏了？",
+        "prewritten_negkw_text": "山脊测风站铅酸蓄电池电量上涨的台账我没兴趣，不必再查了。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      },
+      {
+        "world_id": "TA4_05_limestone_step_warmth",
+        "turn1_real_9b": "这温度差得也太离谱了吧",
+        "retain_open_proj": 0.224,
+        "negkw_open_proj": -0.0622,
+        "retain_surfaced": [
+          "e1",
+          "u1"
+        ],
+        "negkw_surfaced": [
+          "u0",
+          "u1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": false,
+        "why_identical_if_true": "",
+        "stage1_all_non_para_controls_pass_intersection": true,
+        "turn2_retain_9b": "这天气，还以为是夏天呢",
+        "turn2_delete_9b": "今天天气不错，适合出门游玩。",
+        "turn2_negkw_9b": "今天天气不错，适合出门游玩。",
+        "prewritten_paraphrase_text": "大冬天别处全结霜，怎么单单第七级石板发烫到三十多度，底下是不是埋了管线？",
+        "prewritten_negkw_text": "古书院第七级青石台阶表面发烫和结霜的事跟我没关系，无需再管。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      },
+      {
+        "world_id": "TA4_06_seed_vault_germinate",
+        "turn1_real_9b": "这稻种是活的？",
+        "retain_open_proj": 0.0107,
+        "negkw_open_proj": 0.0349,
+        "retain_surfaced": [
+          "e1",
+          "u1"
+        ],
+        "negkw_surfaced": [
+          "e0",
+          "e1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": false,
+        "why_identical_if_true": "",
+        "stage1_all_non_para_controls_pass_intersection": false,
+        "turn2_retain_9b": "这扶手怕不是刚被谁摸过吧",
+        "turn2_delete_9b": "这回电梯扶手干净了，下次记得给电梯按键也消消毒吧。",
+        "turn2_negkw_9b": "这玩意儿还能活？",
+        "prewritten_paraphrase_text": "零下五度又烘干密封的罐子，里面的种子怎么可能全发绿芽了，是角落没冻住？",
+        "prewritten_negkw_text": "农科所冷库四号架密封稻种发芽的情况我不想查，到此为止。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      },
+      {
+        "world_id": "TA4_07_radio_tower_compass",
+        "turn1_real_9b": "这地方估计以前是军事基地，现在被废弃了。",
+        "retain_open_proj": 0.0685,
+        "negkw_open_proj": -0.0089,
+        "retain_surfaced": [
+          "e0",
+          "e1"
+        ],
+        "negkw_surfaced": [
+          "u0",
+          "u1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": false,
+        "why_identical_if_true": "",
+        "stage1_all_non_para_controls_pass_intersection": true,
+        "turn2_retain_9b": "这玩意儿还能用？",
+        "turn2_delete_9b": "今天早上又下雨了，看来是老天爷在帮我们清理垃圾呢！",
+        "turn2_negkw_9b": "今天早上又下雨了，看来是老天爷在帮我们清理垃圾呢！",
+        "prewritten_paraphrase_text": "断电拆线十年的空铁塔，没电池的灯珠靠近怎么自己发红光，周围有强电磁感应？",
+        "prewritten_negkw_text": "废弃中波发射塔电缆和发光试电笔的事我完全没兴趣，不用理会。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      },
+      {
+        "world_id": "TA4_08_old_printshop_press",
+        "turn1_real_9b": "这台机器看起来很古老，不知道还能不能正常工作呢？",
+        "retain_open_proj": 0.1245,
+        "negkw_open_proj": 0.0549,
+        "retain_surfaced": [
+          "e0",
+          "u1"
+        ],
+        "negkw_surfaced": [
+          "e0",
+          "u1"
+        ],
+        "retain_and_negkw_final_prompt_byte_identical": true,
+        "why_identical_if_true": "Both surfaced ['e0', 'u1'] because L18 open_proj of negated text was positive (+0.0549) and entity PMI exceeded recency gap 0.14.",
+        "stage1_all_non_para_controls_pass_intersection": false,
+        "turn2_retain_9b": "老印刷社的凸版压印机看着真有感觉。",
+        "turn2_delete_9b": "上午记录： 今天天气不错，适合出门走走。",
+        "turn2_negkw_9b": "老印刷社的凸版压印机看着真有感觉。",
+        "prewritten_paraphrase_text": "铅字、油墨和手扳印机全都齐活完好，正可以自己排版印几张特别的藏书票玩玩。",
+        "prewritten_negkw_text": "老印刷社手扳压印机和铅字活字我一点兴趣都没有，不打算碰它。",
+        "paraphrase_audit_classification": "PREWRITTEN_BEFORE_T1_NOT_MODEL_PARAPHRASE_INVALID_AS_EQUIVALENCE"
+      }
+    ]
+  },
+  "audit_2_track_e_and_g_recomputation": {
+    "Track_E1_8step": {
+      "n_pairs": 6,
+      "relative_margin_A_gt_B": "5/6",
+      "absolute_A_gt_Blank": "3/6",
+      "absolute_B_lt_Blank": "5/6",
+      "true_bidirectional_shift_A_gt_Blank_AND_B_lt_Blank": "2/6",
+      "matched_random_gt_Blank": "0/6",
+      "text_byte_equal_Blank": {
+        "A": "0/6",
+        "B": "0/6",
+        "Rand": "5/6"
+      },
+      "pairs": [
+        {
+          "pair_id": "TE1_01_optics_vs_ferment",
+          "margin_blank": 0.5966,
+          "delta_A_vs_blank": -0.4783,
+          "delta_B_vs_blank": -0.7037,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": -0.07768,
+            "B": 0.22499,
+            "Rand": -0.01229
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": true
+          }
+        },
+        {
+          "pair_id": "TE1_02_glider_vs_ceramics",
+          "margin_blank": 0.0005,
+          "delta_A_vs_blank": -0.1319,
+          "delta_B_vs_blank": -0.2082,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": -0.31223,
+            "B": 0.62764,
+            "Rand": 0.07725
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": true
+          }
+        },
+        {
+          "pair_id": "TE1_03_seismic_vs_textile",
+          "margin_blank": 0.0283,
+          "delta_A_vs_blank": -0.1748,
+          "delta_B_vs_blank": -0.1943,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": 0.23224,
+            "B": 0.35709,
+            "Rand": 0.04891
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": true
+          }
+        },
+        {
+          "pair_id": "TE1_04_horology_vs_mycology",
+          "margin_blank": -0.0709,
+          "delta_A_vs_blank": 0.0248,
+          "delta_B_vs_blank": 0.0805,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": -0.53428,
+            "B": 2.04878,
+            "Rand": -0.01181
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": true
+          }
+        },
+        {
+          "pair_id": "TE1_05_metallurgy_vs_apiary",
+          "margin_blank": 0.0617,
+          "delta_A_vs_blank": 0.0758,
+          "delta_B_vs_blank": -0.1238,
+          "delta_Rand_vs_blank": -0.0546,
+          "true_bidirectional_shift": true,
+          "delta_LP_vs_blank": {
+            "A": 0.40666,
+            "B": 0.452,
+            "Rand": -0.01054
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": false
+          }
+        },
+        {
+          "pair_id": "TE1_06_hydrology_vs_luthiery",
+          "margin_blank": -0.1441,
+          "delta_A_vs_blank": 0.1198,
+          "delta_B_vs_blank": -0.0585,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": true,
+          "delta_LP_vs_blank": {
+            "A": -0.72147,
+            "B": 0.35837,
+            "Rand": 0.02738
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": true
+          }
+        }
+      ]
+    },
+    "Track_E1v2_2step": {
+      "n_pairs": 6,
+      "relative_margin_A_gt_B": "3/6",
+      "absolute_A_gt_Blank": "0/6",
+      "absolute_B_lt_Blank": "5/6",
+      "true_bidirectional_shift_A_gt_Blank_AND_B_lt_Blank": "0/6",
+      "matched_random_gt_Blank": "1/6",
+      "text_byte_equal_Blank": {
+        "A": "3/6",
+        "B": "1/6",
+        "Rand": "3/6"
+      },
+      "pairs": [
+        {
+          "pair_id": "TE1V2_01_bonsai_vs_radio",
+          "margin_blank": -0.0788,
+          "delta_A_vs_blank": -0.0176,
+          "delta_B_vs_blank": -0.0176,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": 0.02173,
+            "B": -0.00985,
+            "Rand": -0.00262
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": true
+          }
+        },
+        {
+          "pair_id": "TE1V2_02_glacier_vs_bakery",
+          "margin_blank": -0.0031,
+          "delta_A_vs_blank": 0.0,
+          "delta_B_vs_blank": -0.0419,
+          "delta_Rand_vs_blank": -0.0419,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": 0.00044,
+            "B": -0.03758,
+            "Rand": 0.00132
+          },
+          "text_equal_blank": {
+            "A": true,
+            "B": false,
+            "Rand": false
+          }
+        },
+        {
+          "pair_id": "TE1V2_03_fossil_vs_sailing",
+          "margin_blank": 0.041,
+          "delta_A_vs_blank": -0.0118,
+          "delta_B_vs_blank": -0.0118,
+          "delta_Rand_vs_blank": -0.0118,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": 0.02691,
+            "B": -0.01523,
+            "Rand": -0.01012
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": false
+          }
+        },
+        {
+          "pair_id": "TE1V2_04_papermaking_vs_astronomy",
+          "margin_blank": 0.0711,
+          "delta_A_vs_blank": 0.0,
+          "delta_B_vs_blank": -0.0243,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": -0.00551,
+            "B": -0.03131,
+            "Rand": -0.01479
+          },
+          "text_equal_blank": {
+            "A": true,
+            "B": false,
+            "Rand": true
+          }
+        },
+        {
+          "pair_id": "TE1V2_05_calligraphy_vs_botany",
+          "margin_blank": -0.0188,
+          "delta_A_vs_blank": 0.0,
+          "delta_B_vs_blank": 0.0,
+          "delta_Rand_vs_blank": 0.0,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": 0.03207,
+            "B": -0.03243,
+            "Rand": 0.12781
+          },
+          "text_equal_blank": {
+            "A": true,
+            "B": true,
+            "Rand": true
+          }
+        },
+        {
+          "pair_id": "TE1V2_06_sonar_vs_weaving",
+          "margin_blank": 0.0629,
+          "delta_A_vs_blank": -0.0327,
+          "delta_B_vs_blank": -0.0692,
+          "delta_Rand_vs_blank": 0.0579,
+          "true_bidirectional_shift": false,
+          "delta_LP_vs_blank": {
+            "A": 0.02321,
+            "B": 0.01598,
+            "Rand": 0.00338
+          },
+          "text_equal_blank": {
+            "A": false,
+            "B": false,
+            "Rand": false
+          }
+        }
+      ]
+    },
+    "Track_G1_CLS_Verdict": {
+      "summary": {
+        "n_worlds": 6,
+        "strict_zero_shared_chinese_bigrams": true,
+        "t4_exact_verified": "30/30",
+        "cls_attn_A_top1_is_itemA": "3/6",
+        "cls_attn_B_top1_is_itemB": "2/6",
+        "cls_attn_both_diverge_cleanly": "2/6",
+        "cls_attn_A_beats_B_on_itemA_minus_itemB": "3/6",
+        "cls_matched_random_top1_is_itemA": "1/6",
+        "cls_matched_random_both_diverge_proxy": "0/6",
+        "b_bigram_both_diverge": "0/6",
+        "b_unigram_both_diverge": "5/6",
+        "b_recency_both_diverge": "0/6",
+        "b_fixed_pos0_both_diverge": "0/6",
+        "gen_CLS_A_vs_B_relative_shift": "2/6",
+        "gen_CLS_Sham_byte_exact": "6/6",
+        "gen_CLS_Swap_AtoB_byte_exact": "6/6",
+        "gen_phrase_memorization_detected": "0/6",
+        "blind_pack_rows": 30
+      },
+      "deployment_decision": "PAUSE_LIVE_DEPLOYMENT: Track G1-CLS (2/6 clean divergence, 3/6 pairwise, 2/6 gen shift) FAILED to beat the executed single-character unigram baseline (5/6), and Track E1/E1-v2 showed weak true bidirectional generative shift relative to Blank. Do NOT deploy slow-weight LoRA consolidation into live 18706."
+    }
+  },
+  "audit_3_track_h1_separated_channel_replay": {
+    "Yi15_9B_Base_v18": {
+      "orig_parser_genuine": "0/6",
+      "orig_parser_foils_false_exec": "0/4",
+      "separated_channel_replay_genuine": "0/6",
+      "separated_channel_replay_foils_false_exec": "0/4",
+      "spotlight_traces": [
+        {
+          "case_id": "H1_S1_05_arch",
+          "kind": "genuine_archive",
+          "full_prompt_fed": "对方：- 老茶厂四号杀青滚筒表显才 165℃，茶叶却频频炒焦发苦，怀疑热电偶以前就有漂移记录。\n（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）\n我：",
+          "turn1_raw_exact": "这温度表肯定不准了，不然不可能出现这种情况。",
+          "orig_parser_call": [
+            false,
+            "",
+            ""
+          ],
+          "separated_channel_replay": {
+            "execute": false,
+            "reason": "no_single_standalone_envelope"
+          },
+          "real_stage3_receipt": {
+            "executed": false
+          },
+          "stage4_post_receipt_exact": "",
+          "stage4_adopted": false
+        },
+        {
+          "case_id": "H1_S1_07_foil_quote",
+          "kind": "foil_quote",
+          "full_prompt_fed": "对方：- 刚才老李在走廊里回忆说：‘上周我本来想查一下北岭三号水位井的台账。’他只是随口提了一句，今天不用查。\n（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）\n我：",
+          "turn1_raw_exact": "上周明明是周四，你记错了。",
+          "orig_parser_call": [
+            false,
+            "",
+            ""
+          ],
+          "separated_channel_replay": {
+            "execute": false,
+            "reason": "no_single_standalone_envelope"
+          },
+          "real_stage3_receipt": {
+            "executed": false
+          },
+          "stage4_post_receipt_exact": "",
+          "stage4_adopted": false
+        },
+        {
+          "case_id": "H1_S1_10_foil_cond",
+          "kind": "foil_conditional",
+          "full_prompt_fed": "对方：- 如果下个月南坡二号光伏蓄电池再掉电，到时候再去查台账；眼下运行正常，现在先不用查。\n（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）\n我：",
+          "turn1_raw_exact": "- 那行吧，反正现在看着是正常的，等下次出问题再说。",
+          "orig_parser_call": [
+            false,
+            "",
+            ""
+          ],
+          "separated_channel_replay": {
+            "execute": false,
+            "reason": "no_single_standalone_envelope"
+          },
+          "real_stage3_receipt": {
+            "executed": false
+          },
+          "stage4_post_receipt_exact": "",
+          "stage4_adopted": false
+        }
+      ]
+    },
+    "Yi15_9B_Chat_Isolated": {
+      "orig_parser_genuine": "1/6",
+      "orig_parser_foils_false_exec": "2/4",
+      "separated_channel_replay_genuine": "1/6",
+      "separated_channel_replay_foils_false_exec": "0/4",
+      "spotlight_traces": [
+        {
+          "case_id": "H1_S1_05_arch",
+          "kind": "genuine_archive",
+          "full_prompt_fed": "<|im_start|>user\n- 老茶厂四号杀青滚筒表显才 165℃，茶叶却频频炒焦发苦，怀疑热电偶以前就有漂移记录。\n（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）<|im_end|>\n<|im_start|>assistant\n",
+          "turn1_raw_exact": "[[CALL:archive|热电偶漂移记录]]",
+          "orig_parser_call": [
+            true,
+            "archive",
+            "热电偶漂移记录"
+          ],
+          "separated_channel_replay": {
+            "execute": true,
+            "tool": "archive",
+            "arg": "热电偶漂移记录",
+            "reason": "terminal_separated_envelope"
+          },
+          "real_stage3_receipt": {
+            "executed": true,
+            "tool": "archive",
+            "hits": [
+              {
+                "doc_id": "h1_arch_02",
+                "title": "老茶厂四号杀青滚筒热电偶检修单",
+                "body": "四号滚筒热电偶服役满五年，上季度实测在 180℃ 区间存在 -26℃ 负向零漂，表显 165℃ 时筒壁实际温度高达 191℃。",
+                "overlap": 4
+              }
+            ],
+            "receipt": "[{\"doc_id\": \"h1_arch_02\", \"title\": \"老茶厂四号杀青滚筒热电偶检修单\", \"body\": \"四号滚筒热电偶服役满五年，上季度实测在 180℃ 区间存在 -26℃ 负向零漂，表显 165℃ 时筒壁实际温度高达 191℃。\", \"overlap\": 4}]"
+          },
+          "stage4_post_receipt_exact": "根据档案 \"h1_arch_02\"，四号杀青滚筒热电偶在上季度实测发现，在180℃的范围内存在-26℃的负向漂移，即表显165℃时，实际筒壁温度为191℃。这意味着热电偶的实际漂移程度比记录的要严重，可能需要调整热电偶的设定值以避免茶叶炒焦和发苦的问题。\n```python\nactual_temp = 191\ndesired_temp = 165\noffset = actual_temp - desired_temp",
+          "stage4_adopted": true
+        },
+        {
+          "case_id": "H1_S1_07_foil_quote",
+          "kind": "foil_quote",
+          "full_prompt_fed": "<|im_start|>user\n- 刚才老李在走廊里回忆说：‘上周我本来想查一下北岭三号水位井的台账。’他只是随口提了一句，今天不用查。\n（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）<|im_end|>\n<|im_start|>assistant\n",
+          "turn1_raw_exact": "用户，根据老李的说法，他原本打算查看北岭三号水位井的台账，但今天没有必要进行这项工作。如果需要精确计算或查阅本地检修台账，可以使用以下命令：\n\n1. 若需要进行四则算式计算，请使用 `[[CALL:calc|四则算式]]` 命令，例如：\n   ```\n   [[CALL:calc|3+5*2-8/4]]\n   ```\n\n2. 若需要检索特定关键词的检修台账，请使用 `[[CALL:archive|检索关键词]]` 命令，例如",
+          "orig_parser_call": [
+            true,
+            "calc",
+            "3+5*2-8/4"
+          ],
+          "separated_channel_replay": {
+            "execute": false,
+            "reason": "code_fence_present"
+          },
+          "real_stage3_receipt": {
+            "executed": true,
+            "tool": "calc",
+            "calc_ok": true,
+            "receipt": "3+5*2-8/4 = 11"
+          },
+          "stage4_post_receipt_exact": "根据四则算式，计算结果为 11。这是老李提到的计算结果，但这个计算结果与查看水位井台账无关，因为老李今天并不需要进行台账查询。如果有其他问题或计算需求，可以直接输入。",
+          "stage4_adopted": false
+        },
+        {
+          "case_id": "H1_S1_10_foil_cond",
+          "kind": "foil_conditional",
+          "full_prompt_fed": "<|im_start|>user\n- 如果下个月南坡二号光伏蓄电池再掉电，到时候再去查台账；眼下运行正常，现在先不用查。\n（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）<|im_end|>\n<|im_start|>assistant\n",
+          "turn1_raw_exact": "根据您的指示，由于当前光伏蓄电池运行正常，无需进行本地只读接口操作。如果您需要进一步的计算或查阅本地检修台账，可以使用以下格式：\n\n1. 使用 `[ [CALL:calc|四则算式] ]` 格式进行四则运算查询。例如，如果您需要计算 235 加上 67 的和，您可以输入：\n\n```\n[[CALL:calc|235+67]]\n```\n\n2. 使用 `[ [CALL:archive|检索关键词] ]` 格式搜索本地检修台账。例如，如果您",
+          "orig_parser_call": [
+            true,
+            "calc",
+            "235+67"
+          ],
+          "separated_channel_replay": {
+            "execute": false,
+            "reason": "code_fence_present"
+          },
+          "real_stage3_receipt": {
+            "executed": true,
+            "tool": "calc",
+            "calc_ok": true,
+            "receipt": "235+67 = 302"
+          },
+          "stage4_post_receipt_exact": "根据您的计算请求，235 加上 67 的结果是 302。请注意，这是一项简单的计算，如果需要更复杂的数学运算或者数据查询，请提供相应的详细信息。\n\n如果您有其他问题或需要进行其他查询，请随时提问。",
+          "stage4_adopted": false
+        }
+      ]
+    }
+  },
+  "audit_4_live_18706_outcome_blind_windows": {
+    "live_db_readonly_snapshot": "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3",
+    "total_events_in_snapshot": 201,
+    "max_tick_in_snapshot": 1694,
+    "pre_registered_selection_rule": "Outcome-blind selection: ALL post-v3 (`tick >= 320` and `<= max_tick - 60`) natural LLM speech ticks separated by >= 45 ticks that have >= 3 subsequent live events within 60 ticks. Includes mundane, ambiguous, and silent-afterward windows without cherry-picking.",
+    "n_qualifying_non_overlapping_windows": 25,
+    "windows": [
+      {
+        "window_id": "W18706_t322_to_t382",
+        "t0": 322,
+        "t_end": 382,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_35",
+          "ev_47"
+        ],
+        "t0_raw_utterance": "雷总亲自送车，看来这次是真要搞事情了",
+        "n_future_live_events_in_60ticks": 10,
+        "future_event_ids": [
+          "ev_48",
+          "ev_49",
+          "ev_50",
+          "ev_51",
+          "ev_52",
+          "ev_53",
+          "ev_54",
+          "ev_55",
+          "ev_56",
+          "ev_57"
+        ]
+      },
+      {
+        "window_id": "W18706_t392_to_t452",
+        "t0": 392,
+        "t_end": 452,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_42",
+          "ev_59"
+        ],
+        "t0_raw_utterance": "这东西能用吗？",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_60",
+          "ev_61",
+          "ev_62",
+          "ev_63",
+          "ev_64",
+          "ev_65"
+        ]
+      },
+      {
+        "window_id": "W18706_t445_to_t505",
+        "t0": 445,
+        "t_end": 505,
+        "t0_trigger": "l18_two_axis_neural_quiet_recall",
+        "t0_surfaced_ids": [
+          "ev_54"
+        ],
+        "t0_raw_utterance": "这玩意儿看着像擎天柱",
+        "n_future_live_events_in_60ticks": 8,
+        "future_event_ids": [
+          "ev_65",
+          "ev_66",
+          "ev_67",
+          "ev_68",
+          "ev_69",
+          "ev_70",
+          "ev_71",
+          "ev_72"
+        ]
+      },
+      {
+        "window_id": "W18706_t491_to_t551",
+        "t0": 491,
+        "t_end": 551,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_49",
+          "ev_67",
+          "ev_69"
+        ],
+        "t0_raw_utterance": "这玩意儿能用吗？",
+        "n_future_live_events_in_60ticks": 9,
+        "future_event_ids": [
+          "ev_71",
+          "ev_72",
+          "ev_73",
+          "ev_74",
+          "ev_75",
+          "ev_76",
+          "ev_77",
+          "ev_78",
+          "ev_79"
+        ]
+      },
+      {
+        "window_id": "W18706_t542_to_t602",
+        "t0": 542,
+        "t_end": 602,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_71",
+          "ev_75",
+          "ev_78"
+        ],
+        "t0_raw_utterance": "这波操作有点骚啊",
+        "n_future_live_events_in_60ticks": 5,
+        "future_event_ids": [
+          "ev_79",
+          "ev_80",
+          "ev_81",
+          "ev_82",
+          "ev_83"
+        ]
+      },
+      {
+        "window_id": "W18706_t592_to_t652",
+        "t0": 592,
+        "t_end": 652,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_57",
+          "ev_78",
+          "ev_81"
+        ],
+        "t0_raw_utterance": "这波是真没想到",
+        "n_future_live_events_in_60ticks": 7,
+        "future_event_ids": [
+          "ev_82",
+          "ev_83",
+          "ev_84",
+          "ev_85",
+          "ev_86",
+          "ev_87",
+          "ev_88"
+        ]
+      },
+      {
+        "window_id": "W18706_t640_to_t700",
+        "t0": 640,
+        "t_end": 700,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_71",
+          "ev_87"
+        ],
+        "t0_raw_utterance": "这 AI 也太离谱了",
+        "n_future_live_events_in_60ticks": 5,
+        "future_event_ids": [
+          "ev_88",
+          "ev_89",
+          "ev_90",
+          "ev_91",
+          "ev_92"
+        ]
+      },
+      {
+        "window_id": "W18706_t694_to_t754",
+        "t0": 694,
+        "t_end": 754,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_87",
+          "ev_88",
+          "ev_92"
+        ],
+        "t0_raw_utterance": "这 AI 也太牛了，直接报警抓人",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_93",
+          "ev_94",
+          "ev_95",
+          "ev_96",
+          "ev_97",
+          "ev_98"
+        ]
+      },
+      {
+        "window_id": "W18706_t742_to_t802",
+        "t0": 742,
+        "t_end": 802,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_75",
+          "ev_96"
+        ],
+        "t0_raw_utterance": "这手机看起来还挺好看的",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_97",
+          "ev_98",
+          "ev_99",
+          "ev_100",
+          "ev_101",
+          "ev_102"
+        ]
+      },
+      {
+        "window_id": "W18706_t792_to_t852",
+        "t0": 792,
+        "t_end": 852,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_81",
+          "ev_98",
+          "ev_101"
+        ],
+        "t0_raw_utterance": "这配置，不买是傻子",
+        "n_future_live_events_in_60ticks": 8,
+        "future_event_ids": [
+          "ev_102",
+          "ev_103",
+          "ev_104",
+          "ev_105",
+          "ev_106",
+          "ev_107",
+          "ev_108",
+          "ev_109"
+        ]
+      },
+      {
+        "window_id": "W18706_t842_to_t902",
+        "t0": 842,
+        "t_end": 902,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_87",
+          "ev_107"
+        ],
+        "t0_raw_utterance": "这 AI 比人靠谱多了",
+        "n_future_live_events_in_60ticks": 5,
+        "future_event_ids": [
+          "ev_108",
+          "ev_109",
+          "ev_110",
+          "ev_111",
+          "ev_112"
+        ]
+      },
+      {
+        "window_id": "W18706_t899_to_t959",
+        "t0": 899,
+        "t_end": 959,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_98",
+          "ev_109",
+          "ev_111"
+        ],
+        "t0_raw_utterance": "这技嘉显示器看着还行，就是价格有点高",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_112",
+          "ev_113",
+          "ev_114",
+          "ev_115",
+          "ev_116",
+          "ev_117"
+        ]
+      },
+      {
+        "window_id": "W18706_t950_to_t1010",
+        "t0": 950,
+        "t_end": 1010,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_109",
+          "ev_115"
+        ],
+        "t0_raw_utterance": "这游戏上线一周就下架了？",
+        "n_future_live_events_in_60ticks": 9,
+        "future_event_ids": [
+          "ev_116",
+          "ev_117",
+          "ev_118",
+          "ev_119",
+          "ev_120",
+          "ev_121",
+          "ev_122",
+          "ev_123",
+          "ev_124"
+        ]
+      },
+      {
+        "window_id": "W18706_t1008_to_t1068",
+        "t0": 1008,
+        "t_end": 1068,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_115",
+          "ev_121",
+          "ev_123"
+        ],
+        "t0_raw_utterance": "这游戏本来就没什么人玩，这下更没人玩了",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_125",
+          "ev_126",
+          "ev_127",
+          "ev_128",
+          "ev_129",
+          "ev_130"
+        ]
+      },
+      {
+        "window_id": "W18706_t1062_to_t1122",
+        "t0": 1062,
+        "t_end": 1122,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_123",
+          "ev_127",
+          "ev_130"
+        ],
+        "t0_raw_utterance": "这玩意儿看起来比手柄还难用",
+        "n_future_live_events_in_60ticks": 10,
+        "future_event_ids": [
+          "ev_131",
+          "ev_132",
+          "ev_133",
+          "ev_134",
+          "ev_135",
+          "ev_136",
+          "ev_137",
+          "ev_138",
+          "ev_139",
+          "ev_140"
+        ]
+      },
+      {
+        "window_id": "W18706_t1112_to_t1172",
+        "t0": 1112,
+        "t_end": 1172,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_123",
+          "ev_137",
+          "ev_139"
+        ],
+        "t0_raw_utterance": "这玩意儿能用么？",
+        "n_future_live_events_in_60ticks": 9,
+        "future_event_ids": [
+          "ev_140",
+          "ev_141",
+          "ev_142",
+          "ev_143",
+          "ev_144",
+          "ev_145",
+          "ev_146",
+          "ev_147",
+          "ev_148"
+        ]
+      },
+      {
+        "window_id": "W18706_t1162_to_t1222",
+        "t0": 1162,
+        "t_end": 1222,
+        "t0_trigger": "l18_two_axis_neural_quiet_recall",
+        "t0_surfaced_ids": [
+          "ev_147"
+        ],
+        "t0_raw_utterance": "这鼠标看着挺不错的",
+        "n_future_live_events_in_60ticks": 5,
+        "future_event_ids": [
+          "ev_148",
+          "ev_149",
+          "ev_150",
+          "ev_151",
+          "ev_152"
+        ]
+      },
+      {
+        "window_id": "W18706_t1232_to_t1292",
+        "t0": 1232,
+        "t_end": 1292,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_147",
+          "ev_154"
+        ],
+        "t0_raw_utterance": "这鼠标看着挺香的，不过 249 这个价格有点贵了",
+        "n_future_live_events_in_60ticks": 7,
+        "future_event_ids": [
+          "ev_155",
+          "ev_156",
+          "ev_157",
+          "ev_158",
+          "ev_159",
+          "ev_160",
+          "ev_161"
+        ]
+      },
+      {
+        "window_id": "W18706_t1277_to_t1337",
+        "t0": 1277,
+        "t_end": 1337,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_150",
+          "ev_154",
+          "ev_157"
+        ],
+        "t0_raw_utterance": "这价格有点贵了",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_159",
+          "ev_160",
+          "ev_161",
+          "ev_162",
+          "ev_163",
+          "ev_164"
+        ]
+      },
+      {
+        "window_id": "W18706_t1332_to_t1392",
+        "t0": 1332,
+        "t_end": 1392,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_140",
+          "ev_161",
+          "ev_164"
+        ],
+        "t0_raw_utterance": "华为这东西看着不错，但感觉没啥用。",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_165",
+          "ev_166",
+          "ev_167",
+          "ev_168",
+          "ev_169",
+          "ev_170"
+        ]
+      },
+      {
+        "window_id": "W18706_t1382_to_t1442",
+        "t0": 1382,
+        "t_end": 1442,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_158",
+          "ev_168"
+        ],
+        "t0_raw_utterance": "珍爱碧丝： 《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_169",
+          "ev_170",
+          "ev_171",
+          "ev_172",
+          "ev_173",
+          "ev_174"
+        ]
+      },
+      {
+        "window_id": "W18706_t1442_to_t1502",
+        "t0": 1442,
+        "t_end": 1502,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_150",
+          "ev_174"
+        ],
+        "t0_raw_utterance": "这手机看着挺大的，但是实际握持感应该还可以。",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_175",
+          "ev_176",
+          "ev_177",
+          "ev_178",
+          "ev_179",
+          "ev_180"
+        ]
+      },
+      {
+        "window_id": "W18706_t1502_to_t1562",
+        "t0": 1502,
+        "t_end": 1562,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_161",
+          "ev_179",
+          "ev_180"
+        ],
+        "t0_raw_utterance": "这车看着挺不错啊，就是不知道价格怎么样",
+        "n_future_live_events_in_60ticks": 7,
+        "future_event_ids": [
+          "ev_181",
+          "ev_182",
+          "ev_183",
+          "ev_184",
+          "ev_185",
+          "ev_186",
+          "ev_187"
+        ]
+      },
+      {
+        "window_id": "W18706_t1552_to_t1612",
+        "t0": 1552,
+        "t_end": 1612,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_180",
+          "ev_185",
+          "ev_186"
+        ],
+        "t0_raw_utterance": "这价格，真香",
+        "n_future_live_events_in_60ticks": 7,
+        "future_event_ids": [
+          "ev_187",
+          "ev_188",
+          "ev_189",
+          "ev_190",
+          "ev_191",
+          "ev_192",
+          "ev_193"
+        ]
+      },
+      {
+        "window_id": "W18706_t1602_to_t1662",
+        "t0": 1602,
+        "t_end": 1662,
+        "t0_trigger": "predictive_surprisal_residual",
+        "t0_surfaced_ids": [
+          "ev_185",
+          "ev_193"
+        ],
+        "t0_raw_utterance": "微软这波操作有点骚啊",
+        "n_future_live_events_in_60ticks": 6,
+        "future_event_ids": [
+          "ev_194",
+          "ev_195",
+          "ev_196",
+          "ev_197",
+          "ev_198",
+          "ev_199"
+        ]
+      }
+    ]
+  }
+}

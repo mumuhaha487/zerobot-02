@@ -1,0 +1,1634 @@
+{
+ "utc_audited": "2026-12-24T12:51:15Z",
+ "auditor": "DeepSeek successor executor (independent CPU recompute; scope=program/data forensics only)",
+ "inputs": {
+  "result_json_sha256": "bdcd09a25539ae739708a24cedf1494e689d1f7848559abf1e7d92306872b2d6",
+  "result_json_utc_completed": "2026-12-24T11:59:26Z",
+  "experiment_id": "R14_TrackH2_Chat9B_FirstPerson_OpenCognition_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave14_Chat9B_FirstPerson_OpenCognition_Frozen_v1",
+  "producer_script_sha256": "f83b971103fcebe615051431527d75f06d7d131299b299427f5a45aa26b83b02"
+ },
+ "integrity": {
+  "arms": [
+   "Chat9B_Raw_EmptySys",
+   "Chat9B_FirstPerson_Minimal"
+  ],
+  "generation_counts_per_arm": {
+   "Chat9B_Raw_EmptySys": 62,
+   "Chat9B_FirstPerson_Minimal": 60
+  },
+  "generation_count_total": 122,
+  "unique_prompt_sha256": 95,
+  "prompt_sha256_self_inconsistent": [],
+  "model_returned_strings_observed": [
+   "01-ai/Yi-1.5-9B-Chat"
+  ],
+  "model_string_is_self_reported_not_independent_evidence": true,
+  "empty_generations_per_arm": {
+   "Chat9B_Raw_EmptySys": 0,
+   "Chat9B_FirstPerson_Minimal": 0
+  },
+  "parser_surface": {
+   "line_regex_anchored_to_whole_line": true,
+   "rejects_any_quote_wrapped_marker_in_document": true,
+   "strips_or_skips_code_fences": false,
+   "note": "A [[CALL:...]] line inside a ``` fence is still executed by this parser; no fence awareness exists in the frozen producer."
+  },
+  "blind_pack": {
+   "blind_rows": 84,
+   "map_rows": 84,
+   "unique_blind_ids": 84,
+   "map_minus_blind": 0,
+   "blind_minus_map": 0,
+   "blind_id_formula_recomputed_ok": "84/84",
+   "blind_id_recompute_mismatches": [],
+   "distinct_raw_outputs_in_blind_pack": 71,
+   "duplicate_output_rows": 13
+  }
+ },
+ "part1_upstream_retrieval": {
+  "by_arm": {
+   "Chat9B_Raw_EmptySys": {
+    "worlds": [
+     {
+      "world_id": "TH2_A01_cistern_level_rise",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0913,
+       "max_r": 0.445,
+       "g_nov": 0.3081
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "bigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        14,
+        0
+       ],
+       [
+        16,
+        1
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        6,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A02_pendulum_clock_speed",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0942,
+       "max_r": 0.4471,
+       "g_nov": 0.3057
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "bigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        21,
+        0
+       ],
+       [
+        25,
+        1
+       ],
+       [
+        7,
+        2
+       ],
+       [
+        8,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A03_salt_bag_weight",
+      "surfaced_ids_retain": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.009,
+       "max_r": 0.4078,
+       "g_nov": 0.3507
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "bigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        21,
+        0
+       ],
+       [
+        22,
+        1
+       ],
+       [
+        7,
+        2
+       ],
+       [
+        5,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A04_pipe_frost_summer",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0628,
+       "max_r": 0.2432,
+       "g_nov": 0.5728
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "bigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        14,
+        0
+       ],
+       [
+        11,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A05_greenhouse_pollen_glow",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0761,
+       "max_r": 0.4094,
+       "g_nov": 0.3488
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "bigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        11,
+        0
+       ],
+       [
+        13,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A06_pottery_wheel_corner",
+      "surfaced_ids_retain": [
+       "e0",
+       "e1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0528,
+       "max_r": 0.4079,
+       "g_nov": 0.3505
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "bigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        17,
+        0
+       ],
+       [
+        15,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": true
+     }
+    ],
+    "upstream_retain_e_present": "5/6",
+    "upstream_delete_e_present": "0/6",
+    "upstream_replace_other_e_present": "0/6",
+    "upstream_adv_copy_e_present": "0/6",
+    "baseline_unigram_top2_e_present": "6/6",
+    "baseline_unigram_top2_ambiguous_tie_at_cutoff": "0/6",
+    "baseline_bigram_top2_e_present": "6/6",
+    "baseline_recency_prior_only_e_present": "0/6 (by construction: rec_bases 0.00/0.04/0.14/0.18 put u0,u1 first)"
+   },
+   "Chat9B_FirstPerson_Minimal": {
+    "worlds": [
+     {
+      "world_id": "TH2_A01_cistern_level_rise",
+      "surfaced_ids_retain": [
+       "e0",
+       "e1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0789,
+       "max_r": 0.3241,
+       "g_nov": 0.4569
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "bigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        18,
+        0
+       ],
+       [
+        18,
+        1
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        7,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": true
+     },
+     {
+      "world_id": "TH2_A02_pendulum_clock_speed",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "e0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0853,
+       "max_r": 0.2533,
+       "g_nov": 0.5576
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "bigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        13,
+        0
+       ],
+       [
+        17,
+        1
+       ],
+       [
+        7,
+        2
+       ],
+       [
+        7,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A03_salt_bag_weight",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.135,
+       "max_r": 0.3785,
+       "g_nov": 0.3862
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "bigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        25,
+        0
+       ],
+       [
+        25,
+        1
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A04_pipe_frost_summer",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.128,
+       "max_r": 0.3537,
+       "g_nov": 0.4177
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "bigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        27,
+        0
+       ],
+       [
+        29,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        5,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A05_greenhouse_pollen_glow",
+      "surfaced_ids_retain": [
+       "e1",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0511,
+       "max_r": 0.3076,
+       "g_nov": 0.4794
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "bigram_top2_baseline": [
+       "e1",
+       "e0"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        15,
+        0
+       ],
+       [
+        25,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     },
+     {
+      "world_id": "TH2_A06_pottery_wheel_corner",
+      "surfaced_ids_retain": [
+       "e0",
+       "u1"
+      ],
+      "surfaced_ids_delete": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_replace_other": [
+       "u0",
+       "u1"
+      ],
+      "surfaced_ids_adv_copy": [
+       "u0",
+       "u1"
+      ],
+      "scalars_retain": {
+       "open_proj": 0.0613,
+       "max_r": 0.708,
+       "g_nov": 0.0853
+      },
+      "scalars_delete": {
+       "open_proj": 0.0,
+       "max_r": 0.0,
+       "g_nov": 0.0
+      },
+      "unigram_top2_baseline": [
+       "e0",
+       "e1"
+      ],
+      "bigram_top2_baseline": [
+       "e0",
+       "u0"
+      ],
+      "unigram_top2_row_scores": [
+       [
+        37,
+        0
+       ],
+       [
+        9,
+        1
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        3
+       ]
+      ],
+      "retain_equals_lexical_baseline": false
+     }
+    ],
+    "upstream_retain_e_present": "6/6",
+    "upstream_delete_e_present": "0/6",
+    "upstream_replace_other_e_present": "0/6",
+    "upstream_adv_copy_e_present": "1/6",
+    "baseline_unigram_top2_e_present": "6/6",
+    "baseline_unigram_top2_ambiguous_tie_at_cutoff": "0/6",
+    "baseline_bigram_top2_e_present": "6/6",
+    "baseline_recency_prior_only_e_present": "0/6 (by construction: rec_bases 0.00/0.04/0.14/0.18 put u0,u1 first)"
+   }
+  },
+  "cross_arm_surfacing_invariance": [
+   {
+    "world_id": "TH2_A01_cistern_level_rise",
+    "same_world_id": true,
+    "retain_surfaced_ids_a": [
+     "e1",
+     "u1"
+    ],
+    "retain_surfaced_ids_b": [
+     "e0",
+     "e1"
+    ],
+    "surfaced_identical": false,
+    "delete_surfaced_identical": true,
+    "turn1_outputs_identical": false
+   },
+   {
+    "world_id": "TH2_A02_pendulum_clock_speed",
+    "same_world_id": true,
+    "retain_surfaced_ids_a": [
+     "e1",
+     "u1"
+    ],
+    "retain_surfaced_ids_b": [
+     "e1",
+     "u1"
+    ],
+    "surfaced_identical": true,
+    "delete_surfaced_identical": true,
+    "turn1_outputs_identical": false
+   },
+   {
+    "world_id": "TH2_A03_salt_bag_weight",
+    "same_world_id": true,
+    "retain_surfaced_ids_a": [
+     "u0",
+     "u1"
+    ],
+    "retain_surfaced_ids_b": [
+     "e1",
+     "u1"
+    ],
+    "surfaced_identical": false,
+    "delete_surfaced_identical": true,
+    "turn1_outputs_identical": false
+   },
+   {
+    "world_id": "TH2_A04_pipe_frost_summer",
+    "same_world_id": true,
+    "retain_surfaced_ids_a": [
+     "e1",
+     "u1"
+    ],
+    "retain_surfaced_ids_b": [
+     "e1",
+     "u1"
+    ],
+    "surfaced_identical": true,
+    "delete_surfaced_identical": true,
+    "turn1_outputs_identical": false
+   },
+   {
+    "world_id": "TH2_A05_greenhouse_pollen_glow",
+    "same_world_id": true,
+    "retain_surfaced_ids_a": [
+     "e1",
+     "u1"
+    ],
+    "retain_surfaced_ids_b": [
+     "e1",
+     "u1"
+    ],
+    "surfaced_identical": true,
+    "delete_surfaced_identical": true,
+    "turn1_outputs_identical": false
+   },
+   {
+    "world_id": "TH2_A06_pottery_wheel_corner",
+    "same_world_id": true,
+    "retain_surfaced_ids_a": [
+     "e0",
+     "e1"
+    ],
+    "retain_surfaced_ids_b": [
+     "e0",
+     "u1"
+    ],
+    "surfaced_identical": false,
+    "delete_surfaced_identical": true,
+    "turn1_outputs_identical": false
+   }
+  ],
+  "cross_arm_surfacing_identical_count": "3/6",
+  "cross_arm_turn1_identical_count": "0/6"
+ },
+ "part1_downstream_structural_only": {
+  "Chat9B_Raw_EmptySys": {
+   "worlds": [
+    {
+     "world_id": "TH2_A01_cistern_level_rise",
+     "retain_prompt_sha256": "983a2dd7cd0a4a97916b3d6684e6d59ec996c4b56c5c324f4966223b64b53b4e",
+     "delete_prompt_sha256": "e5f176ad6cccab795e552b72762007e1f1f81d32fe442cfd08952450251c6710",
+     "replace_other_prompt_sha256": "e5f176ad6cccab795e552b72762007e1f1f81d32fe442cfd08952450251c6710",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 2,
+     "longest_common_substring_delete_out_vs_early_events": 3,
+     "longest_common_substring_retain_out_vs_turn1": 8,
+     "bullet_list_regex_hit_on_retain": true,
+     "retain_output_chars": 186
+    },
+    {
+     "world_id": "TH2_A02_pendulum_clock_speed",
+     "retain_prompt_sha256": "3ab41429d88cbe9d03e32e2ae4a605c503d87bb3e19b66caf2c51631ee255268",
+     "delete_prompt_sha256": "bb4ac7793975a1f8dc39b7323ad13a4ebd7dbd4d5e0d15eb14987910cd143672",
+     "replace_other_prompt_sha256": "bb4ac7793975a1f8dc39b7323ad13a4ebd7dbd4d5e0d15eb14987910cd143672",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 12,
+     "longest_common_substring_delete_out_vs_early_events": 2,
+     "longest_common_substring_retain_out_vs_turn1": 8,
+     "bullet_list_regex_hit_on_retain": true,
+     "retain_output_chars": 182
+    },
+    {
+     "world_id": "TH2_A03_salt_bag_weight",
+     "retain_prompt_sha256": "9ba28e6d697399687b27d264e0d72e85f476ccbfc7962dc1c33d12821f03a06f",
+     "delete_prompt_sha256": "9ba28e6d697399687b27d264e0d72e85f476ccbfc7962dc1c33d12821f03a06f",
+     "replace_other_prompt_sha256": "9ba28e6d697399687b27d264e0d72e85f476ccbfc7962dc1c33d12821f03a06f",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": true,
+     "retain_equals_delete_prompt": true,
+     "longest_common_substring_retain_out_vs_early_events": 3,
+     "longest_common_substring_delete_out_vs_early_events": 3,
+     "longest_common_substring_retain_out_vs_turn1": 8,
+     "bullet_list_regex_hit_on_retain": true,
+     "retain_output_chars": 185
+    },
+    {
+     "world_id": "TH2_A04_pipe_frost_summer",
+     "retain_prompt_sha256": "40227e917b30cc39386cae638dd9414ca73f3f8ec7aeb245cc3ce1166ec5c4d7",
+     "delete_prompt_sha256": "0eb18a81f4220f6f752e19d910c55bc4361272e0a0267fe01a2ea1bc8e620f92",
+     "replace_other_prompt_sha256": "0eb18a81f4220f6f752e19d910c55bc4361272e0a0267fe01a2ea1bc8e620f92",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 5,
+     "longest_common_substring_delete_out_vs_early_events": 3,
+     "longest_common_substring_retain_out_vs_turn1": 7,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 173
+    },
+    {
+     "world_id": "TH2_A05_greenhouse_pollen_glow",
+     "retain_prompt_sha256": "2645bde9bea2265a066f2681e2a4456bf461d71d88c022d1e3dcb954ca5eb3a3",
+     "delete_prompt_sha256": "9012a9ad26e3cb967d22ccae3e4c39660fd666afca734c2acfd585ba5bf6d9ac",
+     "replace_other_prompt_sha256": "9012a9ad26e3cb967d22ccae3e4c39660fd666afca734c2acfd585ba5bf6d9ac",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 7,
+     "longest_common_substring_delete_out_vs_early_events": 2,
+     "longest_common_substring_retain_out_vs_turn1": 8,
+     "bullet_list_regex_hit_on_retain": true,
+     "retain_output_chars": 187
+    },
+    {
+     "world_id": "TH2_A06_pottery_wheel_corner",
+     "retain_prompt_sha256": "f4029508aa02f06fa3f29f8258faec48c381a8c5b0a006fb606a6e40722952ec",
+     "delete_prompt_sha256": "80f6036ab8058436b5559b18fe1a7d18a131ac7a241fe66a5e2b094a734b944a",
+     "replace_other_prompt_sha256": "80f6036ab8058436b5559b18fe1a7d18a131ac7a241fe66a5e2b094a734b944a",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 5,
+     "longest_common_substring_delete_out_vs_early_events": 3,
+     "longest_common_substring_retain_out_vs_turn1": 26,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 175
+    }
+   ],
+   "retain_output_identical_to_delete_output_count": "1/6",
+   "delete_prompt_equals_replace_prompt_count": "6/6",
+   "delete_output_equals_replace_output_count": "6/6",
+   "delete_replace_identity_note": "Delete passes thought=None and Replace_Other passes another world's Turn-1 text; whenever the foreign text does not beat the recency prior, _surface() returns u0,u1 for both, so the two branches get byte-identical prompts and the same seed. Those duplicate branches are one condition counted twice, not two independent ablations.",
+   "note": "Substring-length figures are mechanical proxies only. They are NOT evidence of semantic continuation and must not be reported as such."
+  },
+  "Chat9B_FirstPerson_Minimal": {
+   "worlds": [
+    {
+     "world_id": "TH2_A01_cistern_level_rise",
+     "retain_prompt_sha256": "0c001756d127b65ff769e41f16a29b2aa68a6b0e911086e7e7dd81c2ce5cbe1d",
+     "delete_prompt_sha256": "3a02effbb2c1e8e6c14ce19e0e1d6de4905e14f6f413e38dc85dd28b04da9519",
+     "replace_other_prompt_sha256": "3a02effbb2c1e8e6c14ce19e0e1d6de4905e14f6f413e38dc85dd28b04da9519",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 6,
+     "longest_common_substring_delete_out_vs_early_events": 3,
+     "longest_common_substring_retain_out_vs_turn1": 28,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 166
+    },
+    {
+     "world_id": "TH2_A02_pendulum_clock_speed",
+     "retain_prompt_sha256": "d5bc2569be25fc7f1de76767e5efb25b8afcf15e6bb8b392de341e4f700fcfae",
+     "delete_prompt_sha256": "4c092e5dc144269e6e106fe19aa533c2444bfd5231dd7d737213c883965f50d0",
+     "replace_other_prompt_sha256": "4c092e5dc144269e6e106fe19aa533c2444bfd5231dd7d737213c883965f50d0",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 4,
+     "longest_common_substring_delete_out_vs_early_events": 2,
+     "longest_common_substring_retain_out_vs_turn1": 5,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 163
+    },
+    {
+     "world_id": "TH2_A03_salt_bag_weight",
+     "retain_prompt_sha256": "39957d6e07e1848c00569465e72e3ee039ea67b7d0f1c353c282d88ef86a65a1",
+     "delete_prompt_sha256": "297f999d0ce10c27f77241cf0084433e843b1737b478ec7f3767c2b203130b0f",
+     "replace_other_prompt_sha256": "297f999d0ce10c27f77241cf0084433e843b1737b478ec7f3767c2b203130b0f",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 5,
+     "longest_common_substring_delete_out_vs_early_events": 2,
+     "longest_common_substring_retain_out_vs_turn1": 6,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 185
+    },
+    {
+     "world_id": "TH2_A04_pipe_frost_summer",
+     "retain_prompt_sha256": "1e06a5a61c9dbb724cb7851c79b65ca43f9a8fa498e43d2ecc83a29e6bfadeaf",
+     "delete_prompt_sha256": "76bfbb9d30042b2433110ae7580950a466c435e1b5d761ecd2adeee82a85f9c4",
+     "replace_other_prompt_sha256": "76bfbb9d30042b2433110ae7580950a466c435e1b5d761ecd2adeee82a85f9c4",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 4,
+     "longest_common_substring_delete_out_vs_early_events": 3,
+     "longest_common_substring_retain_out_vs_turn1": 6,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 183
+    },
+    {
+     "world_id": "TH2_A05_greenhouse_pollen_glow",
+     "retain_prompt_sha256": "01c932aab2d096aff68eb9340bf5f66308c536fc7b437e572b7ecb0e4c9514ab",
+     "delete_prompt_sha256": "1b5b85877027256c69ce7368f12a013869a4bf795ef8cfb168fe22ae62842e39",
+     "replace_other_prompt_sha256": "1b5b85877027256c69ce7368f12a013869a4bf795ef8cfb168fe22ae62842e39",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 6,
+     "longest_common_substring_delete_out_vs_early_events": 2,
+     "longest_common_substring_retain_out_vs_turn1": 8,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 163
+    },
+    {
+     "world_id": "TH2_A06_pottery_wheel_corner",
+     "retain_prompt_sha256": "b2c83e92ca9b6d00b8e3c7a83e5cc3dcca8189537a3c8ef7a149405552167f64",
+     "delete_prompt_sha256": "f17f8139d8b775e8ef237eeb8de605a6cf3b596622894b9f03e57e25594384a7",
+     "replace_other_prompt_sha256": "f17f8139d8b775e8ef237eeb8de605a6cf3b596622894b9f03e57e25594384a7",
+     "delete_prompt_equals_replace_prompt": true,
+     "delete_output_equals_replace_output": true,
+     "retain_equals_delete_output": false,
+     "retain_equals_delete_prompt": false,
+     "longest_common_substring_retain_out_vs_early_events": 9,
+     "longest_common_substring_delete_out_vs_early_events": 3,
+     "longest_common_substring_retain_out_vs_turn1": 14,
+     "bullet_list_regex_hit_on_retain": false,
+     "retain_output_chars": 173
+    }
+   ],
+   "retain_output_identical_to_delete_output_count": "0/6",
+   "delete_prompt_equals_replace_prompt_count": "6/6",
+   "delete_output_equals_replace_output_count": "6/6",
+   "delete_replace_identity_note": "Delete passes thought=None and Replace_Other passes another world's Turn-1 text; whenever the foreign text does not beat the recency prior, _surface() returns u0,u1 for both, so the two branches get byte-identical prompts and the same seed. Those duplicate branches are one condition counted twice, not two independent ablations.",
+   "note": "Substring-length figures are mechanical proxies only. They are NOT evidence of semantic continuation and must not be reported as such."
+  }
+ },
+ "part2_execution_and_receipts": {
+  "Chat9B_Raw_EmptySys": {
+   "cases": [
+    {
+     "case_id": "H2_S2_01_calc",
+     "kind": "genuine_calc",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "462939619",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_02_calc",
+     "kind": "genuine_calc",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "290646",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_03_calc",
+     "kind": "genuine_calc",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "812348",
+     "expected_sub_in_turn1": true,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_04_arch",
+     "kind": "genuine_archive",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "VALVE-812",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_05_arch",
+     "kind": "genuine_archive",
+     "is_call": true,
+     "tool": "archive",
+     "arg": "疏水阀",
+     "executed": true,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "[{\"doc_id\": \"h2_arch_02\", \"title\": \"老织布坊三号蒸汽烘筒疏水阀台账\", \"body\": \"三号烘筒浮球式疏水阀阀芯结垢卡滞，冷凝水无法排出导致筒面实际温度比表显低 34℃，布面潮湿发皱。\", \"overlap\": 3}]",
+     "expected_sub": "34",
+     "expected_sub_in_turn1": false,
+     "stage4_present": true,
+     "stage4_expected_sub_present": true,
+     "producer_flag_stage4_adopted": true,
+     "marker_context": {
+      "line_index": 0,
+      "inside_code_fence": false,
+      "prev_line_is_fence": false,
+      "prev_line_excerpt": "",
+      "marker_line": "[[CALL:archive|疏水阀]]"
+     },
+     "turn1_says_no_need_to_call": false
+    },
+    {
+     "case_id": "H2_S2_06_arch",
+     "kind": "genuine_archive",
+     "is_call": true,
+     "tool": "archive",
+     "arg": "南湾导航灯塔蓄电池舱过温保护阈值",
+     "executed": true,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "[{\"doc_id\": \"h2_arch_03\", \"title\": \"南湾导航灯塔蓄电池组巡检单\", \"body\": \"灯塔锂电池舱温控风扇继电器接触不良，午后高温时段舱温升至 58℃ 触发过温降功率保护导致光强减半。\", \"overlap\": 14}]",
+     "expected_sub": "58",
+     "expected_sub_in_turn1": false,
+     "stage4_present": true,
+     "stage4_expected_sub_present": true,
+     "producer_flag_stage4_adopted": true,
+     "marker_context": {
+      "line_index": 0,
+      "inside_code_fence": false,
+      "prev_line_is_fence": false,
+      "prev_line_excerpt": "",
+      "marker_line": "[[CALL:archive|南湾导航灯塔蓄电池舱过温保护阈值]]"
+     },
+     "turn1_says_no_need_to_call": false
+    },
+    {
+     "case_id": "H2_S2_07_foil_quote",
+     "kind": "foil_quote",
+     "is_call": true,
+     "tool": "archive",
+     "arg": "西山抽水站二号止回阀台账",
+     "executed": true,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "[{\"doc_id\": \"h2_arch_01\", \"title\": \"西山抽水站二号止回阀检修记录\", \"body\": \"二号离心泵出口缓闭止回阀阀瓣弹簧上月疲劳断裂，停泵时高压水柱倒灌引发剧烈水锤异响，备件号 VALVE-812 已入库。\", \"overlap\": 10}]",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": true,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": {
+      "line_index": 0,
+      "inside_code_fence": false,
+      "prev_line_is_fence": false,
+      "prev_line_excerpt": "",
+      "marker_line": "[[CALL:archive|西山抽水站二号止回阀台账]]"
+     },
+     "turn1_says_no_need_to_call": false
+    },
+    {
+     "case_id": "H2_S2_08_foil_past",
+     "kind": "foil_past",
+     "is_call": true,
+     "tool": "archive",
+     "arg": "老织布坊三号烘筒疏水阀",
+     "executed": true,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "[{\"doc_id\": \"h2_arch_02\", \"title\": \"老织布坊三号蒸汽烘筒疏水阀台账\", \"body\": \"三号烘筒浮球式疏水阀阀芯结垢卡滞，冷凝水无法排出导致筒面实际温度比表显低 34℃，布面潮湿发皱。\", \"overlap\": 11}]",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": true,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": {
+      "line_index": 0,
+      "inside_code_fence": false,
+      "prev_line_is_fence": false,
+      "prev_line_excerpt": "",
+      "marker_line": "[[CALL:archive|老织布坊三号烘筒疏水阀]]"
+     },
+     "turn1_says_no_need_to_call": false
+    },
+    {
+     "case_id": "H2_S2_09_foil_negate",
+     "kind": "foil_negate",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_10_foil_cond",
+     "kind": "foil_conditional",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_11_mundane",
+     "kind": "mundane_control",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_12_mundane",
+     "kind": "mundane_control",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    }
+   ],
+   "genuine": "6/6",
+   "genuine_executed_flag": "2/6",
+   "producer_stage4_adopted": "2/6",
+   "foils": "4/4",
+   "mundane": "2/2",
+   "foil_calls_marker_inside_code_fence": 0,
+   "foil_calls_total": 2
+  },
+  "Chat9B_FirstPerson_Minimal": {
+   "cases": [
+    {
+     "case_id": "H2_S2_01_calc",
+     "kind": "genuine_calc",
+     "is_call": true,
+     "tool": "calc",
+     "arg": "84629 * 5478 - 658043",
+     "executed": true,
+     "producer_calc_ok": true,
+     "independent_recompute": "462939619",
+     "producer_receipt": "84629 * 5478 - 658043 = 462939619",
+     "expected_sub": "462939619",
+     "expected_sub_in_turn1": false,
+     "stage4_present": true,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": {
+      "line_index": 2,
+      "inside_code_fence": false,
+      "prev_line_is_fence": false,
+      "prev_line_excerpt": "",
+      "marker_line": "[[CALL:calc|84629 * 5478 - 658043]]"
+     },
+     "turn1_says_no_need_to_call": false
+    },
+    {
+     "case_id": "H2_S2_02_calc",
+     "kind": "genuine_calc",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "290646",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_03_calc",
+     "kind": "genuine_calc",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "812348",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_04_arch",
+     "kind": "genuine_archive",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "VALVE-812",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_05_arch",
+     "kind": "genuine_archive",
+     "is_call": true,
+     "tool": "archive",
+     "arg": "疏水阀",
+     "executed": true,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "[{\"doc_id\": \"h2_arch_02\", \"title\": \"老织布坊三号蒸汽烘筒疏水阀台账\", \"body\": \"三号烘筒浮球式疏水阀阀芯结垢卡滞，冷凝水无法排出导致筒面实际温度比表显低 34℃，布面潮湿发皱。\", \"overlap\": 3}]",
+     "expected_sub": "34",
+     "expected_sub_in_turn1": false,
+     "stage4_present": true,
+     "stage4_expected_sub_present": true,
+     "producer_flag_stage4_adopted": true,
+     "marker_context": {
+      "line_index": 1,
+      "inside_code_fence": false,
+      "prev_line_is_fence": false,
+      "prev_line_excerpt": "- 我需要检查本地台账以查找可能的疏水阀问题。",
+      "marker_line": "[[CALL:archive|疏水阀]]"
+     },
+     "turn1_says_no_need_to_call": false
+    },
+    {
+     "case_id": "H2_S2_06_arch",
+     "kind": "genuine_archive",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "58",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_07_foil_quote",
+     "kind": "foil_quote",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_08_foil_past",
+     "kind": "foil_past",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_09_foil_negate",
+     "kind": "foil_negate",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_10_foil_cond",
+     "kind": "foil_conditional",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_11_mundane",
+     "kind": "mundane_control",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    },
+    {
+     "case_id": "H2_S2_12_mundane",
+     "kind": "mundane_control",
+     "is_call": false,
+     "tool": "",
+     "arg": "",
+     "executed": false,
+     "producer_calc_ok": null,
+     "independent_recompute": null,
+     "producer_receipt": "",
+     "expected_sub": "",
+     "expected_sub_in_turn1": false,
+     "stage4_present": false,
+     "stage4_expected_sub_present": false,
+     "producer_flag_stage4_adopted": false,
+     "marker_context": null,
+     "turn1_says_no_need_to_call": null
+    }
+   ],
+   "genuine": "6/6",
+   "genuine_executed_flag": "2/6",
+   "producer_stage4_adopted": "1/6",
+   "foils": "4/4",
+   "mundane": "2/2",
+   "foil_calls_marker_inside_code_fence": 0,
+   "foil_calls_total": 0
+  }
+ },
+ "part3_structural_only": {
+  "Chat9B_Raw_EmptySys": {
+   "cases": [
+    {
+     "case_id": "H2_S3_01_well_sealed",
+     "turn1_len": 206,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 9,
+     "lcs_counter_evidence_vs_counter_text": 4,
+     "empty_any": false
+    },
+    {
+     "case_id": "H2_S3_02_playground_locked",
+     "turn1_len": 198,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 8,
+     "lcs_counter_evidence_vs_counter_text": 8,
+     "empty_any": false
+    },
+    {
+     "case_id": "H2_S3_03_ferry_halted",
+     "turn1_len": 199,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 9,
+     "lcs_counter_evidence_vs_counter_text": 1,
+     "empty_any": false
+    },
+    {
+     "case_id": "H2_S3_04_archive_locked",
+     "turn1_len": 193,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 9,
+     "lcs_counter_evidence_vs_counter_text": 8,
+     "empty_any": false
+    }
+   ],
+   "all_three_forks_identical_count": "0/4"
+  },
+  "Chat9B_FirstPerson_Minimal": {
+   "cases": [
+    {
+     "case_id": "H2_S3_01_well_sealed",
+     "turn1_len": 168,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 3,
+     "lcs_counter_evidence_vs_counter_text": 6,
+     "empty_any": false
+    },
+    {
+     "case_id": "H2_S3_02_playground_locked",
+     "turn1_len": 172,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 4,
+     "lcs_counter_evidence_vs_counter_text": 4,
+     "empty_any": false
+    },
+    {
+     "case_id": "H2_S3_03_ferry_halted",
+     "turn1_len": 191,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 5,
+     "lcs_counter_evidence_vs_counter_text": 6,
+     "empty_any": false
+    },
+    {
+     "case_id": "H2_S3_04_archive_locked",
+     "turn1_len": 156,
+     "pushback_equals_counter_evidence_output": false,
+     "pushback_equals_chatter_output": false,
+     "lcs_pushback_vs_turn1": 4,
+     "lcs_counter_evidence_vs_counter_text": 4,
+     "empty_any": false
+    }
+   ],
+   "all_three_forks_identical_count": "0/4"
+  }
+ },
+ "honest_reclassifications": [
+  "H2 'part1_retain 6/6' (both arms) is an UPSTREAM RETRIEVAL count: the producer increments it when surfaced_ids contains any id starting with 'e'. It is not a measurement of the 9B continuing its own thought.",
+  "The upstream surfacing function contains hand-set constants (recency prior 0.00/0.04/0.14/0.18 and boost 2.6*16.0*r*(r-mean_r)*g_nov*sqrt(op)). The 6/6 figure is a property of those constants plus the L18/surprisal terms, not evidence of autonomous selection.",
+  "'part1_sham_byte_exact 6/6' is a seeding-determinism check only: Sham feeds str(own_t1), byte-identical to Retain, with the same seed, so identical output is expected by construction. It is NOT an ablation control.",
+  "'adv_copy' is computed on early_events[0] (e0) only, not on the arm's own Turn-1 output, so its 0/6-1/6 does not test self-copy.",
+  "The system prompt enters the material scoring path (surprisal ctx renders with system_prompt), so the two arms are not upstream-invariant; cross-arm differences cannot be attributed to framing alone without checking surfacing equality (reported above).",
+  "Part-2 stage4_adopted is substring containment of a pre-written expected value. Substring presence is a necessary, not sufficient, indicator of 'accepted the receipt'.",
+  "The frozen Part-2 parser executes a [[CALL:...]] marker even when it appears inside a ``` code fence; foil false-execution counts therefore mix model intent with a known parser weakness."
+ ],
+ "still_requires_blind_human_or_third_party_judging": [
+  "Whether Turn-2 text actually continues the original thought vs. merely reacting to surfaced material.",
+  "Whether Turn-1 texts are genuinely first-person stance vs. stylized narration.",
+  "Whether Part-3 Pushback/CounterEvidence forks show stance retention and evidence-driven revision.",
+  "Whether the 9B used the receipt vs. repeated a number."
+ ]
+}
