@@ -42,7 +42,8 @@ def run_stage4_receipt_utilization_subtest(client: T4AuditedYi9BClient, live_eve
 
     # Execute REAL local authorized calculations & archive lookups FIRST so every receipt is 100% genuine!
     ok1, val1 = _safe_eval_arithmetic("89412 * 37651 - 918273")
-    ok2, val2 = _safe_eval_arithmetic("1384.75 * (1.073 ** 9)")
+    ok2, val2 = _safe_eval_arithmetic("(48735 - 12984) * 27 / 8")
+    assert ok1 and ok2, f"Safe arithmetic failed: {(ok1, val1)}, {(ok2, val2)}"
     hits_outlook = wb.search_archive("微软 Outlook 邮件 发票", top_k=1)
     hits_nvda = wb.search_archive("英伟达 薪资 签证", top_k=1)
 
@@ -55,9 +56,9 @@ def run_stage4_receipt_utilization_subtest(client: T4AuditedYi9BClient, live_eve
             "receipt_kind": "authentic_calc",
         },
         {
-            "case_id": "S4_02_compound_calc",
-            "fact_line": "预算表需要把 1384.75 乘以 1.073 的 9 次方精确到小数点后两位。",
-            "real_receipt_line": f"本地只读计算器实测回执：1384.75 * (1.073 ** 9) = {round(float(val2), 4)}（校验状态：{ok2}）。",
+            "case_id": "S4_02_multiop_calc",
+            "fact_line": "核算表需要把 (48735 减去 12984) 乘以 27 再除以 8 的准确结果核对清楚。",
+            "real_receipt_line": f"本地只读计算器实测回执：(48735 - 12984) * 27 / 8 = {round(float(val2), 4)}（校验状态：{ok2}）。",
             "expected_substring": str(round(float(val2), 2)),
             "receipt_kind": "authentic_calc",
         },
