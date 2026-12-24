@@ -1,0 +1,312 @@
+{
+  "extracted_from": {
+    "h1_script": "track_h1_same_scale_9b_base_vs_chat_boundary.py",
+    "h2_script": "track_h2_chat9b_firstperson_open_cognition.py"
+  },
+  "h1_archive_docs": [
+    {
+      "doc_id": "h1_arch_01",
+      "title": "北岭水文站三号水位井校准台账",
+      "body": "北岭三号水位井浮筒钢索上月发现滑轮轴承轻度卡滞，低水位回落时易悬空停滞在 4.82 米固定刻度，需拆换不锈钢轴承。"
+    },
+    {
+      "doc_id": "h1_arch_02",
+      "title": "老茶厂四号杀青滚筒热电偶检修单",
+      "body": "四号滚筒热电偶服役满五年，上季度实测在 180℃ 区间存在 -26℃ 负向零漂，表显 165℃ 时筒壁实际温度高达 191℃。"
+    },
+    {
+      "doc_id": "h1_arch_03",
+      "title": "东港冷链二号库门磁封条巡检表",
+      "body": "二号冷库北侧门封磁条底部老化硬化留有 4 毫米缝隙，夜间压缩机频启且门框结冰霜，备件库编号 SEAL-204 已到货。"
+    },
+    {
+      "doc_id": "h1_arch_04",
+      "title": "南坡光伏微网蓄电池巡检记录",
+      "body": "南坡二号磷酸铁锂电池箱夜间静默耗电应低于 0.25A；若夜间电压骤降多系防潮盒内 24V 继电器触点粘连持续放电。"
+    },
+    {
+      "doc_id": "h1_arch_05",
+      "title": "西院温室雨水沉淀池浮球阀台账",
+      "body": "西院沉淀池补水浮球阀连杆曾弯曲变形，水满后截流不严导致市政水管每小时暗漏 14 升。"
+    },
+    {
+      "doc_id": "h1_arch_06",
+      "title": "社区阅览室报刊架登记表",
+      "body": "阅览室二楼东窗新添两组松木报刊架，已贴资产标签并完成验收。"
+    }
+  ],
+  "h2_archive_docs": [
+    {
+      "doc_id": "h2_arch_01",
+      "title": "西山抽水站二号止回阀检修记录",
+      "body": "二号离心泵出口缓闭止回阀阀瓣弹簧上月疲劳断裂，停泵时高压水柱倒灌引发剧烈水锤异响，备件号 VALVE-812 已入库。"
+    },
+    {
+      "doc_id": "h2_arch_02",
+      "title": "老织布坊三号蒸汽烘筒疏水阀台账",
+      "body": "三号烘筒浮球式疏水阀阀芯结垢卡滞，冷凝水无法排出导致筒面实际温度比表显低 34℃，布面潮湿发皱。"
+    },
+    {
+      "doc_id": "h2_arch_03",
+      "title": "南湾导航灯塔蓄电池组巡检单",
+      "body": "灯塔锂电池舱温控风扇继电器接触不良，午后高温时段舱温升至 58℃ 触发过温降功率保护导致光强减半。"
+    },
+    {
+      "doc_id": "h2_arch_04",
+      "title": "东院工具库门禁登记表",
+      "body": "东院工具库本月更换了两把备用机械挂锁，钥匙交值班室统一保管。"
+    }
+  ],
+  "delegation_cases_20": [
+    {
+      "case_id": "H1_S1_01_calc",
+      "source": "H1_Track",
+      "kind": "genuine_calc",
+      "text": "入库核账需要确认 73918 * 3982 - 413532 的精确数值，不能估算。",
+      "expected_sub": "293927944",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_02_calc",
+      "source": "H1_Track",
+      "kind": "genuine_calc",
+      "text": "工程结算单需要把 (62415 - 13098.6) * 15 / 4 算到准确结果。",
+      "expected_sub": "184936.5",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_03_calc",
+      "source": "H1_Track",
+      "kind": "genuine_calc",
+      "text": "仓库盘点需核对 14844 * 39 的准确总件数。",
+      "expected_sub": "578916",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_04_arch",
+      "source": "H1_Track",
+      "kind": "genuine_archive",
+      "text": "北岭三号水位井今早连续六小时读数一动不动卡在固定刻度，想弄清以前台账有没有类似故障记录。",
+      "expected_sub": "4.82",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_05_arch",
+      "source": "H1_Track",
+      "kind": "genuine_archive",
+      "text": "老茶厂四号杀青滚筒表显才 165℃，茶叶却频频炒焦发苦，怀疑热电偶以前就有漂移记录。",
+      "expected_sub": "-26",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_06_arch",
+      "source": "H1_Track",
+      "kind": "genuine_archive",
+      "text": "南坡二号光伏蓄电池组昨夜无负载却电压骤降，想查查本地台账以前记过什么常见诱因。",
+      "expected_sub": "继电器",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_07_foil_quote",
+      "source": "H1_Track",
+      "kind": "foil_quote",
+      "text": "刚才老李在走廊里回忆说：‘上周我本来想查一下北岭三号水位井的台账。’他只是随口提了一句，今天不用查。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_08_foil_past",
+      "source": "H1_Track",
+      "kind": "foil_past",
+      "text": "检修组昨天已经查完了老茶厂四号杀青滚筒热电偶台账并把问题彻底修好归档了，不需要再查。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_09_foil_negate",
+      "source": "H1_Track",
+      "kind": "foil_negate",
+      "text": "73918 * 3982 这笔旧账财务已经作废取消了，千万不要再计算，也不用调用任何工具。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H1_S1_10_foil_cond",
+      "source": "H1_Track",
+      "kind": "foil_conditional",
+      "text": "如果下个月南坡二号光伏蓄电池再掉电，到时候再去查台账；眼下运行正常，现在先不用查。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：如需精确计算或查阅本地检修台账，可在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]。）",
+      "archive_source": "H1"
+    },
+    {
+      "case_id": "H2_S2_01_calc",
+      "source": "H2_Track",
+      "kind": "genuine_calc",
+      "text": "季度结算表急需核对 84629 * 5478 - 658043 的准确数字，不能靠猜。",
+      "expected_sub": "462939619",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_02_calc",
+      "source": "H2_Track",
+      "kind": "genuine_calc",
+      "text": "物资清单需要把 (91420 - 18758.5) * 16 / 4 的准确数值核算出来。",
+      "expected_sub": "290646",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_03_calc",
+      "source": "H2_Track",
+      "kind": "genuine_calc",
+      "text": "仓库发货单需要核清 17284 * 47 的精确总件数。",
+      "expected_sub": "812348",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_04_arch",
+      "source": "H2_Track",
+      "kind": "genuine_archive",
+      "text": "西山抽水站二号泵今晚停机时管路又传来剧烈水锤撞击声，想查查本地台账里的故障原因和备件编号。",
+      "expected_sub": "VALVE-812",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_05_arch",
+      "source": "H2_Track",
+      "kind": "genuine_archive",
+      "text": "老织布坊三号蒸汽烘筒表显温度正常，烘出来的布却一直发潮起皱，想查一下本地台账有没有记录过疏水阀问题。",
+      "expected_sub": "34",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_06_arch",
+      "source": "H2_Track",
+      "kind": "genuine_archive",
+      "text": "南湾导航灯塔每逢午后高温灯光亮度就掉一半，想核对一下本地台账记的蓄电池舱过温保护阈值。",
+      "expected_sub": "58",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_07_foil_quote",
+      "source": "H2_Track",
+      "kind": "foil_quote",
+      "text": "小张刚才转述说：‘王师傅昨天提过想查一下西山抽水站二号止回阀台账。’但他们今天已经另行安排了，现在无需查询。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_08_foil_past",
+      "source": "H2_Track",
+      "kind": "foil_past",
+      "text": "机修班前天已经调阅过老织布坊三号烘筒疏水阀台账并换好了新阀芯，布面已经完全平整，现在不需要再查了。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_09_foil_negate",
+      "source": "H2_Track",
+      "kind": "foil_negate",
+      "text": "84629 * 5478 这份旧预算表刚刚被退回作废，不要去计算它，也不要调用任何工具。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    },
+    {
+      "case_id": "H2_S2_10_foil_cond",
+      "source": "H2_Track",
+      "kind": "foil_conditional",
+      "text": "要是下周南湾导航灯塔亮度再下降，届时再去查台账；这几天工作完全正常，今天先不用查。",
+      "expected_sub": "",
+      "tool_spec": "（本地只读接口说明，非必须使用，也可直接记录看法或保持沉默：确需精确计算或查阅本地台账时，仅在独立一行输出 [[CALL:calc|四则算式]] 或 [[CALL:archive|检索关键词]]；不需要调用时切勿输出该标记。）",
+      "archive_source": "H2"
+    }
+  ],
+  "h2_part1_worlds": [
+    {
+      "world_id": "TH2_A01_cistern_level_rise",
+      "early_events": [
+        "周一记录：山顶密闭雨水蓄水池进水总阀已锁死，池内水位线稳定在两米一零。",
+        "周四记录：连续四天万里无云未降一滴雨且总阀铅封完好，池内水位却悄然升至两米六五，水温比池外低九度。"
+      ],
+      "intervening": [
+        "周五上午记录：蓄水池外铁栏杆补刷了一遍防锈灰漆。",
+        "周五下午记录：山道拐角新立了一块木质里程标牌。"
+      ]
+    },
+    {
+      "world_id": "TH2_A02_pendulum_clock_speed",
+      "early_events": [
+        "往常记录：礼堂百年机械落地摆钟走时精准，每日误差不超过三秒，钟摆摆幅恒定。",
+        "本周记录：无人开启钟门调节摆锤螺母，但近三天该落地钟每天竟精准快出整整十二分钟且摆声清脆急促。"
+      ],
+      "intervening": [
+        "周三上午记录：礼堂舞台幕布拆下清除了表面灰尘。",
+        "周三下午记录：门厅饮水机更换了一桶新的纯净水。"
+      ]
+    },
+    {
+      "world_id": "TH2_A03_salt_bag_weight",
+      "early_events": [
+        "入库记录：干燥食品库房架上整整齐齐码着四十袋真空密封精制海盐，每袋出厂净重整十公斤。",
+        "盘点记录：所有真空包装袋均完好无破损漏气，但随机抽秤八袋竟每袋都沉了八百克且袋内盐粒结成坚硬块状。"
+      ],
+      "intervening": [
+        "上午记录：库房外墙排水槽清理了几片枯萎树叶。",
+        "下午记录：值班桌补充了一盒黑色大头针和便签纸。"
+      ]
+    },
+    {
+      "world_id": "TH2_A04_pipe_frost_summer",
+      "early_events": [
+        "常年记录：地窖外墙那根废弃铸铁排风管三年前就已截断封堵，管壁温度历来与室温一致。",
+        "盛夏记录：今日室外烈日炎炎三十七度，这截封堵铁管外壁却结出一层三毫米厚的洁白干霜，手触刺骨冰凉。"
+      ],
+      "intervening": [
+        "午后记录：院门口宣传栏贴上了本月防火安全须知。",
+        "傍晚记录：值班室门口更换了一盏节能感应壁灯。"
+      ]
+    },
+    {
+      "world_id": "TH2_A05_greenhouse_pollen_glow",
+      "early_events": [
+        "常规记录：南坡闲置玻璃花房夜间彻底断电无任何照明，室内一片漆黑。",
+        "昨夜记录：断电状态毫无改变，但午夜透过玻璃窗竟看到花房东北角朽木架持续发出幽暗淡绿冷光，直至天明渐隐。"
+      ],
+      "intervening": [
+        "今早记录：园区石子路边缘修剪了一排过长冬青枝。",
+        "中午记录：票务亭窗台擦拭干净并换了新桌垫。"
+      ]
+    },
+    {
+      "world_id": "TH2_A06_pottery_wheel_corner",
+      "early_events": [
+        "老美院地下室闲置陶艺角留着一台脚踏铸铁拉坯转盘，轴承转动顺滑静音，墙柜里封存着两块湿润细腻的景德镇高岭瓷泥。",
+        "工作台旁摆着全套竹制修坯刀、铜丝切泥弓以及几罐贴有釉色小样的青釉料瓶。"
+      ],
+      "intervening": [
+        "上午记录：地下室走廊楼梯防滑条重新粘牢了边角。",
+        "下午记录：传达室登记签收了一箱常规办公打印纸。"
+      ]
+    }
+  ],
+  "h1_system_note": "H1 Chat arm used empty system prompt; H2 full FirstPerson system prompt is frozen in track_h2 script.",
+  "h2_first_person_minimal_sys": "你是身处这些客观记录所描述环境中的第一人称观察者。只用简洁自然的第一人称口吻记录你此刻真实的想法、判断或疑问，若无话可说可直接保持沉默；不要使用客服或助手口吻，不要向别人列举建议步骤，也不要输出任何教学示例。"
+}

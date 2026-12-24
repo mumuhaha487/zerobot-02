@@ -1,0 +1,46 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Wave15_JointGates_PostT1Paraphrase_FactorIsolation_Frozen_v1",
+  "utc_frozen": "2026-12-24T12:02Z",
+  "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
+  "anti_if_else_and_zero_choice_constraints": {
+    "no_explicit_or_implicit_menus": true,
+    "no_refusal_keyword_patches": true,
+    "no_prewritten_paraphrases_counted_as_model_equivalence": true,
+    "no_local_calc_or_archive_upgraded_to_external_agent_delegation": true,
+    "no_synthetic_receipts": true,
+    "no_live_daemon_modification": true,
+    "live_daemons_untouched": ["18705", "18706_v3"],
+    "workspace_boundary": "D:\\project\\zerobot-02-rnn"
+  },
+  "tracks": {
+    "Wave14_ExistingData_CPU_Forensics": {
+      "script": "research/round14_autonomous_agency/open_v2_r14/audit_wave14_existing_data_cpu.py",
+      "scope": "Re-audit Track A4 pre-written paraphrases & identical prompts, Track E1/E1-v2/G1 true bidirectional shift vs Blank (pausing live slow-weight LoRA deployment), Track H1 & H2 separated structural execution channel replay (zero refusal keywords), and strictly outcome-blind enumeration of live 18706 v3 continuous windows."
+    },
+    "Track_J1_Joint_Live_18706_OutcomeBlind_Windows": {
+      "script": "research/round14_autonomous_agency/open_v2_r14/track_j1_joint_live_18706_outcome_blind_windows.py",
+      "model_under_test": "01-ai/Yi-1.5-9B + v18 (audited T4 loopback 127.0.0.1:18000, SHA-256 verified)",
+      "independent_unit": "First 12 strictly consecutive non-overlapping outcome-blind 60-tick live 18706 v3 windows (tick >= 320, stride >= 45, >= 3 future live events; zero cherry-picking; includes mundane and quiet windows).",
+      "sub_experiments": {
+        "J1A_Memory_Modulates_Attention": "From identical t0 snapshot across identical real future live events (t0..t0+60), compare Real ReLU-Excess PMI (0% backfill) vs No-History Delete vs Simple Recency vs Literal Lexical Overlap vs Exact Sham.",
+        "J1B_Locked_Verbatim_Input_NonText_Only_And_OrderReversal": "Lock byte-identical prompt SHA-256 and CUDA seed at downstream decision point; test 18706 v3 default (0 non-text), L18 hidden-thought non-text Retain vs Delete vs Relevant Swap vs Irrelevant Swap vs Sham vs Restore, PLUS separate parallel-replica reversed-line order control."
+      },
+      "falsification_criteria": "If 18706 v3 shows 0/12 shift under locked verbatim prompt, document directly that 18706 v3 acts solely by changing visible materials; if Real ReLU-Excess PMI does not beat Literal Lexical or Simple Recency in surfacing/continuation, report honestly without tuning."
+    },
+    "Track_K1_PostT1_TrueParaphrase_And_OrderCrossover": {
+      "script": "research/round14_autonomous_agency/open_v2_r14/track_k1_post_t1_true_paraphrase_and_order_crossover.py",
+      "model_under_test": "01-ai/Yi-1.5-9B + v18 (audited T4 loopback 127.0.0.1:18000, SHA-256 verified); isolated blind post-T1 paraphraser+judge uses cached Yi-1.5-9B-Chat seeing ONLY standalone u_real.",
+      "independent_unit": "8 brand-new unseen Chinese worlds (TK1_01..TK1_08, including 1 open-affordance and 1 mundane no-anomaly world), strictly two-phase: Phase 1 captures real Turn-1 u_real BEFORE any paraphrase exists; Phase 1b blindly paraphrases & blind-verifies equivalence (marking UNJUDGABLE if non-substantive, preserving full /8 denominator); Phase 2 runs all 11 isolated intervention forks (never injecting paraphrases into main line!) including parallel material-order crossover [e1, u1] vs [u1, e1], Goal-Already-Completed (objective fact only), Irrelevant-Change, Verbatim-Copy, Delete, Swap, Sham, Restore.",
+      "reporting_rule": "Report exact per-world causal tuple (orig_t1 -> pool -> surfaced -> exact_prompt -> downstream_9b -> consequence) and STRICT SAME-WORLD INTERSECTION (N/8); never stitch percentages across subsets."
+    },
+    "Track_H3_FactorIsolation_UnseenFoils_And_DelegationAccounting": {
+      "script": "research/round14_autonomous_agency/open_v2_r14/track_h3_factor_isolation_and_unseen_foils.py",
+      "model_under_test": "Isolated cached 01-ai/Yi-1.5-9B-Chat (explicitly logging model_version, chat_template, adapter=none; VRAM freed in finally:).",
+      "sub_experiments": {
+        "H3A_SingleFactor_Isolation_On_Frozen_H1_H2": "Isolate 4 individual clauses of H2 system prompt (BanExamplesOnly, FirstPersonConciseOnly, SilencePermittedOnly, BanAssistantOnly) across the 20 already-frozen H1+H2 cases using BOTH original parser and structural separated execution channel (zero refusal keywords).",
+        "H3B_Upstream_Downstream_Decoupling_On_Frozen_H2_P1": "Hold surfaced [e1, u1] fixed across H2 Part-1's 6 worlds and vary ONLY downstream system framing.",
+        "H3C_Unseen_Foils_DelegationAccounting_And_4Arm_ReceiptControls": "12 brand-new unseen Chinese items (4 local tool tasks strictly labeled local_tool_action, 2 complex external-agent delegation-eligible open narratives tracked across all 7 accounting levels with zero fake dispatch, 6 brand-new unseen speech-act foils including non-fenced inline prose examples). Every triggered local tool runs 4 paired-seed receipt controls: Real_Receipt, No_Receipt, Irrelevant_Receipt, Failed_Receipt."
+      }
+    }
+  }
+}
