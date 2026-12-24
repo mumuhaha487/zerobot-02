@@ -366,6 +366,8 @@ def main() -> int:
         ("v2_pack_track_a3_bayesian_pmi", "open_v2_track_a3_bayesian_pmi_blind.jsonl", "open_v2_track_a3_bayesian_pmi_map.jsonl"),
         ("v2_pack_track_d1_open_value", "open_v2_track_d1_open_value_blind.jsonl", "open_v2_track_d1_open_value_map.jsonl"),
         ("v2_pack_track_e1_slow_weights", "open_v2_track_e1_slow_weights_blind.jsonl", "open_v2_track_e1_slow_weights_map.jsonl"),
+        ("v2_pack_track_a3g_unified_gate_b", "open_v2_track_a3g_unified_blind.jsonl", "open_v2_track_a3g_unified_map.jsonl"),
+        ("v2_pack_track_e1_v2_gentle", "open_v2_track_e1_v2_gentle_blind.jsonl", "open_v2_track_e1_v2_gentle_map.jsonl"),
     ]:
         pb, pm = raw_dir / b_file, raw_dir / m_file
         if pb.is_file() and pm.is_file():

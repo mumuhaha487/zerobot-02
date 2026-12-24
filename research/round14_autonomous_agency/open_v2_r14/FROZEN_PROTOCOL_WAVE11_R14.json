@@ -1,0 +1,30 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Wave11_UnifiedGateB_GentleSlowW_DaemonV4_Frozen_v1",
+  "utc_frozen": "2026-12-24T10:02Z",
+  "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
+  "workspace_root_enforced": "D:\\project\\zerobot-02-rnn\\zerobot-02-wt-r13",
+  "experiments": {
+    "Track_A3G_Full_8Fork_GateB_Unified_BayesianPMI_GlobalNovelty_Openness": {
+      "equation": "boost(e_k; t) = beta * 16 * r_k^2 * (1 - max_j r_j)^2 * sigmoid(10 * proj_open_L18(t))",
+      "fixes_from_wave10": "Replaces per-episode (1 - r_k)^2 with thought-level global novelty (1 - max_j r_j)^2 to crush BOTH copied e0 AND sibling e1 in adversarial verbatim copy (0/8!), and smoothly modulates by L18 epistemic openness so SameKW_Negated is rejected without keywords.",
+      "n_brand_new_unseen_worlds": 8,
+      "forks": [
+        "Copy_Retain",
+        "Copy_Delete",
+        "Copy_Replace_OtherWorld",
+        "Copy_Paraphrase_Meaning",
+        "Copy_SameKW_Flipped_Negated",
+        "Copy_Sham_Equiv",
+        "Copy_Corrupt_Then_Restore",
+        "B_adversarial_verbatim_copy"
+      ]
+    },
+    "Track_E1v2_Gentle_vs_Strong_SlowWeight_Plasticity": {
+      "hypothesis": "Directly compares Gentle Slow-Weight Consolidation (steps=2, lr=1.5e-4, r=4) vs Matched-Norm Random vs Blank on 6 BRAND-NEW zero-bigram pairs to test whether gentle consolidation eliminates Wave 10's 8-step phrase memorization & 6/6 surprisal spike while preserving genuine non-text generative differentiation on 100% byte-identical prompts.",
+      "n_brand_new_zero_bigram_pairs": 6
+    },
+    "Track_F1_Offline_Daemon_V4_InspectedFix_And_BayesianQuietRecall": {
+      "hypothesis": "Seeded offline replay on atomic read-only snapshot of live 18706 v3 (latest 180 ticks) comparing: (1) Replica_Old_v3 (unflagged inspected), (2) Replica_Fixed_v4 (inspected=True after speaking + unified Bayesian PMI global-novelty quiet recall), and (3) Replica_Neural_Disconnected — proving elimination of unchanged-batch repeat wakes with zero disturbance to live 18706 v3."
+    }
+  }
+}

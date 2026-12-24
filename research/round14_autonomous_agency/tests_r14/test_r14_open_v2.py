@@ -247,6 +247,26 @@ class TestDecontaminatedOpenV2(unittest.TestCase):
         self.assertEqual(len(TRACK_E1_6_PAIRS), 6)
         _verify_zero_bigram_overlap()
 
+    def test_track_a3g_unified_global_novelty_crushes_sibling_of_verbatim_copy_and_negated(self) -> None:
+        from open_v2_r14.track_a3_global_gate_b_full_8fork import unified_global_pmi_openness_scores
+
+        # Verbatim copy of e0 (h0=4.0, h_e0=0.2 -> r0=0.95, sibling h_e1=2.2 -> r1=0.45): GLOBAL novelty must crush BOTH e0 AND sibling e1!
+        s_copy = unified_global_pmi_openness_scores(4.0, [0.2, 2.2, 3.9, 3.9], open_proj=0.15, beta_pmi=0.65)
+        self.assertLess(s_copy["boosts"][0], 0.03)
+        self.assertLess(s_copy["boosts"][1], 0.03)
+        # Same-keyword negated thought (r=0.45, but open_proj=-0.25): smooth logistic gate must crush boost!
+        s_neg = unified_global_pmi_openness_scores(4.0, [2.2, 2.2, 3.9, 3.9], open_proj=-0.25, beta_pmi=0.65)
+        self.assertLess(s_neg["boosts"][0], 0.08)
+        # Genuine curious novel thought (r=0.45, max_r=0.45, open_proj=+0.20): strong smooth boost!
+        s_gen = unified_global_pmi_openness_scores(4.0, [2.2, 2.2, 3.9, 3.9], open_proj=+0.20, beta_pmi=0.65)
+        self.assertGreater(s_gen["boosts"][0], 0.45)
+
+    def test_track_e1v2_6_pairs_strict_zero_shared_chinese_bigrams(self) -> None:
+        from open_v2_r14.track_e1_v2_gentle_slow_weights import TRACK_E1V2_6_PAIRS, _verify_zero_bigram_overlap
+
+        self.assertEqual(len(TRACK_E1V2_6_PAIRS), 6)
+        _verify_zero_bigram_overlap()
+
 
 if __name__ == "__main__":
     unittest.main()
