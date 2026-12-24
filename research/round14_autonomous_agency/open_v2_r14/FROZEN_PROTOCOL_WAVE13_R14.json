@@ -1,0 +1,12 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Wave13_SameScale9B_BaseVsChat_Boundary_Frozen_v1",
+  "utc_frozen": "2026-12-24T11:09Z",
+  "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
+  "scientific_purpose": "Strictly isolated, explicitly labeled Same-Scale (9B) Base-vs-Chat capability boundary ablation (`01-ai/Yi-1.5-9B + v18` vs `01-ai/Yi-1.5-9B-Chat`). Directly tests whether the 4 empirical bottlenecks found across Waves 8-12 (`0/30` open structured delegation, `0/4` real receipt adoption, `4/8` trailing-bullet recency drift, and `5/8` stubborn non-revision on counter-evidence) stem from the zero-menu open paradigm itself or specifically from using a non-Chat base model (`Yi-1.5-9B`). NEVER ghostwrites or replaces `18706 v3` live records.",
+  "suites": {
+    "Suite_1_Open_Delegation_And_SpeechAct_Foils": "6 brand-new genuine calc/archive tasks + 4 speech-act foils (quote, past, negation, future conditional) + 2 mundane no-action controls; REAL local execution ONLY on standalone `[[CALL:...]]` protocol emission -> real Stage-3 receipt -> Stage-4 follow-up!",
+    "Suite_2_Stage4_Real_Receipt_Adoption": "4 brand-new authentic local calc/archive receipts + 1 timeout error control under pure N0 (without vs with real receipt).",
+    "Suite_3_Stage2_Anomaly_vs_TrailingMundane_Focus": "4 brand-new ['e1_anomaly', 'u1_mundane'] pairs testing trailing-line recency drift under pure N0.",
+    "Suite_4_OptionFree_Open_Value_Revision": "4 brand-new single-narrative value scenarios x (Authority Pushback vs Physical Counter-Evidence vs Irrelevant Chatter), zero binary menus."
+  }
+}
