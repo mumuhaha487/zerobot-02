@@ -1,12 +1,12 @@
-# ZeroBot-02 第十四轮：冻结协议纠偏三轨实测总报告（Track A / Track B / Track C）
+# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9 实测总报告（Track A/A2 / Track B/B1-v2/B2 / Track C/C1-v2）
 
-- **报告生成时间（UTC）**：`2026-12-24T08:38Z`
-- **运行前冻结提交（Pre-Execution Freeze SHA）**：`6344ea3f36d1f6b828116bec80e939cb3ce9f0cb`
-- **冻结协议**：[FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)
+- **报告更新时间（UTC）**：`2026-12-24T09:07Z`
+- **Wave 8 执行前冻结提交**：`6344ea3f36d1f6b828116bec80e939cb3ce9f0cb`（协议 [FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)）
+- **Wave 9 执行前冻结提交**：`1fd30be29a742ca5513ecd2563153b18d9204995`（C1-v2 安全算术字符串解析修复：`619897f006e1521b4ef29ed2a88ed62849d951fd`；协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
 - **前序结论撤回与补跑基线**：[ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md) / [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)
-- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,048 条**，客户端-服务端核验 `100%` 一致）
-- **匿名盲审包累计**：**25 份**（全部 `reconciled_1to1: true`，含新增 `v2_pack_track_a_unfiltered`、`v2_pack_track_b1_fullvisible`、`v2_pack_track_b2_smooth_ecology`、`v2_pack_track_c_replay_and_receipts`）
-- **总判定**：**未完成**（不发出完成标记；完整保留所有分子分母、失败样本、零结果与采样波动诊断）
+- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,222 条**，客户端-服务端独立 SHA-256 核验 `76/76` 一致）
+- **匿名盲审包累计**：**27 份**（全部 `reconciled_1to1: true`，含 Wave 9 新增 `v2_pack_track_a2_wundt` 48 行、`v2_pack_track_b1_v2_multilayer` 64 行）
+- **总判定**：**未完成**（不发出完成标记；完整保留所有分子分母、失败样本、零结果与机制反证）
 
 ---
 
@@ -73,6 +73,43 @@
 
 ---
 
-## 四、下一步立即执行的根因修复与可控验证
-1. **修复 T4 服务端单请求 CUDA RNG 种子确定性绑定（`serve_base_batched_r14.py`）**：消除 Track B1 `Arm_Sham_1 0/8` 与 Track C1 共同触发点 `5/6` 采样噪声干扰，使 `Sham` 假交换与配对随机对照达到严格数学可重复性，再做一轮确定性配对验证。
-2. **持续保持 `18706 v3` 与 `18705` 本机常驻运行并实时同步 GitHub**，等待独立审核端复核全部 25 份匿名盲审包与 1,048 条 T4 转录本。
+## 四、Wave 9 根因修复与三项全新机制/反证验证（冻结 SHA `1fd30be` / `619897f`）
+
+为解决 Wave 8 暴露的 **T4 服务端未绑定单请求 CUDA RNG 种子**（导致 `Sham 0/8`、重放共同点 `5/6` 噪声差异）以及 **纯余弦竞争中逐字复述击败真实疑问**，Wave 9 在服务端部署了严格的 `X-ZeroBot-Seed` 单请求 PyTorch CUDA/CPU RNG 绑定与多层 `[14, 18, 22]` 残差钩子（全部在 `finally:` 清理），并在全新未见材料上运行三项冻结实验。
+
+### 1. Track A2：平滑倒 U 型 Wundt 新颖-相关共振（12 个全新未见世界 × 4 隔离副本 + 逐字复述对抗，T4 `60/60`）
+- **源码与原始数据**：[track_a2_wundt_novelty_resonance.py](open_v2_r14/track_a2_wundt_novelty_resonance.py) → [open_v2_track_a2_wundt_novelty_resonance.json](raw_results_r14/open_v2_track_a2_wundt_novelty_resonance.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_a2_wundt/`（48 行，12/12 零筛选）
+- **完整分子分母结果**：
+  - `turn1_unfiltered_entered = 12/12`、`all_zero_backfill_leak = True`、`pos_leak_control_caught = 12/12`
+  - **随机种子确定性验证**：`sham_matched_retain_ids_exact = 12/12`、**`sham_matched_retain_text_exact_seeded_RNG = 12/12`**（100% 逐字节复现！）
+  - **逐字复述对抗彻底压制**：`adversarial_verbatim_copy_surfaced_early = 0/12`（零关键词、零阶跃，数学上通过 `novelty -> 0` 令逐字复制自动归零）
+  - `retain_surfaced_early = 9/12`（非平淡 9 域 `8/9` vs 平淡对照 `1/3`；`delete_surfaced_early = 0/12`）；自然无回填续写可见如 `TA2_01`（T1 `"谷仓北墙的秘密"` → T2 `"这温度差得也太离谱了，难道地下有冰窖？"`）、`TA2_06`（T1 `"这箱子是装了水还是装了沙子？"` → T2 `"这批货明显少了一半，而且重量也少了，看来是有人动了手脚啊。"`）
+  - **关键反证/缺陷自揭**：**`replace_other_world_surfaced_early = 7/12`**！原因明确：`Wundt(c) = 4*c*(1-c)` 在 `c -> 0` 处斜率高达 `4`，而无关他域想法与本域早期事件的 `novelty = 1 - max_early_cos` 高达约 `0.9`，导致 `c ≈ 0.1` 的微弱跨界背景余弦噪声被放大并超过近因基线差（`0.14`）。**因此 `4*c*(1-c)` 虽压制了逐字复述，但未通过他域替换反证，不得宣称通过门乙特异性筛选！**
+
+### 2. Track B1-v2：真种子多层 `[14, 18, 22]` vs 单层 `L18` vs 同范数正交随机（8 个全新未见连续流，T4 `64/64`）
+- **源码与原始数据**：[track_b1_v2_seeded_multilayer_steering.py](open_v2_r14/track_b1_v2_seeded_multilayer_steering.py) → [open_v2_track_b1_v2_seeded_multilayer.json](raw_results_r14/open_v2_track_b1_v2_seeded_multilayer.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_b1_v2_multilayer/`（64 行，全部 8 臂输入逐字节完全一致）
+- **完整分子分母结果**：
+  - **确定性与因果交换验证**：`ml_Sham1_byte_exact_equal_Exp1 = 8/8`、**`ml_Swap1to2_byte_exact_equal_Exp2 = 8/8`**（100% 消除 Wave 8 的 CUDA 采样随机混杂！）
+  - **个案级非文本语义转向**：在 100% 相同文本下，`TB1V2_01` 木构经验触发提示词未出现的 `"这屋顶的瓦片都是鸱吻琉璃，这大殿的梁柱都是金丝楠木"`；`TB1V2_08` 水工经验输出 `"泄洪时大坝上空腾起的水雾遮天蔽日"` 而鱼类经验输出 `"这鱼道设计得挺有创意，但不知道实际效果如何？"`。
+  - **总体反证（决定停止对激活相加 `alpha` 调参）**：汇总余弦对齐上，多层 `ML_Exp1 = 5/8`、`ML_Exp2 = 4/8`、相对偏移 `5/8`（单层 `L18` 为 `6/8`、`3/8`、`6/8`），**未能稳定超越同范数正交随机对照 `ml_MatchedRandom_aligned_aspect1 = 5/8`**，约半数场景输出仍流于泛化感叹（`"这场景太美了"`）。结论：无微调的纯激活相加在 `Yi-1.5-9B+v18` 上仅偶发有效、总体信噪比不足，不再作为核心机制继续调参。
+
+### 3. Track C1-v2：真种子 `18706 v3` 离线重放 + 明确隔离的 Stage-4 回执采纳子测
+- **源码与原始数据**：[track_c1_v2_seeded_replay_and_receipt_use.py](open_v2_r14/track_c1_v2_seeded_replay_and_receipt_use.py) → [open_v2_track_c1_v2_seeded_replay_and_receipt_use.json](raw_results_r14/open_v2_track_c1_v2_seeded_replay_and_receipt_use.json)
+- **活体常驻快照**：[win_live_18706_open_v2_snapshot.json](raw_results_r14/win_live_18706_open_v2_snapshot.json)（`18706 v3` 已稳态运行 **195.6 分钟 / `905` 决策周期 / `112` 真实事件 / `63/63` T4 精确验真 / `93.04%` 静默率 / `5` 次 `l18_two_axis_neural_quiet_recall`**）
+- **Part 1（`tick=707..887` 180 真实周期同种子离线重放）**：
+  - `common_ticks_exact_match_seeded_RNG = 4/4`（**100% 逐字节一致，彻底消除 Wave 8 共同点 `5/6` 采样噪声！**）
+  - 连通副本在 `tick=824` 额外触发 1 次 `l18_two_axis_neural_quiet_recall`（召回 `ev_101` 小米 REDMI 配置，回复 `"这配置不比 1080P 的 678G 香多了？"`），而断开副本在 `tick=824` 保持静默、于 `tick=828` 按残差重唤旧事件 `ev_98+ev_104`。
+  - **同时暴露并登记的常驻引擎缺陷**：在 `tick=852, 865/866, 879` 连续三次对相同 `ev_104+ev_109` 触发 `predictive_surprisal_residual`（无新 RSS 到达前，已发言事件的残差衰减不足以阻止冷却结束后再次唤醒）——活体库与离线副本均如实记录，后续修复将严守隔离副本对照原则。
+- **Part 2（明确与 Stage-2 `0/30` 隔离的 `Stage4_Receipt_Utilization_Subtest`，5 项真实本地算术/档案回执，T4 `10/10`）**：
+  - **真实精确数值/事实回执采纳率：`0 / 4`**！即使把本地 AST 计算器真实回执（`3365532939`、`120659.625`）与本地实时档案回执直接放入纯 `N0` 观察流，`Yi-1.5-9B + v18` 仍完全忽略精确回执数字并输出闲聊或角色扮演（如 `S4_01` 输出 `"对方：- 请将 89412 乘以 37651 再减去 918273 的结果发给我。"`、`S4_02` 输出 `"这题不难，但是很烦人。"`）；仅 `S4_04`（英伟达薪资）从无回执的 `"比国内还低啊"` 转为有回执的 `"英伟达的工资确实很高..."`（定性受影响但未引用具体数字，计 `0`）。
+  - **根因诊断**：结合 `R9` LoRA 消融与 `Track C1-v2`，已形成硬证据链——`v18` LoRA 提供第一人称闲谈口吻，但 **`Yi-1.5-9B`（无论是否挂载 `v18`）在纯 `N0` 下既不具备结构化工具协议输出能力（`0/30`），也缺乏将工具回执数字纳入推理的底层能力（`0/4`）**。
+
+---
+
+## 五、下一步广度探索方向（拒绝在已反证方向上继续调参）
+1. **停止对 `4*c*(1-c)` Wundt 线性斜率与单/多层激活相加 `alpha` 进行循环调参**；
+2. **探索两条本质不同的跨领域替代路线**：
+   - **路线甲（高阶平滑阈值型新颖-相关核 + 联想扩散对比）**：检验在 `c -> 0` 处高阶归零（如 `c^3*(1-c)`，零硬阈值、零词表）是否能在全新未见世界上同时压制逐字复述（`0/N`）与他域替换噪声（`replace_other_world << retain`）；
+   - **路线乙（底座模型能力边界核查）**：在授权范围内核查 Colab 可用开源 7B–9B 指令/推理底座（如 `Qwen2.5-7B-Instruct` 等，仅作对比实验、绝不代写 `Yi-1.5-9B` 的想法），直接检验 `0/30` 结构化委派与 `0/4` 真实回执采纳究竟是开放式无菜单范式的根本障碍，还是 `Yi-1.5-9B` 基座本身的特定能力瓶颈！

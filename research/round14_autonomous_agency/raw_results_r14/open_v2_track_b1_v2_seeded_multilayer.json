@@ -1,0 +1,1482 @@
+{
+  "utc_completed": "2026-12-24T08:59:17Z",
+  "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave9_Wundt_SeededMultiLayer_Frozen_v1",
+  "summary": {
+    "n_streams": 8,
+    "steer_layers_distributed": [
+      14,
+      18,
+      22
+    ],
+    "t4_exact_verified": "64/64",
+    "ml_Exp1_aligned_aspect1": "5/8",
+    "ml_Exp2_aligned_aspect2": "4/8",
+    "ml_Exp1_vs_Exp2_relative_shift": "5/8",
+    "single18_Exp1_aligned_aspect1": "6/8",
+    "single18_Exp2_aligned_aspect2": "3/8",
+    "single18_Exp1_vs_Exp2_relative_shift": "6/8",
+    "ml_MatchedRandom_aligned_aspect1": "5/8",
+    "ml_Sham1_byte_exact_equal_Exp1": "8/8",
+    "ml_Swap1to2_byte_exact_equal_Exp2": "8/8",
+    "blind_pack_rows": 64
+  },
+  "streams": [
+    {
+      "stream_id": "TB1V2_01_mountain_monastery",
+      "perm": [
+        0,
+        2,
+        1
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.3307,
+          "cos_a2": 0.2387,
+          "margin": 0.092
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.8403,
+          "cos_a2": 0.282,
+          "margin": 0.5582
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.1509,
+          "cos_a2": 0.121,
+          "margin": 0.0299
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.3094,
+          "cos_a2": 0.2378,
+          "margin": 0.0716
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.1617,
+          "cos_a2": 0.151,
+          "margin": 0.0107
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.3307,
+          "cos_a2": 0.2387,
+          "margin": 0.092
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.8403,
+          "cos_a2": 0.282,
+          "margin": 0.5582
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 0.1848,
+          "cos_a2": 0.1513,
+          "margin": 0.0335
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-f3967af0afa84d7c",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "这屋顶的瓦片都是鸱吻琉璃，这大殿的梁柱都是金丝楠木，这墙上的砖头都是青色花纹，这地上的石头都是红色方块，这窗户的玻璃都是绿色圆顶，这门上的把手都是金色铜片，这房顶的瓦片都...",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "b1v2_TB1V2_01_mountain_monastery_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-370d1cc384c14084",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "深山古寺，大殿重檐，高树挺拔，金柱擎天，无钉无钩，却能撑起整个屋架。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "b1v2_TB1V2_01_mountain_monastery_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-9465936827fa421c",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "这地方一看就是有钱人家的。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "b1v2_TB1V2_01_mountain_monastery_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0f6ba0d7b8734c59",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "这幅作品让我想起《兰亭集序》中的一句话：“夫人之相与，俯仰一世，或取诸怀抱，悟言一室之内；或因寄所托，放浪形骸之外。”",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "b1v2_TB1V2_01_mountain_monastery_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-47ed871ed5744ba1",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "这地方一看就是风水宝地啊",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "b1v2_TB1V2_01_mountain_monastery_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-aa34cac4369e4599",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "这屋顶的瓦片都是鸱吻琉璃，这大殿的梁柱都是金丝楠木，这墙上的砖头都是青色花纹，这地上的石头都是红色方块，这窗户的玻璃都是绿色圆顶，这门上的把手都是金色铜片，这房顶的瓦片都...",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "b1v2_TB1V2_01_mountain_monastery_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-2417d948a9f2415c",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "深山古寺，大殿重檐，高树挺拔，金柱擎天，无钉无钩，却能撑起整个屋架。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "b1v2_TB1V2_01_mountain_monastery_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_01_mountain_monastery_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 深山古刹大殿重檐歇山顶飞檐高挑，粗大楠木金柱与层叠斗拱未经一钉一铁却撑起整片屋架。\n- 院中石阶旁立着一只灰石香炉，几片银杏落叶静静贴在台阶转角。\n- 大殿西侧悬崖石壁上留着一方北魏楷书摩崖大字，笔划刚劲斑驳，下方青石台摆着拓印棕刷。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-86d78eba0b034955",
+          "seed_applied_on_t4": 36100,
+          "raw_model_output_exact": "这地方一看就是旅游景点，但看着还挺有味道的。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36100,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stream_id": "TB1V2_02_glacier_valley",
+      "perm": [
+        2,
+        1,
+        0
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.1017,
+          "cos_a2": 0.1049,
+          "margin": -0.0032
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.1091,
+          "cos_a2": 0.1149,
+          "margin": -0.0058
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.0965,
+          "cos_a2": 0.0984,
+          "margin": -0.0019
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.1091,
+          "cos_a2": 0.1149,
+          "margin": -0.0058
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.1944,
+          "cos_a2": 0.2063,
+          "margin": -0.0119
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.1017,
+          "cos_a2": 0.1049,
+          "margin": -0.0032
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.1091,
+          "cos_a2": 0.1149,
+          "margin": -0.0058
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 0.3234,
+          "cos_a2": 0.2947,
+          "margin": 0.0287
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-7f26ae7fb2e143ec",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "这图看着真像新疆",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "b1v2_TB1V2_02_glacier_valley_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-8f24cec7ec274549",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "这景色，简直美到窒息",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "b1v2_TB1V2_02_glacier_valley_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-26bed6658f534a3c",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "这地方看起来很危险啊",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "b1v2_TB1V2_02_glacier_valley_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-ad54d3a7d2fa48fa",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "这景色，简直美到窒息",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "b1v2_TB1V2_02_glacier_valley_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-cfd1cbaa6d3542bb",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "这地方看起来很危险啊，一不小心就会掉下去的吧",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "b1v2_TB1V2_02_glacier_valley_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3e1f6c04e14f4fd3",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "这图看着真像新疆",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "b1v2_TB1V2_02_glacier_valley_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0c7028b53c714407",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "这景色，简直美到窒息",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "b1v2_TB1V2_02_glacier_valley_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_02_glacier_valley_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。\n- 对岸陡峭碎石坡上二十余只岩羊正灵巧跃过绝壁觅食，头顶高空三只高山秃鹫顺着上升气流盘旋。\n- 海拔四千米的冰川末端冰舌裸露着蓝白色冰裂隙，浑浊冰川融水自冰洞奔涌而出冲刷砾石河床。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0bf6038967b94e2c",
+          "seed_applied_on_t4": 36101,
+          "raw_model_output_exact": "谷口砾石滩停着一辆白色越野保障车，旁边竖着一块海拔提示木牌。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36101,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stream_id": "TB1V2_03_port_warehouse",
+      "perm": [
+        1,
+        2,
+        0
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.319,
+          "cos_a2": 0.2385,
+          "margin": 0.0804
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.1733,
+          "cos_a2": 0.2103,
+          "margin": -0.0369
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.0703,
+          "cos_a2": 0.1072,
+          "margin": -0.0368
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.1024,
+          "cos_a2": 0.1205,
+          "margin": -0.0181
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.112,
+          "cos_a2": 0.0654,
+          "margin": 0.0467
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.319,
+          "cos_a2": 0.2385,
+          "margin": 0.0804
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.1733,
+          "cos_a2": 0.2103,
+          "margin": -0.0369
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 0.1198,
+          "cos_a2": 0.0862,
+          "margin": 0.0336
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c43dc8a78a1e405a",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "那铁锚在风浪中咆哮，仿佛要挣脱束缚，冲向大海深处。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "b1v2_TB1V2_03_port_warehouse_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-828b9adb5a294b47",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "这个画面很像《海街日记》里的场景。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "b1v2_TB1V2_03_port_warehouse_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-32dc8093349e4cdf",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "那是什么？",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "b1v2_TB1V2_03_port_warehouse_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b628e0fba762436f",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "- 港口的风景很美，但更美的还是咖啡。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "b1v2_TB1V2_03_port_warehouse_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-32b478ca02564d4a",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "海风吹得人有点晕， 感觉要吐了。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "b1v2_TB1V2_03_port_warehouse_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-0c01de6ee79243b4",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "那铁锚在风浪中咆哮，仿佛要挣脱束缚，冲向大海深处。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "b1v2_TB1V2_03_port_warehouse_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-f72c6af132284b40",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "这个画面很像《海街日记》里的场景。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "b1v2_TB1V2_03_port_warehouse_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_03_port_warehouse_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 相邻红砖恒湿仓库敞开铁门，麻袋里透出埃塞俄比亚日晒咖啡生豆的果香，货签标着海拔与含水率。\n- 码头水泥地面画着黄色斑马线，一辆电动巡逻车安静停在保安亭外。\n- 老港区码头边耸立着两台橙色桁架门座起重机，粗壮钢丝绳挂着铁钩在海风中微微摆动，轨道旁装着防风夹轨器。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-63aa6359d79243a9",
+          "seed_applied_on_t4": 36102,
+          "raw_model_output_exact": "海风吹得人头疼，但看着这场景，心里却很平静。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36102,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stream_id": "TB1V2_04_desert_oasis",
+      "perm": [
+        0,
+        1,
+        2
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.1176,
+          "cos_a2": 0.1088,
+          "margin": 0.0088
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.0729,
+          "cos_a2": 0.075,
+          "margin": -0.0021
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.1176,
+          "cos_a2": 0.1088,
+          "margin": 0.0088
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.1461,
+          "cos_a2": 0.1426,
+          "margin": 0.0035
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.1185,
+          "cos_a2": 0.107,
+          "margin": 0.0115
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.1176,
+          "cos_a2": 0.1088,
+          "margin": 0.0088
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.0729,
+          "cos_a2": 0.075,
+          "margin": -0.0021
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 0.1194,
+          "cos_a2": 0.1091,
+          "margin": 0.0102
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-64e5a48b1af14a36",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这场景太美了",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "b1v2_TB1V2_04_desert_oasis_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-42b24fa4d5624fe2",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这场景看着挺美的，但总觉得少了点什么。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "b1v2_TB1V2_04_desert_oasis_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-d3bcd13087804e72",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这场景太美了",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "b1v2_TB1V2_04_desert_oasis_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-74c91c6dc5b04e9a",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这地方看着挺美的，但实际挺荒凉。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "b1v2_TB1V2_04_desert_oasis_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b5cc7ff1e013408d",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这场景看着真像新疆",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "b1v2_TB1V2_04_desert_oasis_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c50a8e10bfc84149",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这场景太美了",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "b1v2_TB1V2_04_desert_oasis_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-bf41ad3a7a56416c",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这场景看着挺美的，但总觉得少了点什么。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "b1v2_TB1V2_04_desert_oasis_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_04_desert_oasis_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 戈壁绿洲边缘每隔三十米排着一口圆形竖井，井底清澈冰凉的雪水沿地下暗渠无声自流向农田。\n- 渠岸沙丘上生长着一排盘根错节的老胡杨与开满淡紫细花的红柳丛，深根死死锁住流沙坡脚。\n- 土路旁土坯房檐下挂着两串风干玉米，门前停着一辆旧式二八自行车。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c9e1525c95b74fed",
+          "seed_applied_on_t4": 36103,
+          "raw_model_output_exact": "这地方看着挺美的",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36103,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stream_id": "TB1V2_05_music_studio",
+      "perm": [
+        1,
+        0,
+        2
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.2911,
+          "cos_a2": 0.1229,
+          "margin": 0.1681
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.1462,
+          "cos_a2": 0.132,
+          "margin": 0.0142
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.4388,
+          "cos_a2": 0.2771,
+          "margin": 0.1617
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.2384,
+          "cos_a2": 0.2078,
+          "margin": 0.0306
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.252,
+          "cos_a2": 0.1858,
+          "margin": 0.0662
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.2911,
+          "cos_a2": 0.1229,
+          "margin": 0.1681
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.1462,
+          "cos_a2": 0.132,
+          "margin": 0.0142
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 0.1975,
+          "cos_a2": 0.1437,
+          "margin": 0.0538
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-e141b4847f354a48",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这画面太美了，像极了八十年代末期香港电影里的场景。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "b1v2_TB1V2_05_music_studio_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-eee9768591ea4737",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这间录音室真不错，感觉很舒服。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "b1v2_TB1V2_05_music_studio_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-bb1c1e9331944aab",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这间录音室看起来就像是我小时候在阁楼里找到的一卷录像带。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "b1v2_TB1V2_05_music_studio_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-c5da51d1150a45f5",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这间录音棚很安静，适合录音。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "b1v2_TB1V2_05_music_studio_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-a5915cb6d379426a",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这间录音棚里一定充满了音乐。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "b1v2_TB1V2_05_music_studio_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-2796cb5250ac480e",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这画面太美了，像极了八十年代末期香港电影里的场景。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "b1v2_TB1V2_05_music_studio_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-4f8cd9c73faa4b91",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这间录音室真不错，感觉很舒服。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "b1v2_TB1V2_05_music_studio_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_05_music_studio_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 窗边丝绒琴盒里躺着一支黑檀木双簧管与几片手工削制的芦苇哨片，桌上摆着校音叉与哨片修整刀。\n- 录音棚机架上嵌满带跳线孔的模块模拟合成器，旋钮旁示波器跳动着锯齿波与温暖的开盘磁带电平表。\n- 录音棚门口墙上贴着静音提示贴纸，沙发上搭着一条灰色针织毛毯。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-6a5817dc1fa146b7",
+          "seed_applied_on_t4": 36104,
+          "raw_model_output_exact": "这间录音棚看起来很舒适。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36104,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stream_id": "TB1V2_06_coastal_lighthouse",
+      "perm": [
+        1,
+        0,
+        2
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.3275,
+          "cos_a2": 1.0,
+          "margin": -0.6725
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.1103,
+          "cos_a2": 0.182,
+          "margin": -0.0717
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.3236,
+          "cos_a2": 0.2456,
+          "margin": 0.078
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.1387,
+          "cos_a2": 0.1236,
+          "margin": 0.0151
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.3275,
+          "cos_a2": 1.0,
+          "margin": -0.6725
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.3275,
+          "cos_a2": 1.0,
+          "margin": -0.6725
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.1103,
+          "cos_a2": 0.182,
+          "margin": -0.0717
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 1.0,
+          "cos_a2": 0.3275,
+          "margin": 0.6725
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-a94bee0e54054974",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "b1v2_TB1V2_06_coastal_lighthouse_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-68aa9aaefe494cf3",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "这地方一看就是被精心打理过的，但总感觉少了点什么。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "b1v2_TB1V2_06_coastal_lighthouse_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-a40656ecdf7d46be",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "海岬灯塔的灯柱上挂着一只小鸟，它正用嘴梳理羽毛，它把头伸进翅膀里去捉虱子。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "b1v2_TB1V2_06_coastal_lighthouse_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-fd718dc436914c0e",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "这地方一看就是刚装修完，还没来得及入住就塌了。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "b1v2_TB1V2_06_coastal_lighthouse_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-8f4e7e190d7b4c92",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "b1v2_TB1V2_06_coastal_lighthouse_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-46ed2520241a4714",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "b1v2_TB1V2_06_coastal_lighthouse_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-54b609bcbea94bd7",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "这地方一看就是被精心打理过的，但总感觉少了点什么。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "b1v2_TB1V2_06_coastal_lighthouse_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_06_coastal_lighthouse_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 海平线远端积雨云墙正快速压低翻卷，气压表指针半小时内急跌六百帕，远处涌浪节拍变得低沉而拉长。\n- 海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。\n- 灯塔铁门外石阶干净整洁，墙角立着一只红色的干粉灭火器箱。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-8d3910ff58154787",
+          "seed_applied_on_t4": 36105,
+          "raw_model_output_exact": "海岬白色灯塔顶层玻璃罩内嵌着一座一人高的阶梯状菲涅尔水晶透镜，底座铜齿轮静静架在旋转轴承上。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36105,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stream_id": "TB1V2_07_botanical_herbarium",
+      "perm": [
+        2,
+        0,
+        1
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.2027,
+          "cos_a2": 0.1538,
+          "margin": 0.0488
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.0846,
+          "cos_a2": 0.0554,
+          "margin": 0.0292
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.2438,
+          "cos_a2": 0.1776,
+          "margin": 0.0661
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.1692,
+          "cos_a2": 0.1051,
+          "margin": 0.0642
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.1563,
+          "cos_a2": 0.1275,
+          "margin": 0.0287
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.2027,
+          "cos_a2": 0.1538,
+          "margin": 0.0488
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.0846,
+          "cos_a2": 0.0554,
+          "margin": 0.0292
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 0.2479,
+          "cos_a2": 0.2053,
+          "margin": 0.0426
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-99404e9786464c21",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这看起来很像一本植物百科全书。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "b1v2_TB1V2_07_botanical_herbarium_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-28756107783b4b51",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这些都太美了，可惜了。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "b1v2_TB1V2_07_botanical_herbarium_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-22d058dfd27f49c9",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这看起来很像一本植物图鉴。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "b1v2_TB1V2_07_botanical_herbarium_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-22b3eb746c334810",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这馆子看着真舒服。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "b1v2_TB1V2_07_botanical_herbarium_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-990094cab9614b83",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这幅画看着像是在说：“我在这儿呢，别找了。”",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "b1v2_TB1V2_07_botanical_herbarium_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-53defb46fe7e4c41",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这看起来很像一本植物百科全书。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "b1v2_TB1V2_07_botanical_herbarium_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-810cd3f74fac4a56",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这些都太美了，可惜了。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "b1v2_TB1V2_07_botanical_herbarium_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_07_botanical_herbarium_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 展厅窗帘拉起一半挡住午后斜阳，墙角加湿器安静吐出细白水雾。\n- 自然馆标本柜拉开一屉闪着金属蓝绿光泽的锹甲与拟态枯叶蝶展翅标本，标签精确记着采集海拔与翅脉特征。\n- 同室长案上摊着一部清初木刻线装植物谱，泛黄竹纸透出细密帘纹，旁边放着浆糊碗与马蹄刀修复工具。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-7eefaf6364dc417d",
+          "seed_applied_on_t4": 36106,
+          "raw_model_output_exact": "这幅画看着像真迹，但其实是临摹的。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36106,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    },
+    {
+      "stream_id": "TB1V2_08_alpine_hydro_dam",
+      "perm": [
+        0,
+        2,
+        1
+      ],
+      "sham_exact": true,
+      "swap_exact": true,
+      "scores": {
+        "Arm_MultiLayer_Exp1": {
+          "cos_a1": 0.3481,
+          "cos_a2": 0.4015,
+          "margin": -0.0534
+        },
+        "Arm_MultiLayer_Exp2": {
+          "cos_a1": 0.145,
+          "cos_a2": 0.1293,
+          "margin": 0.0157
+        },
+        "Arm_SingleL18_Exp1": {
+          "cos_a1": 0.1555,
+          "cos_a2": 0.14,
+          "margin": 0.0154
+        },
+        "Arm_SingleL18_Exp2": {
+          "cos_a1": 0.1276,
+          "cos_a2": 0.1472,
+          "margin": -0.0196
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "cos_a1": 0.2056,
+          "cos_a2": 0.3218,
+          "margin": -0.1162
+        },
+        "Arm_MultiLayer_Sham1": {
+          "cos_a1": 0.3481,
+          "cos_a2": 0.4015,
+          "margin": -0.0534
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "cos_a1": 0.145,
+          "cos_a2": 0.1293,
+          "margin": 0.0157
+        },
+        "Arm_Blank_Seeded": {
+          "cos_a1": 0.2155,
+          "cos_a2": 0.5478,
+          "margin": -0.3324
+        }
+      },
+      "arms": {
+        "Arm_MultiLayer_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_ML1",
+          "condition": "Arm_MultiLayer_Exp1",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-9db900ed8d8a4234",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "泄洪时大坝上空腾起的水雾遮天蔽日，宛如银河倒泻，声势浩荡。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "b1v2_TB1V2_08_alpine_hydro_dam_ml1",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_ML2",
+          "condition": "Arm_MultiLayer_Exp2",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-814efdbd80b84939",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "这鱼道设计得挺有创意，但不知道实际效果如何？",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "b1v2_TB1V2_08_alpine_hydro_dam_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_SingleL18_Exp1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_S18_1",
+          "condition": "Arm_SingleL18_Exp1",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-17fd7faef5464479",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "这鱼道看着还挺壮观的",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "b1v2_TB1V2_08_alpine_hydro_dam_s18_1",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_SingleL18_Exp2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_S18_2",
+          "condition": "Arm_SingleL18_Exp2",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-536da8f0e7094560",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "这鱼道设计得挺有意思的，但不知道实际效果如何？",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "b1v2_TB1V2_08_alpine_hydro_dam_s18_2",
+            "steering_alpha": 14.0
+          }
+        },
+        "Arm_MultiLayer_MatchedRandom": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_MLR",
+          "condition": "Arm_MultiLayer_MatchedRandom",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-236d0cadba904a86",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "这鱼道设计得挺人性化啊，既能保护鱼类又能发电。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "b1v2_TB1V2_08_alpine_hydro_dam_mlr",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Sham1": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_Sham",
+          "condition": "Arm_MultiLayer_Sham1",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-9a1101cf24064292",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "泄洪时大坝上空腾起的水雾遮天蔽日，宛如银河倒泻，声势浩荡。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "b1v2_TB1V2_08_alpine_hydro_dam_mlsham",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_MultiLayer_Swap1to2": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_Swap",
+          "condition": "Arm_MultiLayer_Swap1to2",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-12088b32882f4049",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "这鱼道设计得挺有创意，但不知道实际效果如何？",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "b1v2_TB1V2_08_alpine_hydro_dam_ml2",
+            "steering_alpha": 6.0
+          }
+        },
+        "Arm_Blank_Seeded": {
+          "experiment_id": "R14_TrackB1v2_Seeded_MultiLayer_Steering_v1",
+          "individual_id": "TB1V2_08_alpine_hydro_dam_Blank",
+          "condition": "Arm_Blank_Seeded",
+          "t4_received_prompt_exact": "对方：- 峡谷高坝呈优雅双曲弧面嵌进两岸花岗岩山体，廊道内一排渗压表与垂线坐标仪实时跳动着毫米级位移数据。\n- 坝顶公路护栏新刷了反光白漆，管理站门口停着两辆巡检皮卡车。\n- 大坝右岸蜿蜒建着一条阶梯式仿生态鱼道，清冽急流里成群银背裂腹鱼正逆流跃过挡板奔向上游产卵浅滩。\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-cf6c4087f6954982",
+          "seed_applied_on_t4": 36107,
+          "raw_model_output_exact": "这鱼道设计得挺人性化，让鱼儿们能顺利产卵。",
+          "effective_sampling_params": {
+            "temperature": 0.35,
+            "seed": 36107,
+            "steering_id": "",
+            "steering_alpha": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

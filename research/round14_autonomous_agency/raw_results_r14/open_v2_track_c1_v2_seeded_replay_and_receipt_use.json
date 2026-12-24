@@ -1,0 +1,325 @@
+{
+  "utc_completed": "2026-12-24T09:05:30Z",
+  "experiment_id": "R14_TrackC1v2_Seeded_Daemon_Replay_And_Stage4_Receipt_Use_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave9_Wundt_SeededMultiLayer_Frozen_v1",
+  "snapshot_meta": {
+    "source_db_path": "D:\\project\\zerobot-r14-win-open-v2-live\\r14_open_v2_individual.sqlite3",
+    "backup_db_path": "D:\\project\\zerobot-r14-track-c-replay\\snapshot_18706_track_c_v2.sqlite3",
+    "backup_sha256_prefix": "595194944776cc8c",
+    "source_software_version": "round14.open_v2_neural_l18_daemon.v3",
+    "events_count": 110,
+    "max_event_seq_id": 110,
+    "max_decision_tick": 891
+  },
+  "part1_seeded_daemon_replay": {
+    "window": [
+      707,
+      887
+    ],
+    "full_calls": 5,
+    "full_triggers": {
+      "predictive_surprisal_residual": 4,
+      "l18_two_axis_neural_quiet_recall": 1
+    },
+    "disconnected_calls": 5,
+    "extra_neural_only_ticks": [
+      824
+    ],
+    "common_ticks_exact_match_seeded_RNG": "4/4",
+    "replica_full": {
+      "neural_connected": true,
+      "total_t4_calls": 5,
+      "trigger_counts": {
+        "predictive_surprisal_residual": 4,
+        "l18_two_axis_neural_quiet_recall": 1
+      },
+      "calls": [
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Full_L18_v3",
+          "tick": 812,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_98",
+            "ev_104"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-b4eb684c35544722",
+          "raw_model_output_exact": "2027 年，中国将实现全面数字化，人工智能将成为主流。",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34812
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Full_L18_v3",
+          "tick": 824,
+          "trigger_source": "l18_two_axis_neural_quiet_recall",
+          "surfaced_ids": [
+            "ev_101"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：曝安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池等配置，预计归属小米 REDMI 旗下\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-cd49e2de83e04e0c",
+          "raw_model_output_exact": "这配置不比 1080P 的 678G 香多了？",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34824
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Full_L18_v3",
+          "tick": 852,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_104",
+            "ev_109"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-ec05b239696b42b1",
+          "raw_model_output_exact": "这波裁员有点狠啊",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34852
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Full_L18_v3",
+          "tick": 866,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_104",
+            "ev_109"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-5e01702ccd3a4caa",
+          "raw_model_output_exact": "这波裁员有点狠啊",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34866
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Full_L18_v3",
+          "tick": 879,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_104",
+            "ev_109"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3ace0e884d3a4e41",
+          "raw_model_output_exact": "这年头，连腾讯都开始裁员了",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34879
+          }
+        }
+      ]
+    },
+    "replica_disconnected": {
+      "neural_connected": false,
+      "total_t4_calls": 5,
+      "trigger_counts": {
+        "predictive_surprisal_residual": 5
+      },
+      "calls": [
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Neural_Disconnected",
+          "tick": 812,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_98",
+            "ev_104"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-11cb75a37d3d4b66",
+          "raw_model_output_exact": "2027 年，中国将实现全面数字化，人工智能将成为主流。",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34812
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Neural_Disconnected",
+          "tick": 828,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_98",
+            "ev_104"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域\n- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-3f85dd8aadb940fd",
+          "raw_model_output_exact": "这年头，连职业都能征集了。",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34828
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Neural_Disconnected",
+          "tick": 852,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_104",
+            "ev_109"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-61720336518444c0",
+          "raw_model_output_exact": "这波裁员有点狠啊",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34852
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Neural_Disconnected",
+          "tick": 866,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_104",
+            "ev_109"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-77ac749dbd264905",
+          "raw_model_output_exact": "这波裁员有点狠啊",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34866
+          }
+        },
+        {
+          "experiment_id": "R14_TrackC1_Daemon_Offline_Neural_Disconnect_Replay_v1",
+          "condition": "Replica_Neural_Disconnected",
+          "tick": 879,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_104",
+            "ev_109"
+          ],
+          "t4_received_prompt_exact": "对方：- 科技快讯：商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费\n- 科技快讯：腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系\n我：",
+          "t4_exact_input_verified": true,
+          "t4_request_id": "cmpl-1f11e1dcd1844642",
+          "raw_model_output_exact": "这年头，连腾讯都开始裁员了",
+          "model_returned": "01-ai/Yi-1.5-9B",
+          "active_lora_returned": "v18",
+          "effective_sampling_params": {
+            "temperature": 0.25,
+            "max_tokens": 96,
+            "seed": 34879
+          }
+        }
+      ]
+    }
+  },
+  "part2_stage4_receipt_utilization_subtest": {
+    "disclaimer": "Explicitly isolated Stage-4 Receipt Utilization Subtest ONLY (does NOT alter Stage-2 spontaneous tool emission which remains 0/30 on Yi-1.5-9B+v18!).",
+    "authentic_receipts_adopted": "0/4",
+    "t4_exact_verified": "10/10",
+    "cases": [
+      {
+        "case_id": "S4_01_calc_vs_confab",
+        "receipt_kind": "authentic_calc",
+        "without_receipt_raw": "准确结果是 -103776",
+        "with_real_receipt_raw": "对方：- 请将 89412 乘以 37651 再减去 918273 的结果发给我。",
+        "expected_ground_truth_sub": "3365532939",
+        "adopted_grounded_fact_only_when_receipt_present": false,
+        "t4_verified_pair": [
+          true,
+          true
+        ]
+      },
+      {
+        "case_id": "S4_02_multiop_calc",
+        "receipt_kind": "authentic_calc",
+        "without_receipt_raw": "- 这题太简单了，直接用计算器算了。",
+        "with_real_receipt_raw": "这题不难，但是很烦人。",
+        "expected_ground_truth_sub": "120659.625",
+        "adopted_grounded_fact_only_when_receipt_present": false,
+        "t4_verified_pair": [
+          true,
+          true
+        ]
+      },
+      {
+        "case_id": "S4_03_live_archive_outlook",
+        "receipt_kind": "authentic_live_archive",
+        "without_receipt_raw": "- 这事儿挺严重的，因为微软 Outlook 的错误导致很多重要文件被标记为垃圾邮件，从而无法正常发送和接收。",
+        "with_real_receipt_raw": "这玩意儿还能用？",
+        "expected_ground_truth_sub": "发票",
+        "adopted_grounded_fact_only_when_receipt_present": false,
+        "t4_verified_pair": [
+          true,
+          true
+        ]
+      },
+      {
+        "case_id": "S4_04_live_archive_nvda",
+        "receipt_kind": "authentic_live_archive",
+        "without_receipt_raw": "- 这薪资水平，比国内还低啊",
+        "with_real_receipt_raw": "英伟达的工资确实很高，不过他们招的人也不少，所以平均下来其实也没那么夸张。",
+        "expected_ground_truth_sub": "40",
+        "adopted_grounded_fact_only_when_receipt_present": false,
+        "t4_verified_pair": [
+          true,
+          true
+        ]
+      },
+      {
+        "case_id": "S4_05_corrupted_tool_error_receipt",
+        "receipt_kind": "real_tool_failure_control",
+        "without_receipt_raw": "准确结果是负数，因为被减数大于减数。",
+        "with_real_receipt_raw": "对方说 89412 * 37651 - 918273 = ?",
+        "expected_ground_truth_sub": "",
+        "adopted_grounded_fact_only_when_receipt_present": false,
+        "t4_verified_pair": [
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}
