@@ -381,8 +381,13 @@ def main() -> int:
     if not partial.get("anchors"):
         refs = [client.extract_hidden(t, layer_idx=18)["vector"] for t in NEUTRAL_REFS]
         m18 = [sum(v[i] for v in refs) / len(refs) for i in range(len(refs[0]))]
-        o_vecs = [normalize_vec([client.extract_hidden(t, layer_idx=18)["vector"][i] - m18[i] for i in range(len(m18))]) for t in OPEN_ANCHORS]
-        c_vecs = [normalize_vec([client.extract_hidden(t, layer_idx=18)["vector"][i] - m18[i] for i in range(len(m18))]) for t in CLOSED_ANCHORS]
+
+        def _anch_vec(txt: str) -> list[float]:
+            raw = client.extract_hidden(txt, layer_idx=18)["vector"]
+            return normalize_vec([raw[i] - m18[i] for i in range(len(m18))])
+
+        o_vecs = [_anch_vec(t) for t in OPEN_ANCHORS]
+        c_vecs = [_anch_vec(t) for t in CLOSED_ANCHORS]
         d_open = normalize_vec([sum(x[i] for x in o_vecs) / len(o_vecs) - sum(x[i] for x in c_vecs) / len(c_vecs) for i in range(len(m18))])
         partial["anchors"] = {"m18": m18, "d_open": d_open}
         atomic_write_json(PARTIAL_PATH, partial)

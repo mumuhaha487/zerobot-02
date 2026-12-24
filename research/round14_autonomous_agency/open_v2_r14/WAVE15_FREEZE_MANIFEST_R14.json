@@ -1,12 +1,12 @@
 {
   "protocol_id": "ZeroBot02_Round14_Wave15_JointGates_PostT1Paraphrase_FactorIsolation_Frozen_v1",
-  "utc_manifest_created": "2026-12-24T13:42:57Z",
+  "utc_manifest_created": "2026-12-24T14:13:31Z",
   "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
   "formal_declaration": "禁止显性和隐性选择题，禁止预设目标、认知路线与行动路线。第三方模型将核查真实请求、原始输出、代码、因果干预与后果。所有评分对被测个体隐藏。",
   "code_sha256": {
     "wave15_common.py": "65361b199e4cbed27644508fabde76ef4cf3faf95d36a2b4806dd743c12900c9",
     "track_j1_joint_live_18706_outcome_blind_windows.py": "59976268dab9b68d788127ae3c0e50c7aeda4a081f3903a0238c1d093544f8cd",
-    "track_k1_post_t1_true_paraphrase_and_order_crossover.py": "2dac1dd75415d098d4207713b25db3ff622a507099c79fa5dd9bfe6a24b16e88",
+    "track_k1_post_t1_true_paraphrase_and_order_crossover.py": "7a26e2dbaf56760448cf53821180b3f43d1d3f24eca31b5b32754788b99d3ed5",
     "track_h3_factor_isolation_and_unseen_foils.py": "98b56dc2cd5226f898e42d8e8f0d8299d16da89960cb93cce97a5eb45b21f74a",
     "wave15_h3_frozen_cases.json": "eb0304cdcf1769726fcb7114b6677eff0657f9215d565bb7e54f1660519c289e",
     "FROZEN_PROTOCOL_WAVE15_R14.json": "8bc755b85e222dc20f666f291a7014e659ab34429990483e1a5920048436ee4b"
@@ -72,6 +72,7 @@
   ],
   "post_freeze_bugfix_note": "J1 startup fix: small helper path used to read /t4_audit/protocol before any data call; no test data accessed before this fix.",
   "post_freeze_bugfix_notes": [
-    "wave15_common: fixed Chat generated_tokens to use numel(); H3 failed run deepseek_h3_20261224T1342Z stopped at first H3A call before any partial save; H3C unseen items untouched. Re-run under new run id."
+    "wave15_common: fixed Chat generated_tokens to use numel(); H3 failed run deepseek_h3_20261224T1342Z stopped at first H3A call before any partial save; H3C unseen items untouched. Re-run under new run id.",
+    "track_k1: fixed anchor centering comprehension that called extract_hidden per dimension (49,152 calls instead of 12); failed run deepseek_k1_20261224T1402Z had completed T1 8/8 and Phase1b transforms 8/8, zero Phase2 fork calls; preserved partial, new run id required."
   ]
 }
