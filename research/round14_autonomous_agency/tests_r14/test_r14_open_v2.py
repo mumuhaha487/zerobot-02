@@ -228,6 +228,25 @@ class TestDecontaminatedOpenV2(unittest.TestCase):
         self.assertGreater(r_mid["scores"]["early_0"]["wundt_boost"], 0.4)
         self.assertIn("early_0", r_mid["surfaced_ids"])
 
+    def test_track_a3_quartic_wundt_suppresses_both_noise_and_verbatim_copy(self) -> None:
+        from open_v2_r14.track_a3_bayesian_pmi_episodic_resonance import quartic_wundt_score
+
+        # Unrelated thought (h0=4.0, h_cond=3.8 -> r=0.05): boost must stay tiny (< 0.03 << recency gap 0.14)
+        s_unrel = quartic_wundt_score(4.0, 3.8, beta_pmi=0.50)
+        self.assertLess(s_unrel["boost"], 0.03)
+        # Adversarial verbatim copy (h0=4.0, h_cond=0.2 -> r=0.95): boost must stay tiny (< 0.03)
+        s_copy = quartic_wundt_score(4.0, 0.2, beta_pmi=0.50)
+        self.assertLess(s_copy["boost"], 0.03)
+        # Genuine novel association (h0=4.0, h_cond=2.0 -> r=0.50): boost peaks cleanly at 0.50 (> 0.14)
+        s_mid = quartic_wundt_score(4.0, 2.0, beta_pmi=0.50)
+        self.assertAlmostEqual(s_mid["boost"], 0.50, places=4)
+
+    def test_track_e1_6_pairs_strict_zero_shared_chinese_bigrams(self) -> None:
+        from open_v2_r14.track_e1_online_slow_weight_consolidation import TRACK_E1_6_PAIRS, _verify_zero_bigram_overlap
+
+        self.assertEqual(len(TRACK_E1_6_PAIRS), 6)
+        _verify_zero_bigram_overlap()
+
 
 if __name__ == "__main__":
     unittest.main()

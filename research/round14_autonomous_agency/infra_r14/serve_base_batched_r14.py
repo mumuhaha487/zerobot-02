@@ -198,6 +198,7 @@ class _PendingItem:
     steering_alpha: float = 0.0
     disable_lora: bool = False
     request_seed: int | None = None
+    exp_adapter: str = ""
 
 
 class DynamicMicroBatchCoordinator:
@@ -216,6 +217,7 @@ class DynamicMicroBatchCoordinator:
         self.batch_wait_ms = max(0.0, float(batch_wait_ms))
         self.auditor = auditor or T4GroundTruthAuditor()
         self.steering_registry: dict[str, dict[str, Any]] = {}
+        self.exp_adapter_registry: dict[str, dict[str, Any]] = {}
         self._queue: list[_PendingItem] = []
         self._wakeup = asyncio.Event()
         self._worker_task: asyncio.Task[None] | None = None
@@ -247,7 +249,13 @@ class DynamicMicroBatchCoordinator:
                 pass
 
     def _resolve_params(
-        self, req: serve_base.CompletionRequest, steering_id: str = "", steering_alpha: float = 0.0, disable_lora: bool = False, request_seed: int | None = None
+        self,
+        req: serve_base.CompletionRequest,
+        steering_id: str = "",
+        steering_alpha: float = 0.0,
+        disable_lora: bool = False,
+        request_seed: int | None = None,
+        exp_adapter: str = "",
     ) -> tuple[tuple[Any, ...], list[str], float, float, float, int, int | None]:
         rt = self.runtime
         if req.stop is None:
@@ -284,7 +292,7 @@ class DynamicMicroBatchCoordinator:
         steer_key = (steering_id, round(float(steering_alpha), 4)) if (steering_id and abs(float(steering_alpha)) > 1e-8) else ("", 0.0)
         # Seeded stochastic requests isolate by (seed, unique_token) so paired seeds produce exact reproducible CUDA streams!
         seed_key = ("seeded", int(request_seed), uuid.uuid4().hex[:8]) if (request_seed is not None and eff_temp > 0.0) else ("unseeded", 0, "")
-        compat_key = (slot_key, round(eff_temp, 4), round(eff_top_p, 4), round(eff_rep, 4), eff_ngram, eff_min_new, mt_bucket, tuple(stop_list), steer_key, bool(disable_lora), seed_key)
+        compat_key = (slot_key, round(eff_temp, 4), round(eff_top_p, 4), round(eff_rep, 4), eff_ngram, eff_min_new, mt_bucket, tuple(stop_list), steer_key, bool(disable_lora), seed_key, str(exp_adapter or ""))
         return compat_key, stop_list, eff_temp, eff_top_p, eff_rep, eff_ngram, eff_min_new
 
     async def submit(
@@ -296,10 +304,11 @@ class DynamicMicroBatchCoordinator:
         steering_alpha: float = 0.0,
         disable_lora: bool = False,
         request_seed: int | None = None,
+        exp_adapter: str = "",
     ) -> dict[str, Any]:
-        # Steered, base-disabled, or explicitly seeded calls go through _run_compatible_batch_sync so RNG + hooks + audit apply uniformly!
+        # Steered, base-disabled, exp-adapter, or explicitly seeded calls go through _run_compatible_batch_sync!
         use_steering = bool(steering_id and abs(float(steering_alpha)) > 1e-8)
-        if isinstance(req.prompt, list) or (self.max_batch_size <= 1 and not use_steering and not disable_lora and request_seed is None):
+        if isinstance(req.prompt, list) or (self.max_batch_size <= 1 and not use_steering and not disable_lora and request_seed is None and not exp_adapter):
             t0 = time.perf_counter()
             res = await self.runtime.complete(req, min_new_tokens=req.min_new_tokens)
             self.stats["total_requests"] += 1
@@ -329,7 +338,12 @@ class DynamicMicroBatchCoordinator:
 
         self.start()
         compat_key, stop_list, eff_temp, eff_top_p, eff_rep, eff_ngram, eff_min_new = self._resolve_params(
-            req, steering_id=steering_id, steering_alpha=steering_alpha, disable_lora=disable_lora, request_seed=request_seed
+            req,
+            steering_id=steering_id,
+            steering_alpha=steering_alpha,
+            disable_lora=disable_lora,
+            request_seed=request_seed,
+            exp_adapter=exp_adapter,
         )
         loop = asyncio.get_running_loop()
         fut: asyncio.Future[dict[str, Any]] = loop.create_future()
@@ -350,6 +364,7 @@ class DynamicMicroBatchCoordinator:
             steering_alpha=float(steering_alpha),
             disable_lora=bool(disable_lora),
             request_seed=request_seed,
+            exp_adapter=str(exp_adapter or ""),
         )
         if is_natural_priority:
             self.stats["natural_priority_requests"] += 1
@@ -369,8 +384,8 @@ class DynamicMicroBatchCoordinator:
         first = batch_items[0]
         use_steering = bool(first.steering_id and abs(first.steering_alpha) > 1e-8)
 
-        # Single unsteered, unseeded v18 item path (still logs T4 ground-truth audit!)
-        if len(batch_items) == 1 and not use_steering and not first.disable_lora and first.request_seed is None:
+        # Single unsteered, unseeded, no-exp-adapter v18 item path (still logs T4 ground-truth audit!)
+        if len(batch_items) == 1 and not use_steering and not first.disable_lora and first.request_seed is None and not first.exp_adapter:
             res = self.runtime._generate_sync(first.req, min_new_tokens=first.eff_min_new)
             ch0 = (res.get("choices") or [{}])[0]
             res["t4_server_audit"] = self.auditor.record(
@@ -497,6 +512,15 @@ class DynamicMicroBatchCoordinator:
             if (disable_for_call and hasattr(rt.model, "disable_adapter") and callable(rt.model.disable_adapter))
             else nullcontext()
         )
+        exp_adapter_used = ""
+        if first.exp_adapter and not disable_for_call:
+            if first.exp_adapter not in self.exp_adapter_registry:
+                raise ValueError(f"Unknown exp_adapter: {first.exp_adapter}")
+            exp_adapter_used = first.exp_adapter
+            steering_meta["exp_adapter"] = exp_adapter_used
+            steering_meta["exp_adapter_sha256"] = self.exp_adapter_registry[exp_adapter_used].get("weight_sha256", "")
+            effective_lora = f"{effective_lora}+{exp_adapter_used}"
+            rt.model.base_model.set_adapter([effective_slot, exp_adapter_used])
         # Apply strict per-request CUDA + CPU RNG seeding when request_seed is specified!
         if first.request_seed is not None:
             torch.manual_seed(int(first.request_seed))
@@ -506,6 +530,8 @@ class DynamicMicroBatchCoordinator:
             with disable_ctx, torch.inference_mode():
                 output_ids = rt.model.generate(**gen_kwargs)
         finally:
+            if exp_adapter_used:
+                rt.model.base_model.set_adapter([effective_slot])
             for hh in hook_handles:
                 hh.remove()
 
@@ -613,6 +639,243 @@ class DynamicMicroBatchCoordinator:
             "text_sha256": _sha256_text(text),
             "vector": vec_list,
         }
+
+    def score_logprob_sync(
+        self,
+        context: str,
+        target: str,
+        *,
+        adapter: str | None = None,
+        disable_lora: bool = False,
+        exp_adapter: str = "",
+    ) -> dict[str, Any]:
+        """Read-only teacher-forced conditional log-probability of `target` given `context`."""
+        import torch
+        import torch.nn.functional as F
+
+        rt = self.runtime
+        if rt.model is None or rt.tokenizer is None:
+            raise RuntimeError("Base model is not loaded")
+        effective_slot, _, disable_for_call = rt._select_adapter_for_request(adapter)
+        if disable_lora:
+            disable_for_call = True
+
+        tgt_ids = list(rt.tokenizer(target, add_special_tokens=False)["input_ids"])
+        if not tgt_ids:
+            return {"mean_logprob": 0.0, "surprisal_nats": 0.0, "total_logprob": 0.0, "n_target_tokens": 0}
+        if context:
+            ctx_ids = list(rt.tokenizer(context, add_special_tokens=False)["input_ids"])
+        else:
+            bos = rt.tokenizer.bos_token_id if rt.tokenizer.bos_token_id is not None else rt.tokenizer.eos_token_id
+            ctx_ids = [int(bos)] if bos is not None else []
+        if not ctx_ids:
+            bos = rt.tokenizer.bos_token_id if rt.tokenizer.bos_token_id is not None else rt.tokenizer.eos_token_id
+            ctx_ids = [int(bos)] if bos is not None else [tgt_ids[0]]
+
+        max_ctx = max(1, rt.max_input_tokens - len(tgt_ids))
+        if len(ctx_ids) > max_ctx:
+            ctx_ids = ctx_ids[-max_ctx:]
+        full_ids = ctx_ids + tgt_ids
+        ctx_len = len(ctx_ids)
+        input_ids = torch.tensor([full_ids], dtype=torch.long)
+        target_device = getattr(rt.model, "device", None)
+        if target_device is not None:
+            input_ids = input_ids.to(target_device)
+
+        disable_ctx = (
+            rt.model.disable_adapter()
+            if (disable_for_call and hasattr(rt.model, "disable_adapter") and callable(rt.model.disable_adapter))
+            else nullcontext()
+        )
+        exp_used = ""
+        if exp_adapter and not disable_for_call:
+            if exp_adapter not in self.exp_adapter_registry:
+                raise ValueError(f"Unknown exp_adapter: {exp_adapter}")
+            exp_used = exp_adapter
+            rt.model.base_model.set_adapter([effective_slot, exp_used])
+        try:
+            with disable_ctx, torch.inference_mode():
+                logits = rt.model(input_ids=input_ids, use_cache=False).logits[0]  # [L, V]
+            # Position j predicts token j+1; target tokens live at indices [ctx_len .. ctx_len + len(tgt_ids) - 1]
+            pred_logits = logits[ctx_len - 1 : ctx_len + len(tgt_ids) - 1, :].float()
+            tgt_tensor = input_ids[0, ctx_len : ctx_len + len(tgt_ids)]
+            log_probs = F.log_softmax(pred_logits, dim=-1)
+            tok_lps = log_probs.gather(1, tgt_tensor.unsqueeze(1)).squeeze(1)
+            total_lp = float(tok_lps.sum().item())
+            mean_lp = float(tok_lps.mean().item())
+        finally:
+            if exp_used:
+                rt.model.base_model.set_adapter([effective_slot])
+        return {
+            "mean_logprob": round(mean_lp, 6),
+            "surprisal_nats": round(-mean_lp, 6),
+            "total_logprob": round(total_lp, 6),
+            "n_target_tokens": len(tgt_ids),
+            "context_sha256": _sha256_text(context),
+            "target_sha256": _sha256_text(target),
+        }
+
+    def consolidate_experience_lora_sync(
+        self,
+        exp_id: str,
+        *,
+        mode: str = "train",
+        texts: list[str] | None = None,
+        steps: int = 12,
+        lr: float = 2.5e-4,
+        r: int = 4,
+        lora_alpha: int = 16,
+        source_exp_id: str = "",
+        seed: int = 42,
+    ) -> dict[str, Any]:
+        """Create an isolated ephemeral rank-r LoRA slow-weight delta (`ΔW_exp`) via pure unsupervised causal LM
+        predictive coding on objective experience texts ONLY (v18 `soul` stays 100% frozen & restored in finally!)."""
+        import math as _math
+        import torch
+        from peft import LoraConfig
+
+        rt = self.runtime
+        if rt.model is None or rt.tokenizer is None:
+            raise RuntimeError("Base model is not loaded")
+        base_slot = rt.active_adapter_slot or "soul"
+        if exp_id in (base_slot, "soul", "default"):
+            raise ValueError(f"Reserved adapter name: {exp_id}")
+
+        if exp_id in getattr(rt.model, "peft_config", {}):
+            rt.model.delete_adapter(exp_id)
+            self.exp_adapter_registry.pop(exp_id, None)
+
+        torch.manual_seed(int(seed))
+        if torch.cuda.is_available():
+            torch.cuda.manual_seed_all(int(seed))
+
+        lcfg = LoraConfig(
+            r=int(r),
+            lora_alpha=int(lora_alpha),
+            lora_dropout=0.0,
+            bias="none",
+            target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
+            task_type="CAUSAL_LM",
+        )
+        rt.model.add_adapter(exp_id, lcfg)
+        target_device = getattr(rt.model, "device", None)
+
+        losses: list[float] = []
+        try:
+            if mode == "train":
+                clean_texts = [str(t).strip() for t in (texts or []) if str(t).strip()]
+                if not clean_texts:
+                    raise ValueError("Empty experience texts for consolidation")
+                rt.model.base_model.set_adapter([base_slot, exp_id])
+                trainable: list[Any] = []
+                for name, param in rt.model.named_parameters():
+                    is_mine = f".{exp_id}." in name or name.endswith(f".{exp_id}")
+                    param.requires_grad_(is_mine)
+                    if is_mine:
+                        trainable.append(param)
+                if not trainable:
+                    raise RuntimeError(f"No trainable parameters found for {exp_id}")
+                opt = torch.optim.AdamW(trainable, lr=float(lr), weight_decay=0.01)
+                rt.model.train()
+                encoded_batch = [
+                    rt.tokenizer(tx, return_tensors="pt", add_special_tokens=True)["input_ids"][:, : min(256, rt.max_input_tokens)]
+                    for tx in clean_texts
+                ]
+                for step_i in range(max(1, min(32, int(steps)))):
+                    opt.zero_grad(set_to_none=True)
+                    step_loss = 0.0
+                    for ids in encoded_batch:
+                        if int(ids.shape[1]) < 2:
+                            continue
+                        if target_device is not None:
+                            ids = ids.to(target_device)
+                        out = rt.model(input_ids=ids, labels=ids, use_cache=False)
+                        loss = out.loss / max(1, len(encoded_batch))
+                        loss.backward()
+                        step_loss += float(loss.detach().item())
+                    torch.nn.utils.clip_grad_norm_(trainable, 1.0)
+                    opt.step()
+                    losses.append(round(step_loss, 4))
+                opt.zero_grad(set_to_none=True)
+                for p in trainable:
+                    p.requires_grad_(False)
+            elif mode in ("clone", "random_matched_norm"):
+                if not source_exp_id or source_exp_id not in self.exp_adapter_registry:
+                    raise ValueError(f"Unknown source_exp_id: {source_exp_id}")
+                src_params: dict[str, Any] = {}
+                for name, param in rt.model.named_parameters():
+                    if f".{source_exp_id}." in name:
+                        src_params[name.replace(f".{source_exp_id}.", ".__SLOT__.")] = param.detach().clone()
+                with torch.no_grad():
+                    for name, param in rt.model.named_parameters():
+                        if f".{exp_id}." in name:
+                            key = name.replace(f".{exp_id}.", ".__SLOT__.")
+                            sp = src_params.get(key)
+                            if sp is None:
+                                continue
+                            if mode == "clone":
+                                param.copy_(sp)
+                            else:
+                                g = torch.randn_like(sp)
+                                sn = float(sp.float().norm().item())
+                                gn = float(g.float().norm().item())
+                                if sn > 1e-12 and gn > 1e-12:
+                                    param.copy_(g * (sn / gn))
+                                else:
+                                    param.zero_()
+                            param.requires_grad_(False)
+            else:
+                raise ValueError(f"Unsupported consolidate mode: {mode}")
+
+            # Compute exact weight digest & Frobenius norm across all exp_id tensors
+            hasher = hashlib.sha256()
+            sq_sum = 0.0
+            n_tensors = 0
+            with torch.no_grad():
+                for name, param in sorted(rt.model.named_parameters(), key=lambda kv: kv[0]):
+                    if f".{exp_id}." in name:
+                        arr = param.detach().float().cpu()
+                        sq_sum += float((arr * arr).sum().item())
+                        hasher.update(arr.numpy().tobytes())
+                        n_tensors += 1
+            frob = round(_math.sqrt(max(0.0, sq_sum)), 6)
+            w_sha = hasher.hexdigest()[:16]
+            meta = {
+                "exp_id": exp_id,
+                "mode": mode,
+                "r": int(r),
+                "lora_alpha": int(lora_alpha),
+                "steps": len(losses),
+                "loss_first": losses[0] if losses else None,
+                "loss_last": losses[-1] if losses else None,
+                "frobenius_norm": frob,
+                "n_tensors": n_tensors,
+                "weight_sha256": w_sha,
+            }
+            self.exp_adapter_registry[exp_id] = meta
+            return {"ok": True, **meta}
+        finally:
+            rt.model.eval()
+            rt.model.base_model.set_adapter([base_slot])
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+
+    def delete_experience_lora_sync(self, exp_id: str) -> dict[str, Any]:
+        import torch
+
+        rt = self.runtime
+        base_slot = rt.active_adapter_slot or "soul"
+        if exp_id in (base_slot, "soul", "default"):
+            raise ValueError(f"Cannot delete reserved adapter: {exp_id}")
+        removed = False
+        if rt.model is not None and exp_id in getattr(rt.model, "peft_config", {}):
+            rt.model.base_model.set_adapter([base_slot])
+            rt.model.delete_adapter(exp_id)
+            removed = True
+        self.exp_adapter_registry.pop(exp_id, None)
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+        return {"ok": True, "exp_id": exp_id, "removed": removed}
 
     async def _dispatch_loop(self) -> None:
         while not self._closed:
@@ -738,6 +1001,7 @@ def create_batched_serve_app(
         x_zerobot_steering_alpha: str | None = Header(default=None),
         x_zerobot_disable_lora: str | None = Header(default=None),
         x_zerobot_seed: str | None = Header(default=None),
+        x_zerobot_exp_adapter: str | None = Header(default=None),
     ) -> dict[str, Any]:
         if rt.model is None:
             raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Model not ready")
@@ -746,6 +1010,7 @@ def create_batched_serve_app(
         is_nat = str(x_zerobot_priority or "").strip().lower() == "natural"
         s_id = str(x_zerobot_steering_id or "").strip()
         dis_lora = str(x_zerobot_disable_lora or "").strip().lower() in ("1", "true", "yes")
+        exp_ad = str(x_zerobot_exp_adapter or "").strip()
         req_seed: int | None = None
         raw_seed_hdr = x_zerobot_seed if x_zerobot_seed is not None else getattr(req, "seed", None)
         if raw_seed_hdr is not None and str(raw_seed_hdr).strip() != "":
@@ -758,7 +1023,15 @@ def create_batched_serve_app(
         except ValueError:
             s_alpha = 0.0
         try:
-            return await batcher.submit(req, is_natural_priority=is_nat, steering_id=s_id, steering_alpha=s_alpha, disable_lora=dis_lora, request_seed=req_seed)
+            return await batcher.submit(
+                req,
+                is_natural_priority=is_nat,
+                steering_id=s_id,
+                steering_alpha=s_alpha,
+                disable_lora=dis_lora,
+                request_seed=req_seed,
+                exp_adapter=exp_ad,
+            )
         except ValueError as exc:
             raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc)) from exc
         except serve_base.AdapterNotLoadedError as exc:
@@ -774,6 +1047,60 @@ def create_batched_serve_app(
         dis_lora = bool(payload.get("disable_lora", False))
         async with rt.generate_lock:
             return await asyncio.to_thread(batcher.extract_hidden_sync, text, layer_idx, adapter, dis_lora)
+
+    @app.post("/v1/score_logprob", dependencies=[Depends(require_auth)])
+    async def score_logprob(payload: dict[str, Any]) -> dict[str, Any]:
+        if rt.model is None:
+            raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Model not ready")
+        context = str(payload.get("context") or "")
+        target = str(payload.get("target") or "")
+        adapter = payload.get("adapter")
+        dis_lora = bool(payload.get("disable_lora", False))
+        exp_ad = str(payload.get("exp_adapter") or "").strip()
+        async with rt.generate_lock:
+            return await asyncio.to_thread(
+                batcher.score_logprob_sync,
+                context,
+                target,
+                adapter=adapter,
+                disable_lora=dis_lora,
+                exp_adapter=exp_ad,
+            )
+
+    @app.post("/v1/consolidate_experience_lora", dependencies=[Depends(require_auth)])
+    async def consolidate_experience_lora(payload: dict[str, Any]) -> dict[str, Any]:
+        if rt.model is None:
+            raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail="Model not ready")
+        exp_id = str(payload.get("exp_id") or "").strip()
+        if not exp_id:
+            raise HTTPException(status_code=400, detail="Missing exp_id")
+        try:
+            async with rt.generate_lock:
+                return await asyncio.to_thread(
+                    batcher.consolidate_experience_lora_sync,
+                    exp_id,
+                    mode=str(payload.get("mode", "train")),
+                    texts=payload.get("texts"),
+                    steps=int(payload.get("steps", 12)),
+                    lr=float(payload.get("lr", 2.5e-4)),
+                    r=int(payload.get("r", 4)),
+                    lora_alpha=int(payload.get("lora_alpha", 16)),
+                    source_exp_id=str(payload.get("source_exp_id") or ""),
+                    seed=int(payload.get("seed", 42)),
+                )
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+    @app.post("/v1/delete_experience_lora", dependencies=[Depends(require_auth)])
+    async def delete_experience_lora(payload: dict[str, Any]) -> dict[str, Any]:
+        exp_id = str(payload.get("exp_id") or "").strip()
+        if not exp_id:
+            raise HTTPException(status_code=400, detail="Missing exp_id")
+        try:
+            async with rt.generate_lock:
+                return await asyncio.to_thread(batcher.delete_experience_lora_sync, exp_id)
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
     @app.post("/v1/register_steering", dependencies=[Depends(require_auth)])
     async def register_steering(payload: dict[str, Any]) -> dict[str, Any]:

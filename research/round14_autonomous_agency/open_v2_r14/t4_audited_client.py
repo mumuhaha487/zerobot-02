@@ -121,6 +121,65 @@ class T4AuditedYi9BClient:
         with urllib.request.urlopen(req, timeout=self.timeout_sec) as r:
             return json.loads(r.read().decode("utf-8"))
 
+    def score_logprob(self, context: str, target: str, *, disable_lora: bool = False, exp_adapter: str = "") -> dict[str, Any]:
+        payload: dict[str, Any] = {"context": context, "target": target}
+        if disable_lora:
+            payload["disable_lora"] = True
+        if exp_adapter:
+            payload["exp_adapter"] = exp_adapter
+        req = urllib.request.Request(
+            f"{self.root_url}/v1/score_logprob",
+            data=json.dumps(payload).encode("utf-8"),
+            headers=self._headers(),
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=self.timeout_sec) as r:
+            return json.loads(r.read().decode("utf-8"))
+
+    def consolidate_experience_lora(
+        self,
+        exp_id: str,
+        *,
+        mode: str = "train",
+        texts: Sequence[str] | None = None,
+        steps: int = 12,
+        lr: float = 2.5e-4,
+        r: int = 4,
+        lora_alpha: int = 16,
+        source_exp_id: str = "",
+        seed: int = 42,
+    ) -> dict[str, Any]:
+        payload: dict[str, Any] = {
+            "exp_id": exp_id,
+            "mode": mode,
+            "steps": int(steps),
+            "lr": float(lr),
+            "r": int(r),
+            "lora_alpha": int(lora_alpha),
+            "source_exp_id": source_exp_id,
+            "seed": int(seed),
+        }
+        if texts is not None:
+            payload["texts"] = list(texts)
+        req = urllib.request.Request(
+            f"{self.root_url}/v1/consolidate_experience_lora",
+            data=json.dumps(payload).encode("utf-8"),
+            headers=self._headers(),
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=max(180.0, self.timeout_sec)) as r:
+            return json.loads(r.read().decode("utf-8"))
+
+    def delete_experience_lora(self, exp_id: str) -> dict[str, Any]:
+        req = urllib.request.Request(
+            f"{self.root_url}/v1/delete_experience_lora",
+            data=json.dumps({"exp_id": exp_id}).encode("utf-8"),
+            headers=self._headers(),
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=self.timeout_sec) as r:
+            return json.loads(r.read().decode("utf-8"))
+
     def complete(
         self,
         prompt: str,
@@ -135,6 +194,7 @@ class T4AuditedYi9BClient:
         steering_id: str = "",
         steering_alpha: float = 0.0,
         disable_lora: bool = False,
+        exp_adapter: str = "",
         request_tag: str = "",
     ) -> dict[str, Any]:
         client_sha = sha256_str(prompt)
@@ -157,6 +217,8 @@ class T4AuditedYi9BClient:
             extra_h["X-ZeroBot-Steering-Alpha"] = f"{float(steering_alpha):.6f}"
         if disable_lora:
             extra_h["X-ZeroBot-Disable-Lora"] = "1"
+        if exp_adapter:
+            extra_h["X-ZeroBot-Exp-Adapter"] = exp_adapter
         if seed is not None:
             extra_h["X-ZeroBot-Seed"] = str(int(seed))
 
