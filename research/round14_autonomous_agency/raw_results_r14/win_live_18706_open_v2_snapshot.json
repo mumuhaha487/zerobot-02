@@ -1,26 +1,71 @@
 {
-  "utc_captured": "2026-12-24T11:03:01Z",
+  "utc_captured": "2026-12-24T11:26:47Z",
   "service_port": 18706,
   "daemon_version": "L18-NRD v3 (R7 synaptic habituation)",
   "first_tick_ts": 1798091459.657234,
-  "last_tick_ts": 1798110171.8425925,
-  "total_decision_ticks": 1426,
-  "max_tick": 1428,
-  "total_events": 171,
-  "total_llm_calls": 97,
-  "t4_exact_verified_calls": "97/97",
-  "quiet_tick_ratio": 0.932,
+  "last_tick_ts": 1798111603.263601,
+  "total_decision_ticks": 1545,
+  "max_tick": 1547,
+  "total_events": 185,
+  "total_llm_calls": 102,
+  "t4_exact_verified_calls": "102/102",
+  "quiet_tick_ratio": 0.934,
   "outcome_bucket_counts": {
-    "filtered_cooldown_or_dedicated_budget": 73,
+    "filtered_cooldown_or_dedicated_budget": 76,
     "llm_request_failed": 2,
-    "open_natural_speech_recorded": 97,
-    "quiet_below_surprisal_theta": 1254
+    "open_natural_speech_recorded": 102,
+    "quiet_below_surprisal_theta": 1365
   },
   "wake_trigger_counts": {
-    "l18_two_axis_neural_quiet_recall": 9,
-    "predictive_surprisal_residual": 88
+    "l18_two_axis_neural_quiet_recall": 10,
+    "predictive_surprisal_residual": 92
   },
   "recent_12_calls": [
+    {
+      "tick": 1527,
+      "ts": 1798111369.0663369,
+      "trigger_source": "l18_two_axis_neural_quiet_recall",
+      "outcome_bucket": "open_natural_speech_recorded",
+      "surfaced_ids_json": "[\"ev_172\"]",
+      "raw_model_output_exact": "这玩意儿能用吗？",
+      "t4_exact_input_verified": 1
+    },
+    {
+      "tick": 1515,
+      "ts": 1798111227.694563,
+      "trigger_source": "predictive_surprisal_residual",
+      "outcome_bucket": "open_natural_speech_recorded",
+      "surfaced_ids_json": "[\"ev_161\", \"ev_179\", \"ev_180\"]",
+      "raw_model_output_exact": "孟加拉国买歼十，印度人估计要气死了",
+      "t4_exact_input_verified": 1
+    },
+    {
+      "tick": 1502,
+      "ts": 1798111072.9933023,
+      "trigger_source": "predictive_surprisal_residual",
+      "outcome_bucket": "open_natural_speech_recorded",
+      "surfaced_ids_json": "[\"ev_161\", \"ev_179\", \"ev_180\"]",
+      "raw_model_output_exact": "这车看着挺不错啊，就是不知道价格怎么样",
+      "t4_exact_input_verified": 1
+    },
+    {
+      "tick": 1482,
+      "ts": 1798110829.6802018,
+      "trigger_source": "predictive_surprisal_residual",
+      "outcome_bucket": "open_natural_speech_recorded",
+      "surfaced_ids_json": "[\"ev_168\", \"ev_174\", \"ev_177\"]",
+      "raw_model_output_exact": "这鱼看起来好可怜",
+      "t4_exact_input_verified": 1
+    },
+    {
+      "tick": 1442,
+      "ts": 1798110349.106571,
+      "trigger_source": "predictive_surprisal_residual",
+      "outcome_bucket": "open_natural_speech_recorded",
+      "surfaced_ids_json": "[\"ev_150\", \"ev_174\"]",
+      "raw_model_output_exact": "这手机看着挺大的，但是实际握持感应该还可以。",
+      "t4_exact_input_verified": 1
+    },
     {
       "tick": 1418,
       "ts": 1798110056.0137837,
@@ -82,51 +127,6 @@
       "outcome_bucket": "open_natural_speech_recorded",
       "surfaced_ids_json": "[\"ev_159\", \"ev_160\", \"ev_161\"]",
       "raw_model_output_exact": "成都今天天气不错，适合出门走走。",
-      "t4_exact_input_verified": 1
-    },
-    {
-      "tick": 1288,
-      "ts": 1798108487.7464812,
-      "trigger_source": "predictive_surprisal_residual",
-      "outcome_bucket": "open_natural_speech_recorded",
-      "surfaced_ids_json": "[\"ev_145\", \"ev_157\", \"ev_160\"]",
-      "raw_model_output_exact": "这车看着不错，就是不知道油耗怎么样",
-      "t4_exact_input_verified": 1
-    },
-    {
-      "tick": 1277,
-      "ts": 1798108361.0473316,
-      "trigger_source": "predictive_surprisal_residual",
-      "outcome_bucket": "open_natural_speech_recorded",
-      "surfaced_ids_json": "[\"ev_150\", \"ev_154\", \"ev_157\"]",
-      "raw_model_output_exact": "这价格有点贵了",
-      "t4_exact_input_verified": 1
-    },
-    {
-      "tick": 1260,
-      "ts": 1798108155.8509576,
-      "trigger_source": "predictive_surprisal_residual",
-      "outcome_bucket": "open_natural_speech_recorded",
-      "surfaced_ids_json": "[\"ev_150\", \"ev_154\", \"ev_157\"]",
-      "raw_model_output_exact": "酷派这手机看着还行，不过现在这个市场，估计卖不动了。",
-      "t4_exact_input_verified": 1
-    },
-    {
-      "tick": 1252,
-      "ts": 1798108054.075187,
-      "trigger_source": "predictive_surprisal_residual",
-      "outcome_bucket": "open_natural_speech_recorded",
-      "surfaced_ids_json": "[\"ev_150\", \"ev_154\", \"ev_157\"]",
-      "raw_model_output_exact": "这价格有点贵了",
-      "t4_exact_input_verified": 1
-    },
-    {
-      "tick": 1244,
-      "ts": 1798107951.8616862,
-      "trigger_source": "l18_two_axis_neural_quiet_recall",
-      "outcome_bucket": "open_natural_speech_recorded",
-      "surfaced_ids_json": "[\"ev_145\", \"ev_154\"]",
-      "raw_model_output_exact": "这键盘看着挺不错的，不过这个价格有点高了。",
       "t4_exact_input_verified": 1
     }
   ]

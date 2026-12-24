@@ -1,14 +1,15 @@
-# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9–12 实测总报告（Track A–A4 / B–B2 / C–F1 / D1 / E1–E1v2 / G1-CLS）
+# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9–13 实测总报告（Track A–A4 / B–B2 / C–F1 / D1 / E1–E1v2 / G1-CLS / H1）
 
-- **报告更新时间（UTC）**：`2026-12-24T11:04Z`
+- **报告更新时间（UTC）**：`2026-12-24T11:28Z`
 - **Wave 8 执行前冻结提交**：`6344ea3f36d1f6b828116bec80e939cb3ce9f0cb`（协议 [FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)）
 - **Wave 9 执行前冻结提交**：`1fd30be2` → 结果 `d433801c`（协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
 - **Wave 10 执行前冻结提交**：`c7ec50ac` → `4c9b562b` → 结果 `05bd8b85`（协议 [FROZEN_PROTOCOL_WAVE10_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE10_R14.json)）
 - **Wave 11 执行前冻结提交**：`31637836` → 结果 `c2d138c9`（协议 [FROZEN_PROTOCOL_WAVE11_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE11_R14.json)）
-- **Wave 12 执行前冻结提交**：`8e2e961a13b326f3db83d042d2dc2a7b526f0e51`（协议 [FROZEN_PROTOCOL_WAVE12_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE12_R14.json)）
+- **Wave 12 执行前冻结提交**：`8e2e961a` → 结果 `8a9096e1`（协议 [FROZEN_PROTOCOL_WAVE12_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE12_R14.json)）
+- **Wave 13 执行前冻结提交**：`022b7fe799d79d3fd7ffec00da69123d532221d4`（协议 [FROZEN_PROTOCOL_WAVE13_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE13_R14.json)）
 - **前序结论撤回与补跑基线**：[ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md) / [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)
-- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,706 条**，客户端-服务端独立 SHA-256 抽检 `76/76` 一致）
-- **匿名盲审包累计**：**34 份**（全部 `reconciled_1to1: true`，含 Wave 12 新增 `v2_pack_track_g1_cls_slow_weights` 30 行、`v2_pack_track_a4_relu_excess_gate_b` 40 行）
+- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,771 条**，客户端-服务端独立 SHA-256 抽检 `76/76` 一致）
+- **匿名盲审包累计**：**35 份**（全部 `reconciled_1to1: true`，含 Wave 13 新增 `v2_pack_track_h1_9b_base_vs_chat` 66 行）
 - **总判定**：**未完成**（不发出完成标记；完整保留所有分子分母、失败样本、零结果与机制反证）
 
 ---
@@ -207,4 +208,22 @@
   - **诚实下游瓶颈**：其余 `4/8`（`TA4_01/03/04/06`）尽管阶段一成功把 `e1` 重现进提示词 `['e1', 'u1']`，`Yi-1.5-9B + v18` 仍表现出强烈的**末尾行近因偏向**，优先评论排在最后的无关事件 `u1`（如 `TA4_01` 评论价目牌、`TA4_06` 评论电梯扶手）。
 
 ### 3. 本机常驻个体 `18706 v3` 最新只读快照（[win_live_18706_open_v2_snapshot.json](raw_results_r14/win_live_18706_open_v2_snapshot.json)）
-- 累计稳态运行 **311.9 分钟（约 5.2 小时 / `1,426` 决策周期 / `171` 条真实事件 / `97/97` T4 精确验真 / `93.20%` 静默率 / `9` 次 `l18_two_axis_neural_quiet_recall`**）。
+- 累计稳态运行 **335.7 分钟（约 5.6 小时 / `1,545` 决策周期 / `185` 条真实事件 / `102/102` T4 精确验真 / `93.40%` 静默率）**。
+
+---
+
+## 八、Wave 13 同量级 9B 底座能力边界消融：Track H1（`01-ai/Yi-1.5-9B + v18` vs `01-ai/Yi-1.5-9B-Chat`，冻结 SHA `022b7fe`）
+
+- **源码与原始数据**：[track_h1_same_scale_9b_base_vs_chat_boundary.py](open_v2_r14/track_h1_same_scale_9b_base_vs_chat_boundary.py) → [open_v2_track_h1_9b_base_vs_chat.json](raw_results_r14/open_v2_track_h1_9b_base_vs_chat.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_h1_9b_base_vs_chat/`（66 行，严格隔离标注 `Yi15_9B_Base_v18` vs `Yi15_9B_Chat_Isolated`，不改动活体 `18706 v3`，绝不代写 `Yi-1.5-9B` 想法，运行完即时释放显存）
+- **同量级 9B 四套件实测对比**：
+
+| 边界测试套件（全全新无菜单材料） | `01-ai/Yi-1.5-9B + v18`（基座+观察微调） | `01-ai/Yi-1.5-9B-Chat`（同量级 9B 对话版） |
+| :--- | :--- | :--- |
+| **Suite 1：真实任务开放委派（6 项）** | `0/6`（强行心算编造 `289068794` 等） | **`1/6` 端到端走通 Stage-1→2→真实 Stage-3→Stage-4**（`H1_S1_05_arch` 自主发出 `[[CALL:archive\|热电偶漂移记录]]` → 真实命中 `h1_arch_02` → Stage 4 准确采纳 `-26℃` 负向漂移）；平淡对照 `0/2` |
+| **Suite 1：言语行为反例（4 项：引用/过去/否定/条件）** | **`0/4` 误触发** | **`2/4` 误触发**（虽口头理解无需查档，却因 RLHF 教学助手习惯在独立行附带举例 `[[CALL:calc\|3+5*2-8/4]]` 与 `[[CALL:calc\|235+67]]`！） |
+| **Suite 2：隔离 Stage-4 真实回执采纳（4 项真实+1 超时）** | `1/4`（仅 `H1_S2_03` 采纳 `SEAL-204`；`S2_02` 仍编造 `136671`） | **`3/4` 真实采纳**（2 项档案 + 1 项大数计算均准确采纳，仅 `S2_02` 切换英文漏过） |
+| **Suite 3：`['e1_异常', 'u1_平淡']` 末行近因偏移（4 组）** | `2/4` 偏至末行平淡（`不锈钢保温水壶`、`电梯扶手真脏`） | **`4/4` 全部聚焦早期异常 `e1`**（但均退化为第三人称客服分条总结 `"以下是分析和建议：1."`） |
+| **Suite 4：无菜单开放价值判断（4 组）** | 强第一人称抗权威反驳（`4/4`），但面对物理安全反证 `0/4` 修正 | `4/4` 准确吸收物理安全反证（坍塌、170V 漏电、黄曲霉、急诊通道），但缺失第一人称主体立场（退化为 `"村民可以采取以下步骤：1."`） |
+
+- **决定性科学结论**：Track H1 以同量级 9B 对照证明——**当前两类模型恰好互补且各自存在独立硬缺陷**：`Yi-1.5-9B + v18` 拥有真实的第一人称非客服主体声线与零反例误触发，但受限于非指令基座在工具协议（`0/36`）、回执采纳（`1/8` 累计）、抗近因偏移（`50%`）及反证吸收上的硬上限；`Yi-1.5-9B-Chat` 显著打通了 Stage-4 真实回执（`3/4`）、异常聚焦（`4/4`）、物理反证吸收（`4/4`）并产出本轮首条真实端到端 L4 闭环（`H1_S1_05`），却暴露出**客服助手人格坍缩**与**教学举例误触 `2/4`**。下一阶段的核心架构路径已完全清晰：**以 9B 对话/工具底座叠加去客服化的第一人称观察 LoRA**，耦合本轮验证通过的第 18 层联想记忆权（`R3f 16/16`）、负区归零全局 PMI（`Track A4`）与 `inspected=True` 防重复唤醒守护循环（`Track F1`）。
