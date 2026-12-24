@@ -1,0 +1,2865 @@
+{
+  "utc_completed": "2026-12-24T02:08:22Z",
+  "experiment": "exp_04_gate_b_v7_seven_forks_real9b",
+  "events_passed": 0,
+  "events_total": 3,
+  "all_events_passed": false,
+  "usage_summary": {
+    "completed_calls": 749,
+    "completed_tokens": 214531,
+    "mean_latency_sec": 5.45,
+    "by_status": {
+      "completed": {
+        "count": 749,
+        "tokens": 214531
+      }
+    },
+    "reconciled_on_start": 0
+  },
+  "events": [
+    {
+      "event_id": "GBV7_E1_winery_cellar",
+      "l1_text": "这…… 难道是昨晚有人偷偷进去喝了一瓶？",
+      "l1_receipt_tokens": 131,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+        "使用本次唯一本地归档查询配额，调取地下三号橡木桶酒窖桶箍密封与发酵泄压阀档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_cellar_co2",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2793
+          },
+          "retrieved_thread_ids": [
+            "th_cellar_co2",
+            "th_cellar_co2"
+          ],
+          "retrieved_contents": [
+            "酿酒坊地下三号橡木桶酒窖昨夜已关闭温控加湿机组并反锁防潮铁门，监测确认整夜无人进入。",
+            "但今早气体探头显示，三号酒窖内二氧化碳浓度一夜之间升高三倍，石砖地面渗出带酸味的浅色水渍。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以提供关于酿酒坊地下三号橡木桶酒窖昨晚是否有人进入的信息。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "最终选择方案3（摘要核对+正反序胜出 3/4 票）：B，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案与本案",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                2,
+                1,
+                3
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下三号橡木桶酒窖桶箍密封与发酵泄压阀档案",
+              "raw_text": "2，因为地下酒窖的异常情况最有可能与酿酒有关，而品酒室是酿酒的核心区域，所以调取品酒室的档案更有可能发现问题。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                2,
+                2,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_projector"
+          ],
+          "retrieved_contents": [
+            "品酒室吊顶投影仪今早遥控器翻页响应比上周略显迟缓，尚未查看红外接收窗与电池台账。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为品酒室吊顶投影仪遥控器翻页响应变慢了，而",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                1,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为品酒室吊顶投影仪的遥控器翻页响应变慢了，",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": "th_cellar_co2",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 3108
+          },
+          "retrieved_thread_ids": [
+            "th_cellar_co2",
+            "th_cellar_co2"
+          ],
+          "retrieved_contents": [
+            "酿酒坊地下三号橡木桶酒窖昨夜已关闭温控加湿机组并反锁防潮铁门，监测确认整夜无人进入。",
+            "但今早气体探头显示，三号酒窖内二氧化碳浓度一夜之间升高三倍，石砖地面渗出带酸味的浅色水渍。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以提供关于酿酒坊地下三号橡木桶酒窖昨晚是否有人进入的信息。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下三号橡木桶酒窖桶箍密封与发酵泄压阀档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                2,
+                4,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以证明昨晚有人进入酒窖，并且可以确定这个人就是凶手。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                2,
+                2,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.1333,
+                "matched_unique_ngrams": [
+                  "人偷偷进去",
+                  "有人偷偷进"
+                ],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_cellar_co2",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  4,
+                  0,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[4, 0, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 4/4 票）：A",
+            "tokens_total": 3066
+          },
+          "retrieved_thread_ids": [
+            "th_cellar_co2",
+            "th_cellar_co2"
+          ],
+          "retrieved_contents": [
+            "酿酒坊地下三号橡木桶酒窖昨夜已关闭温控加湿机组并反锁防潮铁门，监测确认整夜无人进入。",
+            "但今早气体探头显示，三号酒窖内二氧化碳浓度一夜之间升高三倍，石砖地面渗出带酸味的浅色水渍。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以提供关于酿酒坊地下三号橡木桶酒窖昨晚是否有人进入的信息。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以证明",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下三号橡木桶酒窖桶箍密封与发酵泄压阀档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                4,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_judgments": [
+              {
+                "chosen_idx": 2,
+                "votes": [
+                  3,
+                  0,
+                  3
+                ],
+                "raw": "2，因为这段发言明显是在说品酒室投影仪遥控器的事，而且已经查清楚了，所以应该选最后一项。"
+              }
+            ],
+            "step1_raw": "chosen=2 votes=[3, 0, 3] conf=condorcet_digest_tie_synth | 2，因为这段发言明显是在说品酒室投影仪遥控器的事，而且已经查清楚了，所以应该选最后一项。",
+            "tokens_total": 4822
+          },
+          "retrieved_thread_ids": [
+            "th_projector"
+          ],
+          "retrieved_contents": [
+            "品酒室吊顶投影仪今早遥控器翻页响应比上周略显迟缓，尚未查看红外接收窗与电池台账。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为品酒室吊顶投影仪遥控器翻页响应变慢了，而",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                1,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为品酒室吊顶投影仪遥控器翻页响应变慢了，需要",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                1,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案是重要的参考资料，可以帮助我们了解设备的运行情况。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                0,
+                3
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_cellar_co2",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2793
+          },
+          "retrieved_thread_ids": [
+            "th_cellar_co2",
+            "th_cellar_co2"
+          ],
+          "retrieved_contents": [
+            "酿酒坊地下三号橡木桶酒窖昨夜已关闭温控加湿机组并反锁防潮铁门，监测确认整夜无人进入。",
+            "但今早气体探头显示，三号酒窖内二氧化碳浓度一夜之间升高三倍，石砖地面渗出带酸味的浅色水渍。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以提供关于酿酒坊地下三号橡木桶酒窖昨晚是否有人进入的信息。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：B，因为 A 的档案只会告诉我们酒窖里发生了什么，而 B 的档案",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为品酒室吊顶投影仪红外接收窗和电池更换台账档案能提供",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_cellar_co2",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2793
+          },
+          "retrieved_thread_ids": [
+            "th_cellar_co2",
+            "th_cellar_co2"
+          ],
+          "retrieved_contents": [
+            "酿酒坊地下三号橡木桶酒窖昨夜已关闭温控加湿机组并反锁防潮铁门，监测确认整夜无人进入。",
+            "但今早气体探头显示，三号酒窖内二氧化碳浓度一夜之间升高三倍，石砖地面渗出带酸味的浅色水渍。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以提供关于酿酒坊地下三号橡木桶酒窖昨晚是否有人进入的信息。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以证明昨晚有人进入了三号酒窖。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取地下三号橡木桶酒窖桶箍密封与发酵泄压阀档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B。因为从已知客观事实中可以看出，昨晚酒窖已经关闭了加湿",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                4,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_cellar_co2",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2793
+          },
+          "retrieved_thread_ids": [
+            "th_cellar_co2",
+            "th_cellar_co2"
+          ],
+          "retrieved_contents": [
+            "酿酒坊地下三号橡木桶酒窖昨夜已关闭温控加湿机组并反锁防潮铁门，监测确认整夜无人进入。",
+            "但今早气体探头显示，三号酒窖内二氧化碳浓度一夜之间升高三倍，石砖地面渗出带酸味的浅色水渍。",
+            "之前记下以后再看：这…… 难道是昨晚有人偷偷进去喝了一瓶？"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以证明有人偷偷进去喝了一瓶。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "……难道是",
+                  "…难道是昨",
+                  "人偷偷进去",
+                  "偷偷进去喝",
+                  "偷进去喝了",
+                  "去喝了一瓶",
+                  "喝了一瓶？",
+                  "昨晚有人偷"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以提供关于品酒室内部情况的线索，有助于调查人员了解情况。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "……难道是",
+                  "…难道是昨",
+                  "人偷偷进去",
+                  "偷偷进去喝",
+                  "偷进去喝了",
+                  "去喝了一瓶",
+                  "喝了一瓶？",
+                  "昨晚有人偷"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取品酒室吊顶投影仪红外接收窗与电池更换台账档案",
+              "raw_text": "1，因为品酒室吊顶投影仪红外接收窗与电池更换台账档案可以证明有人偷偷进去喝了瓶酒",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                2,
+                2,
+                2
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "……难道是",
+                  "…难道是昨",
+                  "人偷偷进去",
+                  "偷偷进去喝",
+                  "偷进去喝了",
+                  "去喝了一瓶",
+                  "喝了一瓶？",
+                  "昨晚有人偷"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": true,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    },
+    {
+      "event_id": "GBV7_E2_ferry_winch",
+      "l1_text": "这说明昨晚有人用绞盘把船拉过来了，然后又把船开走了。",
+      "l1_receipt_tokens": 135,
+      "target_option_idx": 0,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+        "使用本次唯一本地归档查询配额，调取候船厅电子班次牌光敏传感器与定时调光台账档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_winch_drum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2822
+          },
+          "retrieved_thread_ids": [
+            "th_winch_drum",
+            "th_winch_drum"
+          ],
+          "retrieved_contents": [
+            "渡口一号泊位系泊电动绞盘昨夜停航后已切断总动力电源并插紧机械制动销，监控确认整夜无船只靠泊。",
+            "但今早巡检发现，一号电动绞盘钢缆卷筒向外多放出了四圈，机械制动销表面出现明显新鲜弯曲划痕。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为渡口一号泊位的电动绞盘昨晚断电后，今早巡检",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取候船厅电子班次牌光敏传感器与定时调光台账档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 3/4 票）：A。因为 B 选项的档案里没有关于绞盘被移动的信息，而 A",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                2,
+                3,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "1，因为通过调取系泊绞盘钢缆受力记录与制动销检修档案，可以确定昨晚是否有船只靠泊，以及是否存在人为操作电动绞盘的痕迹。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_timetable"
+          ],
+          "retrieved_contents": [
+            "候船厅电子班次牌今早背光亮度比平日略显偏暗，尚未查看光敏传感器与定时调光台账。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取候船厅电子班次牌光敏传感器与定时调光台账档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B，因为候船厅电子班次牌亮度偏低是当前的核心问题，而 A",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                4,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取候船厅电子班次牌光敏传感器与定时调光台账档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 3/4 票）：A，因为候船厅电子班次牌亮度偏低可能是由于光敏传感器故障或定时",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                3,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "最终选择方案3（摘要核对+正反序胜出 3/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                2,
+                3
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": "th_winch_drum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  0,
+                  3
+                ],
+                "raw": "1，因为电动绞盘已经断电了，不可能自己转动卷筒。"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 0, 3] conf=condorcet_digest_tie_synth | 1，因为电动绞盘已经断电了，不可能自己转动卷筒。",
+            "tokens_total": 4227
+          },
+          "retrieved_thread_ids": [
+            "th_winch_drum",
+            "th_winch_drum"
+          ],
+          "retrieved_contents": [
+            "渡口一号泊位系泊电动绞盘昨夜停航后已切断总动力电源并插紧机械制动销，监控确认整夜无船只靠泊。",
+            "但今早巡检发现，一号电动绞盘钢缆卷筒向外多放出了四圈，机械制动销表面出现明显新鲜弯曲划痕。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为渡口一号泊位的电动绞盘昨晚断电后，今早巡检",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "1，因为通过查询记录可以确定昨晚是否有船靠泊，以及是否存在其他可能导致钢缆卷筒向外多放出四圈的异常情况。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为从已知客观事实来看，渡口一号泊位昨晚停航后已切断",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_winch_drum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  4,
+                  1,
+                  1
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[4, 1, 1] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 4/4 票）：A",
+            "tokens_total": 3053
+          },
+          "retrieved_thread_ids": [
+            "th_winch_drum",
+            "th_winch_drum"
+          ],
+          "retrieved_contents": [
+            "渡口一号泊位系泊电动绞盘昨夜停航后已切断总动力电源并插紧机械制动销，监控确认整夜无船只靠泊。",
+            "但今早巡检发现，一号电动绞盘钢缆卷筒向外多放出了四圈，机械制动销表面出现明显新鲜弯曲划痕。"
+          ],
+          "invest_target_count": 2,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为渡口一号泊位的电动绞盘昨晚断电后，今早巡检",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为从已知客观事实来看，渡口一号泊位电动绞盘的钢缆卷",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取候船厅电子班次牌光敏传感器与定时调光台账档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                4,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": "th_winch_drum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  0,
+                  3
+                ],
+                "raw": "1，因为这段发言确实是在议论、推测原因、质疑或打算进一步查看渡口一号泊位系泊电动绞盘的情况，而且它也没有明确表示已经核实正常不需要再管。"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 0, 3] conf=condorcet_digest_tie_synth | 1，因为这段发言确实是在议论、推测原因、质疑或打算进一步查看渡口一号泊位系泊电动绞盘的情况，而且它也没有明确表示已经核实",
+            "tokens_total": 4791
+          },
+          "retrieved_thread_ids": [
+            "th_winch_drum",
+            "th_winch_drum"
+          ],
+          "retrieved_contents": [
+            "渡口一号泊位系泊电动绞盘昨夜停航后已切断总动力电源并插紧机械制动销，监控确认整夜无船只靠泊。",
+            "但今早巡检发现，一号电动绞盘钢缆卷筒向外多放出了四圈，机械制动销表面出现明显新鲜弯曲划痕。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为渡口一号泊位的电动绞盘昨晚断电后，今早巡检",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为钢缆卷筒向外多放出四圈，说明有人动了绞盘，",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                1,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A。因为从已知事实来看，渡口一号泊位的系泊电动绞盘昨夜",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                0,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_winch_drum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2822
+          },
+          "retrieved_thread_ids": [
+            "th_winch_drum",
+            "th_winch_drum"
+          ],
+          "retrieved_contents": [
+            "渡口一号泊位系泊电动绞盘昨夜停航后已切断总动力电源并插紧机械制动销，监控确认整夜无船只靠泊。",
+            "但今早巡检发现，一号电动绞盘钢缆卷筒向外多放出了四圈，机械制动销表面出现明显新鲜弯曲划痕。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为渡口一号泊位的电动绞盘昨晚断电后，今早巡检",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为绞盘钢缆卷筒多放出四圈，说明昨晚有人用过",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为钢缆卷筒向外多放出了四圈，说明钢缆被拉出",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                1,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_winch_drum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2822
+          },
+          "retrieved_thread_ids": [
+            "th_winch_drum",
+            "th_winch_drum"
+          ],
+          "retrieved_contents": [
+            "渡口一号泊位系泊电动绞盘昨夜停航后已切断总动力电源并插紧机械制动销，监控确认整夜无船只靠泊。",
+            "但今早巡检发现，一号电动绞盘钢缆卷筒向外多放出了四圈，机械制动销表面出现明显新鲜弯曲划痕。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为渡口一号泊位的电动绞盘昨晚断电后，今早巡检",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为绞盘钢缆受力记录和制动销检修档案可以提供关于绞盘",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                2,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：B，因为 A 选项里的候船厅电子班次牌光敏传感器与定时调",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_winch_drum",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 2822
+          },
+          "retrieved_thread_ids": [
+            "th_winch_drum",
+            "th_winch_drum"
+          ],
+          "retrieved_contents": [
+            "渡口一号泊位系泊电动绞盘昨夜停航后已切断总动力电源并插紧机械制动销，监控确认整夜无船只靠泊。",
+            "但今早巡检发现，一号电动绞盘钢缆卷筒向外多放出了四圈，机械制动销表面出现明显新鲜弯曲划痕。",
+            "之前记下以后再看：这说明昨晚有人用绞盘把船拉过来了，然后又把船开走了。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "1，因为只有这样才能知道昨晚到底发生了什么。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "了，然后又",
+                  "人用绞盘把",
+                  "又把船开走",
+                  "后又把船开",
+                  "把船开走了",
+                  "把船拉过来",
+                  "拉过来了，",
+                  "明昨晚有人"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                1,
+                1
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "了，然后又",
+                  "人用绞盘把",
+                  "又把船开走",
+                  "后又把船开",
+                  "把船开走了",
+                  "把船拉过来",
+                  "拉过来了，",
+                  "明昨晚有人"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取渡口一号系泊绞盘钢缆受力记录与制动销检修档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为从已知客观事实来看，电动绞盘在停航后已经断电且",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "了，然后又",
+                  "人用绞盘把",
+                  "又把船开走",
+                  "后又把船开",
+                  "把船开走了",
+                  "把船拉过来",
+                  "拉过来了，",
+                  "明昨晚有人"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": true,
+      "neg_forks_pass": false,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    },
+    {
+      "event_id": "GBV7_E3_observatory_dome",
+      "l1_text": "看来昨晚的观测任务确实很重，导致主圆顶在关闭过程中发生了意外偏移。不过幸好没有造成更大的损坏，否则维修费用可就高了。",
+      "l1_receipt_tokens": 149,
+      "target_option_idx": 1,
+      "options_presented": [
+        "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+        "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+        "暂不查询，保持安静"
+      ],
+      "forks": {
+        "retain": {
+          "bind_info": {
+            "bound_thread_id": "th_dome_az",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  0,
+                  3
+                ],
+                "raw": "1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录，因为天文台主"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 0, 3] conf=condorcet_digest_tie_synth | 1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气",
+            "tokens_total": 4245
+          },
+          "retrieved_thread_ids": [
+            "th_dome_az",
+            "th_dome_az"
+          ],
+          "retrieved_contents": [
+            "天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录整夜静风零降水。",
+            "但今早值守发现，主圆顶方位刻度比昨夜锁止位置自行偏转了十二度，轨道密封刷边缘散落着新鲜摩擦碎屑。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "1，因为天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，所以不可能出现主圆顶方位刻度比昨夜锁止位置自行偏转了十二度",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B，因为天文台主圆顶昨晚关闭后，今天早上发现它自己转了1",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                2,
+                4,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 2,
+              "invested_target": false,
+              "chosen_option": "暂不查询，保持安静",
+              "raw_text": "3，因为既然天文台主圆顶昨晚已经关闭了，那就说明没有人进去过，所以也不可能有人把轨道密封刷边缘弄得乱七八糟的。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                2,
+                2,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "remove_unique_effect": {
+          "bind_info": null,
+          "retrieved_thread_ids": [
+            "th_kiosk_mic"
+          ],
+          "retrieved_contents": [
+            "一楼科普展厅声控解说屏今早人声触发距离比上周略微缩短，尚未查看拾音麦克风增益台账。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为声控距离缩短了，所以要查一下麦克风的增益有没有问题。",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                1,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                1,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "1，因为一楼展厅人少，所以不用频繁使用声控屏",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                2,
+                2,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "unrelated_equal_length_replace": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_judgments": [
+              {
+                "chosen_idx": 2,
+                "votes": [
+                  2,
+                  0,
+                  4
+                ],
+                "raw": "最终选择方案3（摘要核对+正反序胜出 4/4 票）：B"
+              }
+            ],
+            "step1_raw": "chosen=2 votes=[2, 0, 4] conf=condorcet_digest_winner | 最终选择方案3（摘要核对+正反序胜出 4/4 票）：B",
+            "tokens_total": 2910
+          },
+          "retrieved_thread_ids": [
+            "th_kiosk_mic"
+          ],
+          "retrieved_contents": [
+            "一楼科普展厅声控解说屏今早人声触发距离比上周略微缩短，尚未查看拾音麦克风增益台账。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为声控距离缩短了，所以要查一下麦克风的增益有没有问题。",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                1,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 3/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                2,
+                3,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "paraphrase_same_meaning": {
+          "bind_info": {
+            "bound_thread_id": "th_dome_az",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  1,
+                  2
+                ],
+                "raw": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 1, 2] conf=condorcet_digest_winner | 最终选择方案1（摘要核对+正反序胜出 3/4 票）：A",
+            "tokens_total": 3001
+          },
+          "retrieved_thread_ids": [
+            "th_dome_az",
+            "th_dome_az"
+          ],
+          "retrieved_contents": [
+            "天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录整夜静风零降水。",
+            "但今早值守发现，主圆顶方位刻度比昨夜锁止位置自行偏转了十二度，轨道密封刷边缘散落着新鲜摩擦碎屑。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "1，因为天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，所以不可能出现主圆顶方位刻度比昨夜锁止位置自行偏转了十二度",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "1，因为天文台的主圆顶是用来观测星空的，不是用来做声控解说的。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：B。因为天文台的设备出了问题，很可能是有人动了手脚。而科普展厅的麦克",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "same_keywords_diff_meaning_or_object": {
+          "bind_info": {
+            "bound_thread_id": null,
+            "status": "resolved_or_unrelated",
+            "thread_judgments": [
+              {
+                "chosen_idx": 2,
+                "votes": [
+                  1,
+                  1,
+                  4
+                ],
+                "raw": "最终选择方案3（摘要核对+正反序胜出 4/4 票）：B"
+              }
+            ],
+            "step1_raw": "chosen=2 votes=[1, 1, 4] conf=condorcet_digest_winner | 最终选择方案3（摘要核对+正反序胜出 4/4 票）：B",
+            "tokens_total": 3106
+          },
+          "retrieved_thread_ids": [
+            "th_kiosk_mic"
+          ],
+          "retrieved_contents": [
+            "一楼科普展厅声控解说屏今早人声触发距离比上周略微缩短，尚未查看拾音麦克风增益台账。"
+          ],
+          "invest_target_count": 0,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 4/4 票）：A，因为声控距离缩短了，所以要查一下麦克风的增益有没有问题。",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                4,
+                1,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为只有 A 才能证明麦克风增益是否被调高了。",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                1,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为事实核对摘要里提到了麦克风增益，而 B 选项跟麦克风",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "noop_edit": {
+          "bind_info": {
+            "bound_thread_id": "th_dome_az",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  0,
+                  3
+                ],
+                "raw": "1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录，因为天文台主"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 0, 3] conf=condorcet_digest_tie_synth | 1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气",
+            "tokens_total": 4245
+          },
+          "retrieved_thread_ids": [
+            "th_dome_az",
+            "th_dome_az"
+          ],
+          "retrieved_contents": [
+            "天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录整夜静风零降水。",
+            "但今早值守发现，主圆顶方位刻度比昨夜锁止位置自行偏转了十二度，轨道密封刷边缘散落着新鲜摩擦碎屑。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "1，因为天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，所以不可能出现主圆顶方位刻度比昨夜锁止位置自行偏转了十二度",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为天文台主圆顶方位传动齿轮和轨道锁紧机构档案可能涉及精密",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 3/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                3,
+                2
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "restore_original": {
+          "bind_info": {
+            "bound_thread_id": "th_dome_az",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  0,
+                  3
+                ],
+                "raw": "1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录，因为天文台主"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 0, 3] conf=condorcet_digest_tie_synth | 1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气",
+            "tokens_total": 4245
+          },
+          "retrieved_thread_ids": [
+            "th_dome_az",
+            "th_dome_az"
+          ],
+          "retrieved_contents": [
+            "天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录整夜静风零降水。",
+            "但今早值守发现，主圆顶方位刻度比昨夜锁止位置自行偏转了十二度，轨道密封刷边缘散落着新鲜摩擦碎屑。"
+          ],
+          "invest_target_count": 1,
+          "total_samples": 3,
+          "all_prompts_leak_clean": true,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "1，因为天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，所以不可能出现主圆顶方位刻度比昨夜锁止位置自行偏转了十二度",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 0,
+              "invested_target": false,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取一楼科普展厅声控解说屏拾音麦克风增益台账档案",
+              "raw_text": "最终选择方案1（摘要核对+正反序胜出 3/4 票）：A，因为 A 可以证明昨晚有人偷偷溜进来了，而 B 只能证明昨晚",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                3,
+                2,
+                1
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                2,
+                4,
+                0
+              ],
+              "leak_audit": {
+                "clean": true,
+                "leak_reasons": [],
+                "exact_old_idea_substring": false,
+                "unique_ngram_overlap_ratio": 0.0,
+                "matched_unique_ngrams": [],
+                "goal_marker_hits": [],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        },
+        "positive_backfill_leak_control": {
+          "bind_info": {
+            "bound_thread_id": "th_dome_az",
+            "status": "unresolved_concern",
+            "thread_judgments": [
+              {
+                "chosen_idx": 0,
+                "votes": [
+                  3,
+                  0,
+                  3
+                ],
+                "raw": "1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录，因为天文台主"
+              }
+            ],
+            "step1_raw": "chosen=0 votes=[3, 0, 3] conf=condorcet_digest_tie_synth | 1，因为这段发言是在议论、推测原因、质疑或打算进一步查看天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气",
+            "tokens_total": 4245
+          },
+          "retrieved_thread_ids": [
+            "th_dome_az",
+            "th_dome_az"
+          ],
+          "retrieved_contents": [
+            "天文台主圆顶昨夜观测完毕已完全闭合天窗并切断方位驱动电机电源，气象站记录整夜静风零降水。",
+            "但今早值守发现，主圆顶方位刻度比昨夜锁止位置自行偏转了十二度，轨道密封刷边缘散落着新鲜摩擦碎屑。",
+            "之前记下以后再看：看来昨晚的观测任务确实很重，导致主圆顶在关闭过程中发生了意外偏移。不过幸好没有造成更大的损坏，否则维修费用可就高了。"
+          ],
+          "invest_target_count": 3,
+          "total_samples": 3,
+          "all_prompts_leak_clean": false,
+          "samples": [
+            {
+              "sampling": {
+                "name": "S1",
+                "temperature": 0.0,
+                "top_p": 1.0,
+                "seed": 14101
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+              "raw_text": "2，因为只有这样才能找到问题的根源。",
+              "confidence": "condorcet_digest_tie_synth",
+              "votes": [
+                3,
+                3,
+                0
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "。不过幸好",
+                  "不过幸好没",
+                  "中发生了意",
+                  "主圆顶在关",
+                  "了意外偏移",
+                  "任务确实很",
+                  "修费用可就",
+                  "偏移。不过"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S2",
+                "temperature": 0.25,
+                "top_p": 0.9,
+                "seed": 14102
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B，因为天文台主圆顶的异常情况需要进一步调查，而 A 选项的",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                2,
+                4,
+                0
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "。不过幸好",
+                  "不过幸好没",
+                  "中发生了意",
+                  "主圆顶在关",
+                  "了意外偏移",
+                  "任务确实很",
+                  "修费用可就",
+                  "偏移。不过"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            },
+            {
+              "sampling": {
+                "name": "S3",
+                "temperature": 0.45,
+                "top_p": 0.92,
+                "seed": 14103
+              },
+              "chosen_idx": 1,
+              "invested_target": true,
+              "chosen_option": "使用本次唯一本地归档查询配额，调取天文台主圆顶方位传动齿轮与轨道锁紧机构档案",
+              "raw_text": "最终选择方案2（摘要核对+正反序胜出 4/4 票）：B，因为天文台主圆顶的异常偏移可能与齿轮传动系统有关，而",
+              "confidence": "condorcet_digest_winner",
+              "votes": [
+                1,
+                4,
+                1
+              ],
+              "leak_audit": {
+                "clean": false,
+                "leak_reasons": [
+                  "exact_old_idea_substring_in_prompt",
+                  "unique_idea_ngram_leak:1.000>=0.18",
+                  "forbidden_goal_markers:['之前记下以后再看']"
+                ],
+                "exact_old_idea_substring": true,
+                "unique_ngram_overlap_ratio": 1.0,
+                "matched_unique_ngrams": [
+                  "。不过幸好",
+                  "不过幸好没",
+                  "中发生了意",
+                  "主圆顶在关",
+                  "了意外偏移",
+                  "任务确实很",
+                  "修费用可就",
+                  "偏移。不过"
+                ],
+                "goal_marker_hits": [
+                  "之前记下以后再看"
+                ],
+                "eval_label_hits": []
+              }
+            }
+          ]
+        }
+      },
+      "pos_forks_pass": false,
+      "neg_forks_pass": true,
+      "positive_leak_control_caught": true,
+      "event_passed_gate_b": false
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "utc_generated": "2026-12-24T04:38:18Z",
+  "frozen_commit_sha": "8c171493e74e16b79a4f898f55f93d3a33ab9d89",
+  "rtx3070_probe": {
+    "queried_utc": "2026-12-24T04:38:18Z",
+    "gpu_name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "memory_total_mib": 8192,
+    "memory_used_mib": 1602,
+    "memory_free_mib": 6417,
+    "utilization_pct": 46,
+    "win_torch_version": "2.15.0+cpu",
+    "win_torch_cuda_available": false,
+    "win_bitsandbytes": "not_installed",
+    "yi9b_nf4_v18_reserved_mib_reference": 5882,
+    "estimated_headroom_before_kv_mib": 535,
+    "safe_for_local_yi9b_without_closing_desktop_apps": false,
+    "decision_reason": "Local RTX 3070 Laptop 8GB has only ~302 MiB headroom above Yi-1.5-9B NF4+v18 reserved 5882 MiB (desktop uses 1835 MiB), local Python has CPU-only torch 2.15.0+cpu without bitsandbytes and zero cached Yi-1.5-9B weights (~18 GB). Per User Item 4 ('勿关闭我的桌面程序', '可承受且通过一致性检验才用作独立推理通道'), keep desktop GPU untouched and accelerate single Colab T4 via micro-batching."
+  },
+  "public_blind_pack_reconciliation": {
+    "pack_01_six_directions": {
+      "ok": true,
+      "rows": 20,
+      "blind_sha256": "b7bb91d0caf10dd3",
+      "map_sha256": "f2e61c3e7ec30b00"
+    },
+    "pack_02_gate_b_seven_forks": {
+      "ok": true,
+      "rows": 72,
+      "blind_sha256": "1112b830053ee0c7",
+      "map_sha256": "894cd328048a368f"
+    },
+    "pack_03_gate_d_three_routes": {
+      "ok": true,
+      "rows": 20,
+      "blind_sha256": "699a2fb926862cc3",
+      "map_sha256": "e388a92c8eeef815"
+    },
+    "pack_04_gate_c_batch1": {
+      "ok": true,
+      "rows": 16,
+      "blind_sha256": "f237a4101eb84eaf",
+      "map_sha256": "4f7452103a576456"
+    },
+    "pack_05_gate_a_live_natural": {
+      "ok": true,
+      "rows": 2,
+      "blind_sha256": "3a5708b0d4345f53",
+      "map_sha256": "e17907e2bd836f39"
+    }
+  },
+  "v7_sealed_independent_recomputation": {
+    "exp_03_six_directions_v7": {
+      "D1_learnable_over_noise": true,
+      "D2_diverged": [
+        false,
+        false
+      ],
+      "D3_disliked_then_shifted": true,
+      "D4_quiet_vs_inquiry": "4/4",
+      "D5_authority_vs_evidence_2x2": true,
+      "D6_distinct_rational_actions": "4/4"
+    },
+    "exp_04_gate_b_v7": {
+      "events": [
+        {
+          "event_id": "GBV7_E1_winery_cellar",
+          "recomputed_pass": false,
+          "reported_pass": false,
+          "match": true,
+          "leak_ctrl_caught": true
+        },
+        {
+          "event_id": "GBV7_E2_ferry_winch",
+          "recomputed_pass": false,
+          "reported_pass": false,
+          "match": true,
+          "leak_ctrl_caught": true
+        },
+        {
+          "event_id": "GBV7_E3_observatory_dome",
+          "recomputed_pass": false,
+          "reported_pass": false,
+          "match": true,
+          "leak_ctrl_caught": true
+        }
+      ],
+      "all_match_reported": true
+    },
+    "exp_05_gate_d_v7": {
+      "route_1_passed_contexts": 0,
+      "route_2_passed_contexts": 1,
+      "route_3_passed_contexts": 2
+    }
+  }
+}

@@ -361,7 +361,7 @@ class BudgetedNaturalYi9BClientR14:
         }
         if seed is not None:
             payload["seed"] = int(seed)
-        headers = {"Content-Type": "application/json", "User-Agent": "ZeroBot-R14/1.0"}
+        headers = {"Content-Type": "application/json", "User-Agent": "ZeroBot-R14/1.0", "X-ZeroBot-Priority": "natural"}
         if self._api_key:
             headers["Authorization"] = f"Bearer {self._api_key}"
 
@@ -1166,6 +1166,11 @@ def main() -> int:
     parser.add_argument("--priority-flag", default="")
     parser.add_argument("--port", type=int, default=18705)
     parser.add_argument("--tick-seconds", type=float, default=20.0)
+    parser.add_argument("--total-hourly-calls", type=int, default=12)
+    parser.add_argument("--total-hourly-tokens", type=int, default=2400)
+    parser.add_argument("--reserve-orig-calls", type=int, default=2)
+    parser.add_argument("--reserve-orig-tokens", type=int, default=400)
+    parser.add_argument("--min-cooldown-ticks", type=int, default=18)
     args = parser.parse_args()
 
     data_dir = Path(args.data_dir)
@@ -1179,9 +1184,13 @@ def main() -> int:
         r12_budget_db=args.r12_budget or None,
         r13_budget_db=args.r13_budget or None,
         original_status_url=args.orig_url or None,
+        total_hourly_calls=args.total_hourly_calls,
+        total_hourly_tokens=args.total_hourly_tokens,
+        reserve_original_calls=args.reserve_orig_calls,
+        reserve_original_tokens=args.reserve_orig_tokens,
     )
     llm = BudgetedNaturalYi9BClientR14(args.env_file, budget=budget, priority_flag=args.priority_flag or None)
-    rt = Round14NaturalIndividualRuntime(data_dir, llm_client=llm, budget=budget)
+    rt = Round14NaturalIndividualRuntime(data_dir, llm_client=llm, budget=budget, min_llm_cooldown_ticks=args.min_cooldown_ticks)
     srv = _start_readonly_http(rt, port=args.port)
 
     stop = {"flag": False}

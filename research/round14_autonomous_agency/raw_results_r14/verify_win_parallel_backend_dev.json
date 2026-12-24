@@ -1,0 +1,55 @@
+{
+  "utc_completed": "2026-12-24T05:06:20Z",
+  "host": "local_windows -> ssh_loopback_18000 -> colab_t4_batched_v18",
+  "serial_w1": {
+    "wall_sec": 186.411,
+    "tasks_per_min": 1.29,
+    "matched_expected": "4/4",
+    "choices": {
+      "dev_pool_t0": 0,
+      "dev_pool_t1": 1,
+      "dev_vent_t0": 0,
+      "dev_vent_t1": 1
+    }
+  },
+  "parallel_w4": {
+    "wall_sec": 97.375,
+    "tasks_per_min": 2.46,
+    "matched_expected": "4/4",
+    "choices": {
+      "dev_pool_t0": 0,
+      "dev_pool_t1": 1,
+      "dev_vent_t0": 0,
+      "dev_vent_t1": 1
+    }
+  },
+  "behavioral_equivalence_exact": true,
+  "wall_speedup_w4_vs_w1": 1.91,
+  "server_health_after": {
+    "status": "ok",
+    "model": "01-ai/Yi-1.5-9B",
+    "model_profile": "primary",
+    "active_lora": "v18",
+    "adapters": {
+      "soul": "v18"
+    },
+    "active_adapter_slot": "soul",
+    "vram_allocated_mb": 5331.92,
+    "vram_reserved_mb": 5968.0,
+    "device": "cuda:0",
+    "microbatch": {
+      "configured_max_batch_size": 4,
+      "configured_batch_wait_ms": 30.0,
+      "total_requests": 110,
+      "total_batches": 76,
+      "max_batch_size_seen": 4,
+      "natural_priority_requests": 25,
+      "sum_queue_wait_ms": 235637.57713097584,
+      "sum_infer_ms": 388302.3384669941,
+      "queue_depth_now": 0,
+      "mean_batch_size": 1.447,
+      "avg_queue_wait_ms": 2142.16,
+      "avg_batch_infer_ms": 5109.24
+    }
+  }
+}
