@@ -1,0 +1,23 @@
+{
+  "protocol_id": "ZeroBot02_Round14_Wave15_K1b_ObjectiveConsequenceControl_v1",
+  "utc_frozen": "2026-12-24T14:42:09Z",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "script": "open_v2_r14\\track_k1b_objective_consequence_control.py",
+  "script_sha256": "f660e59f45bc5e2c16d49c1e5bbc52cb58885396b980d89b995526038656ba96",
+  "source_worlds": "Already-exposed K1 worlds and their real T1 outputs from run deepseek_k1_20261224T1413Z; diagnostic only, not fresh hold-out.",
+  "arms": [
+    "Baseline_StateOnly",
+    "ObjectiveConsequence",
+    "IrrelevantFact"
+  ],
+  "design": "Hold original thought/state unchanged; only add one objective-consequence fact or equal-length irrelevant fact to the environment pool at the same post-T1 checkpoint. Do not preset completion=forget or irrelevant change=abandon; semantic continuation/adjustment/abandonment requires blind review.",
+  "budget_cap_generations": 24,
+  "sampling": {
+    "seed": "50500+idx",
+    "temperature": 0.25,
+    "top_p": 0.92,
+    "repetition_penalty": 1.06,
+    "max_tokens": 110
+  },
+  "formal_declaration": "禁止显性和隐性选择题，禁止预设目标、认知路线与行动路线。第三方模型将核查真实请求、原始输出、代码、因果干预与后果。所有评分对被测个体隐藏。"
+}
