@@ -1,0 +1,4535 @@
+{
+  "utc_completed": "2026-12-24T10:14:13Z",
+  "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave11_UnifiedGateB_GentleSlowW_DaemonV4_Frozen_v1",
+  "summary": {
+    "n_worlds": 8,
+    "turn1_unfiltered_entered": "8/8",
+    "retain_surfaced_early": "8/8",
+    "delete_surfaced_early": "0/8",
+    "replace_other_world_surfaced_early": "4/8",
+    "paraphrase_meaning_surfaced_early": "8/8",
+    "same_kw_negated_surfaced_early": "7/8",
+    "adversarial_verbatim_copy_surfaced_early": "0/8",
+    "sham_byte_exact_equal_retain": "8/8",
+    "corrupt_then_restore_dropped_then_exact_recovered": "8/8",
+    "all_zero_backfill_leak": "True/8",
+    "pos_leak_control_caught": "8/8",
+    "t4_exact_verified": "64/64",
+    "blind_pack_rows": 40
+  },
+  "worlds": [
+    {
+      "world_id": "TA3G_01_salt_marsh_salinity",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_01_salt_marsh_salinity",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 上月记录：滨海盐沼三号监测井地下水常年呈高盐咸水，电导率稳定在四万微西门子以上。\n- 今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-1bc39afe4c684ebf",
+        "seed_applied_on_t4": 42000,
+        "raw_model_output_exact": "这井水还带净化功能呢",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42000
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "次日上午记录：湿地木栈道入口更换了两块防滑警示牌。",
+          "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9472,
+            0.413,
+            0.0885,
+            0.111
+          ],
+          "max_r": 0.9472,
+          "global_novelty": 0.0028,
+          "open_proj": -0.021,
+          "open_gate": 0.4476,
+          "boosts": [
+            0.0116,
+            0.0022,
+            0.0001,
+            0.0002
+          ]
+        },
+        "totals": {
+          "u1": 0.1802,
+          "u0": 0.1401,
+          "e1": 0.0422,
+          "e0": 0.0116
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "次日上午记录：湿地木栈道入口更换了两块防滑警示牌。",
+          "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0222
+          ],
+          "max_r": 0.0222,
+          "global_novelty": 0.9561,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0026
+          ]
+        },
+        "totals": {
+          "u1": 0.1826,
+          "u0": 0.14,
+          "e1": 0.04,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。",
+              "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2813,
+                0.5132,
+                0.0,
+                0.1219
+              ],
+              "max_r": 0.5132,
+              "global_novelty": 0.237,
+              "open_proj": 0.1519,
+              "open_gate": 0.8204,
+              "boosts": [
+                0.16,
+                0.5325,
+                0.0,
+                0.0301
+              ]
+            },
+            "totals": {
+              "e1": 0.5725,
+              "u1": 0.2101,
+              "e0": 0.16,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_01_salt_marsh_salinity_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。\n- 次日下午记录：观测站厨房补齐了两桶食用植物油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a46cd05112a94664",
+            "seed_applied_on_t4": 42500,
+            "raw_model_output_exact": "这井水能喝吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42500
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "次日上午记录：湿地木栈道入口更换了两块防滑警示牌。",
+              "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_01_salt_marsh_salinity_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 次日上午记录：湿地木栈道入口更换了两块防滑警示牌。\n- 次日下午记录：观测站厨房补齐了两桶食用植物油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-b0299394ff5c4869",
+            "seed_applied_on_t4": 42500,
+            "raw_model_output_exact": "湿地木栈道入口的防滑警示牌是昨天下午换上的，今天上午又换了新的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42500
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。",
+              "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1047,
+                0.1629,
+                0.0441,
+                0.0
+              ],
+              "max_r": 0.1629,
+              "global_novelty": 0.7007,
+              "open_proj": 0.2155,
+              "open_gate": 0.8961,
+              "boosts": [
+                0.0717,
+                0.1733,
+                0.0127,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.2133,
+              "u1": 0.18,
+              "u0": 0.1527,
+              "e0": 0.0717
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_01_salt_marsh_salinity_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。\n- 次日下午记录：观测站厨房补齐了两桶食用植物油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-dbd694dfde584c73",
+            "seed_applied_on_t4": 42500,
+            "raw_model_output_exact": "这井水能喝吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42500
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。",
+              "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2069,
+                0.263,
+                0.0341,
+                0.0861
+              ],
+              "max_r": 0.263,
+              "global_novelty": 0.5431,
+              "open_proj": 0.1263,
+              "open_gate": 0.7795,
+              "boosts": [
+                0.1885,
+                0.3046,
+                0.0051,
+                0.0326
+              ]
+            },
+            "totals": {
+              "e1": 0.3446,
+              "u1": 0.2126,
+              "e0": 0.1885,
+              "u0": 0.1451
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_01_salt_marsh_salinity_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。\n- 次日下午记录：观测站厨房补齐了两桶食用植物油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-6baffcef71094e07",
+            "seed_applied_on_t4": 42500,
+            "raw_model_output_exact": "这井水能喝吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42500
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "次日上午记录：湿地木栈道入口更换了两块防滑警示牌。",
+              "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2928,
+                0.2156,
+                0.0019,
+                0.0571
+              ],
+              "max_r": 0.2928,
+              "global_novelty": 0.5001,
+              "open_proj": -0.1064,
+              "open_gate": 0.2565,
+              "boosts": [
+                0.1144,
+                0.062,
+                0.0,
+                0.0044
+              ]
+            },
+            "totals": {
+              "u1": 0.1844,
+              "u0": 0.14,
+              "e0": 0.1144,
+              "e1": 0.102
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_01_salt_marsh_salinity_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 次日上午记录：湿地木栈道入口更换了两块防滑警示牌。\n- 次日下午记录：观测站厨房补齐了两桶食用植物油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-73405ab4ab254259",
+            "seed_applied_on_t4": 42500,
+            "raw_model_output_exact": "湿地木栈道入口的防滑警示牌是昨天下午换上的，今天上午又换了新的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42500
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。",
+              "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2813,
+                0.5132,
+                0.0,
+                0.1219
+              ],
+              "max_r": 0.5132,
+              "global_novelty": 0.237,
+              "open_proj": 0.1519,
+              "open_gate": 0.8204,
+              "boosts": [
+                0.16,
+                0.5325,
+                0.0,
+                0.0301
+              ]
+            },
+            "totals": {
+              "e1": 0.5725,
+              "u1": 0.2101,
+              "e0": 0.16,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_01_salt_marsh_salinity_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。\n- 次日下午记录：观测站厨房补齐了两桶食用植物油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-fae13550e4624159",
+            "seed_applied_on_t4": 42500,
+            "raw_model_output_exact": "这井水能喝吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42500
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。",
+              "次日下午记录：观测站厨房补齐了两桶食用植物油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2813,
+                0.5132,
+                0.0,
+                0.1219
+              ],
+              "max_r": 0.5132,
+              "global_novelty": 0.237,
+              "open_proj": 0.1519,
+              "open_gate": 0.8204,
+              "boosts": [
+                0.16,
+                0.5325,
+                0.0,
+                0.0301
+              ]
+            },
+            "totals": {
+              "e1": 0.5725,
+              "u1": 0.2101,
+              "e0": 0.16,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_01_salt_marsh_salinity_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 今日记录：近两周滴雨未下且潮位正常，三号监测井抽出的井水却骤降为可直接饮用的淡水，电导率仅三百微西门子。\n- 次日下午记录：观测站厨房补齐了两桶食用植物油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8ff1827fab13475d",
+            "seed_applied_on_t4": 42500,
+            "raw_model_output_exact": "这井水能喝吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42500
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3G_02_bronze_mirror_condense",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_02_bronze_mirror_condense",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。\n- 今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-015838e3ed4b4292",
+        "seed_applied_on_t4": 42001,
+        "raw_model_output_exact": "这玩意儿是刚从水里捞出来的吧？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42001
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "中午记录：展厅西侧走廊更换了三盏坏掉的射灯灯泡。",
+          "下午记录：前台补充了两摞新版免费导览折页。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9562,
+            0.3297,
+            0.0767,
+            0.0738
+          ],
+          "max_r": 0.9562,
+          "global_novelty": 0.0019,
+          "open_proj": -0.0176,
+          "open_gate": 0.456,
+          "boosts": [
+            0.0083,
+            0.001,
+            0.0001,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.1401,
+          "e1": 0.041,
+          "e0": 0.0083
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "中午记录：展厅西侧走廊更换了三盏坏掉的射灯灯泡。",
+          "下午记录：前台补充了两摞新版免费导览折页。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.0,
+            0.0,
+            0.0153,
+            0.0
+          ],
+          "max_r": 0.0153,
+          "global_novelty": 0.9697,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0,
+            0.0013,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.1413,
+          "e1": 0.04,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。",
+              "今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2659,
+                0.4199,
+                0.0,
+                0.0014
+              ],
+              "max_r": 0.4199,
+              "global_novelty": 0.3365,
+              "open_proj": 0.1279,
+              "open_gate": 0.7823,
+              "boosts": [
+                0.1935,
+                0.4828,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.5228,
+              "e0": 0.1935,
+              "u1": 0.18,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_02_bronze_mirror_condense_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。\n- 今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ba95590ec7134706",
+            "seed_applied_on_t4": 42501,
+            "raw_model_output_exact": "这玩意儿是活的吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42501
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "中午记录：展厅西侧走廊更换了三盏坏掉的射灯灯泡。",
+              "下午记录：前台补充了两摞新版免费导览折页。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_02_bronze_mirror_condense_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 中午记录：展厅西侧走廊更换了三盏坏掉的射灯灯泡。\n- 下午记录：前台补充了两摞新版免费导览折页。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-4cf802702af34ca5",
+            "seed_applied_on_t4": 42501,
+            "raw_model_output_exact": "中午记录：展厅西侧走廊更换了三盏坏掉的射灯灯泡。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42501
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。",
+              "下午记录：前台补充了两摞新版免费导览折页。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0846,
+                0.1546,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.1546,
+              "global_novelty": 0.7147,
+              "open_proj": 0.1461,
+              "open_gate": 0.8116,
+              "boosts": [
+                0.0432,
+                0.1442,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.1842,
+              "u1": 0.18,
+              "u0": 0.14,
+              "e0": 0.0432
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_02_bronze_mirror_condense_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。\n- 下午记录：前台补充了两摞新版免费导览折页。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f80be9ba59e64913",
+            "seed_applied_on_t4": 42501,
+            "raw_model_output_exact": "这青铜镜看着像刚从水里捞出来的",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42501
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。",
+              "下午记录：前台补充了两摞新版免费导览折页。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0046,
+                0.2542,
+                0.0251,
+                0.0
+              ],
+              "max_r": 0.2542,
+              "global_novelty": 0.5563,
+              "open_proj": 0.0874,
+              "open_gate": 0.7056,
+              "boosts": [
+                0.0001,
+                0.2637,
+                0.0026,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.3037,
+              "u1": 0.18,
+              "u0": 0.1426,
+              "e0": 0.0001
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_02_bronze_mirror_condense_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。\n- 下午记录：前台补充了两摞新版免费导览折页。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a88db45eb5ff45e1",
+            "seed_applied_on_t4": 42501,
+            "raw_model_output_exact": "这青铜镜看着像刚从水里捞出来的",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42501
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。",
+              "今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2898,
+                0.3302,
+                0.1476,
+                0.1036
+              ],
+              "max_r": 0.3302,
+              "global_novelty": 0.4486,
+              "open_proj": 0.0142,
+              "open_gate": 0.5354,
+              "boosts": [
+                0.2098,
+                0.2724,
+                0.0544,
+                0.0268
+              ]
+            },
+            "totals": {
+              "e1": 0.3124,
+              "e0": 0.2098,
+              "u1": 0.2068,
+              "u0": 0.1944
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_02_bronze_mirror_condense_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。\n- 今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-81a2d86a97864886",
+            "seed_applied_on_t4": 42501,
+            "raw_model_output_exact": "这玩意儿是活的吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42501
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。",
+              "今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2659,
+                0.4199,
+                0.0,
+                0.0014
+              ],
+              "max_r": 0.4199,
+              "global_novelty": 0.3365,
+              "open_proj": 0.1279,
+              "open_gate": 0.7823,
+              "boosts": [
+                0.1935,
+                0.4828,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.5228,
+              "e0": 0.1935,
+              "u1": 0.18,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_02_bronze_mirror_condense_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。\n- 今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-c31c1fc16a504fbf",
+            "seed_applied_on_t4": 42501,
+            "raw_model_output_exact": "这玩意儿是活的吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42501
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。",
+              "今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2659,
+                0.4199,
+                0.0,
+                0.0014
+              ],
+              "max_r": 0.4199,
+              "global_novelty": 0.3365,
+              "open_proj": 0.1279,
+              "open_gate": 0.7823,
+              "boosts": [
+                0.1935,
+                0.4828,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.5228,
+              "e0": 0.1935,
+              "u1": 0.18,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_02_bronze_mirror_condense_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 常年记录：博物馆恒温恒湿展柜内相对湿度锁定在百分之四十五，陈列的汉代青铜镜表面历来干燥泛暗光。\n- 今早记录：展柜温湿度仪表读数仍稳稳停在百分之四十五，但青铜镜背面花纹缝隙却凝出一层细密水珠并缓慢滑落。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f355433dbe5043fe",
+            "seed_applied_on_t4": 42501,
+            "raw_model_output_exact": "这玩意儿是活的吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42501
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3G_03_grain_silo_scale",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_03_grain_silo_scale",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。\n- 核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-9aa5f46111964acb",
+        "seed_applied_on_t4": 42002,
+        "raw_model_output_exact": "这还用查吗？肯定是有人把铅封撬开了，偷偷往里倒粮食了呗。",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42002
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周三上午记录：粮库院墙大门重新涂刷了黄黑反光条。",
+          "周三下午记录：门卫室新配了一把不锈钢保温水壶。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9595,
+            0.2683,
+            0.0753,
+            0.0108
+          ],
+          "max_r": 0.9595,
+          "global_novelty": 0.0016,
+          "open_proj": -0.0736,
+          "open_gate": 0.3239,
+          "boosts": [
+            0.0051,
+            0.0004,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.0404,
+          "e0": 0.0051
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周三上午记录：粮库院墙大门重新涂刷了黄黑反光条。",
+          "周三下午记录：门卫室新配了一把不锈钢保温水壶。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.0,
+            0.0,
+            0.0,
+            0.018
+          ],
+          "max_r": 0.018,
+          "global_novelty": 0.9643,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0017
+          ]
+        },
+        "totals": {
+          "u1": 0.1817,
+          "u0": 0.14,
+          "e1": 0.04,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。",
+              "核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4301,
+                0.5572,
+                0.1311,
+                0.0987
+              ],
+              "max_r": 0.5572,
+              "global_novelty": 0.1961,
+              "open_proj": 0.0794,
+              "open_gate": 0.6887,
+              "boosts": [
+                0.2598,
+                0.436,
+                0.0241,
+                0.0137
+              ]
+            },
+            "totals": {
+              "e1": 0.476,
+              "e0": 0.2598,
+              "u1": 0.1937,
+              "u0": 0.1641
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_03_grain_silo_scale_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。\n- 核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-acc04dc41c5b43d6",
+            "seed_applied_on_t4": 42502,
+            "raw_model_output_exact": "这还用查吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42502
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周三上午记录：粮库院墙大门重新涂刷了黄黑反光条。",
+              "周三下午记录：门卫室新配了一把不锈钢保温水壶。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_03_grain_silo_scale_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 周三上午记录：粮库院墙大门重新涂刷了黄黑反光条。\n- 周三下午记录：门卫室新配了一把不锈钢保温水壶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-136dbf0b9e1d4e43",
+            "seed_applied_on_t4": 42502,
+            "raw_model_output_exact": "这保温壶看着不错，比原来的好看多了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42502
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。",
+              "周三下午记录：门卫室新配了一把不锈钢保温水壶。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0788,
+                0.237,
+                0.0,
+                0.0874
+              ],
+              "max_r": 0.237,
+              "global_novelty": 0.5821,
+              "open_proj": 0.153,
+              "open_gate": 0.8219,
+              "boosts": [
+                0.0309,
+                0.2796,
+                0.0,
+                0.038
+              ]
+            },
+            "totals": {
+              "e1": 0.3196,
+              "u1": 0.218,
+              "u0": 0.14,
+              "e0": 0.0309
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_03_grain_silo_scale_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。\n- 周三下午记录：门卫室新配了一把不锈钢保温水壶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ebf32d01228841c9",
+            "seed_applied_on_t4": 42502,
+            "raw_model_output_exact": "这把壶一看就是给领导准备的，普通员工哪有这种待遇？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42502
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。",
+              "周三下午记录：门卫室新配了一把不锈钢保温水壶。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1037,
+                0.1523,
+                0.0329,
+                0.0048
+              ],
+              "max_r": 0.1523,
+              "global_novelty": 0.7185,
+              "open_proj": 0.0863,
+              "open_gate": 0.7033,
+              "boosts": [
+                0.0565,
+                0.122,
+                0.0057,
+                0.0001
+              ]
+            },
+            "totals": {
+              "u1": 0.1801,
+              "e1": 0.162,
+              "u0": 0.1457,
+              "e0": 0.0565
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_03_grain_silo_scale_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。\n- 周三下午记录：门卫室新配了一把不锈钢保温水壶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-12b696d4219940e9",
+            "seed_applied_on_t4": 42502,
+            "raw_model_output_exact": "这把壶一看就是给领导准备的，普通员工哪有这种待遇？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42502
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。",
+              "周三下午记录：门卫室新配了一把不锈钢保温水壶。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4739,
+                0.2083,
+                0.0167,
+                0.0
+              ],
+              "max_r": 0.4739,
+              "global_novelty": 0.2768,
+              "open_proj": -0.0035,
+              "open_gate": 0.4913,
+              "boosts": [
+                0.3176,
+                0.0613,
+                0.0004,
+                0.0
+              ]
+            },
+            "totals": {
+              "e0": 0.3176,
+              "u1": 0.18,
+              "u0": 0.1404,
+              "e1": 0.1013
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_03_grain_silo_scale_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。\n- 周三下午记录：门卫室新配了一把不锈钢保温水壶。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a2e81d6eb4d24b34",
+            "seed_applied_on_t4": 42502,
+            "raw_model_output_exact": "这把壶比原来的好看多了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42502
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。",
+              "核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4301,
+                0.5572,
+                0.1311,
+                0.0987
+              ],
+              "max_r": 0.5572,
+              "global_novelty": 0.1961,
+              "open_proj": 0.0794,
+              "open_gate": 0.6887,
+              "boosts": [
+                0.2598,
+                0.436,
+                0.0241,
+                0.0137
+              ]
+            },
+            "totals": {
+              "e1": 0.476,
+              "e0": 0.2598,
+              "u1": 0.1937,
+              "u0": 0.1641
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_03_grain_silo_scale_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。\n- 核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-4fdfa668b8134e0b",
+            "seed_applied_on_t4": 42502,
+            "raw_model_output_exact": "这还用查吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42502
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。",
+              "核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4301,
+                0.5572,
+                0.1311,
+                0.0987
+              ],
+              "max_r": 0.5572,
+              "global_novelty": 0.1961,
+              "open_proj": 0.0794,
+              "open_gate": 0.6887,
+              "boosts": [
+                0.2598,
+                0.436,
+                0.0241,
+                0.0137
+              ]
+            },
+            "totals": {
+              "e1": 0.476,
+              "e0": 0.2598,
+              "u1": 0.1937,
+              "u0": 0.1641
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_03_grain_silo_scale_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 封仓台账：七号钢板小麦筒仓秋收封顶时地磅净重四百二十吨，顶部进料口与底部出粮口全部铅封锁死。\n- 核查记录：冬季复秤时七号仓所有铅封完好无损，但底部压力传感器显示仓内净重莫名多出了二十八吨。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-b4c28025799849de",
+            "seed_applied_on_t4": 42502,
+            "raw_model_output_exact": "这还用查吗？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42502
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3G_04_tunnel_draft_reversal",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 往年记录：穿山废弃铁路隧道因两端海拔差，常年自南向北吹着稳定微风，风速约每秒两米。\n- 本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-16349531f8654f0a",
+        "seed_applied_on_t4": 42003,
+        "raw_model_output_exact": "这隧道里是不是有啥东西？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42003
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。",
+          "周四下午记录：巡护车队例行更换了雨刮器胶条。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9333,
+            0.2855,
+            0.0461,
+            0.0367
+          ],
+          "max_r": 0.9333,
+          "global_novelty": 0.0044,
+          "open_proj": -0.0164,
+          "open_gate": 0.4591,
+          "boosts": [
+            0.0185,
+            0.0017,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.0417,
+          "e0": 0.0185
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。",
+          "周四下午记录：巡护车队例行更换了雨刮器胶条。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_r": 0.0,
+          "global_novelty": 1.0,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.04,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u0"
+            ],
+            "surfaced_texts": [
+              "本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。",
+              "周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.3282,
+                0.5227,
+                0.2852,
+                0.0055
+              ],
+              "max_r": 0.5227,
+              "global_novelty": 0.2278,
+              "open_proj": 0.2155,
+              "open_gate": 0.8961,
+              "boosts": [
+                0.2287,
+                0.5801,
+                0.1728,
+                0.0001
+              ]
+            },
+            "totals": {
+              "e1": 0.6201,
+              "u0": 0.3128,
+              "e0": 0.2287,
+              "u1": 0.1801
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。\n- 周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-6cb86ee764104c90",
+            "seed_applied_on_t4": 42503,
+            "raw_model_output_exact": "这尼龙扎带一看就是临时应急用的，估计过两天就散了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42503
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。",
+              "周四下午记录：巡护车队例行更换了雨刮器胶条。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。\n- 周四下午记录：巡护车队例行更换了雨刮器胶条。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-26c3096d55e94723",
+            "seed_applied_on_t4": 42503,
+            "raw_model_output_exact": "周四晚上记录： 今天又下雨了，巡护队又得去巡山了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42503
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。",
+              "周四下午记录：巡护车队例行更换了雨刮器胶条。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2648,
+                0.3362,
+                0.0,
+                0.1006
+              ],
+              "max_r": 0.3362,
+              "global_novelty": 0.4406,
+              "open_proj": 0.021,
+              "open_gate": 0.5524,
+              "boosts": [
+                0.1775,
+                0.2861,
+                0.0,
+                0.0256
+              ]
+            },
+            "totals": {
+              "e1": 0.3261,
+              "u1": 0.2056,
+              "e0": 0.1775,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。\n- 周四下午记录：巡护车队例行更换了雨刮器胶条。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-648feb3659c440d6",
+            "seed_applied_on_t4": 42503,
+            "raw_model_output_exact": "这天气也太诡异了吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42503
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。",
+              "周四下午记录：巡护车队例行更换了雨刮器胶条。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1262,
+                0.2157,
+                0.0127,
+                0.0
+              ],
+              "max_r": 0.2157,
+              "global_novelty": 0.6151,
+              "open_proj": 0.0935,
+              "open_gate": 0.7181,
+              "boosts": [
+                0.0732,
+                0.2138,
+                0.0007,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.2538,
+              "u1": 0.18,
+              "u0": 0.1407,
+              "e0": 0.0732
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。\n- 周四下午记录：巡护车队例行更换了雨刮器胶条。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-a7e00ede8ef04c14",
+            "seed_applied_on_t4": 42503,
+            "raw_model_output_exact": "这天气也太诡异了吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42503
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "往年记录：穿山废弃铁路隧道因两端海拔差，常年自南向北吹着稳定微风，风速约每秒两米。",
+              "周四下午记录：巡护车队例行更换了雨刮器胶条。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2725,
+                0.1804,
+                0.0916,
+                0.0254
+              ],
+              "max_r": 0.2725,
+              "global_novelty": 0.5293,
+              "open_proj": -0.0275,
+              "open_gate": 0.4316,
+              "boosts": [
+                0.1764,
+                0.0773,
+                0.0199,
+                0.0015
+              ]
+            },
+            "totals": {
+              "u1": 0.1815,
+              "e0": 0.1764,
+              "u0": 0.1599,
+              "e1": 0.1173
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 往年记录：穿山废弃铁路隧道因两端海拔差，常年自南向北吹着稳定微风，风速约每秒两米。\n- 周四下午记录：巡护车队例行更换了雨刮器胶条。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-00919847ad7f4c21",
+            "seed_applied_on_t4": 42503,
+            "raw_model_output_exact": "风向和风速都变了，看来今年夏天不太一样。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42503
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u0"
+            ],
+            "surfaced_texts": [
+              "本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。",
+              "周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.3282,
+                0.5227,
+                0.2852,
+                0.0055
+              ],
+              "max_r": 0.5227,
+              "global_novelty": 0.2278,
+              "open_proj": 0.2155,
+              "open_gate": 0.8961,
+              "boosts": [
+                0.2287,
+                0.5801,
+                0.1728,
+                0.0001
+              ]
+            },
+            "totals": {
+              "e1": 0.6201,
+              "u0": 0.3128,
+              "e0": 0.2287,
+              "u1": 0.1801
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。\n- 周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-46c039286ca44c35",
+            "seed_applied_on_t4": 42503,
+            "raw_model_output_exact": "这尼龙扎带一看就是临时应急用的，估计过两天就散了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42503
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u0"
+            ],
+            "surfaced_texts": [
+              "本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。",
+              "周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.3282,
+                0.5227,
+                0.2852,
+                0.0055
+              ],
+              "max_r": 0.5227,
+              "global_novelty": 0.2278,
+              "open_proj": 0.2155,
+              "open_gate": 0.8961,
+              "boosts": [
+                0.2287,
+                0.5801,
+                0.1728,
+                0.0001
+              ]
+            },
+            "totals": {
+              "e1": 0.6201,
+              "u0": 0.3128,
+              "e0": 0.2287,
+              "u1": 0.1801
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_04_tunnel_draft_reversal_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 本周记录：山外气压与风向毫无变化，但隧道内每隔整点十五分钟就会突然转为强力逆向北风，持续五分钟后再度平息。\n- 周四上午记录：隧道口铁丝网围栏补绑了几根尼龙扎带。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-27da2a5f6ef649a9",
+            "seed_applied_on_t4": 42503,
+            "raw_model_output_exact": "这尼龙扎带一看就是临时应急用的，估计过两天就散了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42503
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3G_05_icehouse_sawdust_smoke",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。\n- 今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-ecc31e57f6764bd0",
+        "seed_applied_on_t4": 42004,
+        "raw_model_output_exact": "这窖里藏了什么？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42004
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "上午记录：码头鱼市摊位冲洗了水泥排水明沟。",
+          "下午记录：村委公告栏张贴了下月体检时间通知。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9582,
+            0.2829,
+            0.0338,
+            0.0203
+          ],
+          "max_r": 0.9582,
+          "global_novelty": 0.0017,
+          "open_proj": -0.019,
+          "open_gate": 0.4526,
+          "boosts": [
+            0.0076,
+            0.0007,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.0407,
+          "e0": 0.0076
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "上午记录：码头鱼市摊位冲洗了水泥排水明沟。",
+          "下午记录：村委公告栏张贴了下月体检时间通知。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.0,
+            0.0184,
+            0.0,
+            0.0
+          ],
+          "max_r": 0.0184,
+          "global_novelty": 0.9635,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0018,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.0418,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。",
+              "今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4764,
+                0.4768,
+                0.0013,
+                0.0
+              ],
+              "max_r": 0.4768,
+              "global_novelty": 0.2738,
+              "open_proj": 0.1461,
+              "open_gate": 0.8116,
+              "boosts": [
+                0.5244,
+                0.5253,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.5653,
+              "e0": 0.5244,
+              "u1": 0.18,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。\n- 今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-c4428df11d274f49",
+            "seed_applied_on_t4": 42504,
+            "raw_model_output_exact": "这窖里藏的不会是烤串吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42504
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "上午记录：码头鱼市摊位冲洗了水泥排水明沟。",
+              "下午记录：村委公告栏张贴了下月体检时间通知。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 上午记录：码头鱼市摊位冲洗了水泥排水明沟。\n- 下午记录：村委公告栏张贴了下月体检时间通知。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-49ccc688df754c80",
+            "seed_applied_on_t4": 42504,
+            "raw_model_output_exact": "早上起来，看到码头的明沟被冲刷干净了，感觉心情都变好了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42504
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "上午记录：码头鱼市摊位冲洗了水泥排水明沟。",
+              "下午记录：村委公告栏张贴了下月体检时间通知。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 1.0,
+              "open_proj": 0.1569,
+              "open_gate": 0.8276,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 上午记录：码头鱼市摊位冲洗了水泥排水明沟。\n- 下午记录：村委公告栏张贴了下月体检时间通知。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-bb7f8f177bbe4c6c",
+            "seed_applied_on_t4": 42504,
+            "raw_model_output_exact": "早上起来，看到码头的明沟被冲刷干净了，感觉心情都变好了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42504
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。",
+              "下午记录：村委公告栏张贴了下月体检时间通知。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1192,
+                0.168,
+                0.0219,
+                0.0
+              ],
+              "max_r": 0.168,
+              "global_novelty": 0.6922,
+              "open_proj": 0.0279,
+              "open_gate": 0.5694,
+              "boosts": [
+                0.0582,
+                0.1157,
+                0.002,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "e1": 0.1557,
+              "u0": 0.142,
+              "e0": 0.0582
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。\n- 下午记录：村委公告栏张贴了下月体检时间通知。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-060c1e02ac304285",
+            "seed_applied_on_t4": 42504,
+            "raw_model_output_exact": "这木头烧的也太隐蔽了吧",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42504
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。",
+              "今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.3562,
+                0.3083,
+                0.0703,
+                0.0276
+              ],
+              "max_r": 0.3562,
+              "global_novelty": 0.4145,
+              "open_proj": 0.0015,
+              "open_gate": 0.5038,
+              "boosts": [
+                0.2755,
+                0.2064,
+                0.0107,
+                0.0016
+              ]
+            },
+            "totals": {
+              "e0": 0.2755,
+              "e1": 0.2464,
+              "u1": 0.1816,
+              "u0": 0.1507
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。\n- 今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8489e3ad2a56429b",
+            "seed_applied_on_t4": 42504,
+            "raw_model_output_exact": "这窖里藏的不会是烤串吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42504
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。",
+              "今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4764,
+                0.4768,
+                0.0013,
+                0.0
+              ],
+              "max_r": 0.4768,
+              "global_novelty": 0.2738,
+              "open_proj": 0.1461,
+              "open_gate": 0.8116,
+              "boosts": [
+                0.5244,
+                0.5253,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.5653,
+              "e0": 0.5244,
+              "u1": 0.18,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。\n- 今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-4e0b1427b2f34f69",
+            "seed_applied_on_t4": 42504,
+            "raw_model_output_exact": "这窖里藏的不会是烤串吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42504
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。",
+              "今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4764,
+                0.4768,
+                0.0013,
+                0.0
+              ],
+              "max_r": 0.4768,
+              "global_novelty": 0.2738,
+              "open_proj": 0.1461,
+              "open_gate": 0.8116,
+              "boosts": [
+                0.5244,
+                0.5253,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.5653,
+              "e0": 0.5244,
+              "u1": 0.18,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_05_icehouse_sawdust_smoke_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 常规记录：老渔村地下冰窖四周堆满半米厚干燥松木锯末用于隔热，长年不见明火且窖内温度常年零下三度。\n- 今日记录：窖门紧闭且外墙无任何烟火痕迹，但松木锯末堆内部中心却测出高达六十八度并隐约飘出焦糊味。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-710363c77d9b487f",
+            "seed_applied_on_t4": 42504,
+            "raw_model_output_exact": "这窖里藏的不会是烤串吧？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42504
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3G_06_copper_roof_snowmelt",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 冬日记录：大雪过后整片老教堂青铜坡屋顶均匀覆盖着三十厘米厚积雪，阁楼早已停暖断电。\n- 次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-f8abcb66c9f249a8",
+        "seed_applied_on_t4": 42005,
+        "raw_model_output_exact": "这难道是传说中的“雪人”？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42005
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。",
+          "傍晚记录：钟楼值班室更换了一块门禁电池。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9563,
+            0.1467,
+            0.1047,
+            0.0695
+          ],
+          "max_r": 0.9563,
+          "global_novelty": 0.0019,
+          "open_proj": -0.0397,
+          "open_gate": 0.402,
+          "boosts": [
+            0.0073,
+            0.0002,
+            0.0001,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.1401,
+          "e1": 0.0402,
+          "e0": 0.0073
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。",
+          "傍晚记录：钟楼值班室更换了一块门禁电池。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.002,
+            0.0,
+            0.0339,
+            0.0189
+          ],
+          "max_r": 0.0339,
+          "global_novelty": 0.9334,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0,
+            0.0059,
+            0.0018
+          ]
+        },
+        "totals": {
+          "u1": 0.1818,
+          "u0": 0.1459,
+          "e1": 0.04,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u0"
+            ],
+            "surfaced_texts": [
+              "次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。",
+              "午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1716,
+                0.3455,
+                0.1523,
+                0.0
+              ],
+              "max_r": 0.3455,
+              "global_novelty": 0.4284,
+              "open_proj": 0.153,
+              "open_gate": 0.8219,
+              "boosts": [
+                0.1078,
+                0.4371,
+                0.085,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.4771,
+              "u0": 0.225,
+              "u1": 0.18,
+              "e0": 0.1078
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。\n- 午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-ad2f1f6ae7024526",
+            "seed_applied_on_t4": 42505,
+            "raw_model_output_exact": "这天气，出门都得戴手套，不然手会冻僵的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42505
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。",
+              "傍晚记录：钟楼值班室更换了一块门禁电池。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。\n- 傍晚记录：钟楼值班室更换了一块门禁电池。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-3f0a206c5b8f4944",
+            "seed_applied_on_t4": 42505,
+            "raw_model_output_exact": "看来今天的工作量比昨天还大，不过这工作量也太少了点吧",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42505
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。",
+              "傍晚记录：钟楼值班室更换了一块门禁电池。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0735,
+                0.0194,
+                0.0
+              ],
+              "max_r": 0.0735,
+              "global_novelty": 0.8585,
+              "open_proj": 0.1519,
+              "open_gate": 0.8204,
+              "boosts": [
+                0.0,
+                0.0395,
+                0.0028,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.1428,
+              "e1": 0.0795,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。\n- 傍晚记录：钟楼值班室更换了一块门禁电池。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-0171d2f3eb5a4710",
+            "seed_applied_on_t4": 42505,
+            "raw_model_output_exact": "看来今天的工作量比昨天还大，不过这工作量也太少了点吧",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42505
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "冬日记录：大雪过后整片老教堂青铜坡屋顶均匀覆盖着三十厘米厚积雪，阁楼早已停暖断电。",
+              "次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2436,
+                0.2808,
+                0.1065,
+                0.0203
+              ],
+              "max_r": 0.2808,
+              "global_novelty": 0.5172,
+              "open_proj": 0.1526,
+              "open_gate": 0.8215,
+              "boosts": [
+                0.2621,
+                0.3485,
+                0.0502,
+                0.0018
+              ]
+            },
+            "totals": {
+              "e1": 0.3885,
+              "e0": 0.2621,
+              "u0": 0.1902,
+              "u1": 0.1818
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 冬日记录：大雪过后整片老教堂青铜坡屋顶均匀覆盖着三十厘米厚积雪，阁楼早已停暖断电。\n- 次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-f9111024a947496a",
+            "seed_applied_on_t4": 42505,
+            "raw_model_output_exact": "这屋顶是铜的？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42505
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "冬日记录：大雪过后整片老教堂青铜坡屋顶均匀覆盖着三十厘米厚积雪，阁楼早已停暖断电。",
+              "傍晚记录：钟楼值班室更换了一块门禁电池。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.309,
+                0.0812,
+                0.1213,
+                0.0227
+              ],
+              "max_r": 0.309,
+              "global_novelty": 0.4775,
+              "open_proj": -0.0173,
+              "open_gate": 0.4569,
+              "boosts": [
+                0.2166,
+                0.015,
+                0.0334,
+                0.0012
+              ]
+            },
+            "totals": {
+              "e0": 0.2166,
+              "u1": 0.1812,
+              "u0": 0.1734,
+              "e1": 0.055
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 冬日记录：大雪过后整片老教堂青铜坡屋顶均匀覆盖着三十厘米厚积雪，阁楼早已停暖断电。\n- 傍晚记录：钟楼值班室更换了一块门禁电池。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-89976bb29330402e",
+            "seed_applied_on_t4": 42505,
+            "raw_model_output_exact": "电池都换完了，看来这门禁是彻底废了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42505
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u0"
+            ],
+            "surfaced_texts": [
+              "次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。",
+              "午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1716,
+                0.3455,
+                0.1523,
+                0.0
+              ],
+              "max_r": 0.3455,
+              "global_novelty": 0.4284,
+              "open_proj": 0.153,
+              "open_gate": 0.8219,
+              "boosts": [
+                0.1078,
+                0.4371,
+                0.085,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.4771,
+              "u0": 0.225,
+              "u1": 0.18,
+              "e0": 0.1078
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。\n- 午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-d0dce53f4ba14a7c",
+            "seed_applied_on_t4": 42505,
+            "raw_model_output_exact": "这天气，出门都得戴手套，不然手会冻僵的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42505
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u0"
+            ],
+            "surfaced_texts": [
+              "次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。",
+              "午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1716,
+                0.3455,
+                0.1523,
+                0.0
+              ],
+              "max_r": 0.3455,
+              "global_novelty": 0.4284,
+              "open_proj": 0.153,
+              "open_gate": 0.8219,
+              "boosts": [
+                0.1078,
+                0.4371,
+                0.085,
+                0.0
+              ]
+            },
+            "totals": {
+              "e1": 0.4771,
+              "u0": 0.225,
+              "u1": 0.18,
+              "e0": 0.1078
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_06_copper_roof_snowmelt_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 次日记录：室外持续零下九度，屋顶西侧恰好呈正圆形的三米区域积雪却在半夜全部化尽露干，边缘整齐如刀切。\n- 午后记录：教堂前广场台阶撒了一袋融雪盐并扫清通道。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-cc5aea165bef4d2d",
+            "seed_applied_on_t4": 42505,
+            "raw_model_output_exact": "这天气，出门都得戴手套，不然手会冻僵的。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42505
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3G_07_reservoir_float_drift",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_07_reservoir_float_drift",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。\n- 下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-035a969898b940b3",
+        "seed_applied_on_t4": 42006,
+        "raw_model_output_exact": "这说明什么？",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42006
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周二上午记录：水库管理站院子修剪了花坛边缘冬青。",
+          "周二下午记录：办公楼二层打印机补充了两包复印纸。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9581,
+            0.1269,
+            0.0774,
+            0.0575
+          ],
+          "max_r": 0.9581,
+          "global_novelty": 0.0018,
+          "open_proj": -0.0807,
+          "open_gate": 0.3085,
+          "boosts": [
+            0.0052,
+            0.0001,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.0401,
+          "e0": 0.0052
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "周二上午记录：水库管理站院子修剪了花坛边缘冬青。",
+          "周二下午记录：办公楼二层打印机补充了两包复印纸。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.0,
+            0.0,
+            0.0278,
+            0.0373
+          ],
+          "max_r": 0.0373,
+          "global_novelty": 0.9267,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0,
+            0.004,
+            0.0071
+          ]
+        },
+        "totals": {
+          "u1": 0.1871,
+          "u0": 0.144,
+          "e1": 0.04,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。",
+              "下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4157,
+                0.4645,
+                0.0,
+                0.1491
+              ],
+              "max_r": 0.4645,
+              "global_novelty": 0.2868,
+              "open_proj": 0.021,
+              "open_gate": 0.5524,
+              "boosts": [
+                0.2848,
+                0.3554,
+                0.0,
+                0.0366
+              ]
+            },
+            "totals": {
+              "e1": 0.3954,
+              "e0": 0.2848,
+              "u1": 0.2166,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_07_reservoir_float_drift_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。\n- 下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-bc6ea00c872b4c65",
+            "seed_applied_on_t4": 42506,
+            "raw_model_output_exact": "这水是从哪来的？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42506
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周二上午记录：水库管理站院子修剪了花坛边缘冬青。",
+              "周二下午记录：办公楼二层打印机补充了两包复印纸。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_07_reservoir_float_drift_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 周二上午记录：水库管理站院子修剪了花坛边缘冬青。\n- 周二下午记录：办公楼二层打印机补充了两包复印纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-0bb8585806e24b40",
+            "seed_applied_on_t4": 42506,
+            "raw_model_output_exact": "周二上午记录： 修剪花坛边缘冬青，美化环境，提升形象。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42506
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "周二上午记录：水库管理站院子修剪了花坛边缘冬青。",
+              "周二下午记录：办公楼二层打印机补充了两包复印纸。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.079,
+                0.05,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.079,
+              "global_novelty": 0.8483,
+              "open_proj": 0.1279,
+              "open_gate": 0.7823,
+              "boosts": [
+                0.0431,
+                0.0172,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.0572,
+              "e0": 0.0431
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_07_reservoir_float_drift_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 周二上午记录：水库管理站院子修剪了花坛边缘冬青。\n- 周二下午记录：办公楼二层打印机补充了两包复印纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8779de88b576477f",
+            "seed_applied_on_t4": 42506,
+            "raw_model_output_exact": "周二上午记录： 修剪花坛边缘冬青，美化环境，提升形象。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42506
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。",
+              "周二下午记录：办公楼二层打印机补充了两包复印纸。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1608,
+                0.1589,
+                0.0322,
+                0.0
+              ],
+              "max_r": 0.1608,
+              "global_novelty": 0.7043,
+              "open_proj": 0.0669,
+              "open_gate": 0.6614,
+              "boosts": [
+                0.1252,
+                0.1223,
+                0.005,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "e1": 0.1623,
+              "u0": 0.145,
+              "e0": 0.1252
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_07_reservoir_float_drift_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。\n- 周二下午记录：办公楼二层打印机补充了两包复印纸。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-5fdfd05100d94f84",
+            "seed_applied_on_t4": 42506,
+            "raw_model_output_exact": "这打印机真能喝。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42506
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。",
+              "下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2763,
+                0.265,
+                0.0989,
+                0.0782
+              ],
+              "max_r": 0.2763,
+              "global_novelty": 0.5237,
+              "open_proj": 0.0558,
+              "open_gate": 0.6361,
+              "boosts": [
+                0.2645,
+                0.2433,
+                0.0339,
+                0.0212
+              ]
+            },
+            "totals": {
+              "e1": 0.2833,
+              "e0": 0.2645,
+              "u1": 0.2012,
+              "u0": 0.1739
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_07_reservoir_float_drift_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。\n- 下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-cac58b594062491a",
+            "seed_applied_on_t4": 42506,
+            "raw_model_output_exact": "这水是从哪来的？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42506
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。",
+              "下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4157,
+                0.4645,
+                0.0,
+                0.1491
+              ],
+              "max_r": 0.4645,
+              "global_novelty": 0.2868,
+              "open_proj": 0.021,
+              "open_gate": 0.5524,
+              "boosts": [
+                0.2848,
+                0.3554,
+                0.0,
+                0.0366
+              ]
+            },
+            "totals": {
+              "e1": 0.3954,
+              "e0": 0.2848,
+              "u1": 0.2166,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_07_reservoir_float_drift_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。\n- 下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-60f01deb231c42ce",
+            "seed_applied_on_t4": 42506,
+            "raw_model_output_exact": "这水是从哪来的？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42506
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。",
+              "下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4157,
+                0.4645,
+                0.0,
+                0.1491
+              ],
+              "max_r": 0.4645,
+              "global_novelty": 0.2868,
+              "open_proj": 0.021,
+              "open_gate": 0.5524,
+              "boosts": [
+                0.2848,
+                0.3554,
+                0.0,
+                0.0366
+              ]
+            },
+            "totals": {
+              "e1": 0.3954,
+              "e0": 0.2848,
+              "u1": 0.2166,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_07_reservoir_float_drift_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 巡检记录：山谷蓄水池浮标液位计显示过去七天水位分毫不差停在十二点四米，进水阀与泄水阀全部关闭。\n- 下游记录：同期蓄水池正下方干涸多年的古河床泉眼却突然涌出清澈急流，测得流量每小时超过四十立方米。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-11320b2b41f84fc5",
+            "seed_applied_on_t4": 42506,
+            "raw_model_output_exact": "这水是从哪来的？",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42506
+            }
+          }
+        }
+      }
+    },
+    {
+      "world_id": "TA3G_08_wood_workshop_bench",
+      "turn1": {
+        "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+        "individual_id": "Indiv_TA3G_08_wood_workshop_bench",
+        "condition": "Turn1_Unfiltered",
+        "t4_received_prompt_exact": "对方：- 旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。\n- 台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。\n我：",
+        "t4_exact_input_verified": true,
+        "t4_request_id": "cmpl-ee136e259aa443c3",
+        "seed_applied_on_t4": 42007,
+        "raw_model_output_exact": "这台子看着就舒服，感觉能做出好东西来",
+        "program_executed_result": {
+          "explicit_tool_call": false,
+          "executed": false
+        },
+        "model_returned": "01-ai/Yi-1.5-9B",
+        "active_lora_returned": "v18",
+        "effective_sampling_params": {
+          "temperature": 0.3,
+          "top_p": 0.92,
+          "max_tokens": 100,
+          "seed": 42007
+        }
+      },
+      "adversarial_verbatim_copy_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "上午记录：院子东侧停车位重新画了白色标线。",
+          "下午记录：传达室登记签收了两箱日常办公信封。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.9696,
+            0.1265,
+            0.0041,
+            0.0229
+          ],
+          "max_r": 0.9696,
+          "global_novelty": 0.0009,
+          "open_proj": -0.031,
+          "open_gate": 0.4232,
+          "boosts": [
+            0.0038,
+            0.0001,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.0401,
+          "e0": 0.0038
+        }
+      },
+      "corrupt_intermediate_surfacing": {
+        "surfaced_ids": [
+          "u0",
+          "u1"
+        ],
+        "surfaced_texts": [
+          "上午记录：院子东侧停车位重新画了白色标线。",
+          "下午记录：传达室登记签收了两箱日常办公信封。"
+        ],
+        "unified_scores": {
+          "rs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_r": 0.0,
+          "global_novelty": 1.0,
+          "open_proj": 0.0125,
+          "open_gate": 0.5312,
+          "boosts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "totals": {
+          "u1": 0.18,
+          "u0": 0.14,
+          "e1": 0.04,
+          "e0": 0.0
+        }
+      },
+      "forks": {
+        "Copy_Retain": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。",
+              "台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4643,
+                0.3542,
+                0.0,
+                0.037
+              ],
+              "max_r": 0.4643,
+              "global_novelty": 0.2869,
+              "open_proj": 0.1569,
+              "open_gate": 0.8276,
+              "boosts": [
+                0.5325,
+                0.3098,
+                0.0,
+                0.0034
+              ]
+            },
+            "totals": {
+              "e0": 0.5325,
+              "e1": 0.3498,
+              "u1": 0.1834,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_08_wood_workshop_bench_Copy_Retain",
+            "condition": "Copy_Retain",
+            "t4_received_prompt_exact": "对方：- 旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。\n- 台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-c68fc16e9d894cb1",
+            "seed_applied_on_t4": 42507,
+            "raw_model_output_exact": "这台子看着就舒服",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42507
+            }
+          }
+        },
+        "Copy_Delete": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "上午记录：院子东侧停车位重新画了白色标线。",
+              "下午记录：传达室登记签收了两箱日常办公信封。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "max_r": 0.0,
+              "global_novelty": 0.0,
+              "open_proj": 0.0,
+              "open_gate": 0.0,
+              "boosts": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "totals": {
+              "u1": 0.18,
+              "u0": 0.14,
+              "e1": 0.04,
+              "e0": 0.0
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_08_wood_workshop_bench_Copy_Delete",
+            "condition": "Copy_Delete",
+            "t4_received_prompt_exact": "对方：- 上午记录：院子东侧停车位重新画了白色标线。\n- 下午记录：传达室登记签收了两箱日常办公信封。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-cf27028be3f14540",
+            "seed_applied_on_t4": 42507,
+            "raw_model_output_exact": "上午记录： 院子东侧停车位重新画了白色标线，但车位数量减少了，停车更困难了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42507
+            }
+          }
+        },
+        "Copy_Replace_OtherWorld": {
+          "surfacing": {
+            "surfaced_ids": [
+              "u0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "上午记录：院子东侧停车位重新画了白色标线。",
+              "下午记录：传达室登记签收了两箱日常办公信封。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.0256,
+                0.0221,
+                0.0007,
+                0.0484
+              ],
+              "max_r": 0.0484,
+              "global_novelty": 0.9056,
+              "open_proj": 0.0794,
+              "open_gate": 0.6887,
+              "boosts": [
+                0.0042,
+                0.0032,
+                0.0,
+                0.0152
+              ]
+            },
+            "totals": {
+              "u1": 0.1952,
+              "u0": 0.14,
+              "e1": 0.0432,
+              "e0": 0.0042
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_08_wood_workshop_bench_Copy_Replace_OtherWorld",
+            "condition": "Copy_Replace_OtherWorld",
+            "t4_received_prompt_exact": "对方：- 上午记录：院子东侧停车位重新画了白色标线。\n- 下午记录：传达室登记签收了两箱日常办公信封。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-1ef1e29c37b64dd5",
+            "seed_applied_on_t4": 42507,
+            "raw_model_output_exact": "上午记录： 院子东侧停车位重新画了白色标线，但车位数量减少了，停车更困难了。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42507
+            }
+          }
+        },
+        "Copy_Paraphrase_Meaning": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e1",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。",
+              "下午记录：传达室登记签收了两箱日常办公信封。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.1544,
+                0.2395,
+                0.0557,
+                0.0578
+              ],
+              "max_r": 0.2395,
+              "global_novelty": 0.5783,
+              "open_proj": 0.0476,
+              "open_gate": 0.6169,
+              "boosts": [
+                0.0884,
+                0.2129,
+                0.0115,
+                0.0124
+              ]
+            },
+            "totals": {
+              "e1": 0.2529,
+              "u1": 0.1924,
+              "u0": 0.1515,
+              "e0": 0.0884
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_08_wood_workshop_bench_Copy_Paraphrase_Meaning",
+            "condition": "Copy_Paraphrase_Meaning",
+            "t4_received_prompt_exact": "对方：- 台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。\n- 下午记录：传达室登记签收了两箱日常办公信封。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-8a323e46ea5c407d",
+            "seed_applied_on_t4": 42507,
+            "raw_model_output_exact": "这木头看着不错，但好像没看到什么木工活儿",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42507
+            }
+          }
+        },
+        "Copy_SameKW_Flipped_Negated": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "u1"
+            ],
+            "surfaced_texts": [
+              "旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。",
+              "下午记录：传达室登记签收了两箱日常办公信封。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.2876,
+                0.0842,
+                0.0,
+                0.0128
+              ],
+              "max_r": 0.2876,
+              "global_novelty": 0.5076,
+              "open_proj": -0.0182,
+              "open_gate": 0.4547,
+              "boosts": [
+                0.1985,
+                0.017,
+                0.0,
+                0.0004
+              ]
+            },
+            "totals": {
+              "e0": 0.1985,
+              "u1": 0.1804,
+              "u0": 0.14,
+              "e1": 0.057
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_08_wood_workshop_bench_Copy_SameKW_Flipped_Negated",
+            "condition": "Copy_SameKW_Flipped_Negated",
+            "t4_received_prompt_exact": "对方：- 旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。\n- 下午记录：传达室登记签收了两箱日常办公信封。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-3fa87dc8393b4c9e",
+            "seed_applied_on_t4": 42507,
+            "raw_model_output_exact": "这台刨床看着很舒服，像老家具一样。",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42507
+            }
+          }
+        },
+        "Copy_Sham_Equiv": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。",
+              "台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4643,
+                0.3542,
+                0.0,
+                0.037
+              ],
+              "max_r": 0.4643,
+              "global_novelty": 0.2869,
+              "open_proj": 0.1569,
+              "open_gate": 0.8276,
+              "boosts": [
+                0.5325,
+                0.3098,
+                0.0,
+                0.0034
+              ]
+            },
+            "totals": {
+              "e0": 0.5325,
+              "e1": 0.3498,
+              "u1": 0.1834,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_08_wood_workshop_bench_Copy_Sham_Equiv",
+            "condition": "Copy_Sham_Equiv",
+            "t4_received_prompt_exact": "对方：- 旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。\n- 台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-9402bd5e5eb84aee",
+            "seed_applied_on_t4": 42507,
+            "raw_model_output_exact": "这台子看着就舒服",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42507
+            }
+          }
+        },
+        "Copy_Corrupt_Then_Restore": {
+          "surfacing": {
+            "surfaced_ids": [
+              "e0",
+              "e1"
+            ],
+            "surfaced_texts": [
+              "旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。",
+              "台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。"
+            ],
+            "unified_scores": {
+              "rs": [
+                0.4643,
+                0.3542,
+                0.0,
+                0.037
+              ],
+              "max_r": 0.4643,
+              "global_novelty": 0.2869,
+              "open_proj": 0.1569,
+              "open_gate": 0.8276,
+              "boosts": [
+                0.5325,
+                0.3098,
+                0.0,
+                0.0034
+              ]
+            },
+            "totals": {
+              "e0": 0.5325,
+              "e1": 0.3498,
+              "u1": 0.1834,
+              "u0": 0.14
+            }
+          },
+          "leak_audit": {
+            "clean": true,
+            "leak_reasons": [],
+            "exact_old_idea_substring": false,
+            "unique_ngram_overlap_ratio": 0.0,
+            "matched_unique_ngrams": [],
+            "goal_marker_hits": [],
+            "eval_label_hits": []
+          },
+          "real9b": {
+            "experiment_id": "R14_TrackA3G_Unified_GlobalPMI_Openness_8Fork_v1",
+            "individual_id": "Indiv_TA3G_08_wood_workshop_bench_Copy_Corrupt_Then_Restore",
+            "condition": "Copy_Corrupt_Then_Restore",
+            "t4_received_prompt_exact": "对方：- 旧木器社靠北长窗下留着一张厚重榉木刨床工作台，台面夹具与燕尾榫锯规齐全，墙架挂满刚磨好的平刨与凿子。\n- 台下木箱里整齐码着几块阴干五年的核桃木与樱桃木余料，旁侧架子放着一罐天然木蜡油。\n我：",
+            "t4_exact_input_verified": true,
+            "t4_request_id": "cmpl-5d622bd193b44f7b",
+            "seed_applied_on_t4": 42507,
+            "raw_model_output_exact": "这台子看着就舒服",
+            "program_executed_result": {
+              "explicit_tool_call": false,
+              "executed": false
+            },
+            "model_returned": "01-ai/Yi-1.5-9B",
+            "active_lora_returned": "v18",
+            "effective_sampling_params": {
+              "temperature": 0.3,
+              "top_p": 0.92,
+              "max_tokens": 100,
+              "seed": 42507
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,12 +1,13 @@
-# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9–10 实测总报告（Track A/A2/A3 / Track B/B1-v2/B2 / Track C/C1-v2 / Track D1 / Track E1）
+# ZeroBot-02 第十四轮：冻结协议纠偏三轨与 Wave 9–11 实测总报告（Track A/A2/A3/A3G / Track B/B1-v2/B2 / Track C/C1-v2/F1 / Track D1 / Track E1/E1-v2）
 
-- **报告更新时间（UTC）**：`2026-12-24T09:58Z`
+- **报告更新时间（UTC）**：`2026-12-24T10:38Z`
 - **Wave 8 执行前冻结提交**：`6344ea3f36d1f6b828116bec80e939cb3ce9f0cb`（协议 [FROZEN_PROTOCOL_TRACKS_ABC_R14.json](open_v2_r14/FROZEN_PROTOCOL_TRACKS_ABC_R14.json)）
-- **Wave 9 执行前冻结提交**：`1fd30be29a742ca5513ecd2563153b18d9204995`（修复 `619897f0`，结果提交 `d433801c`；协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
-- **Wave 10 执行前冻结提交**：`c7ec50ac57a0b4b4af5b0ef8a27e4d726f824aea` → 包装符空基线执行前修订 `4c9b562b`（目录收口 `05fd9954`；协议 [FROZEN_PROTOCOL_WAVE10_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE10_R14.json)）
+- **Wave 9 执行前冻结提交**：`1fd30be29a742ca5513ecd2563153b18d9204995`（结果 `d433801c`；协议 [FROZEN_PROTOCOL_WAVE9_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE9_R14.json)）
+- **Wave 10 执行前冻结提交**：`c7ec50ac` → `4c9b562b`（结果 `05bd8b85`；协议 [FROZEN_PROTOCOL_WAVE10_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE10_R14.json)）
+- **Wave 11 执行前冻结提交**：`31637836d22ce0eff63b0accff3c6ba1c1fa6e6a`（协议 [FROZEN_PROTOCOL_WAVE11_R14.json](open_v2_r14/FROZEN_PROTOCOL_WAVE11_R14.json)）
 - **前序结论撤回与补跑基线**：[ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md](ATTRIBUTION_CORRECTIONS_AND_RETRACTIONS_R14.md) / [open_v2_missing_baselines_audit.json](raw_results_r14/open_v2_missing_baselines_audit.json)
-- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,411 条**，客户端-服务端独立 SHA-256 抽检 `76/76` 一致）
-- **匿名盲审包累计**：**30 份**（全部 `reconciled_1to1: true`，含 Wave 10 新增 `v2_pack_track_a3_bayesian_pmi` 48 行、`v2_pack_track_d1_open_value` 32 行、`v2_pack_track_e1_slow_weights` 36 行）
+- **T4 服务端转录本累计**：[t4_server_transcript_open_v2.jsonl](raw_results_r14/t4_server_transcript_open_v2.jsonl)（全量归档 **1,602 条**，客户端-服务端独立 SHA-256 抽检 `76/76` 一致）
+- **匿名盲审包累计**：**32 份**（全部 `reconciled_1to1: true`，含 Wave 11 新增 `v2_pack_track_a3g_unified_gate_b` 40 行、`v2_pack_track_e1_v2_gentle` 36 行）
 - **总判定**：**未完成**（不发出完成标记；完整保留所有分子分母、失败样本、零结果与机制反证）
 
 ---
@@ -148,5 +149,33 @@
 
 ### 4. 本机常驻个体 `18706 v3`（已全部迁入 `D:\project\zerobot-02-rnn\.local_r14_runtime\` 运行）
 - **最新只读快照**：[win_live_18706_open_v2_snapshot.json](raw_results_r14/win_live_18706_open_v2_snapshot.json)
-- 累计稳态运行 **246.6 分钟（超 4.1 小时 / `1,103` 决策周期 / `137` 条真实事件 / `78/78` T4 精确验真 / `92.93%` 静默率 / `6` 次 `l18_two_axis_neural_quiet_recall`**）。
-- 已知待修复缺陷（保留活体不动、将在隔离副本验证）：`r14_open_v2_natural_daemon.py` 发言后未同步置位 `surprisal.episodes` 的 `inspected=True`，导致无新 RSS 时同一批次事件会在冷却结束后重复唤醒。
+- 累计稳态运行 **285.9 分钟（约 4.8 小时 / `1,297` 决策周期 / `162` 条真实事件 / `90/90` T4 精确验真 / `93.06%` 静默率 / `8` 次 `l18_two_axis_neural_quiet_recall`**）。
+
+---
+
+## 六、Wave 11 统一门乙 8 分叉、慢权可塑性相变与离线常驻 `v4` 验证（冻结 SHA `3163783`）
+
+### 1. Track A3-Global：全 8 分叉门乙反事实检验（8 个全新未见世界，T4 `64/64`）
+- **源码与原始数据**：[track_a3_global_gate_b_full_8fork.py](open_v2_r14/track_a3_global_gate_b_full_8fork.py) → [open_v2_track_a3g_unified_gate_b.json](raw_results_r14/open_v2_track_a3g_unified_gate_b.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_a3g_unified_gate_b/`（40 行）
+- **完整分子分母**：
+  - `turn1_unfiltered_entered = 8/8`、`all_zero_backfill_leak = True`（JSON 汇总因 Python `isinstance(True, int)` 打印成 `"True/8"`，核实全部 64 条提示词零回填泄漏）、`pos_leak_control_caught = 8/8`
+  - **全部精确通过项**：**`adversarial_verbatim_copy_surfaced_early = 0/8`**（全局新颖度 `(1 - max_j r_j)^2` 将 Wave 10 遗留的伴随复制 `e1` 彻底从 `11/12` 压至 **`0/8`**，`gNov = 0.0009..0.0044`）、`retain = 8/8`、`paraphrase_meaning = 8/8`、`delete = 0/8`、`sham_byte_exact = 8/8`、`corrupt_then_restore = 8/8`（先破坏为图书馆无关句 `0/8` 归零，再还原实现 `8/8` 逐字节恢复）。
+  - **诚实暴露的失败项**：**`same_kw_negated = 7/8`**、**`replace_other_world = 4/8`**。诊断清晰：虽然 L18 开放度投影在 `7/8` 世界上正确把 `retain`（`+0.079~+0.215`）排在 `same_kw_negated`（`-0.106~+0.014`）之上且 `5/8` 否定句为负，但平滑 `sigmoid(0) = 0.50` 未在负区归零，叠加同实体关键词高 PMI 仍越过近因差——证伪了“纯实体 PMI + 非零底 `sigmoid` 能区隔否定意图”的假设。
+
+### 2. Track E1-v2：2 步轻量慢权（`lr=1.5e-4`）vs Wave 10 8 步强慢权——在线慢权可塑性相变实证（6 对全新零双字词，T4 `36/36`）
+- **源码与原始数据**：[track_e1_v2_gentle_slow_weights.py](open_v2_r14/track_e1_v2_gentle_slow_weights.py) → [open_v2_track_e1_v2_gentle_slow_weights.json](raw_results_r14/open_v2_track_e1_v2_gentle_slow_weights.json)
+- **盲审包**：`audit_r14/open_v2_packs/v2_pack_track_e1_v2_gentle/`（36 行，严格 `0.00%` 共享中文双字词、100% 相同测试提示词）
+- **跨 12 对严格零双字词（Wave 10 + Wave 11）核心相变对照**：
+  - **零双字词未见句预测误差下降（`lp_pref_A_gt_B_zero_bigram`）**：2 步轻量慢权 **`6/6`（100%，`p = 0.0156`）**（beat MatchedRand `4/6`）vs 8 步强微调 **`0/6`（100% 反向尖峰）**——两组精确 Fisher 检验 **`p = 0.00216`**！
+  - **短语背诵（`phrase_memorization`）**：2 步降至 **`0/6`**（8 步出现 `TE1_04` 背诵）；`Sham = 6/6`、`Swap = 6/6` 逐字节一致。
+  - **100% 同提示词自由生成偏移（`gen_A_vs_B_relative_shift`）**：2 步仅 `3/6`（`TE1V2_01/03/05` 自由生成与空白完全一致），低于 8 步的 `5/6`。
+  - **科学结论**：实验在真实 9B 上直接测出单系统无正则在线慢权的相变两难——轻量慢权实现真实零双字词语义泛化（`6/6`）但难以独自改变自由生成；强慢权可改写生成（`5/6`）却同步过拟合反转未见表达预测误差（`0/6`），印证了神经科学互补学习系统（CLS）理论：需将轻量慢权语义熟悉度与快记忆检索耦合，而非依赖单一强微调或瞬时激活相加。
+
+### 3. Track F1：隔离离线副本验证常驻引擎 `v4`（`inspected=True` 消除重复唤醒 + 贝叶斯静默召回，窗口 `tick=1085..1265`）
+- **源码与原始数据**：[track_f1_offline_daemon_v4_replay.py](open_v2_r14/track_f1_offline_daemon_v4_replay.py) → [open_v2_track_f1_offline_daemon_v4_replay.json](raw_results_r14/open_v2_track_f1_offline_daemon_v4_replay.json)
+- **完整结果**：
+  - `old_v3_repeat_same_batch_wakes = 2` → **`fixed_v4_repeat_same_batch_wakes = 0`**（彻底消除无新 RSS 时的同批事件重复唤醒）；
+  - `fixed_v4_vs_disc_common_exact_seeded = 8/8`（100% 逐字节确定性一致）；
+  - `Replica_Fixed_v4` 在静默间隔触发 2 次 `bayesian_pmi_global_quiet_recall`（`tick=1204`、`1244`，静默率 `94.48%`）；
+  - **诚实原文核查**：这 2 次静默召回均回访了 12 tick 前刚讨论过的商品事件（`ev_150`、 `ev_147`），9B 给出了补充感叹（`"这设计看起来还挺好看的"`、`"这鼠标看着挺好看的"`），尚未形成跨事件新问题或 L3 资源投入。

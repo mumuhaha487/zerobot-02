@@ -1,0 +1,355 @@
+{
+  "utc_completed": "2026-12-24T10:36:44Z",
+  "experiment_id": "R14_TrackF1_Offline_Daemon_V4_InspectedFix_Replay_v1",
+  "protocol_id": "ZeroBot02_Round14_Wave11_UnifiedGateB_GentleSlowW_DaemonV4_Frozen_v1",
+  "snapshot_meta": {
+    "source_db_path": "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-win-open-v2-live\\r14_open_v2_individual.sqlite3",
+    "backup_db_path": "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_track_f1.sqlite3",
+    "backup_sha256_prefix": "066be2bc5fa53ecf",
+    "source_software_version": "round14.open_v2_neural_l18_daemon.v3",
+    "events_count": 158,
+    "max_event_seq_id": 158,
+    "max_decision_tick": 1266
+  },
+  "summary": {
+    "window": [
+      1085,
+      1265
+    ],
+    "old_v3_calls": 11,
+    "old_v3_repeat_same_batch_wakes": 2,
+    "fixed_v4_calls": 10,
+    "fixed_v4_repeat_same_batch_wakes": 0,
+    "fixed_v4_triggers": {
+      "predictive_surprisal_residual": 8,
+      "bayesian_pmi_global_quiet_recall": 2
+    },
+    "fixed_v4_disconnected_calls": 8,
+    "fixed_v4_extra_neural_ticks": [
+      1204,
+      1244
+    ],
+    "fixed_v4_vs_disc_common_exact_seeded": "8/8"
+  },
+  "replicas": {
+    "old_v3": {
+      "variant": "Replica_Old_v3",
+      "mark_inspected": false,
+      "quiet_mode": "l18_v3",
+      "total_t4_calls": 11,
+      "quiet_ratio": 0.9392,
+      "trigger_counts": {
+        "predictive_surprisal_residual": 9,
+        "l18_two_axis_neural_quiet_recall": 2
+      },
+      "consecutive_identical_batch_repeat_wakes": 2,
+      "calls": [
+        {
+          "tick": 1102,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_135",
+            "ev_137"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿不支持 3D Touch 吗？"
+        },
+        {
+          "tick": 1114,
+          "trigger_source": "l18_two_axis_neural_quiet_recall",
+          "surfaced_ids": [
+            "ev_139"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "看来这次苹果真的要自己搞了"
+        },
+        {
+          "tick": 1122,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_135",
+            "ev_140"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿看着像手表，实际上是血压计"
+        },
+        {
+          "tick": 1142,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_137",
+            "ev_144"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这车是真不值钱了"
+        },
+        {
+          "tick": 1150,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_137",
+            "ev_144"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这车不值这个价"
+        },
+        {
+          "tick": 1182,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_135",
+            "ev_149"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿能用吗？"
+        },
+        {
+          "tick": 1193,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_135",
+            "ev_149",
+            "ev_150"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这价格有点贵了"
+        },
+        {
+          "tick": 1204,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_135",
+            "ev_149",
+            "ev_150"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这价格有点贵了"
+        },
+        {
+          "tick": 1232,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_147",
+            "ev_154"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这鼠标看着挺好看的，就是有点贵。"
+        },
+        {
+          "tick": 1252,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_150",
+            "ev_154",
+            "ev_157"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这价格比小米 13 还便宜呢"
+        },
+        {
+          "tick": 1264,
+          "trigger_source": "l18_two_axis_neural_quiet_recall",
+          "surfaced_ids": [
+            "ev_145",
+            "ev_156"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这车看着挺不错，就是不知道续航怎么样。"
+        }
+      ]
+    },
+    "fixed_v4": {
+      "variant": "Replica_Fixed_v4_BayesianPMI",
+      "mark_inspected": true,
+      "quiet_mode": "bayesian_pmi_v4",
+      "total_t4_calls": 10,
+      "quiet_ratio": 0.9448,
+      "trigger_counts": {
+        "predictive_surprisal_residual": 8,
+        "bayesian_pmi_global_quiet_recall": 2
+      },
+      "consecutive_identical_batch_repeat_wakes": 0,
+      "calls": [
+        {
+          "tick": 1102,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_135",
+            "ev_137"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿不支持 3D Touch 吗？"
+        },
+        {
+          "tick": 1122,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_140"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这东西看起来很像 Apple Watch"
+        },
+        {
+          "tick": 1142,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_144"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "蔚来这波操作有点东西啊"
+        },
+        {
+          "tick": 1152,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_145"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这车看着挺大，但一看续航才 300km，感觉有点短。"
+        },
+        {
+          "tick": 1182,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_149"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿能用吗？"
+        },
+        {
+          "tick": 1192,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_150"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这价格有点贵了，感觉不如买小米13"
+        },
+        {
+          "tick": 1204,
+          "trigger_source": "bayesian_pmi_global_quiet_recall",
+          "surfaced_ids": [
+            "ev_150"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这设计看起来还挺好看的"
+        },
+        {
+          "tick": 1232,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_147",
+            "ev_154"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这鼠标看着挺好看的，就是有点贵。"
+        },
+        {
+          "tick": 1244,
+          "trigger_source": "bayesian_pmi_global_quiet_recall",
+          "surfaced_ids": [
+            "ev_147"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这鼠标看着挺好看的"
+        },
+        {
+          "tick": 1252,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_157"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿是干嘛的？"
+        }
+      ]
+    },
+    "fixed_v4_disconnected": {
+      "variant": "Replica_Fixed_v4_Neural_Disconnected",
+      "mark_inspected": true,
+      "quiet_mode": "disconnected",
+      "total_t4_calls": 8,
+      "quiet_ratio": 0.9558,
+      "trigger_counts": {
+        "predictive_surprisal_residual": 8
+      },
+      "consecutive_identical_batch_repeat_wakes": 0,
+      "calls": [
+        {
+          "tick": 1102,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_135",
+            "ev_137"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿不支持 3D Touch 吗？"
+        },
+        {
+          "tick": 1122,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_140"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这东西看起来很像 Apple Watch"
+        },
+        {
+          "tick": 1142,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_144"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "蔚来这波操作有点东西啊"
+        },
+        {
+          "tick": 1152,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_145"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这车看着挺大，但一看续航才 300km，感觉有点短。"
+        },
+        {
+          "tick": 1182,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_149"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿能用吗？"
+        },
+        {
+          "tick": 1192,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_150"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这价格有点贵了，感觉不如买小米13"
+        },
+        {
+          "tick": 1232,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_147",
+            "ev_154"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这鼠标看着挺好看的，就是有点贵。"
+        },
+        {
+          "tick": 1252,
+          "trigger_source": "predictive_surprisal_residual",
+          "surfaced_ids": [
+            "ev_157"
+          ],
+          "t4_exact_input_verified": true,
+          "raw_model_output_exact": "这玩意儿是干嘛的？"
+        }
+      ]
+    }
+  }
+}
