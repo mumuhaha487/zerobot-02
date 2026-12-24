@@ -1,0 +1,686 @@
+{
+  "analysis_id": "exp04_activity_screen_v1_analysis",
+  "screen_id": "exp04_activity_screen_v1",
+  "config_sha256": "d569b86cc7e4ac5f68d0172ea168dc4d7273eff04726b2276ce1cb778a0ae128",
+  "raw_manifest_sha256": "328775ae009736da212d482dacced8b86e3e71fd01ad9b4ec2115ba0a5634e1b",
+  "raw_trial_count": 192,
+  "denominators": {
+    "seeds": 12,
+    "stimuli": 4,
+    "mechanisms": 4,
+    "trials_total": 192,
+    "quiet_condition_trials_total": 384,
+    "pairs_total_per_mechanism_condition_segment": 72
+  },
+  "criteria": {
+    "pattern_distance_threshold": 0.05,
+    "linear_strength_rel_tol": 0.01,
+    "fixed_pattern_dominant_fraction": 0.9,
+    "min_strength_matched_pattern_diff_pairs": 3,
+    "min_seeds_with_pattern_diff": 2,
+    "quiet_segments": {
+      "aftereffect": "steps 0..7",
+      "late": "steps 8..63",
+      "full": "steps 0..63"
+    }
+  },
+  "trial_summary": {
+    "plastic_ei": {
+      "quiet_zero": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 95.0,
+          "strength_min": 32.0,
+          "strength_max": 183.0,
+          "activity_neurons_median": 24.0,
+          "first_spike_step_median": 0.0,
+          "first_spike_step_min": 0,
+          "first_spike_step_max": 0,
+          "dominant_fraction_median_event_trials": 0.375,
+          "dominant_fraction_max_event_trials": 0.5,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 4.0
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 674.0,
+          "strength_min": 224.0,
+          "strength_max": 1344.0,
+          "activity_neurons_median": 25.0,
+          "first_spike_step_median": 8.0,
+          "first_spike_step_min": 8,
+          "first_spike_step_max": 8,
+          "dominant_fraction_median_event_trials": 0.5,
+          "dominant_fraction_max_event_trials": 0.5,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 2.0
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 96.5,
+          "strength_min": 28.0,
+          "strength_max": 166.0,
+          "activity_neurons_median": 33.0,
+          "first_spike_step_median": 0.0,
+          "first_spike_step_min": 0,
+          "first_spike_step_max": 0,
+          "dominant_fraction_median_event_trials": 0.125,
+          "dominant_fraction_max_event_trials": 0.5,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 8.0
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 864.0,
+          "strength_min": 282.0,
+          "strength_max": 1188.0,
+          "activity_neurons_median": 48.0,
+          "first_spike_step_median": 8.0,
+          "first_spike_step_min": 8,
+          "first_spike_step_max": 8,
+          "dominant_fraction_median_event_trials": 0.02678572,
+          "dominant_fraction_max_event_trials": 0.08928571,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 55.5
+        }
+      }
+    },
+    "fixed_ei": {
+      "quiet_zero": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 95.0,
+          "strength_min": 32.0,
+          "strength_max": 183.0,
+          "activity_neurons_median": 24.0,
+          "first_spike_step_median": 0.0,
+          "first_spike_step_min": 0,
+          "first_spike_step_max": 0,
+          "dominant_fraction_median_event_trials": 0.375,
+          "dominant_fraction_max_event_trials": 0.5,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 4.0
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 674.5,
+          "strength_min": 224.0,
+          "strength_max": 1344.0,
+          "activity_neurons_median": 25.0,
+          "first_spike_step_median": 8.0,
+          "first_spike_step_min": 8,
+          "first_spike_step_max": 8,
+          "dominant_fraction_median_event_trials": 0.5,
+          "dominant_fraction_max_event_trials": 0.5,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 2.0
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 96.5,
+          "strength_min": 28.0,
+          "strength_max": 166.0,
+          "activity_neurons_median": 33.0,
+          "first_spike_step_median": 0.0,
+          "first_spike_step_min": 0,
+          "first_spike_step_max": 0,
+          "dominant_fraction_median_event_trials": 0.125,
+          "dominant_fraction_max_event_trials": 0.5,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 8.0
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 875.5,
+          "strength_min": 476.0,
+          "strength_max": 1185.0,
+          "activity_neurons_median": 48.0,
+          "first_spike_step_median": 8.0,
+          "first_spike_step_min": 8,
+          "first_spike_step_max": 8,
+          "dominant_fraction_median_event_trials": 0.01785714,
+          "dominant_fraction_max_event_trials": 0.10714286,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 56.0
+        }
+      }
+    },
+    "no_recurrence": {
+      "quiet_zero": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 0,
+          "no_event_trials": 48,
+          "strength_median": 0.0,
+          "strength_min": 0.0,
+          "strength_max": 0.0,
+          "activity_neurons_median": 0.0,
+          "first_spike_step_median": null,
+          "first_spike_step_min": null,
+          "first_spike_step_max": null,
+          "dominant_fraction_median_event_trials": null,
+          "dominant_fraction_max_event_trials": null,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": null
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 0,
+          "no_event_trials": 48,
+          "strength_median": 0.0,
+          "strength_min": 0.0,
+          "strength_max": 0.0,
+          "activity_neurons_median": 0.0,
+          "first_spike_step_median": null,
+          "first_spike_step_min": null,
+          "first_spike_step_max": null,
+          "dominant_fraction_median_event_trials": null,
+          "dominant_fraction_max_event_trials": null,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": null
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 3.0,
+          "strength_min": 1.0,
+          "strength_max": 9.0,
+          "activity_neurons_median": 3.0,
+          "first_spike_step_median": 1.0,
+          "first_spike_step_min": 0,
+          "first_spike_step_max": 6,
+          "dominant_fraction_median_event_trials": 0.33333333,
+          "dominant_fraction_max_event_trials": 1.0,
+          "event_trials_dominant_ge_threshold": 10,
+          "distinct_patterns_median_event_trials": 3.0
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strength_median": 24.0,
+          "strength_min": 17.0,
+          "strength_max": 35.0,
+          "activity_neurons_median": 19.5,
+          "first_spike_step_median": 9.0,
+          "first_spike_step_min": 8,
+          "first_spike_step_max": 16,
+          "dominant_fraction_median_event_trials": 0.1,
+          "dominant_fraction_max_event_trials": 0.16666667,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": 18.0
+        }
+      }
+    },
+    "linear_decay": {
+      "quiet_zero": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strengths_median": 28.29734782,
+          "strengths_max": 50.05763793,
+          "strength_median": 28.29734782,
+          "strength_min": 7.87316594,
+          "strength_max": 50.05763793,
+          "activity_neurons_median": 48.0,
+          "first_spike_step_median": null,
+          "first_spike_step_min": null,
+          "first_spike_step_max": null,
+          "dominant_fraction_median_event_trials": null,
+          "dominant_fraction_max_event_trials": null,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": null
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strengths_median": 0.91944964,
+          "strengths_max": 1.62649437,
+          "strength_median": 0.91944964,
+          "strength_min": 0.25581831,
+          "strength_max": 1.62649437,
+          "activity_neurons_median": 48.0,
+          "first_spike_step_median": null,
+          "first_spike_step_min": null,
+          "first_spike_step_max": null,
+          "dominant_fraction_median_event_trials": null,
+          "dominant_fraction_max_event_trials": null,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": null,
+          "linear_late_to_aftereffect_ratio_median": 0.0324924316,
+          "linear_late_to_aftereffect_ratio_max": 0.0324924316
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strengths_median": 37.41491406,
+          "strengths_max": 54.80891667,
+          "strength_median": 37.41491406,
+          "strength_min": 15.9543869,
+          "strength_max": 54.80891667,
+          "activity_neurons_median": 48.0,
+          "first_spike_step_median": null,
+          "first_spike_step_min": null,
+          "first_spike_step_max": null,
+          "dominant_fraction_median_event_trials": null,
+          "dominant_fraction_max_event_trials": null,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": null
+        },
+        "late": {
+          "trials_total": 48,
+          "trials_with_event": 48,
+          "no_event_trials": 0,
+          "strengths_median": 15.5856228,
+          "strengths_max": 18.19285152,
+          "strength_median": 15.5856228,
+          "strength_min": 13.58305496,
+          "strength_max": 18.19285152,
+          "activity_neurons_median": 48.0,
+          "first_spike_step_median": null,
+          "first_spike_step_min": null,
+          "first_spike_step_max": null,
+          "dominant_fraction_median_event_trials": null,
+          "dominant_fraction_max_event_trials": null,
+          "event_trials_dominant_ge_threshold": 0,
+          "distinct_patterns_median_event_trials": null,
+          "linear_late_to_aftereffect_ratio_median": 0.4228106986,
+          "linear_late_to_aftereffect_ratio_max": 0.9752863528
+        }
+      }
+    }
+  },
+  "pair_summary": {
+    "plastic_ei": {
+      "quiet_zero": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 2,
+          "strength_equal_pattern_diff": 2,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            1,
+            6
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.46523408,
+          "pattern_distance_both_event_max": 1.0,
+          "pattern_distance_strength_equal_median": 0.4305211,
+          "pattern_distance_strength_equal_max": 0.65591398,
+          "strength_equal_pattern_diff_seed_count": 2
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 3,
+          "strength_equal_pattern_diff": 1,
+          "strength_equal_pattern_same": 2,
+          "strength_equal_pattern_exact_same": 2,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            2
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.47743768,
+          "pattern_distance_both_event_max": 1.0,
+          "pattern_distance_strength_equal_median": 0.0,
+          "pattern_distance_strength_equal_max": 0.66666667,
+          "strength_equal_pattern_diff_seed_count": 1
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 1,
+          "strength_equal_pattern_diff": 1,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            6
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.34916717,
+          "pattern_distance_both_event_max": 1.0,
+          "pattern_distance_strength_equal_median": 0.29166667,
+          "pattern_distance_strength_equal_max": 0.29166667,
+          "strength_equal_pattern_diff_seed_count": 1
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 0,
+          "strength_equal_pattern_diff": 0,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.16355031,
+          "pattern_distance_both_event_max": 0.5802305,
+          "pattern_distance_strength_equal_median": null,
+          "pattern_distance_strength_equal_max": null,
+          "strength_equal_pattern_diff_seed_count": 0
+        }
+      }
+    },
+    "fixed_ei": {
+      "quiet_zero": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 2,
+          "strength_equal_pattern_diff": 2,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            1,
+            6
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.47804104,
+          "pattern_distance_both_event_max": 1.0,
+          "pattern_distance_strength_equal_median": 0.4305211,
+          "pattern_distance_strength_equal_max": 0.65591398,
+          "strength_equal_pattern_diff_seed_count": 2
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 3,
+          "strength_equal_pattern_diff": 1,
+          "strength_equal_pattern_same": 2,
+          "strength_equal_pattern_exact_same": 2,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            2
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.47752452,
+          "pattern_distance_both_event_max": 1.0,
+          "pattern_distance_strength_equal_median": 0.0,
+          "pattern_distance_strength_equal_max": 0.66666667,
+          "strength_equal_pattern_diff_seed_count": 1
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 1,
+          "strength_equal_pattern_diff": 1,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            6
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.35354149,
+          "pattern_distance_both_event_max": 1.0,
+          "pattern_distance_strength_equal_median": 0.29166667,
+          "pattern_distance_strength_equal_max": 0.29166667,
+          "strength_equal_pattern_diff_seed_count": 1
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 0,
+          "strength_equal_pattern_diff": 0,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.15668084,
+          "pattern_distance_both_event_max": 0.47272727,
+          "pattern_distance_strength_equal_median": null,
+          "pattern_distance_strength_equal_max": null,
+          "strength_equal_pattern_diff_seed_count": 0
+        }
+      }
+    },
+    "no_recurrence": {
+      "quiet_zero": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 0,
+          "strength_equal_both_event": 0,
+          "strength_equal_pattern_diff": 0,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [],
+          "same_last_interference_bits_available_pairs": 0,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": null,
+          "pattern_distance_both_event_max": null,
+          "pattern_distance_strength_equal_median": null,
+          "pattern_distance_strength_equal_max": null,
+          "strength_equal_pattern_diff_seed_count": 0
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 0,
+          "strength_equal_both_event": 0,
+          "strength_equal_pattern_diff": 0,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [],
+          "same_last_interference_bits_available_pairs": 0,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": null,
+          "pattern_distance_both_event_max": null,
+          "pattern_distance_strength_equal_median": null,
+          "pattern_distance_strength_equal_max": null,
+          "strength_equal_pattern_diff_seed_count": 0
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 12,
+          "strength_equal_pattern_diff": 10,
+          "strength_equal_pattern_same": 2,
+          "strength_equal_pattern_exact_same": 2,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 1,
+          "strength_equal_pattern_diff_seeds": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 3,
+          "pattern_distance_both_event_median": 0.6,
+          "pattern_distance_both_event_max": 1.0,
+          "pattern_distance_strength_equal_median": 0.5,
+          "pattern_distance_strength_equal_max": 1.0,
+          "strength_equal_pattern_diff_seed_count": 9
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 18,
+          "strength_equal_pattern_diff": 10,
+          "strength_equal_pattern_same": 8,
+          "strength_equal_pattern_exact_same": 5,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            1,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "same_last_interference_bits_available_pairs": 72,
+          "same_last_interference_bits_both_event": 3,
+          "pattern_distance_both_event_median": 0.07142857,
+          "pattern_distance_both_event_max": 0.19034483,
+          "pattern_distance_strength_equal_median": 0.05263158,
+          "pattern_distance_strength_equal_max": 0.09090909,
+          "strength_equal_pattern_diff_seed_count": 6
+        }
+      }
+    },
+    "linear_decay": {
+      "quiet_zero": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 0,
+          "strength_equal_pattern_diff": 0,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [],
+          "same_last_interference_bits_available_pairs": 0,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.47094483,
+          "pattern_distance_both_event_max": 0.68817557,
+          "pattern_distance_strength_equal_median": null,
+          "pattern_distance_strength_equal_max": null,
+          "strength_equal_pattern_diff_seed_count": 0
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 0,
+          "strength_equal_pattern_diff": 0,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [],
+          "same_last_interference_bits_available_pairs": 0,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.47094483,
+          "pattern_distance_both_event_max": 0.68817557,
+          "pattern_distance_strength_equal_median": null,
+          "pattern_distance_strength_equal_max": null,
+          "strength_equal_pattern_diff_seed_count": 0
+        }
+      },
+      "quiet_noise": {
+        "aftereffect": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 2,
+          "strength_equal_pattern_diff": 2,
+          "strength_equal_pattern_same": 0,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            8,
+            10
+          ],
+          "same_last_interference_bits_available_pairs": 0,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.38237902,
+          "pattern_distance_both_event_max": 0.61808603,
+          "pattern_distance_strength_equal_median": 0.3544212,
+          "pattern_distance_strength_equal_max": 0.3657164,
+          "strength_equal_pattern_diff_seed_count": 2
+        },
+        "late": {
+          "pairs_total": 72,
+          "pairs_both_event": 72,
+          "strength_equal_both_event": 14,
+          "strength_equal_pattern_diff": 5,
+          "strength_equal_pattern_same": 9,
+          "strength_equal_pattern_exact_same": 0,
+          "strength_equal_pattern_diff_and_same_last_interference_bits": 0,
+          "strength_equal_pattern_diff_seeds": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "same_last_interference_bits_available_pairs": 0,
+          "same_last_interference_bits_both_event": 0,
+          "pattern_distance_both_event_median": 0.05720091,
+          "pattern_distance_both_event_max": 0.09089493,
+          "pattern_distance_strength_equal_median": 0.04581123,
+          "pattern_distance_strength_equal_max": 0.06858429,
+          "strength_equal_pattern_diff_seed_count": 5
+        }
+      }
+    }
+  },
+  "candidate_vs_controls": {
+    "focus": "quiet_zero / late (zero new input, zero noise, after aftereffect_steps)",
+    "flags": {
+      "no_late_zero_events": false,
+      "candidate_strength_matched_pattern_diff_pairs": 1,
+      "candidate_strength_matched_pattern_diff_seeds": 1,
+      "fixed_ei_strength_matched_pattern_diff_pairs": 1,
+      "no_recurrence_strength_matched_pattern_diff_pairs": 0,
+      "candidate_strength_equal_both_event_pairs": 3,
+      "candidate_strength_matched_pattern_diff_and_same_last_interference_bits": 0,
+      "candidate_late_zero_dominant_fraction_median": 0.5,
+      "candidate_late_zero_both_event_pairs": 72,
+      "fixed_pattern_or_settling_sufficient": false,
+      "linear_decay_late_to_aftereffect_strength_ratio_median": 0.0324924316,
+      "fixed_ei_not_less_pattern_diff": true,
+      "no_recurrence_not_less_pattern_diff": false
+    },
+    "late_noise_flags": {
+      "candidate_late_noise_trials_with_event": 48,
+      "candidate_late_noise_strength_matched_pattern_diff_pairs": 0,
+      "fixed_ei_late_noise_strength_matched_pattern_diff_pairs": 0,
+      "no_recurrence_late_noise_strength_matched_pattern_diff_pairs": 10,
+      "linear_decay_late_noise_to_aftereffect_ratio_median": 0.4228106986
+    },
+    "screen_classification": "nonplastic_fixed_ei_sufficient",
+    "interpretation_limit": "Descriptive physical-pathway screen only. No 9B was run; no cognitive, memory, interest, or autonomy claim. If simpler decay/fixed oscillation/no-plasticity/no-recurrence controls suffice, the screen stops there."
+  }
+}
