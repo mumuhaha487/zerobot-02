@@ -554,7 +554,10 @@ def main() -> int:
 
     client = T4AuditedYi9BClient(ENV_FILE)
     health = client.health()
-    protocol = client.protocol()
+    import urllib.request
+
+    with urllib.request.urlopen(f"{client.root_url}/t4_audit/protocol", timeout=10.0) as _r:
+        protocol = json.loads(_r.read().decode("utf-8", errors="replace"))
 
     anchors: dict[str, Any] = {}
     if partial.get("anchors"):

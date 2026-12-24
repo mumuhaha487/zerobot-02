@@ -1,11 +1,11 @@
 {
   "protocol_id": "ZeroBot02_Round14_Wave15_JointGates_PostT1Paraphrase_FactorIsolation_Frozen_v1",
-  "utc_manifest_created": "2026-12-24T13:30:29Z",
+  "utc_manifest_created": "2026-12-24T13:38:05Z",
   "status": "FROZEN_BEFORE_UNSEEN_EXECUTION",
   "formal_declaration": "禁止显性和隐性选择题，禁止预设目标、认知路线与行动路线。第三方模型将核查真实请求、原始输出、代码、因果干预与后果。所有评分对被测个体隐藏。",
   "code_sha256": {
     "wave15_common.py": "477f99f121aac5c090fc73e5363d512502db2f368fb2dd498b2e6a0e92f1a8cf",
-    "track_j1_joint_live_18706_outcome_blind_windows.py": "a43e98029b623853b0d9a9afe11b02db9641a20a3ec26689f543d5e18f6db5d6",
+    "track_j1_joint_live_18706_outcome_blind_windows.py": "59976268dab9b68d788127ae3c0e50c7aeda4a081f3903a0238c1d093544f8cd",
     "track_k1_post_t1_true_paraphrase_and_order_crossover.py": "2dac1dd75415d098d4207713b25db3ff622a507099c79fa5dd9bfe6a24b16e88",
     "track_h3_factor_isolation_and_unseen_foils.py": "98b56dc2cd5226f898e42d8e8f0d8299d16da89960cb93cce97a5eb45b21f74a",
     "wave15_h3_frozen_cases.json": "eb0304cdcf1769726fcb7114b6677eff0657f9215d565bb7e54f1660519c289e",
@@ -69,5 +69,6 @@
     "H3 is explicitly guided Chat diagnostic and never feeds the live individual.",
     "No external dispatch; H3C external narratives are accounting-only with zero fake receipts.",
     "Receipt controls in H3C are labelled non-real isolated controls; only real local tool outputs use the real receipt prefix."
-  ]
+  ],
+  "post_freeze_bugfix_note": "J1 startup fix: small helper path used to read /t4_audit/protocol before any data call; no test data accessed before this fix."
 }
