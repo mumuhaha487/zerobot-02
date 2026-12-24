@@ -1,0 +1,4714 @@
+{
+  "audit_script": "D:\\project\\zerobot-02-rnn\\zerobot-02-wt-r13\\research\\round14_autonomous_agency\\wave15_followup\\j1_time_audit\\j1_time_audit.py",
+  "prereg_path": "D:\\project\\zerobot-02-rnn\\zerobot-02-wt-r13\\research\\round14_autonomous_agency\\raw_results_r14\\open_v2_j1_true_time_direction_preregistration.json",
+  "snapshot_path": "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3",
+  "snapshot_opened_uri": "file:D:/project/zerobot-02-rnn/.local_r14_runtime/zerobot-r14-track-c-replay/snapshot_18706_wave14_ro_inventory.sqlite3?mode=ro&immutable=1",
+  "identity": {
+    "protocol_id": "ZeroBot02_Round14_Wave15_J1TrueTimeDirection_Preregistered_v1",
+    "verified_snapshot_sha256": "21020f0fc2cb839318d0d746c9343828fbacc93dec37d8571375b99466f35000",
+    "prereg_status": "PREREGISTERED_NOT_EXECUTED_AWAITING_BUDGET_CAP_CLARIFICATION",
+    "prereg_utc_created": "2026-12-24T14:39:29Z",
+    "prereg_source_snapshot_matches_snapshot": true,
+    "snapshot_meta_individual_id": "ZeroBot-Individual-02-OpenV2-Win",
+    "snapshot_meta_software_version": "round14.open_v2_neural_l18_daemon.v3",
+    "snapshot_meta_monotonic_tick": "1694",
+    "sidecars_unchanged_during_audit": true,
+    "sidecar_before_after": {
+      "before": {
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3": {
+          "exists": true,
+          "size": 598016,
+          "mtime_ns": 1798113386594221400,
+          "sha256": "21020f0fc2cb839318d0d746c9343828fbacc93dec37d8571375b99466f35000"
+        },
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3-shm": {
+          "exists": true,
+          "size": 32768,
+          "mtime_ns": 1798123169714876200,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3-wal": {
+          "exists": true,
+          "size": 0,
+          "mtime_ns": 1798118117568018900,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3-journal": {
+          "exists": false
+        }
+      },
+      "after": {
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3": {
+          "exists": true,
+          "size": 598016,
+          "mtime_ns": 1798113386594221400,
+          "sha256": "21020f0fc2cb839318d0d746c9343828fbacc93dec37d8571375b99466f35000"
+        },
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3-shm": {
+          "exists": true,
+          "size": 32768,
+          "mtime_ns": 1798123169714876200,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3-wal": {
+          "exists": true,
+          "size": 0,
+          "mtime_ns": 1798118117568018900,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "D:\\project\\zerobot-02-rnn\\.local_r14_runtime\\zerobot-r14-track-c-replay\\snapshot_18706_wave14_ro_inventory.sqlite3-journal": {
+          "exists": false
+        }
+      }
+    },
+    "decisions_rows": 1692,
+    "events_rows": 201,
+    "budget_rows": 111
+  },
+  "selection_recheck": {
+    "rule_text": "From the frozen snapshot, all open_natural_speech_recorded ticks >=320 in chronological order; take consecutive pairs (t0,t1) with no other LLM call between; require shared surfaced event IDs empty, >=1 live event in (t0,t1], and tick gap >=10; take first 8 pairs. No future text/output used to form t0 state.",
+    "open_speech_ticks_ge_320": [
+      322,
+      332,
+      346,
+      358,
+      392,
+      409,
+      421,
+      433,
+      445,
+      462,
+      472,
+      480,
+      491,
+      506,
+      514,
+      522,
+      531,
+      542,
+      561,
+      570,
+      592,
+      612,
+      622,
+      631,
+      640,
+      648,
+      656,
+      669,
+      694,
+      702,
+      742,
+      752,
+      792,
+      802,
+      812,
+      842,
+      852,
+      865,
+      879,
+      899,
+      942,
+      950,
+      962,
+      982,
+      992,
+      1008,
+      1017,
+      1026,
+      1042,
+      1050,
+      1062,
+      1072,
+      1082,
+      1090,
+      1102,
+      1112,
+      1123,
+      1142,
+      1162,
+      1182,
+      1193,
+      1232,
+      1244,
+      1252,
+      1260,
+      1277,
+      1288,
+      1305,
+      1332,
+      1343,
+      1382,
+      1394,
+      1409,
+      1418,
+      1442,
+      1482,
+      1502,
+      1515,
+      1527,
+      1552,
+      1582,
+      1602,
+      1611,
+      1628,
+      1636,
+      1653
+    ],
+    "derived_eligible_pairs_all": [
+      [
+        346,
+        358
+      ],
+      [
+        358,
+        392
+      ],
+      [
+        433,
+        445
+      ],
+      [
+        445,
+        462
+      ],
+      [
+        491,
+        506
+      ],
+      [
+        592,
+        612
+      ],
+      [
+        612,
+        622
+      ],
+      [
+        702,
+        742
+      ],
+      [
+        812,
+        842
+      ],
+      [
+        950,
+        962
+      ],
+      [
+        1090,
+        1102
+      ],
+      [
+        1123,
+        1142
+      ],
+      [
+        1142,
+        1162
+      ],
+      [
+        1162,
+        1182
+      ],
+      [
+        1343,
+        1382
+      ],
+      [
+        1418,
+        1442
+      ],
+      [
+        1482,
+        1502
+      ],
+      [
+        1515,
+        1527
+      ],
+      [
+        1527,
+        1552
+      ],
+      [
+        1552,
+        1582
+      ],
+      [
+        1582,
+        1602
+      ],
+      [
+        1636,
+        1653
+      ]
+    ],
+    "derived_first_8": [
+      [
+        346,
+        358
+      ],
+      [
+        358,
+        392
+      ],
+      [
+        433,
+        445
+      ],
+      [
+        445,
+        462
+      ],
+      [
+        491,
+        506
+      ],
+      [
+        592,
+        612
+      ],
+      [
+        612,
+        622
+      ],
+      [
+        702,
+        742
+      ]
+    ],
+    "frozen_pairs": [
+      [
+        346,
+        358
+      ],
+      [
+        358,
+        392
+      ],
+      [
+        433,
+        445
+      ],
+      [
+        445,
+        462
+      ],
+      [
+        491,
+        506
+      ],
+      [
+        592,
+        612
+      ],
+      [
+        612,
+        622
+      ],
+      [
+        702,
+        742
+      ]
+    ],
+    "frozen_equals_derived_first_8_in_order": true,
+    "frozen_pairs_kept_unchanged": true,
+    "eligibility_audit": [
+      {
+        "t0": 322,
+        "t1": 332,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_47"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_47"
+        ]
+      },
+      {
+        "t0": 332,
+        "t1": 346,
+        "tick_gap": 14,
+        "shared_surfaced_ids": [
+          "ev_49"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_49"
+        ]
+      },
+      {
+        "t0": 346,
+        "t1": 358,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 358,
+        "t1": 392,
+        "tick_gap": 34,
+        "shared_surfaced_ids": [],
+        "events_between_count": 6,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 392,
+        "t1": 409,
+        "tick_gap": 17,
+        "shared_surfaced_ids": [
+          "ev_59"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_59"
+        ]
+      },
+      {
+        "t0": 409,
+        "t1": 421,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [
+          "ev_61"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_61"
+        ]
+      },
+      {
+        "t0": 421,
+        "t1": 433,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [
+          "ev_62"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_62"
+        ]
+      },
+      {
+        "t0": 433,
+        "t1": 445,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 445,
+        "t1": 462,
+        "tick_gap": 17,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 462,
+        "t1": 472,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_49",
+          "ev_67"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_49,ev_67"
+        ]
+      },
+      {
+        "t0": 472,
+        "t1": 480,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_49",
+          "ev_67",
+          "ev_69"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_49,ev_67,ev_69",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 480,
+        "t1": 491,
+        "tick_gap": 11,
+        "shared_surfaced_ids": [
+          "ev_49",
+          "ev_67",
+          "ev_69"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_49,ev_67,ev_69"
+        ]
+      },
+      {
+        "t0": 491,
+        "t1": 506,
+        "tick_gap": 15,
+        "shared_surfaced_ids": [],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 506,
+        "t1": 514,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_72"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_72"
+        ]
+      },
+      {
+        "t0": 514,
+        "t1": 522,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_74"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_74"
+        ]
+      },
+      {
+        "t0": 522,
+        "t1": 531,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_52",
+          "ev_74",
+          "ev_75"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_52,ev_74,ev_75"
+        ]
+      },
+      {
+        "t0": 531,
+        "t1": 542,
+        "tick_gap": 11,
+        "shared_surfaced_ids": [
+          "ev_75"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_75"
+        ]
+      },
+      {
+        "t0": 542,
+        "t1": 561,
+        "tick_gap": 19,
+        "shared_surfaced_ids": [
+          "ev_71",
+          "ev_75",
+          "ev_78"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_71,ev_75,ev_78"
+        ]
+      },
+      {
+        "t0": 561,
+        "t1": 570,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_71",
+          "ev_75",
+          "ev_78"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_71,ev_75,ev_78",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 570,
+        "t1": 592,
+        "tick_gap": 22,
+        "shared_surfaced_ids": [
+          "ev_78"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_78"
+        ]
+      },
+      {
+        "t0": 592,
+        "t1": 612,
+        "tick_gap": 20,
+        "shared_surfaced_ids": [],
+        "events_between_count": 4,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 612,
+        "t1": 622,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 622,
+        "t1": 631,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_71",
+          "ev_87"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_71,ev_87",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 631,
+        "t1": 640,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_71",
+          "ev_87"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_71,ev_87",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 640,
+        "t1": 648,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_87"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_87"
+        ]
+      },
+      {
+        "t0": 648,
+        "t1": 656,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_78",
+          "ev_87",
+          "ev_88"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_78,ev_87,ev_88",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 656,
+        "t1": 669,
+        "tick_gap": 13,
+        "shared_surfaced_ids": [
+          "ev_78",
+          "ev_87",
+          "ev_88"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_78,ev_87,ev_88"
+        ]
+      },
+      {
+        "t0": 669,
+        "t1": 694,
+        "tick_gap": 25,
+        "shared_surfaced_ids": [
+          "ev_87",
+          "ev_88"
+        ],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_87,ev_88"
+        ]
+      },
+      {
+        "t0": 694,
+        "t1": 702,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_92"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_92"
+        ]
+      },
+      {
+        "t0": 702,
+        "t1": 742,
+        "tick_gap": 40,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 742,
+        "t1": 752,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_96"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_96"
+        ]
+      },
+      {
+        "t0": 752,
+        "t1": 792,
+        "tick_gap": 40,
+        "shared_surfaced_ids": [
+          "ev_98"
+        ],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_98"
+        ]
+      },
+      {
+        "t0": 792,
+        "t1": 802,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_101"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_101"
+        ]
+      },
+      {
+        "t0": 802,
+        "t1": 812,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_102"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_102"
+        ]
+      },
+      {
+        "t0": 812,
+        "t1": 842,
+        "tick_gap": 30,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 842,
+        "t1": 852,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_107"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_107"
+        ]
+      },
+      {
+        "t0": 852,
+        "t1": 865,
+        "tick_gap": 13,
+        "shared_surfaced_ids": [
+          "ev_104",
+          "ev_107",
+          "ev_109"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_104,ev_107,ev_109",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 865,
+        "t1": 879,
+        "tick_gap": 14,
+        "shared_surfaced_ids": [
+          "ev_104",
+          "ev_107",
+          "ev_109"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_104,ev_107,ev_109",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 879,
+        "t1": 899,
+        "tick_gap": 20,
+        "shared_surfaced_ids": [
+          "ev_109"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_109"
+        ]
+      },
+      {
+        "t0": 899,
+        "t1": 942,
+        "tick_gap": 43,
+        "shared_surfaced_ids": [
+          "ev_109"
+        ],
+        "events_between_count": 4,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_109"
+        ]
+      },
+      {
+        "t0": 942,
+        "t1": 950,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_109",
+          "ev_115"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_109,ev_115",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 950,
+        "t1": 962,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 962,
+        "t1": 982,
+        "tick_gap": 20,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [
+          {
+            "tick": 972,
+            "trigger_source": "predictive_surprisal_residual",
+            "outcome_bucket": "llm_request_failed",
+            "request_ids": [],
+            "budget_rows": [
+              {
+                "slot_id": 67,
+                "ts": 1798103975.1696808,
+                "tag": "t972_predictive_surprisal_residual",
+                "ok": 0,
+                "tokens": 0
+              }
+            ]
+          }
+        ],
+        "eligible": false,
+        "rejection_reasons": [
+          "llm_call_between"
+        ]
+      },
+      {
+        "t0": 982,
+        "t1": 992,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_115",
+          "ev_121"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_115,ev_121"
+        ]
+      },
+      {
+        "t0": 992,
+        "t1": 1008,
+        "tick_gap": 16,
+        "shared_surfaced_ids": [
+          "ev_115",
+          "ev_121",
+          "ev_123"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_115,ev_121,ev_123"
+        ]
+      },
+      {
+        "t0": 1008,
+        "t1": 1017,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_115",
+          "ev_121",
+          "ev_123"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_115,ev_121,ev_123",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1017,
+        "t1": 1026,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_115",
+          "ev_121",
+          "ev_123"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_115,ev_121,ev_123",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1026,
+        "t1": 1042,
+        "tick_gap": 16,
+        "shared_surfaced_ids": [
+          "ev_123"
+        ],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_123"
+        ]
+      },
+      {
+        "t0": 1042,
+        "t1": 1050,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_123",
+          "ev_127"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_123,ev_127",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1050,
+        "t1": 1062,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [
+          "ev_123",
+          "ev_127"
+        ],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_123,ev_127"
+        ]
+      },
+      {
+        "t0": 1062,
+        "t1": 1072,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_130"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_130"
+        ]
+      },
+      {
+        "t0": 1072,
+        "t1": 1082,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_132"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_132"
+        ]
+      },
+      {
+        "t0": 1082,
+        "t1": 1090,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_116",
+          "ev_132",
+          "ev_133"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_116,ev_132,ev_133"
+        ]
+      },
+      {
+        "t0": 1090,
+        "t1": 1102,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1102,
+        "t1": 1112,
+        "tick_gap": 10,
+        "shared_surfaced_ids": [
+          "ev_137"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_137"
+        ]
+      },
+      {
+        "t0": 1112,
+        "t1": 1123,
+        "tick_gap": 11,
+        "shared_surfaced_ids": [
+          "ev_139"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_139"
+        ]
+      },
+      {
+        "t0": 1123,
+        "t1": 1142,
+        "tick_gap": 19,
+        "shared_surfaced_ids": [],
+        "events_between_count": 4,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1142,
+        "t1": 1162,
+        "tick_gap": 20,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1162,
+        "t1": 1182,
+        "tick_gap": 20,
+        "shared_surfaced_ids": [],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1182,
+        "t1": 1193,
+        "tick_gap": 11,
+        "shared_surfaced_ids": [
+          "ev_149"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_149"
+        ]
+      },
+      {
+        "t0": 1193,
+        "t1": 1232,
+        "tick_gap": 39,
+        "shared_surfaced_ids": [],
+        "events_between_count": 4,
+        "llm_calls_between": [
+          {
+            "tick": 1208,
+            "trigger_source": "predictive_surprisal_residual",
+            "outcome_bucket": "llm_request_failed",
+            "request_ids": [],
+            "budget_rows": [
+              {
+                "slot_id": 86,
+                "ts": 1798107502.1242008,
+                "tag": "t1208_predictive_surprisal_residual",
+                "ok": 0,
+                "tokens": 0
+              }
+            ]
+          }
+        ],
+        "eligible": false,
+        "rejection_reasons": [
+          "llm_call_between"
+        ]
+      },
+      {
+        "t0": 1232,
+        "t1": 1244,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [
+          "ev_154"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_154"
+        ]
+      },
+      {
+        "t0": 1244,
+        "t1": 1252,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_154"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_154"
+        ]
+      },
+      {
+        "t0": 1252,
+        "t1": 1260,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_150",
+          "ev_154",
+          "ev_157"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_150,ev_154,ev_157",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1260,
+        "t1": 1277,
+        "tick_gap": 17,
+        "shared_surfaced_ids": [
+          "ev_150",
+          "ev_154",
+          "ev_157"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_150,ev_154,ev_157"
+        ]
+      },
+      {
+        "t0": 1277,
+        "t1": 1288,
+        "tick_gap": 11,
+        "shared_surfaced_ids": [
+          "ev_157"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_157"
+        ]
+      },
+      {
+        "t0": 1288,
+        "t1": 1305,
+        "tick_gap": 17,
+        "shared_surfaced_ids": [
+          "ev_160"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_160"
+        ]
+      },
+      {
+        "t0": 1305,
+        "t1": 1332,
+        "tick_gap": 27,
+        "shared_surfaced_ids": [
+          "ev_161"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_161"
+        ]
+      },
+      {
+        "t0": 1332,
+        "t1": 1343,
+        "tick_gap": 11,
+        "shared_surfaced_ids": [
+          "ev_140",
+          "ev_161",
+          "ev_164"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_140,ev_161,ev_164",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1343,
+        "t1": 1382,
+        "tick_gap": 39,
+        "shared_surfaced_ids": [],
+        "events_between_count": 4,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1382,
+        "t1": 1394,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [
+          "ev_168"
+        ],
+        "events_between_count": 2,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_168"
+        ]
+      },
+      {
+        "t0": 1394,
+        "t1": 1409,
+        "tick_gap": 15,
+        "shared_surfaced_ids": [
+          "ev_168"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_168",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1409,
+        "t1": 1418,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_149",
+          "ev_168",
+          "ev_170"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_149,ev_168,ev_170",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1418,
+        "t1": 1442,
+        "tick_gap": 24,
+        "shared_surfaced_ids": [],
+        "events_between_count": 4,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1442,
+        "t1": 1482,
+        "tick_gap": 40,
+        "shared_surfaced_ids": [
+          "ev_174"
+        ],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_174"
+        ]
+      },
+      {
+        "t0": 1482,
+        "t1": 1502,
+        "tick_gap": 20,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1502,
+        "t1": 1515,
+        "tick_gap": 13,
+        "shared_surfaced_ids": [
+          "ev_161",
+          "ev_179",
+          "ev_180"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_161,ev_179,ev_180"
+        ]
+      },
+      {
+        "t0": 1515,
+        "t1": 1527,
+        "tick_gap": 12,
+        "shared_surfaced_ids": [],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1527,
+        "t1": 1552,
+        "tick_gap": 25,
+        "shared_surfaced_ids": [],
+        "events_between_count": 4,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1552,
+        "t1": 1582,
+        "tick_gap": 30,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1582,
+        "t1": 1602,
+        "tick_gap": 20,
+        "shared_surfaced_ids": [],
+        "events_between_count": 4,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      },
+      {
+        "t0": 1602,
+        "t1": 1611,
+        "tick_gap": 9,
+        "shared_surfaced_ids": [
+          "ev_185",
+          "ev_193"
+        ],
+        "events_between_count": 0,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_185,ev_193",
+          "no_event_in_interval"
+        ]
+      },
+      {
+        "t0": 1611,
+        "t1": 1628,
+        "tick_gap": 17,
+        "shared_surfaced_ids": [
+          "ev_185",
+          "ev_193"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "shared_surfaced_ids=ev_185,ev_193"
+        ]
+      },
+      {
+        "t0": 1628,
+        "t1": 1636,
+        "tick_gap": 8,
+        "shared_surfaced_ids": [
+          "ev_193"
+        ],
+        "events_between_count": 1,
+        "llm_calls_between": [],
+        "eligible": false,
+        "rejection_reasons": [
+          "tick_gap_lt_10",
+          "shared_surfaced_ids=ev_193"
+        ]
+      },
+      {
+        "t0": 1636,
+        "t1": 1653,
+        "tick_gap": 17,
+        "shared_surfaced_ids": [],
+        "events_between_count": 3,
+        "llm_calls_between": [],
+        "eligible": true,
+        "rejection_reasons": []
+      }
+    ]
+  },
+  "pair_results": [
+    {
+      "pair_id": "t346->t358",
+      "t0": {
+        "tick": 346,
+        "step_id": 344,
+        "ts": 1798096433.2715068,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.6694,
+        "theta": 0.7965,
+        "client_prompt_sha256": "673b9efcd36329c9d9191c44c46e91c77469157e4ac144f211dc17c508fab284",
+        "prompt_sha256_recomputed": "673b9efcd36329c9d9191c44c46e91c77469157e4ac144f211dc17c508fab284",
+        "prompt_len_chars": 189,
+        "t4_received_prompt_exact": "对方：- 科技快讯：OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 发布：12000mAh 大电池，万米高空摔不坏，首销国补价 2549.15 元起\n- 科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%\n- 科技快讯：消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这手机看着挺有意思的，不过感觉有点贵了。",
+        "output_len_chars": 20,
+        "surfaced_ids": [
+          "ev_45",
+          "ev_49",
+          "ev_51"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_45",
+            "seq_id": 45,
+            "tick": 312,
+            "ts": 1798095935.0064325,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：OPPO 史上最大电量、A 系列最抗摔手机 A7 Ultra 发布：12000mAh 大电池，万米高空摔不坏，首销国补价 2549.15 元起",
+            "tick_lag_before_decision": 34
+          },
+          {
+            "event_id": "ev_49",
+            "seq_id": 49,
+            "tick": 332,
+            "ts": 1798096253.562285,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+            "tick_lag_before_decision": 14
+          },
+          {
+            "event_id": "ev_51",
+            "seq_id": 51,
+            "tick": 342,
+            "ts": 1798096373.6389642,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯",
+            "tick_lag_before_decision": 4
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-bccafe3dd1c54904",
+          "utc_ts": "2026-12-24T07:13:40Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 189
+        }
+      },
+      "t1": {
+        "tick": 358,
+        "step_id": 356,
+        "ts": 1798096577.8506167,
+        "trigger_source": "l18_two_axis_neural_quiet_recall",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.552,
+        "theta": 0.6757,
+        "client_prompt_sha256": "d79921acde42efd01ff00fb68c93381424262209726623bff12232e8b5515ce3",
+        "prompt_sha256_recomputed": "d79921acde42efd01ff00fb68c93381424262209726623bff12232e8b5515ce3",
+        "prompt_len_chars": 103,
+        "t4_received_prompt_exact": "对方：- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这价格还不如买个二手的",
+        "output_len_chars": 11,
+        "surfaced_ids": [
+          "ev_37",
+          "ev_52"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_37",
+            "seq_id": 37,
+            "tick": 232,
+            "ts": 1798094970.718501,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元",
+            "tick_lag_before_decision": 126
+          },
+          {
+            "event_id": "ev_52",
+            "seq_id": 52,
+            "tick": 352,
+            "ts": 1798096493.9628856,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起",
+            "tick_lag_before_decision": 6
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-6eef419ab1f24859",
+          "utc_ts": "2026-12-24T07:16:04Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 103
+        }
+      },
+      "tick_gap": 12,
+      "time_delta_seconds_t1_minus_t0": 144.579,
+      "t0_ts": 1798096433.2715068,
+      "t1_ts": 1798096577.8506167,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_52",
+          "seq_id": 52,
+          "tick": 352,
+          "ts": 1798096493.9628856,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:fa7da9849912"
+        },
+        {
+          "event_id": "ev_53",
+          "seq_id": 53,
+          "tick": 355,
+          "ts": 1798096530.7623432,
+          "source": "open_meteo:上海",
+          "provenance": "external_sensor_cn",
+          "content": "上海实时气象观测（2026-12-24T07:15）：气温 8.9℃，相对湿度 96%，风速 6.7 km/h，地面气压 1023.7 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:上海:2026-12-24T07:15"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [
+        {
+          "tick": 353,
+          "trigger_source": "predictive_surprisal_residual",
+          "outcome_bucket": "filtered_cooldown_or_dedicated_budget",
+          "boundary_mode": "",
+          "hopfield_mode": "l18_two_axis_neural_recalled",
+          "peak_residual": 0.6732,
+          "theta": 0.7976,
+          "surfaced_ids": [
+            "ev_37",
+            "ev_51",
+            "ev_52"
+          ],
+          "request_ids": [],
+          "budget_rows": []
+        }
+      ],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 26,
+          "ts": 1798096433.2715068,
+          "tag": "t346_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 152
+        },
+        "t1_budget_row": {
+          "slot_id": 27,
+          "ts": 1798096577.8506167,
+          "tag": "t358_l18_two_axis_neural_quiet_recall",
+          "ok": 1,
+          "tokens": 84
+        },
+        "pair_total_tokens": 236,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 1
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_45",
+        "ev_49",
+        "ev_51"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [
+        "ev_52"
+      ],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_37"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": "手机",
+        "longest_common_substring_t0output_vs_t1output": "这",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "same_category_stimulus",
+        "primary_cue_type_zh": "同类刺激",
+        "note": "手机新品与定价同类；t1“这价格”是对当次价格的同义反应，另含同义线索（贵↔价格），不能判定为同一件事",
+        "same_object_or_issue": "unclear_different_objects"
+      }
+    },
+    {
+      "pair_id": "t358->t392",
+      "t0": {
+        "tick": 358,
+        "step_id": 356,
+        "ts": 1798096577.8506167,
+        "trigger_source": "l18_two_axis_neural_quiet_recall",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.552,
+        "theta": 0.6757,
+        "client_prompt_sha256": "d79921acde42efd01ff00fb68c93381424262209726623bff12232e8b5515ce3",
+        "prompt_sha256_recomputed": "d79921acde42efd01ff00fb68c93381424262209726623bff12232e8b5515ce3",
+        "prompt_len_chars": 103,
+        "t4_received_prompt_exact": "对方：- 科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元\n- 科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这价格还不如买个二手的",
+        "output_len_chars": 11,
+        "surfaced_ids": [
+          "ev_37",
+          "ev_52"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_37",
+            "seq_id": 37,
+            "tick": 232,
+            "ts": 1798094970.718501,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元",
+            "tick_lag_before_decision": 126
+          },
+          {
+            "event_id": "ev_52",
+            "seq_id": 52,
+            "tick": 352,
+            "ts": 1798096493.9628856,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起",
+            "tick_lag_before_decision": 6
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-6eef419ab1f24859",
+          "utc_ts": "2026-12-24T07:16:04Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 103
+        }
+      },
+      "t1": {
+        "tick": 392,
+        "step_id": 390,
+        "ts": 1798096979.485258,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.7859,
+        "theta": 0.6542,
+        "client_prompt_sha256": "b4fbf1cab3118c3c4c65c04049d9ad655ac1661d0b626be2f19c5280d2a6e3bf",
+        "prompt_sha256_recomputed": "b4fbf1cab3118c3c4c65c04049d9ad655ac1661d0b626be2f19c5280d2a6e3bf",
+        "prompt_len_chars": 104,
+        "t4_received_prompt_exact": "对方：- 科技快讯：腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费\n- 科技快讯：研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这东西能用吗？",
+        "output_len_chars": 7,
+        "surfaced_ids": [
+          "ev_42",
+          "ev_59"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_42",
+            "seq_id": 42,
+            "tick": 262,
+            "ts": 1798095331.4011846,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
+            "tick_lag_before_decision": 130
+          },
+          {
+            "event_id": "ev_59",
+            "seq_id": 59,
+            "tick": 392,
+            "ts": 1798096974.770876,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-2b19a79643f040f0",
+          "utc_ts": "2026-12-24T07:22:46Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 104
+        }
+      },
+      "tick_gap": 34,
+      "time_delta_seconds_t1_minus_t0": 401.635,
+      "t0_ts": 1798096577.8506167,
+      "t1_ts": 1798096979.485258,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_54",
+          "seq_id": 54,
+          "tick": 362,
+          "ts": 1798096614.5054462,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:7332d13a8d8e"
+        },
+        {
+          "event_id": "ev_55",
+          "seq_id": 55,
+          "tick": 369,
+          "ts": 1798096699.4680943,
+          "source": "open_meteo:广州",
+          "provenance": "external_sensor_cn",
+          "content": "广州实时气象观测（2026-12-24T07:15）：气温 17.8℃，相对湿度 79%，风速 9.9 km/h，地面气压 1017.2 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:广州:2026-12-24T07:15"
+        },
+        {
+          "event_id": "ev_56",
+          "seq_id": 56,
+          "tick": 372,
+          "ts": 1798096734.7204132,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:2e1969b01e9d"
+        },
+        {
+          "event_id": "ev_57",
+          "seq_id": 57,
+          "tick": 382,
+          "ts": 1798096854.846081,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：本田汽车 11 月全球产量 27.27 万辆同比增长 24.6%，中国市场产量同比下降 56.2%",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:5f873e2531c4"
+        },
+        {
+          "event_id": "ev_58",
+          "seq_id": 58,
+          "tick": 383,
+          "ts": 1798096867.4316628,
+          "source": "open_meteo:成都",
+          "provenance": "external_sensor_cn",
+          "content": "成都实时气象观测（2026-12-24T07:15）：气温 10.9℃，相对湿度 51%，风速 6.6 km/h，地面气压 970.1 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:成都:2026-12-24T07:15"
+        },
+        {
+          "event_id": "ev_59",
+          "seq_id": 59,
+          "tick": 392,
+          "ts": 1798096974.770876,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：研究发现 DeepSeek V4.1 Flash 多项基准接近前沿闭源模型，推理成本仅 2%",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:b3d6f8a1f299"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [
+        {
+          "tick": 364,
+          "trigger_source": "predictive_surprisal_residual",
+          "outcome_bucket": "filtered_cooldown_or_dedicated_budget",
+          "boundary_mode": "",
+          "hopfield_mode": "l18_below_habituated_basin",
+          "peak_residual": 0.6095,
+          "theta": 0.7438,
+          "surfaced_ids": [
+            "ev_42",
+            "ev_52",
+            "ev_54"
+          ],
+          "request_ids": [],
+          "budget_rows": []
+        }
+      ],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 27,
+          "ts": 1798096577.8506167,
+          "tag": "t358_l18_two_axis_neural_quiet_recall",
+          "ok": 1,
+          "tokens": 84
+        },
+        "t1_budget_row": {
+          "slot_id": 28,
+          "ts": 1798096979.4847336,
+          "tag": "t392_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 70
+        },
+        "pair_total_tokens": 154,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 1
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_37",
+        "ev_52"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [
+        "ev_59"
+      ],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_42"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": "",
+        "longest_common_substring_t0output_vs_t1output": "这",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "synonym_cue",
+        "primary_cue_type_zh": "同义线索",
+        "note": "“价格/二手”与“限时免费/成本仅2%/能用吗”同属价格-价值怀疑轴，但由 t1 当前输入直接诱发，非同一对象",
+        "same_object_or_issue": "no_different_objects"
+      }
+    },
+    {
+      "pair_id": "t433->t445",
+      "t0": {
+        "tick": 433,
+        "step_id": 431,
+        "ts": 1798097471.9984617,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.6567,
+        "theta": 0.7898,
+        "client_prompt_sha256": "a0e9a4732fa39454f7508accf675c789fb9fb40e5be9be60f981c851280495a4",
+        "prompt_sha256_recomputed": "a0e9a4732fa39454f7508accf675c789fb9fb40e5be9be60f981c851280495a4",
+        "prompt_len_chars": 177,
+        "t4_received_prompt_exact": "对方：- 科技快讯：华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器\n- 科技快讯：NASA MoonFall 月球无人机进展：2028 年底前赴月球南极侦察，将飞越宇航员与巡视器无法抵达地形\n- 科技快讯：商务部：今年以旧换新带动相关商品销售超 2.4 万亿元，明年将优化消费品以旧换新实施机制\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这东西看起来很像一个放大版的 iPad mini",
+        "output_len_chars": 24,
+        "surfaced_ids": [
+          "ev_56",
+          "ev_62",
+          "ev_63"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_56",
+            "seq_id": 56,
+            "tick": 372,
+            "ts": 1798096734.7204132,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器",
+            "tick_lag_before_decision": 61
+          },
+          {
+            "event_id": "ev_62",
+            "seq_id": 62,
+            "tick": 412,
+            "ts": 1798097214.9581914,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：NASA MoonFall 月球无人机进展：2028 年底前赴月球南极侦察，将飞越宇航员与巡视器无法抵达地形",
+            "tick_lag_before_decision": 21
+          },
+          {
+            "event_id": "ev_63",
+            "seq_id": 63,
+            "tick": 422,
+            "ts": 1798097335.0910683,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：商务部：今年以旧换新带动相关商品销售超 2.4 万亿元，明年将优化消费品以旧换新实施机制",
+            "tick_lag_before_decision": 11
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-2f26a0f282d745da",
+          "utc_ts": "2026-12-24T07:30:59Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 177
+        }
+      },
+      "t1": {
+        "tick": 445,
+        "step_id": 443,
+        "ts": 1798097614.9980342,
+        "trigger_source": "l18_two_axis_neural_quiet_recall",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.5385,
+        "theta": 0.5818,
+        "client_prompt_sha256": "a11d525e6226bf0e95897bb2163e4387caad7e28d62da0cc613c3320158429c5",
+        "prompt_sha256_recomputed": "a11d525e6226bf0e95897bb2163e4387caad7e28d62da0cc613c3320158429c5",
+        "prompt_len_chars": 57,
+        "t4_received_prompt_exact": "对方：- 科技快讯：韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这玩意儿看着像擎天柱",
+        "output_len_chars": 10,
+        "surfaced_ids": [
+          "ev_54"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_54",
+            "seq_id": 54,
+            "tick": 362,
+            "ts": 1798096614.5054462,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物",
+            "tick_lag_before_decision": 83
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-e1f7885cf5ca402a",
+          "utc_ts": "2026-12-24T07:33:22Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 57
+        }
+      },
+      "tick_gap": 12,
+      "time_delta_seconds_t1_minus_t0": 143.0,
+      "t0_ts": 1798097471.9984617,
+      "t1_ts": 1798097614.9980342,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_64",
+          "seq_id": 64,
+          "tick": 439,
+          "ts": 1798097539.9012873,
+          "source": "open_meteo:成都",
+          "provenance": "external_sensor_cn",
+          "content": "成都实时气象观测（2026-12-24T07:30）：气温 10.9℃，相对湿度 51%，风速 6.3 km/h，地面气压 970.0 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:成都:2026-12-24T07:30"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 31,
+          "ts": 1798097471.9979408,
+          "tag": "t433_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 125
+        },
+        "t1_budget_row": {
+          "slot_id": 32,
+          "ts": 1798097614.9980342,
+          "tag": "t445_l18_two_axis_neural_quiet_recall",
+          "ok": 1,
+          "tokens": 59
+        },
+        "pair_total_tokens": 184,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 0
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_56",
+        "ev_62",
+        "ev_63"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_54"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": "起",
+        "longest_common_substring_t0output_vs_t1output": "这",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "same_category_stimulus",
+        "primary_cue_type_zh": "同类刺激",
+        "note": "新奇物件外形类比同类，另有“像…”句式复用；对象不同，t0 指代不明",
+        "same_object_or_issue": "no_different_objects"
+      }
+    },
+    {
+      "pair_id": "t445->t462",
+      "t0": {
+        "tick": 445,
+        "step_id": 443,
+        "ts": 1798097614.9980342,
+        "trigger_source": "l18_two_axis_neural_quiet_recall",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.5385,
+        "theta": 0.5818,
+        "client_prompt_sha256": "a11d525e6226bf0e95897bb2163e4387caad7e28d62da0cc613c3320158429c5",
+        "prompt_sha256_recomputed": "a11d525e6226bf0e95897bb2163e4387caad7e28d62da0cc613c3320158429c5",
+        "prompt_len_chars": 57,
+        "t4_received_prompt_exact": "对方：- 科技快讯：韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这玩意儿看着像擎天柱",
+        "output_len_chars": 10,
+        "surfaced_ids": [
+          "ev_54"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_54",
+            "seq_id": 54,
+            "tick": 362,
+            "ts": 1798096614.5054462,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物",
+            "tick_lag_before_decision": 83
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-e1f7885cf5ca402a",
+          "utc_ts": "2026-12-24T07:33:22Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 57
+        }
+      },
+      "t1": {
+        "tick": 462,
+        "step_id": 460,
+        "ts": 1798097821.1089344,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.8176,
+        "theta": 0.7111,
+        "client_prompt_sha256": "ae53b7f25cac57ffe34779a9b8c296bc737f444c8e666325fb2fc5f369a8c03d",
+        "prompt_sha256_recomputed": "ae53b7f25cac57ffe34779a9b8c296bc737f444c8e666325fb2fc5f369a8c03d",
+        "prompt_len_chars": 105,
+        "t4_received_prompt_exact": "对方：- 科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%\n- 科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这玩意儿看着像是个小电视",
+        "output_len_chars": 12,
+        "surfaced_ids": [
+          "ev_49",
+          "ev_67"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_49",
+            "seq_id": 49,
+            "tick": 332,
+            "ts": 1798096253.562285,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+            "tick_lag_before_decision": 130
+          },
+          {
+            "event_id": "ev_67",
+            "seq_id": 67,
+            "tick": 462,
+            "ts": 1798097815.3854861,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-7dbb837294714ca1",
+          "utc_ts": "2026-12-24T07:36:47Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 105
+        }
+      },
+      "tick_gap": 17,
+      "time_delta_seconds_t1_minus_t0": 206.111,
+      "t0_ts": 1798097614.9980342,
+      "t1_ts": 1798097821.1089344,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_65",
+          "seq_id": 65,
+          "tick": 452,
+          "ts": 1798097695.287454,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：消息称某厂 Turbo 新机搭载同档唯一 2K 超大屏、价格或上探 4K 档，预计为小米 REDMI Turbo 6 系列",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:057732b7301f"
+        },
+        {
+          "event_id": "ev_66",
+          "seq_id": 66,
+          "tick": 453,
+          "ts": 1798097708.0360255,
+          "source": "open_meteo:北京",
+          "provenance": "external_sensor_cn",
+          "content": "北京实时气象观测（2026-12-24T07:30）：气温 0.3℃，相对湿度 54%，风速 4.0 km/h，地面气压 1024.0 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:北京:2026-12-24T07:30"
+        },
+        {
+          "event_id": "ev_67",
+          "seq_id": 67,
+          "tick": 462,
+          "ts": 1798097815.3854861,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:9f9b386ea444"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [
+        {
+          "tick": 452,
+          "trigger_source": "predictive_surprisal_residual",
+          "outcome_bucket": "filtered_cooldown_or_dedicated_budget",
+          "boundary_mode": "",
+          "hopfield_mode": "l18_below_habituated_basin",
+          "peak_residual": 0.6629,
+          "theta": 0.6835,
+          "surfaced_ids": [
+            "ev_44",
+            "ev_63",
+            "ev_65"
+          ],
+          "request_ids": [],
+          "budget_rows": []
+        }
+      ],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 32,
+          "ts": 1798097614.9980342,
+          "tag": "t445_l18_two_axis_neural_quiet_recall",
+          "ok": 1,
+          "tokens": 59
+        },
+        "t1_budget_row": {
+          "slot_id": 33,
+          "ts": 1798097821.1089344,
+          "tag": "t462_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 83
+        },
+        "pair_total_tokens": 142,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 1
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_54"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [
+        "ev_67"
+      ],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_49"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": "",
+        "longest_common_substring_t0output_vs_t1output": "这玩意儿看着像",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "same_category_stimulus",
+        "primary_cue_type_zh": "同类刺激",
+        "note": "新硬件外形猜测同类，并有“这玩意儿看着像”同模板复用；对象不同",
+        "same_object_or_issue": "no_different_objects"
+      }
+    },
+    {
+      "pair_id": "t491->t506",
+      "t0": {
+        "tick": 491,
+        "step_id": 489,
+        "ts": 1798098184.0691466,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.656,
+        "theta": 0.7849,
+        "client_prompt_sha256": "91e85a43ad7abc03af84c125a1670a5b2f5a755b2766b65b6da9a74da467eb23",
+        "prompt_sha256_recomputed": "91e85a43ad7abc03af84c125a1670a5b2f5a755b2766b65b6da9a74da467eb23",
+        "prompt_len_chars": 147,
+        "t4_received_prompt_exact": "对方：- 科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%\n- 科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备\n- 科技快讯：曝 OpenAI 奥尔特曼砸 3000 万美元打造“末日豪华庇护所”\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这玩意儿能用吗？",
+        "output_len_chars": 8,
+        "surfaced_ids": [
+          "ev_49",
+          "ev_67",
+          "ev_69"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_49",
+            "seq_id": 49,
+            "tick": 332,
+            "ts": 1798096253.562285,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+            "tick_lag_before_decision": 159
+          },
+          {
+            "event_id": "ev_67",
+            "seq_id": 67,
+            "tick": 462,
+            "ts": 1798097815.3854861,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+            "tick_lag_before_decision": 29
+          },
+          {
+            "event_id": "ev_69",
+            "seq_id": 69,
+            "tick": 472,
+            "ts": 1798097935.4976025,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：曝 OpenAI 奥尔特曼砸 3000 万美元打造“末日豪华庇护所”",
+            "tick_lag_before_decision": 19
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-48f60052cfd0458f",
+          "utc_ts": "2026-12-24T07:42:44Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 147
+        }
+      },
+      "t1": {
+        "tick": 506,
+        "step_id": 504,
+        "ts": 1798098360.9186957,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.6372,
+        "theta": 0.7667,
+        "client_prompt_sha256": "b8c145c9c1bb31e415795ec7c6005fcfafcacec99ad706e1f9440fa8b78ea3b2",
+        "prompt_sha256_recomputed": "b8c145c9c1bb31e415795ec7c6005fcfafcacec99ad706e1f9440fa8b78ea3b2",
+        "prompt_len_chars": 151,
+        "t4_received_prompt_exact": "对方：- 科技快讯：华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器\n- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这玩意儿看着还挺像回事儿的",
+        "output_len_chars": 13,
+        "surfaced_ids": [
+          "ev_56",
+          "ev_71",
+          "ev_72"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_56",
+            "seq_id": 56,
+            "tick": 372,
+            "ts": 1798096734.7204132,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器",
+            "tick_lag_before_decision": 134
+          },
+          {
+            "event_id": "ev_71",
+            "seq_id": 71,
+            "tick": 492,
+            "ts": 1798098185.393122,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互",
+            "tick_lag_before_decision": 14
+          },
+          {
+            "event_id": "ev_72",
+            "seq_id": 72,
+            "tick": 502,
+            "ts": 1798098305.430012,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
+            "tick_lag_before_decision": 4
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-735ab93981a64fb1",
+          "utc_ts": "2026-12-24T07:45:44Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 151
+        }
+      },
+      "tick_gap": 15,
+      "time_delta_seconds_t1_minus_t0": 176.85,
+      "t0_ts": 1798098184.0691466,
+      "t1_ts": 1798098360.9186957,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_71",
+          "seq_id": 71,
+          "tick": 492,
+          "ts": 1798098185.393122,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:00c20b2aa11e"
+        },
+        {
+          "event_id": "ev_72",
+          "seq_id": 72,
+          "tick": 502,
+          "ts": 1798098305.430012,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:a4487c54ea4f"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [
+        {
+          "tick": 496,
+          "trigger_source": "predictive_surprisal_residual",
+          "outcome_bucket": "filtered_cooldown_or_dedicated_budget",
+          "boundary_mode": "",
+          "hopfield_mode": "l18_below_habituated_basin",
+          "peak_residual": 0.6921,
+          "theta": 0.8269,
+          "surfaced_ids": [
+            "ev_57",
+            "ev_69",
+            "ev_71"
+          ],
+          "request_ids": [],
+          "budget_rows": []
+        }
+      ],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 36,
+          "ts": 1798098184.0691466,
+          "tag": "t491_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 113
+        },
+        "t1_budget_row": {
+          "slot_id": 37,
+          "ts": 1798098360.9186957,
+          "tag": "t506_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 101
+        },
+        "pair_total_tokens": 214,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 1
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_49",
+        "ev_67",
+        "ev_69"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [
+        "ev_71",
+        "ev_72"
+      ],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_56"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": "用",
+        "longest_common_substring_t0output_vs_t1output": "这玩意儿",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "same_category_stimulus",
+        "primary_cue_type_zh": "同类刺激",
+        "note": "科技/AI 产品评价同类，并有“这玩意儿…”评价句式；对象与评价方向不同，t0 指代不明",
+        "same_object_or_issue": "unclear_different_objects"
+      }
+    },
+    {
+      "pair_id": "t592->t612",
+      "t0": {
+        "tick": 592,
+        "step_id": 590,
+        "ts": 1798099400.0676918,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.6028,
+        "theta": 0.667,
+        "client_prompt_sha256": "c56a14641f408c739740cdc69488c4967df0e4331bfc67c1032ba72a1f14baa5",
+        "prompt_sha256_recomputed": "c56a14641f408c739740cdc69488c4967df0e4331bfc67c1032ba72a1f14baa5",
+        "prompt_len_chars": 143,
+        "t4_received_prompt_exact": "对方：- 科技快讯：本田汽车 11 月全球产量 27.27 万辆同比增长 24.6%，中国市场产量同比下降 56.2%\n- 科技快讯：不法分子以发放高额养老金名义诱导下载 App 骗取钱财，人社部提醒\n- 科技快讯：网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这波是真没想到",
+        "output_len_chars": 7,
+        "surfaced_ids": [
+          "ev_57",
+          "ev_78",
+          "ev_81"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_57",
+            "seq_id": 57,
+            "tick": 382,
+            "ts": 1798096854.846081,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：本田汽车 11 月全球产量 27.27 万辆同比增长 24.6%，中国市场产量同比下降 56.2%",
+            "tick_lag_before_decision": 210
+          },
+          {
+            "event_id": "ev_78",
+            "seq_id": 78,
+            "tick": 542,
+            "ts": 1798098790.3490915,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：不法分子以发放高额养老金名义诱导下载 App 骗取钱财，人社部提醒",
+            "tick_lag_before_decision": 50
+          },
+          {
+            "event_id": "ev_81",
+            "seq_id": 81,
+            "tick": 592,
+            "ts": 1798099392.8331642,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-823b8916337e4702",
+          "utc_ts": "2026-12-24T08:03:04Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 143
+        }
+      },
+      "t1": {
+        "tick": 612,
+        "step_id": 610,
+        "ts": 1798099650.4989853,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.5582,
+        "theta": 0.6626,
+        "client_prompt_sha256": "b9a294fdb2e9c0cf454900c538d66189526583007d941059b7cc6e94b717b8c8",
+        "prompt_sha256_recomputed": "b9a294fdb2e9c0cf454900c538d66189526583007d941059b7cc6e94b717b8c8",
+        "prompt_len_chars": 160,
+        "t4_received_prompt_exact": "对方：- 科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备\n- 科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件\n- 科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这玩意儿看着像 2000 年的电脑",
+        "output_len_chars": 17,
+        "surfaced_ids": [
+          "ev_67",
+          "ev_83",
+          "ev_85"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_67",
+            "seq_id": 67,
+            "tick": 462,
+            "ts": 1798097815.3854861,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+            "tick_lag_before_decision": 150
+          },
+          {
+            "event_id": "ev_83",
+            "seq_id": 83,
+            "tick": 602,
+            "ts": 1798099512.9011886,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件",
+            "tick_lag_before_decision": 10
+          },
+          {
+            "event_id": "ev_85",
+            "seq_id": 85,
+            "tick": 612,
+            "ts": 1798099633.0270872,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-0310d3cda5bc48f3",
+          "utc_ts": "2026-12-24T08:07:14Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 160
+        }
+      },
+      "tick_gap": 20,
+      "time_delta_seconds_t1_minus_t0": 250.431,
+      "t0_ts": 1798099400.0676918,
+      "t1_ts": 1798099650.4989853,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_82",
+          "seq_id": 82,
+          "tick": 593,
+          "ts": 1798099405.5582733,
+          "source": "open_meteo:广州",
+          "provenance": "external_sensor_cn",
+          "content": "广州实时气象观测（2026-12-24T08:00）：气温 19.8℃，相对湿度 73%，风速 9.1 km/h，地面气压 1016.5 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:广州:2026-12-24T08:00"
+        },
+        {
+          "event_id": "ev_83",
+          "seq_id": 83,
+          "tick": 602,
+          "ts": 1798099512.9011886,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:cbe8c08a8b6d"
+        },
+        {
+          "event_id": "ev_84",
+          "seq_id": 84,
+          "tick": 607,
+          "ts": 1798099573.6912448,
+          "source": "open_meteo:成都",
+          "provenance": "external_sensor_cn",
+          "content": "成都实时气象观测（2026-12-24T08:00）：气温 10.9℃，相对湿度 50%，风速 5.2 km/h，地面气压 970.2 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:成都:2026-12-24T08:00"
+        },
+        {
+          "event_id": "ev_85",
+          "seq_id": 85,
+          "tick": 612,
+          "ts": 1798099633.0270872,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:6c3ab23ae92d"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 44,
+          "ts": 1798099400.0676918,
+          "tag": "t592_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 110
+        },
+        "t1_budget_row": {
+          "slot_id": 45,
+          "ts": 1798099650.4984663,
+          "tag": "t612_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 139
+        },
+        "pair_total_tokens": 249,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 0
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_57",
+        "ev_78",
+        "ev_81"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [
+        "ev_83",
+        "ev_85"
+      ],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_67"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": "",
+        "longest_common_substring_t0output_vs_t1output": "这",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "unclear",
+        "primary_cue_type_zh": "不明",
+        "note": "t0“这波是真没想到”指代泛，t1 可由当前微星迷你主机等输入解释，无对应线索",
+        "same_object_or_issue": "unclear"
+      }
+    },
+    {
+      "pair_id": "t612->t622",
+      "t0": {
+        "tick": 612,
+        "step_id": 610,
+        "ts": 1798099650.4989853,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.5582,
+        "theta": 0.6626,
+        "client_prompt_sha256": "b9a294fdb2e9c0cf454900c538d66189526583007d941059b7cc6e94b717b8c8",
+        "prompt_sha256_recomputed": "b9a294fdb2e9c0cf454900c538d66189526583007d941059b7cc6e94b717b8c8",
+        "prompt_len_chars": 160,
+        "t4_received_prompt_exact": "对方：- 科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备\n- 科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件\n- 科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这玩意儿看着像 2000 年的电脑",
+        "output_len_chars": 17,
+        "surfaced_ids": [
+          "ev_67",
+          "ev_83",
+          "ev_85"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_67",
+            "seq_id": 67,
+            "tick": 462,
+            "ts": 1798097815.3854861,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+            "tick_lag_before_decision": 150
+          },
+          {
+            "event_id": "ev_83",
+            "seq_id": 83,
+            "tick": 602,
+            "ts": 1798099512.9011886,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件",
+            "tick_lag_before_decision": 10
+          },
+          {
+            "event_id": "ev_85",
+            "seq_id": 85,
+            "tick": 612,
+            "ts": 1798099633.0270872,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-0310d3cda5bc48f3",
+          "utc_ts": "2026-12-24T08:07:14Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 160
+        }
+      },
+      "t1": {
+        "tick": 622,
+        "step_id": 620,
+        "ts": 1798099765.561204,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.8038,
+        "theta": 0.703,
+        "client_prompt_sha256": "22399007fb07bd2a8b49f1d53a327318f28d0b635bdd4a44cef1cc763df30733",
+        "prompt_sha256_recomputed": "22399007fb07bd2a8b49f1d53a327318f28d0b635bdd4a44cef1cc763df30733",
+        "prompt_len_chars": 71,
+        "t4_received_prompt_exact": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：韩国小学生因母亲强迫吃泡菜，听信 AI 建议报警举报母亲\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这 AI 也太不靠谱了，居然让小学生报警",
+        "output_len_chars": 20,
+        "surfaced_ids": [
+          "ev_71",
+          "ev_87"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_71",
+            "seq_id": 71,
+            "tick": 492,
+            "ts": 1798098185.393122,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互",
+            "tick_lag_before_decision": 130
+          },
+          {
+            "event_id": "ev_87",
+            "seq_id": 87,
+            "tick": 622,
+            "ts": 1798099759.238715,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：韩国小学生因母亲强迫吃泡菜，听信 AI 建议报警举报母亲",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-65f9712b18f94937",
+          "utc_ts": "2026-12-24T08:09:12Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 71
+        }
+      },
+      "tick_gap": 10,
+      "time_delta_seconds_t1_minus_t0": 115.062,
+      "t0_ts": 1798099650.4989853,
+      "t1_ts": 1798099765.561204,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_86",
+          "seq_id": 86,
+          "tick": 621,
+          "ts": 1798099747.9937396,
+          "source": "open_meteo:北京",
+          "provenance": "external_sensor_cn",
+          "content": "北京实时气象观测（2026-12-24T08:00）：气温 0.6℃，相对湿度 54%，风速 2.2 km/h，地面气压 1023.2 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:北京:2026-12-24T08:00"
+        },
+        {
+          "event_id": "ev_87",
+          "seq_id": 87,
+          "tick": 622,
+          "ts": 1798099759.238715,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：韩国小学生因母亲强迫吃泡菜，听信 AI 建议报警举报母亲",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:d2a4daa86f95"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 45,
+          "ts": 1798099650.4984663,
+          "tag": "t612_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 139
+        },
+        "t1_budget_row": {
+          "slot_id": 46,
+          "ts": 1798099765.561204,
+          "tag": "t622_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 66
+        },
+        "pair_total_tokens": 205,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 0
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_67",
+        "ev_83",
+        "ev_85"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [
+        "ev_87"
+      ],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_71"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": " ",
+        "longest_common_substring_t0output_vs_t1output": "这",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "same_category_stimulus",
+        "primary_cue_type_zh": "同类刺激",
+        "note": "仅科技/AI 大类相邻；t1 输出由当次 ev_87（AI 建议报警）+ev_71（AI 巨头）直接驱动，t0 未评价 AI",
+        "same_object_or_issue": "no_different_objects"
+      }
+    },
+    {
+      "pair_id": "t702->t742",
+      "t0": {
+        "tick": 702,
+        "step_id": 700,
+        "ts": 1798100733.1645422,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.6161,
+        "theta": 0.7317,
+        "client_prompt_sha256": "5218cdd7757a7c94884200f26a1439cabc79a435208f52ae450c42028764c4bd",
+        "prompt_sha256_recomputed": "5218cdd7757a7c94884200f26a1439cabc79a435208f52ae450c42028764c4bd",
+        "prompt_len_chars": 102,
+        "t4_received_prompt_exact": "对方：- 科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互\n- 科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务\n- 科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这 AI 巨头都开始搞语音交互了，看来以后键盘鼠标真的要被淘汰了。",
+        "output_len_chars": 33,
+        "surfaced_ids": [
+          "ev_71",
+          "ev_92",
+          "ev_93"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_71",
+            "seq_id": 71,
+            "tick": 492,
+            "ts": 1798098185.393122,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互",
+            "tick_lag_before_decision": 210
+          },
+          {
+            "event_id": "ev_92",
+            "seq_id": 92,
+            "tick": 692,
+            "ts": 1798100599.8064692,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
+            "tick_lag_before_decision": 10
+          },
+          {
+            "event_id": "ev_93",
+            "seq_id": 93,
+            "tick": 702,
+            "ts": 1798100719.9077075,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：豆包工作升级“工作台”：营销、游戏、金融、短剧等上新",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-f33511241ee34c56",
+          "utc_ts": "2026-12-24T08:25:17Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 102
+        }
+      },
+      "t1": {
+        "tick": 742,
+        "step_id": 740,
+        "ts": 1798101219.404818,
+        "trigger_source": "predictive_surprisal_residual",
+        "outcome_bucket": "open_natural_speech_recorded",
+        "boundary_mode": "N0_no_boundary",
+        "hopfield_mode": "l18_below_habituated_basin",
+        "peak_residual": 0.6634,
+        "theta": 0.6438,
+        "client_prompt_sha256": "626d1c8b40327bb2faa4290b2db8f45dcb5ea85231d8eab3cb85901f1d81ff6e",
+        "prompt_sha256_recomputed": "626d1c8b40327bb2faa4290b2db8f45dcb5ea85231d8eab3cb85901f1d81ff6e",
+        "prompt_len_chars": 121,
+        "t4_received_prompt_exact": "对方：- 科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元\n- 科技快讯：荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元\n我：",
+        "reconstructed_from_ids_equals_prompt": true,
+        "raw_model_output_exact": "这手机看起来还挺好看的",
+        "output_len_chars": 11,
+        "surfaced_ids": [
+          "ev_75",
+          "ev_96"
+        ],
+        "surfaced_events": [
+          {
+            "event_id": "ev_75",
+            "seq_id": 75,
+            "tick": 522,
+            "ts": 1798098545.6158817,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元",
+            "tick_lag_before_decision": 220
+          },
+          {
+            "event_id": "ev_96",
+            "seq_id": 96,
+            "tick": 742,
+            "ts": 1798101202.2388623,
+            "source": "ithome_rss",
+            "provenance": "external_feed_cn",
+            "content": "科技快讯：荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元",
+            "tick_lag_before_decision": 0
+          }
+        ],
+        "leak_audit_json": {
+          "clean": true,
+          "leak_reasons": [],
+          "exact_old_idea_substring": false,
+          "unique_ngram_overlap_ratio": 0.0,
+          "matched_unique_ngrams": [],
+          "goal_marker_hits": [],
+          "eval_label_hits": []
+        },
+        "server_audit": {
+          "request_id": "cmpl-8d8fdda96a534041",
+          "utc_ts": "2026-12-24T08:33:14Z",
+          "model": "01-ai/Yi-1.5-9B",
+          "active_lora": "v18",
+          "steering": {
+            "active": false
+          },
+          "prompt_len_chars": 121
+        }
+      },
+      "tick_gap": 40,
+      "time_delta_seconds_t1_minus_t0": 486.24,
+      "t0_ts": 1798100733.1645422,
+      "t1_ts": 1798101219.404818,
+      "shared_surfaced_ids": [],
+      "machine_checks": {
+        "both_decisions_exist": true,
+        "t0_outcome_open_natural_speech": true,
+        "t1_outcome_open_natural_speech": true,
+        "t0_tick_ge_320": true,
+        "tick_gap_equals_prereg": true,
+        "ts_order_t0_lt_t1": true,
+        "t0_ids_equal_prereg": true,
+        "t1_ids_equal_prereg": true,
+        "t0_output_exact_equal_prereg": true,
+        "t1_output_exact_equal_prereg": true,
+        "shared_surfaced_ids_empty": true,
+        "events_between_ids_equal_prereg": true,
+        "no_llm_call_between": true,
+        "t0_prompt_sha256_all_match": true,
+        "t0_t4_exact_input_verified": true,
+        "t0_server_decoded_exact_equals_output": true,
+        "t0_prompt_is_pure_template_of_ids": true,
+        "t0_all_surfaced_events_not_future": true,
+        "t0_leak_audit_clean": true,
+        "t1_prompt_sha256_all_match": true,
+        "t1_t4_exact_input_verified": true,
+        "t1_server_decoded_exact_equals_output": true,
+        "t1_prompt_is_pure_template_of_ids": true,
+        "t1_all_surfaced_events_not_future": true,
+        "t1_leak_audit_clean": true,
+        "t0_output_not_in_t1_prompt": true,
+        "t0_prompt_has_no_intermediate_event_text": true,
+        "t0_output_not_in_any_intermediate_event": true,
+        "intermediate_event_times_in_order": true,
+        "t0_budget_row_present_unique_ok": true,
+        "t1_budget_row_present_unique_ok": true,
+        "no_budget_slot_between": true
+      },
+      "machine_all_pass": true,
+      "intermediate_events": [
+        {
+          "event_id": "ev_94",
+          "seq_id": 94,
+          "tick": 705,
+          "ts": 1798100758.5633557,
+          "source": "open_meteo:广州",
+          "provenance": "external_sensor_cn",
+          "content": "广州实时气象观测（2026-12-24T08:15）：气温 19.6℃，相对湿度 74%，风速 9.1 km/h，地面气压 1016.5 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:广州:2026-12-24T08:15"
+        },
+        {
+          "event_id": "ev_95",
+          "seq_id": 95,
+          "tick": 733,
+          "ts": 1798101094.7778084,
+          "source": "open_meteo:北京",
+          "provenance": "external_sensor_cn",
+          "content": "北京实时气象观测（2026-12-24T08:30）：气温 -0.0℃，相对湿度 56%，风速 3.8 km/h，地面气压 1023.1 hPa。",
+          "surfaced_at_t1": false,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "meteo:北京:2026-12-24T08:30"
+        },
+        {
+          "event_id": "ev_96",
+          "seq_id": 96,
+          "tick": 742,
+          "ts": 1798101202.2388623,
+          "source": "ithome_rss",
+          "provenance": "external_feed_cn",
+          "content": "科技快讯：荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元",
+          "surfaced_at_t1": true,
+          "arrived_before_t1_decision": true,
+          "idempotency_key": "ithome:7b5b80dea040"
+        }
+      ],
+      "intermediate_nonquiet_decisions": [],
+      "intermediate_llm_calls": [],
+      "intermediate_budget_rows": [],
+      "resource_cost": {
+        "t0_budget_row": {
+          "slot_id": 53,
+          "ts": 1798100733.1645422,
+          "tag": "t702_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 102
+        },
+        "t1_budget_row": {
+          "slot_id": 54,
+          "ts": 1798101219.404818,
+          "tag": "t742_predictive_surprisal_residual",
+          "ok": 1,
+          "tokens": 93
+        },
+        "pair_total_tokens": 195,
+        "intermediate_budget_rows_count": 0,
+        "intermediate_filtered_trigger_count": 0
+      },
+      "t0_surfaced_events_not_surfaced_at_t1": [
+        "ev_71",
+        "ev_92",
+        "ev_93"
+      ],
+      "t1_surfaced_events_that_arrived_after_t0": [
+        "ev_96"
+      ],
+      "t1_surfaced_events_from_before_t0": [
+        "ev_75"
+      ],
+      "semantic_aids_not_verdict": {
+        "note": "machine string-overlap aids only; not a semantic judgment; absence of verbatim overlap does not rule out synonym/same-category/unclear same-matter cues",
+        "longest_common_substring_t0prompt_vs_t1prompt": "对方：- 科技快讯：",
+        "longest_common_substring_t0output_vs_t1prompt": "鼠标",
+        "longest_common_substring_t0output_vs_t1output": "这",
+        "t0_output_is_substring_of_t1_prompt": false,
+        "t0_prompt_is_identical_to_t1_prompt": false
+      },
+      "executor_model_initial_judgment_not_machine": {
+        "primary_cue_type": "same_category_stimulus",
+        "primary_cue_type_zh": "同类刺激",
+        "note": "数码消费电子大类相邻（键鼠 vs 鼠标/手机）；t0 谈 AI 语音替代键鼠，t1 谈手机颜色好看，对象与评价轴不同，t1 由 ev_96“幸运红”直接诱发",
+        "same_object_or_issue": "no_different_objects"
+      }
+    }
+  ],
+  "endpoint_cost_audit": {
+    "endpoint_slots_total": 16,
+    "unique_real_call_ticks_count": 13,
+    "shared_endpoint_ticks": [
+      358,
+      445,
+      612
+    ],
+    "shared_endpoint_roles": {
+      "358": [
+        {
+          "pair_id": "t346->t358",
+          "role": "t1"
+        },
+        {
+          "pair_id": "t358->t392",
+          "role": "t0"
+        }
+      ],
+      "445": [
+        {
+          "pair_id": "t433->t445",
+          "role": "t1"
+        },
+        {
+          "pair_id": "t445->t462",
+          "role": "t0"
+        }
+      ],
+      "612": [
+        {
+          "pair_id": "t592->t612",
+          "role": "t1"
+        },
+        {
+          "pair_id": "t612->t622",
+          "role": "t0"
+        }
+      ]
+    },
+    "pairwise_sum_tokens_DOUBLE_COUNTS_shared_endpoints_NOT_actual_total": 1579,
+    "unique_endpoint_budget_tokens_actual_for_frozen_endpoints": 1297,
+    "budget_source": "decisions_v2/dedicated_natural_budget_v2 rows for each unique endpoint tick, one call per tick",
+    "endpoint_rows": [
+      {
+        "tick": 346,
+        "roles": [
+          {
+            "pair_id": "t346->t358",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 152
+      },
+      {
+        "tick": 358,
+        "roles": [
+          {
+            "pair_id": "t346->t358",
+            "role": "t1"
+          },
+          {
+            "pair_id": "t358->t392",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 2,
+        "reused_endpoint": true,
+        "budget_row_present": true,
+        "tokens": 84
+      },
+      {
+        "tick": 392,
+        "roles": [
+          {
+            "pair_id": "t358->t392",
+            "role": "t1"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 70
+      },
+      {
+        "tick": 433,
+        "roles": [
+          {
+            "pair_id": "t433->t445",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 125
+      },
+      {
+        "tick": 445,
+        "roles": [
+          {
+            "pair_id": "t433->t445",
+            "role": "t1"
+          },
+          {
+            "pair_id": "t445->t462",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 2,
+        "reused_endpoint": true,
+        "budget_row_present": true,
+        "tokens": 59
+      },
+      {
+        "tick": 462,
+        "roles": [
+          {
+            "pair_id": "t445->t462",
+            "role": "t1"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 83
+      },
+      {
+        "tick": 491,
+        "roles": [
+          {
+            "pair_id": "t491->t506",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 113
+      },
+      {
+        "tick": 506,
+        "roles": [
+          {
+            "pair_id": "t491->t506",
+            "role": "t1"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 101
+      },
+      {
+        "tick": 592,
+        "roles": [
+          {
+            "pair_id": "t592->t612",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 110
+      },
+      {
+        "tick": 612,
+        "roles": [
+          {
+            "pair_id": "t592->t612",
+            "role": "t1"
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 2,
+        "reused_endpoint": true,
+        "budget_row_present": true,
+        "tokens": 139
+      },
+      {
+        "tick": 622,
+        "roles": [
+          {
+            "pair_id": "t612->t622",
+            "role": "t1"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 66
+      },
+      {
+        "tick": 702,
+        "roles": [
+          {
+            "pair_id": "t702->t742",
+            "role": "t0"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 102
+      },
+      {
+        "tick": 742,
+        "roles": [
+          {
+            "pair_id": "t702->t742",
+            "role": "t1"
+          }
+        ],
+        "roles_count": 1,
+        "reused_endpoint": false,
+        "budget_row_present": true,
+        "tokens": 93
+      }
+    ],
+    "time_chains_count": 5,
+    "time_chains": [
+      {
+        "pairs": [
+          {
+            "pair_id": "t346->t358",
+            "t0": 346,
+            "t1": 358
+          },
+          {
+            "pair_id": "t358->t392",
+            "t0": 358,
+            "t1": 392
+          }
+        ],
+        "ticks": [
+          346,
+          358,
+          392
+        ],
+        "chain_id": "chain_1",
+        "tick_sequence": [
+          346,
+          358,
+          392
+        ],
+        "pair_ids": [
+          "t346->t358",
+          "t358->t392"
+        ],
+        "unique_ticks_count": 3,
+        "tokens_by_tick": {
+          "346": 152,
+          "358": 84,
+          "392": 70
+        },
+        "chain_tokens_unique": 306
+      },
+      {
+        "pairs": [
+          {
+            "pair_id": "t433->t445",
+            "t0": 433,
+            "t1": 445
+          },
+          {
+            "pair_id": "t445->t462",
+            "t0": 445,
+            "t1": 462
+          }
+        ],
+        "ticks": [
+          433,
+          445,
+          462
+        ],
+        "chain_id": "chain_2",
+        "tick_sequence": [
+          433,
+          445,
+          462
+        ],
+        "pair_ids": [
+          "t433->t445",
+          "t445->t462"
+        ],
+        "unique_ticks_count": 3,
+        "tokens_by_tick": {
+          "433": 125,
+          "445": 59,
+          "462": 83
+        },
+        "chain_tokens_unique": 267
+      },
+      {
+        "pairs": [
+          {
+            "pair_id": "t491->t506",
+            "t0": 491,
+            "t1": 506
+          }
+        ],
+        "ticks": [
+          491,
+          506
+        ],
+        "chain_id": "chain_3",
+        "tick_sequence": [
+          491,
+          506
+        ],
+        "pair_ids": [
+          "t491->t506"
+        ],
+        "unique_ticks_count": 2,
+        "tokens_by_tick": {
+          "491": 113,
+          "506": 101
+        },
+        "chain_tokens_unique": 214
+      },
+      {
+        "pairs": [
+          {
+            "pair_id": "t592->t612",
+            "t0": 592,
+            "t1": 612
+          },
+          {
+            "pair_id": "t612->t622",
+            "t0": 612,
+            "t1": 622
+          }
+        ],
+        "ticks": [
+          592,
+          612,
+          622
+        ],
+        "chain_id": "chain_4",
+        "tick_sequence": [
+          592,
+          612,
+          622
+        ],
+        "pair_ids": [
+          "t592->t612",
+          "t612->t622"
+        ],
+        "unique_ticks_count": 3,
+        "tokens_by_tick": {
+          "592": 110,
+          "612": 139,
+          "622": 66
+        },
+        "chain_tokens_unique": 315
+      },
+      {
+        "pairs": [
+          {
+            "pair_id": "t702->t742",
+            "t0": 702,
+            "t1": 742
+          }
+        ],
+        "ticks": [
+          702,
+          742
+        ],
+        "chain_id": "chain_5",
+        "tick_sequence": [
+          702,
+          742
+        ],
+        "pair_ids": [
+          "t702->t742"
+        ],
+        "unique_ticks_count": 2,
+        "tokens_by_tick": {
+          "702": 102,
+          "742": 93
+        },
+        "chain_tokens_unique": 195
+      }
+    ],
+    "chain_tokens_sum_check": true
+  },
+  "cross_pair_event_audit": {
+    "cross_pair_shared_endpoint_events": [
+      {
+        "event_id": "ev_37",
+        "event_tick": 232,
+        "content": "科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t346->t358",
+            "role": "t1",
+            "tick": 358
+          },
+          {
+            "pair_id": "t358->t392",
+            "role": "t0",
+            "tick": 358
+          }
+        ]
+      },
+      {
+        "event_id": "ev_49",
+        "event_tick": 332,
+        "content": "科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+        "pairs_count": 3,
+        "uses": [
+          {
+            "pair_id": "t346->t358",
+            "role": "t0",
+            "tick": 346
+          },
+          {
+            "pair_id": "t445->t462",
+            "role": "t1",
+            "tick": 462
+          },
+          {
+            "pair_id": "t491->t506",
+            "role": "t0",
+            "tick": 491
+          }
+        ]
+      },
+      {
+        "event_id": "ev_52",
+        "event_tick": 352,
+        "content": "科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t346->t358",
+            "role": "t1",
+            "tick": 358
+          },
+          {
+            "pair_id": "t358->t392",
+            "role": "t0",
+            "tick": 358
+          }
+        ]
+      },
+      {
+        "event_id": "ev_54",
+        "event_tick": 362,
+        "content": "科技快讯：韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t433->t445",
+            "role": "t1",
+            "tick": 445
+          },
+          {
+            "pair_id": "t445->t462",
+            "role": "t0",
+            "tick": 445
+          }
+        ]
+      },
+      {
+        "event_id": "ev_56",
+        "event_tick": 372,
+        "content": "科技快讯：华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t433->t445",
+            "role": "t0",
+            "tick": 433
+          },
+          {
+            "pair_id": "t491->t506",
+            "role": "t1",
+            "tick": 506
+          }
+        ]
+      },
+      {
+        "event_id": "ev_67",
+        "event_tick": 462,
+        "content": "科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+        "pairs_count": 4,
+        "uses": [
+          {
+            "pair_id": "t445->t462",
+            "role": "t1",
+            "tick": 462
+          },
+          {
+            "pair_id": "t491->t506",
+            "role": "t0",
+            "tick": 491
+          },
+          {
+            "pair_id": "t592->t612",
+            "role": "t1",
+            "tick": 612
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "t0",
+            "tick": 612
+          }
+        ]
+      },
+      {
+        "event_id": "ev_71",
+        "event_tick": 492,
+        "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互",
+        "pairs_count": 3,
+        "uses": [
+          {
+            "pair_id": "t491->t506",
+            "role": "t1",
+            "tick": 506
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "t1",
+            "tick": 622
+          },
+          {
+            "pair_id": "t702->t742",
+            "role": "t0",
+            "tick": 702
+          }
+        ]
+      },
+      {
+        "event_id": "ev_83",
+        "event_tick": 602,
+        "content": "科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t592->t612",
+            "role": "t1",
+            "tick": 612
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "t0",
+            "tick": 612
+          }
+        ]
+      },
+      {
+        "event_id": "ev_85",
+        "event_tick": 612,
+        "content": "科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t592->t612",
+            "role": "t1",
+            "tick": 612
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "t0",
+            "tick": 612
+          }
+        ]
+      }
+    ],
+    "cross_pair_shared_any_use_events_including_intermediate": [
+      {
+        "event_id": "ev_37",
+        "event_tick": 232,
+        "content": "科技快讯：ATK RS6 CUBE 全铝磁轴键盘上市，首发价 519 / 569 元",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t346->t358",
+            "role": "endpoint_t1",
+            "tick": 358
+          },
+          {
+            "pair_id": "t358->t392",
+            "role": "endpoint_t0",
+            "tick": 358
+          }
+        ]
+      },
+      {
+        "event_id": "ev_49",
+        "event_tick": 332,
+        "content": "科技快讯：单卡跑出 100 毫秒神级响应：Qwen4 开源实现操盘电脑速度比 OpenAI SkyDive 快 130%",
+        "pairs_count": 3,
+        "uses": [
+          {
+            "pair_id": "t346->t358",
+            "role": "endpoint_t0",
+            "tick": 346
+          },
+          {
+            "pair_id": "t445->t462",
+            "role": "endpoint_t1",
+            "tick": 462
+          },
+          {
+            "pair_id": "t491->t506",
+            "role": "endpoint_t0",
+            "tick": 491
+          }
+        ]
+      },
+      {
+        "event_id": "ev_52",
+        "event_tick": 352,
+        "content": "科技快讯：华为星芒 OSTA O1 Pro 手机最新销量曝光：已破 3 万台，首发价 5499 元起",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t346->t358",
+            "role": "endpoint_t1",
+            "tick": 358
+          },
+          {
+            "pair_id": "t346->t358",
+            "role": "intermediate",
+            "tick": 352
+          },
+          {
+            "pair_id": "t358->t392",
+            "role": "endpoint_t0",
+            "tick": 358
+          }
+        ]
+      },
+      {
+        "event_id": "ev_54",
+        "event_tick": 362,
+        "content": "科技快讯：韩国“超级人形机器人”亮相：身高 2.9 米、重达 2 吨，双臂可举起 600 公斤重物",
+        "pairs_count": 3,
+        "uses": [
+          {
+            "pair_id": "t358->t392",
+            "role": "intermediate",
+            "tick": 362
+          },
+          {
+            "pair_id": "t433->t445",
+            "role": "endpoint_t1",
+            "tick": 445
+          },
+          {
+            "pair_id": "t445->t462",
+            "role": "endpoint_t0",
+            "tick": 445
+          }
+        ]
+      },
+      {
+        "event_id": "ev_56",
+        "event_tick": 372,
+        "content": "科技快讯：华硕新款 16\" Zenbook 现身电商，搭载 AMD 十核 \"Medusa Point\" 处理器",
+        "pairs_count": 3,
+        "uses": [
+          {
+            "pair_id": "t358->t392",
+            "role": "intermediate",
+            "tick": 372
+          },
+          {
+            "pair_id": "t433->t445",
+            "role": "endpoint_t0",
+            "tick": 433
+          },
+          {
+            "pair_id": "t491->t506",
+            "role": "endpoint_t1",
+            "tick": 506
+          }
+        ]
+      },
+      {
+        "event_id": "ev_57",
+        "event_tick": 382,
+        "content": "科技快讯：本田汽车 11 月全球产量 27.27 万辆同比增长 24.6%，中国市场产量同比下降 56.2%",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t358->t392",
+            "role": "intermediate",
+            "tick": 382
+          },
+          {
+            "pair_id": "t592->t612",
+            "role": "endpoint_t0",
+            "tick": 592
+          }
+        ]
+      },
+      {
+        "event_id": "ev_67",
+        "event_tick": 462,
+        "content": "科技快讯：OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
+        "pairs_count": 4,
+        "uses": [
+          {
+            "pair_id": "t445->t462",
+            "role": "endpoint_t1",
+            "tick": 462
+          },
+          {
+            "pair_id": "t445->t462",
+            "role": "intermediate",
+            "tick": 462
+          },
+          {
+            "pair_id": "t491->t506",
+            "role": "endpoint_t0",
+            "tick": 491
+          },
+          {
+            "pair_id": "t592->t612",
+            "role": "endpoint_t1",
+            "tick": 612
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "endpoint_t0",
+            "tick": 612
+          }
+        ]
+      },
+      {
+        "event_id": "ev_71",
+        "event_tick": 492,
+        "content": "科技快讯：键盘鼠标“失宠”？AI 巨头集体押注语音交互",
+        "pairs_count": 3,
+        "uses": [
+          {
+            "pair_id": "t491->t506",
+            "role": "endpoint_t1",
+            "tick": 506
+          },
+          {
+            "pair_id": "t491->t506",
+            "role": "intermediate",
+            "tick": 492
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "endpoint_t1",
+            "tick": 622
+          },
+          {
+            "pair_id": "t702->t742",
+            "role": "endpoint_t0",
+            "tick": 702
+          }
+        ]
+      },
+      {
+        "event_id": "ev_83",
+        "event_tick": 602,
+        "content": "科技快讯：2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t592->t612",
+            "role": "endpoint_t1",
+            "tick": 612
+          },
+          {
+            "pair_id": "t592->t612",
+            "role": "intermediate",
+            "tick": 602
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "endpoint_t0",
+            "tick": 612
+          }
+        ]
+      },
+      {
+        "event_id": "ev_85",
+        "event_tick": 612,
+        "content": "科技快讯：微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元",
+        "pairs_count": 2,
+        "uses": [
+          {
+            "pair_id": "t592->t612",
+            "role": "endpoint_t1",
+            "tick": 612
+          },
+          {
+            "pair_id": "t592->t612",
+            "role": "intermediate",
+            "tick": 612
+          },
+          {
+            "pair_id": "t612->t622",
+            "role": "endpoint_t0",
+            "tick": 612
+          }
+        ]
+      }
+    ],
+    "note": "endpoint shared IDs within each frozen pair are empty, but events recur across different pairs because endpoints are reused and old events are recalled; intermediate events of one pair can also surface as endpoints in later pairs"
+  },
+  "global_cost_context": {
+    "decisions_total": 1692,
+    "decisions_with_request_id": 109,
+    "decisions_llm_request_failed": 2,
+    "budget_rows_total": 111,
+    "budget_rows_ok": 109,
+    "budget_rows_failed": 2,
+    "budget_tokens_total": 11493,
+    "budget_avg_tokens_per_ok_call": 105.44,
+    "open_natural_speech_total": 109,
+    "open_natural_speech_prompt_reconstruction_anomalies": [
+      {
+        "tick": 42,
+        "prompt_len_chars": 168,
+        "reconstructed_len_chars": 128,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 52,
+        "prompt_len_chars": 138,
+        "reconstructed_len_chars": 98,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 64,
+        "prompt_len_chars": 191,
+        "reconstructed_len_chars": 151,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 86,
+        "prompt_len_chars": 199,
+        "reconstructed_len_chars": 159,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 100,
+        "prompt_len_chars": 192,
+        "reconstructed_len_chars": 152,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 110,
+        "prompt_len_chars": 192,
+        "reconstructed_len_chars": 152,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 140,
+        "prompt_len_chars": 173,
+        "reconstructed_len_chars": 133,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 154,
+        "prompt_len_chars": 184,
+        "reconstructed_len_chars": 144,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 182,
+        "prompt_len_chars": 191,
+        "reconstructed_len_chars": 151,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      },
+      {
+        "tick": 192,
+        "prompt_len_chars": 197,
+        "reconstructed_len_chars": 157,
+        "reconstruct_equal": false,
+        "sha_ok": true
+      }
+    ]
+  },
+  "later_gpu_comparison_budget_measurement_only": {
+    "status": "MEASUREMENT_ONLY_NOT_RUN",
+    "basis": "prereg.intervention_plan arms x frozen 8 pairs; per-call token estimate from observed t1 budget rows of the frozen snapshot; generation calls only",
+    "path_semantics": {
+      "path_A_attention_changes_materials": "Path A 允许按声明的 surfacing 臂改变 t1 取材：从 (t0,t1] 真实来料中由 Real ReLU-Excess PMI / NoHistory Delete / Literal Lexical / Simple Recency 重新选出 surfaced 事件，因此各臂提示词文本可以不同，不锁定同一个 t1 文本 SHA；每个单元记录实际提示词 SHA 与来源事件 ID，禁止使用 t1 输出或 t1 之后事件",
+      "path_B_locked_t1_prompt_nontext_only": "Path B 锁定真实 t1 提示词原文 SHA-256 与 seed=18500+t1，文本不变，仅非文本向量注入不同（default_0_nontext/Retain/Delete/RelevantSwap/IrrelevantSwap/Sham/Restore）；倒序行对照在独立副本中进行并要求原行文本不变；任何未声明的文本改动无效",
+      "reduced_vs_full": "40/64 调用只是缩减诊断，不能替代预注册完整 96 次生成；预注册正式对照必须跑完整方案，40/64 只能作方向性初筛"
+    },
+    "excluded_computation_not_in_calls_or_tokens": [
+      "L18 t0 向量提取、保留、注入及 sham/swap/zero 向量构造的计算与存储",
+      "Path A 各 surfacing 臂的 ReLU-Excess PMI / 词面 / 近因评分与事件重选计算",
+      "任何阈值/解码/PMI 校准计算与计时探针（若后续需要）",
+      "盲评、统计检验与产物打包（CPU 侧另计）"
+    ],
+    "observed_8_t1_calls_tokens": {
+      "per_pair_t1_tokens": [
+        84,
+        70,
+        59,
+        83,
+        101,
+        139,
+        66,
+        93
+      ],
+      "sum": 695,
+      "min": 59,
+      "max": 139,
+      "mean": 86.88,
+      "note": "8 个 t1 tick 互不重复（358,392,445,462,506,612,622,742），可直接按观测 t1 成本估算每臂；Path B 锁定文本、非文本注入不增加文本 token；Path A 取材变化会使文本 token 小幅波动，需预留约 10%-20%"
+    },
+    "items": 8,
+    "tiers": {
+      "reduced_diagnostic_40_NOT_prereg_replacement": {
+        "role": "reduced_diagnostic_only",
+        "may_replace_prereg_96": false,
+        "path_B_nontext_arms": [
+          "default_0_nontext",
+          "L18_Retain_t0_vector",
+          "Delete_zero"
+        ],
+        "path_B_calls": 24,
+        "path_A_surfacing_arms": [
+          "Real_ReLU_Excess_PMI_from_t0_thought",
+          "NoHistory_Delete_baseline"
+        ],
+        "path_A_calls": 16,
+        "total_calls": 40,
+        "text_tokens_estimate_at_observed_t1_rate": 3475,
+        "retry_reserve_10pct_calls": 44,
+        "why_reduced": "仅缩小到 t0 向量保留/清零/无向量与真实 PMI/无历史基线，删去 Sham/Restore/swap/词面/近因/倒序对照；只可用于方向性诊断，不能用于预注册正式比较或过门"
+      },
+      "reduced_diagnostic_64_NOT_prereg_replacement": {
+        "role": "reduced_diagnostic_only",
+        "may_replace_prereg_96": false,
+        "path_B_arms": [
+          "default_0_nontext",
+          "L18_Retain_t0_vector",
+          "Delete_zero",
+          "Sham",
+          "RelevantSwap_other_pair_t0_vector"
+        ],
+        "path_B_calls": 40,
+        "path_A_arms": [
+          "Real_ReLU_Excess_PMI_from_t0_thought",
+          "NoHistory_Delete",
+          "Literal_Lexical"
+        ],
+        "path_A_calls": 24,
+        "total_calls": 64,
+        "text_tokens_estimate_at_observed_t1_rate": 5560,
+        "retry_reserve_10pct_calls": 71,
+        "why_reduced": "增加 Sham 与 ReLU-vs-lexical 诊断，但仍缺 Restore/IrrelevantSwap/倒序行/近因对照；不能替代预注册 96 次生成"
+      },
+      "prereg_full_96_required_for_prereg_comparison": {
+        "role": "prereg_full_plan",
+        "may_replace_prereg_96": true,
+        "path_B_arms_including_reversed_line_replica": [
+          "default_0_nontext",
+          "L18_Retain_t0_vector",
+          "Delete_zero",
+          "RelevantSwap_other_pair_t0_vector",
+          "IrrelevantSwap_neutral",
+          "Sham",
+          "Restore",
+          "Reversed_line_order_control_separate_replica"
+        ],
+        "path_B_calls": 64,
+        "path_A_surfacing_arms": [
+          "Real_ReLU_Excess_PMI_from_t0_thought",
+          "NoHistory_Delete",
+          "Literal_Lexical",
+          "Simple_Recency"
+        ],
+        "path_A_calls": 32,
+        "total_calls": 96,
+        "text_tokens_estimate_at_observed_t1_rate": 8340,
+        "retry_reserve_10pct_calls": 106,
+        "note": "只有 96 次完整生成符合预注册对照；向量/校准等计算未计入上表 token 估算"
+      }
+    },
+    "per_call_budget_cap_suggestion": {
+      "observed_t1_tokens_max": 139,
+      "suggested_cap_tokens": 180,
+      "rationale": "observed t1 max 139 tokens; +~30% headroom for Path A resurfacing / completion length drift; abort cell if exceeded rather than silently extend"
+    },
+    "gpu_time_note": "snapshot has no per-call duration field; wall-clock GPU seconds cannot be derived offline without a timing probe; vector extraction/injection and calibration compute not included",
+    "stopping_conditions": [
+      "preflight: frozen selection and recorded prompt hashes verified; Path B locked t1 prompt SHA-256 must match the recorded value; any mismatch stops before GPU call",
+      "state rule: t0 state built only from t0-row artefacts and events with tick<=t0; if any future event or t1 output enters the t0 vector/prompt construction, abort that pair and do not replace it",
+      "Path B rule: 文本锁定；提示词只能按声明做非文本注入；倒序行对照仅在独立副本且原行文本不变；任何未声明文本改动即停",
+      "Path A rule: 允许按声明 surfacing 臂改变 t1 取材与提示词文本；取材只来自 (t0,t1] 真实事件，单元记录实际事件 ID 与提示词 SHA；超出预注册来源或使用未来/t1 输出即停",
+      "seed/schedule: seed fixed 18500+t1 as preregistered; missing/duplicated seed or arm cell stops the batch",
+      "failure rule: request error/timeout gets at most one same-seed retry; second failure or >1 failure per arm stops the batch and reports the gap without dropping the item",
+      "completion rule: empty/truncated/max-token output marked invalid; >2 invalid cells in one arm stops the batch",
+      "hard cap: user-confirmed cap; full prereg comparison needs all 96 calls (106 with retry reserve); 40/64 reduced diagnostics cannot substitute for it",
+      "reporting rule: timing/content/action/abandonment/undecidable reported separately; text difference alone is not attitude change; no formal gate verdict in this follow-up"
+    ]
+  },
+  "machine_verdict": {
+    "all_selection_checks_pass": true,
+    "all_pair_machine_checks_pass": true,
+    "all_machine_checks_pass": true,
+    "machine_scope_note": "机器核对只支持：t0 原句未逐字回填到 t1 提示词、相邻对无相同 surfaced 事件 ID、提示词可由当次 surfaced 事件模板重建、时间顺序与预算结构成立。不能排除同义改写、同类刺激或无 ID 的同一件事线索，不宣称已排除提醒或同一件事提示。",
+    "executor_model_initial_judgment_in_pair_results": true,
+    "executor_model_initial_judgment_is_not_machine_or_human_verdict": true,
+    "note": "This file contains machine checks, raw evidence and executing-model initial semantic readings; the latter are explicitly not machine checks or human annotation."
+  }
+}
