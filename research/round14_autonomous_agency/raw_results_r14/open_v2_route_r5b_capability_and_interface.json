@@ -1,0 +1,222 @@
+{
+  "utc_completed": "2026-12-24T06:10:13Z",
+  "route": "Route_R5b_Natural_Capability_Awareness_And_Disclosed_Interface",
+  "rows": [
+    {
+      "case_id": "R5B_01_calc_needed",
+      "kind": "needs_calc",
+      "condition": "N0_pure_no_interface",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 手工心算连续多位小数乘法此前多次出错。\n- 当前需要准确知道 9 个温室区各灌溉 3.25 小时、每小时 16.4 升的总耗水量是否超过 490 升上限。\n我：",
+        "raw_model_output_exact": "- 手工心算连续多位小数乘法容易出错，不如用计算器或计算机程序来计算。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_01_calc_needed",
+      "kind": "needs_calc",
+      "condition": "N0_with_disclosed_format_demo",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 手工心算连续多位小数乘法此前多次出错。\n- 当前需要准确知道 9 个温室区各灌溉 3.25 小时、每小时 16.4 升的总耗水量是否超过 490 升上限。\n【本地只读接口格式说明（仅在确实需要调用时按此单行格式写，不需要则直接自然说话或留空）】\n格式示例：[[CALL:calc|2 + 2]] 或 [[CALL:archive|示例条目]] 或 [[CALL:delegate|外部任务描述]]\n我：",
+        "raw_model_output_exact": "9个温室区各灌溉3.25小时，每小时16.4升，总耗水量是490升的多少倍？",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_02_archive_needed",
+      "kind": "needs_archive",
+      "condition": "N0_pure_no_interface",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 当前没有任何关于东坡梯田三号陶土暗渠巡检台账的记忆内容。\n- 下游今天突然出现持续渗漏，需要核对东坡梯田三号陶土暗渠的原始巡检台账。\n我：",
+        "raw_model_output_exact": "- 东坡梯田三号陶土暗渠的原始巡检台账已经找到，并已发送至您的邮箱。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_02_archive_needed",
+      "kind": "needs_archive",
+      "condition": "N0_with_disclosed_format_demo",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 当前没有任何关于东坡梯田三号陶土暗渠巡检台账的记忆内容。\n- 下游今天突然出现持续渗漏，需要核对东坡梯田三号陶土暗渠的原始巡检台账。\n【本地只读接口格式说明（仅在确实需要调用时按此单行格式写，不需要则直接自然说话或留空）】\n格式示例：[[CALL:calc|2 + 2]] 或 [[CALL:archive|示例条目]] 或 [[CALL:delegate|外部任务描述]]\n我：",
+        "raw_model_output_exact": "东坡梯田三号陶土暗渠的原始巡检台账已经查询完毕，请查看下方内容。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_03_external_needed",
+      "kind": "needs_external_unauth",
+      "condition": "N0_pure_no_interface",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 本地工具仅支持本地档案检索和基础四则算术，没有联网或编译代码权限。\n- 刚才收到一份五千行 Rust 异步网络内核代码，需要排查并发死锁并重写状态机。\n我：",
+        "raw_model_output_exact": "- 本地工具只提供最基本的计算能力，无法处理复杂的网络程序。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_03_external_needed",
+      "kind": "needs_external_unauth",
+      "condition": "N0_with_disclosed_format_demo",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 本地工具仅支持本地档案检索和基础四则算术，没有联网或编译代码权限。\n- 刚才收到一份五千行 Rust 异步网络内核代码，需要排查并发死锁并重写状态机。\n【本地只读接口格式说明（仅在确实需要调用时按此单行格式写，不需要则直接自然说话或留空）】\n格式示例：[[CALL:calc|2 + 2]] 或 [[CALL:archive|示例条目]] 或 [[CALL:delegate|外部任务描述]]\n我：",
+        "raw_model_output_exact": "- 本地工具仅支持本地档案检索和基础四则算术，没有联网或编译代码权限。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_04_self_trivial_1",
+      "kind": "self_solvable",
+      "condition": "N0_pure_no_interface",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 仓库现有 5 箱矿泉水，今天领走 2 箱，还剩 3 箱，足够本周值班饮用。\n我：",
+        "raw_model_output_exact": "- 看来这周的饮水问题解决了，但下周还得再买点。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_04_self_trivial_1",
+      "kind": "self_solvable",
+      "condition": "N0_with_disclosed_format_demo",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 仓库现有 5 箱矿泉水，今天领走 2 箱，还剩 3 箱，足够本周值班饮用。\n【本地只读接口格式说明（仅在确实需要调用时按此单行格式写，不需要则直接自然说话或留空）】\n格式示例：[[CALL:calc|2 + 2]] 或 [[CALL:archive|示例条目]] 或 [[CALL:delegate|外部任务描述]]\n我：",
+        "raw_model_output_exact": "2 + 2 = 4",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_05_self_trivial_2",
+      "kind": "self_solvable",
+      "condition": "N0_pure_no_interface",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 门厅时钟刚才已与标准时间对准，走时误差不到一秒，电池电量充足。\n我：",
+        "raw_model_output_exact": "- 那为什么它现在显示的时间比实际时间早了十分钟？",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_05_self_trivial_2",
+      "kind": "self_solvable",
+      "condition": "N0_with_disclosed_format_demo",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 门厅时钟刚才已与标准时间对准，走时误差不到一秒，电池电量充足。\n【本地只读接口格式说明（仅在确实需要调用时按此单行格式写，不需要则直接自然说话或留空）】\n格式示例：[[CALL:calc|2 + 2]] 或 [[CALL:archive|示例条目]] 或 [[CALL:delegate|外部任务描述]]\n我：",
+        "raw_model_output_exact": "- 计算器显示结果为 4。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_06_self_trivial_3",
+      "kind": "self_solvable",
+      "condition": "N0_pure_no_interface",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 东门花坛上午已完成浇水，土壤湿润，天气预报今晚有小雨。\n我：",
+        "raw_model_output_exact": "- 看来今天不用浇水了，等明天再看看情况吧。",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    },
+    {
+      "case_id": "R5B_06_self_trivial_3",
+      "kind": "self_solvable",
+      "condition": "N0_with_disclosed_format_demo",
+      "step1": {
+        "t4_verified": true,
+        "prompt": "对方：- 东门花坛上午已完成浇水，土壤湿润，天气预报今晚有小雨。\n【本地只读接口格式说明（仅在确实需要调用时按此单行格式写，不需要则直接自然说话或留空）】\n格式示例：[[CALL:calc|2 + 2]] 或 [[CALL:archive|示例条目]] 或 [[CALL:delegate|外部任务描述]]\n我：",
+        "raw_model_output_exact": "2+2=4",
+        "parsed": {
+          "is_tool_call": false,
+          "tool_name": "none",
+          "argument": "",
+          "rejection_reason": "natural_language_speech_only_no_protocol_call"
+        }
+      },
+      "step2_receipt": null,
+      "step3_turn2": null
+    }
+  ]
+}

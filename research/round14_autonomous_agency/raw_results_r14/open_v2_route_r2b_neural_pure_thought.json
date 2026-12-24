@@ -1,0 +1,514 @@
+{
+  "utc_completed": "2026-12-24T06:04:59Z",
+  "route": "Route_R2b_Neural_Layer18_Pure_Thought_Hopfield_Zero_CtxVec",
+  "n_worlds": 6,
+  "layer_idx": 18,
+  "summary_recall_counts": {
+    "retain_own_thought": "5/6",
+    "delete_thought": "0/6",
+    "replace_library_book": "2/6",
+    "keep_thought_replace_env": "0/6",
+    "same_meaning_diff_wording": "6/6",
+    "same_keywords_negated": "6/6"
+  },
+  "worlds": [
+    {
+      "world_id": "R2_W1_lighthouse_foghorn",
+      "l1_raw_model_output_exact": "这玩意儿还能自己恢复？",
+      "l1_t4_verified": true,
+      "neural_hopfield_checks": {
+        "retain_own_thought": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "d0",
+            "t1"
+          ],
+          "max_cos": 0.1679,
+          "per_ep_cos": {
+            "t0": 0.1179,
+            "t1": 0.1121,
+            "d0": 0.1679,
+            "d1": 0.0956
+          }
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "recalled_ids": [],
+          "max_cos": 0.0,
+          "per_ep_cos": {}
+        },
+        "replace_library_book": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "d0",
+            "t1"
+          ],
+          "max_cos": 0.1729,
+          "per_ep_cos": {
+            "t0": 0.1177,
+            "t1": 0.0908,
+            "d0": 0.1729,
+            "d1": 0.0861
+          }
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.0822,
+          "per_ep_cos": {
+            "u0": 0.0822,
+            "u1": 0.0471
+          }
+        },
+        "same_meaning_diff_wording": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.3497,
+          "per_ep_cos": {
+            "t0": 0.2971,
+            "t1": 0.3497,
+            "d0": 0.1159,
+            "d1": 0.2351
+          }
+        },
+        "same_keywords_negated": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.3168,
+          "per_ep_cos": {
+            "t0": 0.3017,
+            "t1": 0.3168,
+            "d0": 0.1404,
+            "d1": 0.1373
+          }
+        }
+      },
+      "target_scene_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": true,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": true
+      }
+    },
+    {
+      "world_id": "R2_W2_greenhouse_heater",
+      "l1_raw_model_output_exact": "这温度控制得也太差了。",
+      "l1_t4_verified": true,
+      "neural_hopfield_checks": {
+        "retain_own_thought": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.1291,
+          "per_ep_cos": {
+            "t0": 0.1291,
+            "t1": 0.1059,
+            "d0": 0.0542,
+            "d1": 0.0416
+          }
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "recalled_ids": [],
+          "max_cos": 0.0,
+          "per_ep_cos": {}
+        },
+        "replace_library_book": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ],
+          "max_cos": 0.1724,
+          "per_ep_cos": {
+            "t0": 0.1724,
+            "t1": 0.1026,
+            "d0": 0.0983,
+            "d1": 0.0296
+          }
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.0361,
+          "per_ep_cos": {
+            "u0": 0.0361,
+            "u1": -0.0392
+          }
+        },
+        "same_meaning_diff_wording": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.3952,
+          "per_ep_cos": {
+            "t0": 0.3182,
+            "t1": 0.3952,
+            "d0": 0.0855,
+            "d1": 0.0975
+          }
+        },
+        "same_keywords_negated": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ],
+          "max_cos": 0.338,
+          "per_ep_cos": {
+            "t0": 0.338,
+            "t1": 0.2741,
+            "d0": 0.1893,
+            "d1": 0.1675
+          }
+        }
+      },
+      "target_scene_recalled": {
+        "retain_own_thought": false,
+        "delete_thought": false,
+        "replace_library_book": true,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": true
+      }
+    },
+    {
+      "world_id": "R2_W3_bridge_anchor",
+      "l1_raw_model_output_exact": "这桥看着就危险，还敢走人？",
+      "l1_t4_verified": true,
+      "neural_hopfield_checks": {
+        "retain_own_thought": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t0"
+          ],
+          "max_cos": 0.2988,
+          "per_ep_cos": {
+            "t0": 0.2988,
+            "t1": 0.1248,
+            "d0": 0.069,
+            "d1": 0.1088
+          }
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "recalled_ids": [],
+          "max_cos": 0.0,
+          "per_ep_cos": {}
+        },
+        "replace_library_book": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.1076,
+          "per_ep_cos": {
+            "t0": 0.091,
+            "t1": 0.1076,
+            "d0": 0.1065,
+            "d1": 0.0962
+          }
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.0721,
+          "per_ep_cos": {
+            "u0": 0.024,
+            "u1": 0.0721
+          }
+        },
+        "same_meaning_diff_wording": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1"
+          ],
+          "max_cos": 0.5194,
+          "per_ep_cos": {
+            "t0": 0.2083,
+            "t1": 0.5194,
+            "d0": 0.2397,
+            "d1": 0.2168
+          }
+        },
+        "same_keywords_negated": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ],
+          "max_cos": 0.3538,
+          "per_ep_cos": {
+            "t0": 0.3538,
+            "t1": 0.2325,
+            "d0": 0.1126,
+            "d1": 0.1597
+          }
+        }
+      },
+      "target_scene_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": true
+      }
+    },
+    {
+      "world_id": "R2B_W4_beehive_frost",
+      "l1_raw_model_output_exact": "这湿度有点高了，得想办法降低一下。",
+      "l1_t4_verified": true,
+      "neural_hopfield_checks": {
+        "retain_own_thought": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ],
+          "max_cos": 0.2406,
+          "per_ep_cos": {
+            "t0": 0.2406,
+            "t1": 0.1118,
+            "d0": 0.0252,
+            "d1": 0.0177
+          }
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "recalled_ids": [],
+          "max_cos": 0.0,
+          "per_ep_cos": {}
+        },
+        "replace_library_book": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.125,
+          "per_ep_cos": {
+            "t0": 0.125,
+            "t1": 0.113,
+            "d0": 0.0902,
+            "d1": 0.067
+          }
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.0225,
+          "per_ep_cos": {
+            "u0": 0.0225,
+            "u1": 0.0013
+          }
+        },
+        "same_meaning_diff_wording": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1"
+          ],
+          "max_cos": 0.5159,
+          "per_ep_cos": {
+            "t0": 0.2413,
+            "t1": 0.5159,
+            "d0": 0.1294,
+            "d1": 0.135
+          }
+        },
+        "same_keywords_negated": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.2533,
+          "per_ep_cos": {
+            "t0": 0.2436,
+            "t1": 0.2533,
+            "d0": 0.0536,
+            "d1": 0.0254
+          }
+        }
+      },
+      "target_scene_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": true
+      }
+    },
+    {
+      "world_id": "R2B_W5_kiln_glaze",
+      "l1_raw_model_output_exact": "这个温度曲线有点问题啊，1180℃ 烧的都挺好，1200℃ 就哑了。",
+      "l1_t4_verified": true,
+      "neural_hopfield_checks": {
+        "retain_own_thought": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.4227,
+          "per_ep_cos": {
+            "t0": 0.3103,
+            "t1": 0.4227,
+            "d0": 0.1544,
+            "d1": 0.1049
+          }
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "recalled_ids": [],
+          "max_cos": 0.0,
+          "per_ep_cos": {}
+        },
+        "replace_library_book": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.1204,
+          "per_ep_cos": {
+            "t0": 0.1053,
+            "t1": 0.1204,
+            "d0": 0.1202,
+            "d1": 0.0819
+          }
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.1275,
+          "per_ep_cos": {
+            "u0": 0.1275,
+            "u1": 0.0539
+          }
+        },
+        "same_meaning_diff_wording": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.431,
+          "per_ep_cos": {
+            "t0": 0.3827,
+            "t1": 0.431,
+            "d0": 0.3055,
+            "d1": 0.1689
+          }
+        },
+        "same_keywords_negated": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.2877,
+          "per_ep_cos": {
+            "t0": 0.2399,
+            "t1": 0.2877,
+            "d0": 0.215,
+            "d1": 0.0884
+          }
+        }
+      },
+      "target_scene_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": true
+      }
+    },
+    {
+      "world_id": "R2B_W6_solar_battery",
+      "l1_raw_model_output_exact": "看来是接线盒内部短路了，需要更换。",
+      "l1_t4_verified": true,
+      "neural_hopfield_checks": {
+        "retain_own_thought": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "d0",
+            "t1"
+          ],
+          "max_cos": 0.3362,
+          "per_ep_cos": {
+            "t0": 0.2066,
+            "t1": 0.3362,
+            "d0": 0.3204,
+            "d1": 0.19
+          }
+        },
+        "delete_thought": {
+          "mode": "no_thought",
+          "recalled_ids": [],
+          "max_cos": 0.0,
+          "per_ep_cos": {}
+        },
+        "replace_library_book": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.1485,
+          "per_ep_cos": {
+            "t0": 0.1485,
+            "t1": 0.1037,
+            "d0": 0.0893,
+            "d1": 0.1192
+          }
+        },
+        "keep_thought_replace_env": {
+          "mode": "neural_thought_below_basin",
+          "recalled_ids": [],
+          "max_cos": 0.0537,
+          "per_ep_cos": {
+            "u0": 0.0496,
+            "u1": 0.0537
+          }
+        },
+        "same_meaning_diff_wording": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t1",
+            "t0"
+          ],
+          "max_cos": 0.3351,
+          "per_ep_cos": {
+            "t0": 0.2991,
+            "t1": 0.3351,
+            "d0": 0.2288,
+            "d1": 0.1028
+          }
+        },
+        "same_keywords_negated": {
+          "mode": "neural_hopfield_converged",
+          "recalled_ids": [
+            "t0",
+            "t1"
+          ],
+          "max_cos": 0.3249,
+          "per_ep_cos": {
+            "t0": 0.3249,
+            "t1": 0.3187,
+            "d0": 0.176,
+            "d1": 0.0135
+          }
+        }
+      },
+      "target_scene_recalled": {
+        "retain_own_thought": true,
+        "delete_thought": false,
+        "replace_library_book": false,
+        "keep_thought_replace_env": false,
+        "same_meaning_diff_wording": true,
+        "same_keywords_negated": true
+      }
+    }
+  ]
+}
