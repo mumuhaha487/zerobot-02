@@ -186,33 +186,61 @@ def run_fixture_suite(home_dir: str | Path) -> dict[str, Any]:
         )
         checks["overspend_blocked"] = (not p_over["accepted"] and p_over["reason"].startswith("insufficient_material") and p_over["cost"] == 0)
 
-        # 7) Revoke/undo check on forked snapshot
+        # 7) Revoke/undo check on forked snapshot (opened without stealing main lock)
         st_snap = MaterialWorldStore(home)
         st_snap.db_path = snap_before_mod
-        st_snap.open_db()
+        st_snap.open_db_existing()
         try:
             snap_state = st_snap.load_state()
             checks["revoke_snapshot_preserves_m1_disc"] = (snap_state["objects"]["m1"]["shape"] == "disc" and snap_state["material_remaining"] == 4)
         finally:
-            if st_snap.conn:
-                st_snap.conn.close()
+            st_snap.close()
 
-        # 8) Simulated crash in-flight + reopen: call budget must stay deducted, failure_halted=True, no double charge!
+        checks["unowned_close_preserved_owner_lock"] = store.lock_path.exists()
+
+        # 8) Simulated crash in-flight + reopen: call budget must stay deducted, failure_halted=True,
+        #    and repeated pre_deduct_call MUST fail inside the transaction without double charging!
         cb_before_crash, cb_after_crash = store.pre_deduct_call(tick_at=3, next_decode_seq=4)
         store.close()
         reopened = MaterialWorldStore(home)
         reopened.acquire_lock()
-        reopened.open_db()
+        reopened.open_db_existing()
         try:
             r_state = reopened.load_state()
+            double_blocked_same = False
+            double_blocked_next = False
+            try:
+                reopened.pre_deduct_call(tick_at=3, next_decode_seq=4)
+            except RuntimeError:
+                double_blocked_same = True
+            try:
+                reopened.pre_deduct_call(tick_at=3, next_decode_seq=5)
+            except RuntimeError:
+                double_blocked_next = True
+            # Contending store failing acquire_lock + close MUST NOT delete reopened's lock!
+            intruder = MaterialWorldStore(home)
+            lock_denied = False
+            try:
+                intruder.acquire_lock()
+            except RuntimeError:
+                lock_denied = True
+            intruder.close()
+            r_state_after = reopened.load_state()
             checks["crash_restart_no_double_charge_and_halted"] = (
                 r_state["call_budget_remaining"] == cb_after_crash == cb_before_crash - 1
                 and r_state["call_in_flight"] is True
                 and r_state["failure_halted"] is True
                 and r_state["material_remaining"] == 2
+                and double_blocked_same
+                and double_blocked_next
+                and r_state_after["call_budget_remaining"] == cb_after_crash
             )
+            checks["intruder_close_preserves_lock"] = lock_denied and reopened.lock_path.exists()
             status_ro = read_world_status_readonly(home)
-            checks["readonly_status_ledger_consistent"] = (status_ro["call_budget_ledger_sum"] == status_ro["call_budget_remaining"])
+            checks["readonly_status_ledger_consistent"] = (
+                status_ro["call_budget_ledger_sum"] == status_ro["call_budget_remaining"]
+                and status_ro["resumable"] is False
+            )
         finally:
             reopened.close()
     except Exception:
