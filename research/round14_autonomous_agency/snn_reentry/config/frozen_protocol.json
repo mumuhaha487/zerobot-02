@@ -1,0 +1,74 @@
+{
+  "protocol_id": "ZeroBot02_SelfGeneratedReentry_Minimal_v1",
+  "version": "1.0.0",
+  "status": "prospective_protocol_not_run_on_real_model",
+  "model": {
+    "expected_base": "01-ai/Yi-1.5-9B",
+    "expected_adapter_name": "v18",
+    "expected_adapter_slot": "soul",
+    "load_4bit_nf4": true,
+    "bnb_4bit_use_double_quant": true,
+    "bnb_compute_dtype": "float16",
+    "device": "cuda:0",
+    "trust_remote_code": false,
+    "capture_layer_index": 18,
+    "modulation_layer_index": 18
+  },
+  "generation": {
+    "first_max_new_tokens": 64,
+    "unrelated_max_new_tokens": 48,
+    "reentry_max_new_tokens": 64,
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "repetition_penalty": 1.05,
+    "stop_token_ids": []
+  },
+  "seeds": {
+    "first_decode": 73001,
+    "unrelated_decode_base": 73100,
+    "later_decode": 73002,
+    "snn_init": 73501,
+    "snn_noise": 73201,
+    "input_projection": 73401,
+    "branch_u": 73301,
+    "branch_u_out": 73304,
+    "branch_readout": 73303,
+    "branch_sham": 73302
+  },
+  "snn": {
+    "n_exc": 48,
+    "n_inh": 16,
+    "n_input_features": 16,
+    "input_gain": 0.6,
+    "v_rest": 0.0,
+    "v_reset": 0.0,
+    "v_th": 1.0,
+    "membrane_decay": 0.9,
+    "refractory_steps": 1,
+    "input_weight_scale": 0.25,
+    "w_init_scale": 0.03,
+    "w_max": 0.15,
+    "a_plus": 0.0005,
+    "a_minus": 0.0005,
+    "trace_decay": 0.95,
+    "r_trace_decay": 0.95,
+    "event_min_spikes": 1,
+    "max_silence_steps": 512,
+    "noise_sigma": 0.12
+  },
+  "branch": {
+    "rank": 4,
+    "gamma": 0.05,
+    "readout_scale": 1.0
+  },
+  "arms": [
+    "normal",
+    "cut_reentry",
+    "call_no_branch",
+    "matched_random_branch"
+  ],
+  "silence_modes": [
+    "silent_exact",
+    "background_noise"
+  ]
+}
