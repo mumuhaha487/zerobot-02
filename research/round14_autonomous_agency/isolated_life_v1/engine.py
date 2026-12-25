@@ -614,6 +614,27 @@ class IslandEngine:
         self.failure_halted = False
         self._in_flight_active = False
 
+        meta_ev: dict[str, Any] = {
+            "decode_seed": decode_seed,
+            "mod_hook_calls": gen.mod_hook_calls,
+            "h0_norm": gen.h0_norm,
+            "v_norm": gen.v_norm,
+            "alpha": gen.alpha,
+            "s_l2": float(np.linalg.norm(read_s)),
+            "m_fro_before": m_fro_before,
+            "mass_before": mass_before,
+            "nbar_before": nbar_before,
+            "episode_wrote_m": wrote,
+            "gen_a_key_l2": float(np.linalg.norm(a_key)),
+            "gen_hbar_l2": float(np.linalg.norm(hbar)),
+            "m_fro_after": float(np.linalg.norm(self.assoc_matrix)),
+        }
+        if getattr(gen, "cuda_memory_allocated_mb", None) is not None:
+            meta_ev["param_device"] = gen.param_device
+            meta_ev["param_dtype"] = gen.param_dtype
+            meta_ev["cuda_memory_allocated_mb"] = gen.cuda_memory_allocated_mb
+            meta_ev["cuda_max_memory_allocated_mb"] = gen.cuda_max_memory_allocated_mb
+
         self._persist(
             update_event_seq=in_flight_seq,
             event_row={
@@ -631,21 +652,7 @@ class IslandEngine:
                 "error": "",
                 "budget_before": budget_before,
                 "budget_after": budget_after,
-                "meta": {
-                    "decode_seed": decode_seed,
-                    "mod_hook_calls": gen.mod_hook_calls,
-                    "h0_norm": gen.h0_norm,
-                    "v_norm": gen.v_norm,
-                    "alpha": gen.alpha,
-                    "s_l2": float(np.linalg.norm(read_s)),
-                    "m_fro_before": m_fro_before,
-                    "mass_before": mass_before,
-                    "nbar_before": nbar_before,
-                    "episode_wrote_m": wrote,
-                    "gen_a_key_l2": float(np.linalg.norm(a_key)),
-                    "gen_hbar_l2": float(np.linalg.norm(hbar)),
-                    "m_fro_after": float(np.linalg.norm(self.assoc_matrix)),
-                },
+                "meta": meta_ev,
             },
         )
 

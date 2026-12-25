@@ -36,7 +36,11 @@ MAX_ALLOWED_NEW_TOKENS = 256
 
 
 def _expected_backend_kind(backend_choice: str) -> str:
-    return "formal_yi15_9b_v18" if backend_choice == "formal" else "dev_qwen25_05b"
+    if backend_choice == "formal":
+        return "formal_yi15_9b_v18"
+    if backend_choice == "dev-cuda":
+        return "dev_qwen25_05b_cuda"
+    return "dev_qwen25_05b"
 
 
 def _format_speeches(speeches: list[dict[str, Any]]) -> str:
@@ -95,7 +99,15 @@ def _build_backend(args: argparse.Namespace, proto: Any, home: Path) -> Any:
             out_dir=home / "_formal_offline_env",
         )
     snap = discover_complete_qwen_snapshot(args.model_path)
-    return DevQwenBackend(snap, threads=args.threads, hf_cache_dir=home / "_hf_offline_env")
+    if args.backend == "dev-cuda":
+        return DevQwenBackend(
+            snap,
+            threads=args.threads,
+            hf_cache_dir=home / "_hf_offline_env",
+            device=args.cuda_device,
+            cuda_dtype=args.cuda_dtype,
+        )
+    return DevQwenBackend(snap, threads=args.threads, hf_cache_dir=home / "_hf_offline_env", device="cpu")
 
 
 def _print_help() -> None:
@@ -130,10 +142,21 @@ def _validate_args(args: argparse.Namespace) -> None:
         raise ValueError(f"--threads 必须在 1 到 4 之间（当前：{args.threads}）。")
     if args.pace_ms is not None and int(args.pace_ms) < 0:
         raise ValueError(f"--pace-ms 不能为负数（当前：{args.pace_ms}）。")
+    if args.backend == "dev-cuda":
+        dev_s = str(args.cuda_device or "").strip().lower()
+        if dev_s != "cuda" and not (dev_s.startswith("cuda:") and dev_s[5:].isdigit()):
+            raise ValueError(f"--backend dev-cuda 时 --cuda-device 必须为 cuda 或 cuda:N（禁止回退 CPU，当前：{args.cuda_device!r}）。")
+        if args.cuda_dtype not in ("bfloat16", "float16", "float32"):
+            raise ValueError(f"不支持的 --cuda-dtype：{args.cuda_dtype!r}")
 
 
 def _run_interactive(engine: IslandEngine, pace_ms: int) -> int:
-    kind = "正式" if engine.identity["is_formal"] else "非正式开发联调（本机 Qwen2.5-0.5B）"
+    if engine.identity["is_formal"]:
+        kind = "正式"
+    elif engine.identity["backend_kind"] == "dev_qwen25_05b_cuda":
+        kind = f"非正式开发联调（本机 Qwen2.5-0.5B CUDA {engine.identity.get('device')} / {engine.identity.get('load_dtype')}）"
+    else:
+        kind = "非正式开发联调（本机 Qwen2.5-0.5B CPU）"
     print("=" * 60)
     print(f"连续个体控制台 | {kind}")
     print(engine.status_brief())
@@ -239,7 +262,9 @@ def _run_interactive(engine: IslandEngine, pace_ms: int) -> int:
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     ap = argparse.ArgumentParser(description="独立连续个体中文控制台（schema v2）")
-    ap.add_argument("--backend", choices=("dev", "formal"), default="dev", help="dev=本地缓存 Qwen2.5-0.5B（非正式）；formal=Yi-1.5-9B NF4+v18")
+    ap.add_argument("--backend", choices=("dev", "dev-cuda", "formal"), default="dev", help="dev=CPU 开发；dev-cuda=严格 CUDA 开发（禁回退）；formal=Yi-1.5-9B NF4+v18")
+    ap.add_argument("--cuda-device", default="cuda:0", help="仅 --backend dev-cuda 使用（如 cuda:0）")
+    ap.add_argument("--cuda-dtype", choices=("bfloat16", "float16", "float32"), default="bfloat16", help="仅 --backend dev-cuda 使用")
     ap.add_argument("--home", default=None, help="存档目录（未指定时 dev 与 formal 各自使用仓库外独立默认目录）")
     ap.add_argument("--model-path", default=None, help="显式底座模型本地目录（formal 必填；dev 可选覆盖）")
     ap.add_argument("--adapter-path", default=None, help="显式适配器本地目录（formal 必填）")

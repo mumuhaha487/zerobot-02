@@ -565,6 +565,270 @@ class TestIsolatedLifeV2Contracts(unittest.TestCase):
             self.assertEqual(eng3.budget_remaining, 0)
             eng3.close()
 
+    def test_cuda_backend_isolation_and_no_cpu_fallback(self):
+        from unittest.mock import patch
+        import torch
+        from backends import DevQwenBackend
+
+        self.assertEqual(cli._expected_backend_kind("dev"), "dev_qwen25_05b")
+        self.assertEqual(cli._expected_backend_kind("dev-cuda"), "dev_qwen25_05b_cuda")
+        self.assertEqual(cli._expected_backend_kind("formal"), "formal_yi15_9b_v18")
+        homes = {
+            default_home_for_backend("dev"),
+            default_home_for_backend("dev-cuda"),
+            default_home_for_backend("formal"),
+        }
+        self.assertEqual(len(homes), 3)
+
+        # CLI rejects CPU device or invalid dtype when --backend dev-cuda
+        with self.assertRaises(ValueError):
+            cli.main(["--backend", "dev-cuda", "--cuda-device", "cpu", "--steps", "1"])
+        with self.assertRaises(SystemExit):
+            cli.parse_args(["--backend", "dev-cuda", "--cuda-dtype", "int4"])
+
+        # DevQwenBackend refuses CPU fallback when CUDA unavailable
+        snap = discover_complete_qwen_snapshot()
+        with patch.object(torch.cuda, "is_available", return_value=False):
+            with self.assertRaises(BackendAssetError):
+                DevQwenBackend(snap, device="cuda:0")
+
+        # Mocked CUDA: cuda_allocated_after_load_mb stays out of permanent identity (telemetry only),
+        # and cuda_stats() does NOT iterate model.parameters().
+        import types
+        import transformers
+
+        param_iter_calls = 0
+
+        class _FakeParam:
+            def __init__(self):
+                self.dtype = torch.bfloat16
+                self.device = torch.device("cuda", 0)
+                self.requires_grad = False
+
+            def requires_grad_(self, flag):
+                self.requires_grad = flag
+                return self
+
+        class _FakeLayer:
+            pass
+
+        class _FakeModel:
+            def __init__(self):
+                self.config = types.SimpleNamespace(hidden_size=896, eos_token_id=151645)
+                self._p = _FakeParam()
+
+            def to(self, dev):
+                self._p.device = torch.device(dev)
+                return self
+
+            def eval(self):
+                return self
+
+            def parameters(self):
+                nonlocal param_iter_calls
+                param_iter_calls += 1
+                return iter([self._p])
+
+        class _FakeTok:
+            bos_token_id = None
+            eos_token_id = 151645
+
+            def __len__(self):
+                return 151665
+
+            def convert_tokens_to_ids(self, tok):
+                return 151645 if tok == "<|im_end|>" else 151643
+
+        alloc_seq = iter([1024.0 * 1024.0 * 101.0, 1024.0 * 1024.0 * 222.0])
+        props_obj = types.SimpleNamespace(total_memory=int(8192 * 1024 * 1024))
+        with (
+            patch.object(torch.cuda, "is_available", return_value=True),
+            patch.object(torch.cuda, "device_count", return_value=1),
+            patch.object(torch.cuda, "get_device_name", return_value="Mock RTX 3070"),
+            patch.object(torch.cuda, "get_device_properties", return_value=props_obj),
+            patch.object(torch.cuda, "memory_allocated", side_effect=lambda dev: next(alloc_seq, 1024.0 * 1024.0 * 333.0)),
+            patch.object(torch.cuda, "memory_reserved", return_value=1024.0 * 1024.0 * 444.0),
+            patch.object(torch.cuda, "max_memory_allocated", return_value=1024.0 * 1024.0 * 555.0),
+            patch.object(transformers.AutoTokenizer, "from_pretrained", return_value=_FakeTok()),
+            patch.object(transformers.AutoModelForCausalLM, "from_pretrained", side_effect=lambda *a, **kw: _FakeModel()),
+            patch("backends.resolve_transformer_layers", return_value=[_FakeLayer() for _ in range(24)]),
+        ):
+            b1 = DevQwenBackend(snap, device="cuda:0", cuda_dtype="bfloat16")
+            b2 = DevQwenBackend(snap, device="cuda:0", cuda_dtype="bfloat16")
+            self.assertEqual(b1.identity(), b2.identity())
+            self.assertNotIn("cuda_allocated_after_load_mb", b1.identity())
+            self.assertEqual(b1.identity()["cuda_device_name"], "Mock RTX 3070")
+            self.assertEqual(b1.identity()["device"], "cuda:0")
+            self.assertEqual(b1.identity()["param_dtypes"], ["torch.bfloat16"])
+            self.assertEqual(b1.cuda_allocated_after_load_mb, 101.0)
+            self.assertEqual(b2.cuda_allocated_after_load_mb, 222.0)
+
+            calls_before_stats = param_iter_calls
+            cs = b1.cuda_stats()
+            self.assertEqual(param_iter_calls, calls_before_stats)
+            self.assertEqual(cs["cuda_allocated_after_load_mb"], 101.0)
+            self.assertEqual(cs["param_dtypes"], ["torch.bfloat16"])
+            self.assertEqual(cs["cuda_device_name"], "Mock RTX 3070")
+
+    def test_timed_runner_monotonic_pacing_fresh_only_budget_and_failure_seal(self):
+        import time
+        from unittest.mock import patch
+        import run_timed_dev
+
+        # Invalid timed runner args rejected before locking or loading
+        for bad in (
+            ["--duration-seconds", "0"],
+            ["--duration-seconds", "-5"],
+            ["--duration-seconds", "nan"],
+            ["--duration-seconds", "inf"],
+            ["--duration-seconds=-inf"],
+            ["--pace-ms", "-1"],
+            ["--report-every-seconds", "0"],
+            ["--report-every-seconds", "nan"],
+            ["--report-every-seconds", "inf"],
+            ["--report-every-seconds=-inf"],
+            ["--max-new-tokens", "257"],
+            ["--backend", "dev-cuda", "--cuda-device", "cpu"],
+        ):
+            with self.assertRaises(ValueError, msg=str(bad)):
+                run_timed_dev.main(bad)
+
+        with tempfile.TemporaryDirectory() as td:
+            home = Path(td) / "timed_ok"
+
+            def _slow_loader(args, h):
+                time.sleep(0.15)  # clock must NOT start during model loading
+                return _FakeBackend(backend_kind="dev_qwen25_05b")
+
+            with patch.object(run_timed_dev, "_build_dev_backend", side_effect=_slow_loader):
+                rc = run_timed_dev.main([
+                    "--backend", "dev",
+                    "--home", str(home),
+                    "--duration-seconds", "0.35",
+                    "--pace-ms", "60",
+                    "--report-every-seconds", "0.2",
+                    "--budget", "4",
+                ])
+            self.assertEqual(rc, 0)
+            s = json.loads((home / "timed_summary.json").read_text(encoding="utf-8"))
+            self.assertFalse(s["is_formal"])
+            self.assertEqual(s["stop_reason"], "deadline_reached")
+            self.assertGreaterEqual(s["actual_elapsed_monotonic_seconds"], 0.34)
+            self.assertLess(s["actual_elapsed_monotonic_seconds"], 1.5)
+            # Pacing prevented busy spin (0.35s / 0.06s <= ~7 steps)
+            self.assertGreaterEqual(s["counts"]["steps_run"], 3)
+            self.assertLessEqual(s["counts"]["steps_run"], 12)
+            self.assertEqual(
+                s["counts"]["steps_run"],
+                s["counts"]["silent_no_spike"] + s["counts"]["spike_steps"],
+            )
+            self.assertNotIn("spikes_total", s["counts"])
+            self.assertEqual(s["budget"]["granted_total"], 4)
+
+            # Tiny positive report_every_seconds must terminate promptly in O(1), no hang or OverflowError
+            home_tiny = Path(td) / "timed_tiny_report"
+            with patch.object(run_timed_dev, "_build_dev_backend", return_value=_FakeBackend(backend_kind="dev_qwen25_05b")):
+                rc_t = run_timed_dev.main([
+                    "--backend", "dev",
+                    "--home", str(home_tiny),
+                    "--duration-seconds", "0.15",
+                    "--pace-ms", "50",
+                    "--report-every-seconds", "1e-300",
+                    "--budget", "4",
+                ])
+            self.assertEqual(rc_t, 0)
+            st_tiny = json.loads((home_tiny / "timed_summary.json").read_text(encoding="utf-8"))
+            self.assertEqual(st_tiny["stop_reason"], "deadline_reached")
+            self.assertLess(st_tiny["actual_elapsed_monotonic_seconds"], 1.5)
+
+            # Initial event failure after timer start seals summary and exits non-zero immediately
+            home_init_fail = Path(td) / "timed_init_fail"
+            with patch.object(run_timed_dev, "_build_dev_backend", return_value=_FakeBackend(backend_kind="dev_qwen25_05b")):
+                rc_if = run_timed_dev.main([
+                    "--backend", "dev",
+                    "--home", str(home_init_fail),
+                    "--duration-seconds", "5.0",
+                    "--pace-ms", "50",
+                    "--event", "",
+                ])
+            self.assertEqual(rc_if, 1)
+            sif = json.loads((home_init_fail / "timed_summary.json").read_text(encoding="utf-8"))
+            self.assertEqual(sif["stop_reason"], "runtime_failure_halted")
+            self.assertEqual(sif["counts"]["failed"], 1)
+            self.assertEqual(sif["counts"]["steps_run"], 0)
+            self.assertIn("initial_event_failed", sif["error_detail"])
+            self.assertLess(sif["actual_elapsed_monotonic_seconds"], 1.5)
+
+            # Silent steps must NOT call cuda_stats() on every step; telemetry stays out of model_identity
+            home_c = Path(td) / "timed_cuda_stub"
+            stats_calls = 0
+
+            class _FakeCudaBackend(_FakeBackend):
+                def __init__(self):
+                    super().__init__(backend_kind="dev_qwen25_05b_cuda")
+                    self.cuda_allocated_after_load_mb = 123.45
+
+                def identity(self):
+                    d = super().identity()
+                    d.update({
+                        "device": "cuda:0",
+                        "param_dtypes": ["torch.bfloat16"],
+                        "cuda_device_name": "Mock RTX 3070",
+                        "cuda_total_mem_mb": 8192.0,
+                    })
+                    return d
+
+                def cuda_stats(self):
+                    nonlocal stats_calls
+                    stats_calls += 1
+                    return {
+                        "device": "cuda:0",
+                        "param_dtypes": ["torch.bfloat16"],
+                        "cuda_device_name": "Mock RTX 3070",
+                        "cuda_allocated_after_load_mb": 123.45,
+                        "memory_allocated_mb": 125.0,
+                        "memory_reserved_mb": 256.0,
+                        "max_memory_allocated_mb": 180.0,
+                    }
+
+            with patch.object(run_timed_dev, "_build_dev_backend", return_value=_FakeCudaBackend()):
+                rc_c = run_timed_dev.main([
+                    "--backend", "dev-cuda",
+                    "--home", str(home_c),
+                    "--duration-seconds", "0.25",
+                    "--pace-ms", "40",
+                    "--budget", "4",
+                ])
+            self.assertEqual(rc_c, 0)
+            sc = json.loads((home_c / "timed_summary.json").read_text(encoding="utf-8"))
+            self.assertNotIn("cuda_allocated_after_load_mb", sc["model_identity"])
+            self.assertEqual(sc["cuda_telemetry"]["cuda_allocated_after_load_mb"], 123.45)
+            # Only spike_steps + 1 final call (never called on silent_no_spike steps)
+            self.assertEqual(stats_calls, sc["counts"]["spike_steps"] + 1)
+
+            # Reusing existing timed archive is strictly refused
+            with self.assertRaises(ArchiveExistsError):
+                run_timed_dev.main(["--backend", "dev", "--home", str(home), "--duration-seconds", "0.2"])
+
+            # Failure stops cleanly without retry loop and preserves deducted budget
+            home_f = Path(td) / "timed_fail"
+            fb_f = _FakeBackend(backend_kind="dev_qwen25_05b", fail_mode="result_failed")
+            with patch.object(run_timed_dev, "_build_dev_backend", return_value=fb_f):
+                rc_f = run_timed_dev.main([
+                    "--backend", "dev",
+                    "--home", str(home_f),
+                    "--duration-seconds", "5.0",
+                    "--pace-ms", "0",
+                    "--budget", "4",
+                ])
+            self.assertEqual(rc_f, 1)
+            self.assertEqual(fb_f.wake_calls, 1)
+            sf = json.loads((home_f / "timed_summary.json").read_text(encoding="utf-8"))
+            self.assertEqual(sf["stop_reason"], "runtime_failure_halted")
+            self.assertEqual(sf["counts"]["failed"], 1)
+            self.assertEqual(sf["budget"]["remaining"], 3)
+            self.assertTrue(sf["failure_halted"])
+
     def test_public_dir_hygiene(self):
         forbidden = [
             re.compile("ZB02-" + r"R14-\d{8}"),

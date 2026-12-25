@@ -241,6 +241,10 @@ class WakeGenerationResult:
     mod_hook_calls: int
     writeback_count: int
     error: str = ""
+    param_device: str | None = None
+    param_dtype: str | None = None
+    cuda_memory_allocated_mb: float | None = None
+    cuda_max_memory_allocated_mb: float | None = None
 
 
 def _perceive_all_tokens(
@@ -377,6 +381,12 @@ def _generate_single_step_intervention(
     mod_h = None
     cap_h = None
 
+    if device.type == "cuda" and torch.cuda.is_available():
+        try:
+            torch.cuda.reset_peak_memory_stats(device)
+        except Exception:
+            pass
+
     try:
         mod_h = layers[int(modulation_layer_index)].register_forward_hook(_mod_once_hook)
         with torch.inference_mode():
@@ -478,6 +488,15 @@ def _generate_single_step_intervention(
         text = str(tokenizer.decode(generated, skip_special_tokens=False))
         status = "called_nonempty" if text.strip() else "called_empty_text"
 
+    cuda_alloc_mb: float | None = None
+    cuda_peak_mb: float | None = None
+    if device.type == "cuda" and torch.cuda.is_available():
+        try:
+            cuda_alloc_mb = round(float(torch.cuda.memory_allocated(device)) / (1024.0 * 1024.0), 2)
+            cuda_peak_mb = round(float(torch.cuda.max_memory_allocated(device)) / (1024.0 * 1024.0), 2)
+        except Exception:
+            pass
+
     return WakeGenerationResult(
         status=status,
         start_kind=start_kind,
@@ -494,18 +513,33 @@ def _generate_single_step_intervention(
         mod_hook_calls=int(info["mod_hook_calls"]),
         writeback_count=int(writeback_count),
         error=error,
+        param_device=str(device),
+        param_dtype=str(emb_dtype),
+        cuda_memory_allocated_mb=cuda_alloc_mb,
+        cuda_max_memory_allocated_mb=cuda_peak_mb,
     )
 
 
 class DevQwenBackend:
-    """Explicit offline development backend using cached Qwen2.5-0.5B-Instruct on CPU."""
+    """Explicit offline development backend using cached Qwen2.5-0.5B-Instruct (CPU default or strict CUDA)."""
 
     backend_kind = "dev_qwen25_05b"
     is_formal = False
 
-    def __init__(self, snapshot_dir: Path, threads: int = 4, hf_cache_dir: Path | None = None) -> None:
+    def __init__(
+        self,
+        snapshot_dir: Path,
+        threads: int = 4,
+        hf_cache_dir: Path | None = None,
+        device: str = "cpu",
+        cuda_dtype: str = "bfloat16",
+    ) -> None:
         t_clamped = max(1, min(4, int(threads)))
         _set_offline_env(hf_cache_dir)
+        dev_str = str(device or "cpu").strip().lower()
+        use_cuda = dev_str.startswith("cuda")
+        if not use_cuda and dev_str != "cpu":
+            raise BackendAssetError(f"不支持的开发设备：{device!r}（仅支持 cpu 或 cuda[:index]）。")
 
         cfg_path = Path(snapshot_dir).resolve() / "config.json"
         raw_cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
@@ -520,10 +554,34 @@ class DevQwenBackend:
         import transformers
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
+        if use_cuda:
+            if not torch.cuda.is_available():
+                raise BackendAssetError("请求使用 CUDA，但当前环境 torch.cuda.is_available() 为 False（严格拒绝回退至 CPU）。")
+            if dev_str == "cuda":
+                dev_idx = 0
+            elif dev_str.startswith("cuda:") and dev_str[5:].isdigit():
+                dev_idx = int(dev_str[5:])
+            else:
+                raise BackendAssetError(f"无效的 CUDA 设备名：{device!r}")
+            if not (0 <= dev_idx < int(torch.cuda.device_count())):
+                raise BackendAssetError(f"CUDA 设备编号越界：{dev_idx}（可用数 {torch.cuda.device_count()}）。")
+            dtype_map = {"bfloat16": torch.bfloat16, "float16": torch.float16, "float32": torch.float32}
+            if cuda_dtype not in dtype_map:
+                raise BackendAssetError(f"不支持的 CUDA 精度：{cuda_dtype!r}（仅支持 bfloat16/float16/float32）。")
+            load_torch_dtype = dtype_map[cuda_dtype]
+            target_device = torch.device(f"cuda:{dev_idx}")
+            self.backend_kind = "dev_qwen25_05b_cuda"
+        else:
+            load_torch_dtype = torch.float32
+            target_device = torch.device("cpu")
+            self.backend_kind = "dev_qwen25_05b"
+
         torch.set_num_threads(t_clamped)
         self.torch = torch
         self.snapshot_dir = Path(snapshot_dir).resolve()
         self.threads = t_clamped
+        self.device = target_device
+        self.use_cuda = use_cuda
 
         self.tokenizer = AutoTokenizer.from_pretrained(
             str(self.snapshot_dir),
@@ -535,14 +593,20 @@ class DevQwenBackend:
             str(self.snapshot_dir),
             local_files_only=True,
             trust_remote_code=False,
-            dtype=torch.float32,
+            dtype=load_torch_dtype,
             low_cpu_mem_usage=True,
         )
+        if use_cuda:
+            self.model.to(target_device)
         self.model.eval()
         for p in self.model.parameters():
             p.requires_grad_(False)
         if sum(1 for p in self.model.parameters() if p.requires_grad) != 0:
             raise BackendAssetError("开发模型未完全冻结。")
+        if use_cuda:
+            bad_dev = [str(p.device) for p in self.model.parameters() if p.device.type != "cuda" or p.device.index != target_device.index]
+            if bad_dev:
+                raise BackendAssetError(f"模型存在未迁移至 {target_device} 的参数（拒绝隐式 CPU 混合）：{bad_dev[:3]}")
 
         self.layers = resolve_transformer_layers(self.model)
         self.hidden_size = int(self.model.config.hidden_size)
@@ -564,8 +628,8 @@ class DevQwenBackend:
         tok_names = [n for n in _TOKENIZER_CANDIDATES if (self.snapshot_dir / n).is_file()]
         files_sha = _hash_dir_files(self.snapshot_dir, ["config.json"] + tok_names + weight_names)
 
-        # Identity intentionally excludes absolute directory paths and HF_HOME.
-        self._identity = {
+        # Keep CPU identity byte-for-byte identical to existing schema v2 CPU archives.
+        base_ident: dict[str, Any] = {
             "backend_kind": self.backend_kind,
             "is_formal": False,
             "model_type": EXPECTED_DEV_MODEL_TYPE,
@@ -574,10 +638,42 @@ class DevQwenBackend:
             "vocab_size": self.vocab_size,
             "confirmed_bos_token_id": self.confirmed_bos_id,
             "stop_token_ids": list(self.stop_ids),
-            "load_dtype": "torch.float32",
+            "load_dtype": str(load_torch_dtype),
             "files_sha256": files_sha,
             "torch_version": torch.__version__,
             "transformers_version": transformers.__version__,
+        }
+        self._param_dtypes: list[str] | None = None
+        self._cuda_device_name: str | None = None
+        self.cuda_allocated_after_load_mb: float | None = None
+        if use_cuda:
+            param_dtypes = sorted({str(p.dtype) for p in self.model.parameters()})
+            device_name = str(torch.cuda.get_device_name(target_device))
+            props = torch.cuda.get_device_properties(target_device)
+            self._param_dtypes = param_dtypes
+            self._cuda_device_name = device_name
+            # Instantaneous VRAM after load is telemetry, kept out of permanent identity.
+            self.cuda_allocated_after_load_mb = round(
+                float(torch.cuda.memory_allocated(target_device)) / (1024.0 * 1024.0), 2
+            )
+            base_ident["device"] = str(target_device)
+            base_ident["param_dtypes"] = param_dtypes
+            base_ident["cuda_device_name"] = device_name
+            base_ident["cuda_total_mem_mb"] = round(float(props.total_memory) / (1024.0 * 1024.0), 2)
+        self._identity = base_ident
+
+    def cuda_stats(self) -> dict[str, Any] | None:
+        if not self.use_cuda or not self.torch.cuda.is_available():
+            return None
+        dev = self.device
+        return {
+            "device": str(dev),
+            "param_dtypes": list(self._param_dtypes) if self._param_dtypes is not None else [],
+            "cuda_device_name": self._cuda_device_name,
+            "cuda_allocated_after_load_mb": self.cuda_allocated_after_load_mb,
+            "memory_allocated_mb": round(float(self.torch.cuda.memory_allocated(dev)) / (1024.0 * 1024.0), 2),
+            "memory_reserved_mb": round(float(self.torch.cuda.memory_reserved(dev)) / (1024.0 * 1024.0), 2),
+            "max_memory_allocated_mb": round(float(self.torch.cuda.max_memory_allocated(dev)) / (1024.0 * 1024.0), 2),
         }
 
     def identity(self) -> dict[str, Any]:

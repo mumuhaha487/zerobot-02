@@ -47,7 +47,12 @@ class ArchiveMissingError(StoreError):
 
 
 def default_home_for_backend(backend_choice: str) -> Path:
-    sub = "isolated_life_v1_formal" if backend_choice == "formal" else "isolated_life_v1_dev"
+    if backend_choice == "formal":
+        sub = "isolated_life_v1_formal"
+    elif backend_choice == "dev-cuda":
+        sub = "isolated_life_v1_dev_cuda"
+    else:
+        sub = "isolated_life_v1_dev"
     local = os.environ.get("LOCALAPPDATA")
     if local:
         return Path(local) / "ZeroBot02" / sub
@@ -64,7 +69,12 @@ def utc_now() -> str:
 
 def make_run_id(backend_kind: str) -> str:
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    tag = "formal" if backend_kind == "formal_yi15_9b_v18" else "dev"
+    if backend_kind == "formal_yi15_9b_v18":
+        tag = "formal"
+    elif backend_kind == "dev_qwen25_05b_cuda":
+        tag = "dev_cuda"
+    else:
+        tag = "dev"
     return f"island2_{tag}_{stamp}"
 
 

@@ -29,9 +29,19 @@
 - **离线开发依赖**：Python 3.10+，已安装 `numpy`、`torch`（CPU 可用）、`transformers`（严格离线 `local_files_only=True`、`trust_remote_code=False`）。双击启动器若提示找不到 `python`，请先安装 Python 并勾选加入 PATH。
 - **开发模型缓存位置规则**：程序自动扫描 `~/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/` 下的子目录，按名称排序仅选用**同时包含 `config.json`、分词器文件和非空权重文件（`*.safetensors` / `*.bin`）的完整快照**，自动跳过不完整目录；亦可用 `--model-path <目录>` 显式指定。
 
-## 三、非交互与正式入口
+## 三、非交互、本机 CUDA 开发与正式入口
+
+- **CPU 开发默认不变**（`--backend dev`，身份 `dev_qwen25_05b`，存档 `%LOCALAPPDATA%\ZeroBot02\isolated_life_v1_dev`）。
+- **本机 CUDA 开发入口**（`--backend dev-cuda`，身份 `dev_qwen25_05b_cuda`，独立存档 `%LOCALAPPDATA%\ZeroBot02\isolated_life_v1_dev_cuda`）：严格要求 `torch.cuda.is_available()` 且全部参数驻留目标 GPU，**拒绝回退至 CPU**；记录参数设备/精度、模型指纹、推理显存与首步干预证据。不可与正式 `Yi-1.5-9B NF4 + v18` 或 CPU 开发档混用。
 
 ```powershell
+# 本机 RTX 3070 定时离线观察：必须选用装有 CUDA 版 PyTorch 的 Python 解释器与全新未使用目录。
+# 默认唤醒预算为 4 次，耗尽后不会自动补给或触发新推理，其余时长仅继续静默演化并记录阻止次数（并非全程在生成）。
+<CUDA版Python解释器> -B -u -X utf8 run_timed_dev.py --backend dev-cuda --cuda-device cuda:0 --cuda-dtype bfloat16 --home <全新CUDA存档目录> --duration-seconds 7200 --pace-ms 250 --report-every-seconds 60
+
+# 查看 CUDA 开发档状态（不加载模型，校验后端身份）
+<CUDA版Python解释器> -B -u -X utf8 cli.py --backend dev-cuda --status --home <全新CUDA存档目录>
+
 # 在本目录查看默认个体。补给前先关闭持有存档的控制台，或在该控制台输入 /补给 2。
 python -B -u -X utf8 cli.py --status
 python -B -u -X utf8 cli.py --refill 2
