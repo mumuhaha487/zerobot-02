@@ -1,0 +1,770 @@
+{
+  "created_utc": "2026-12-25T08:22:52Z",
+  "wall_seconds": 98.188,
+  "device": "cpu",
+  "threads": 3,
+  "rule_change_note": "Observation period forces plastic=False and frozen theta across ALL 6 branches (causal isolation diagnostic; NOT the original natural plastic path).",
+  "structure_note": "8 objective Chinese surface-text sets instantiating ONE 4-state cyclic ring (ordered vs reversed), NOT 8 distinct graph topologies. Shared SNN seed (73501) and shared noise bank (130000..); NOT independent individuals.",
+  "model_identity": {
+    "backend_kind": "dev_qwen25_05b",
+    "is_formal": false,
+    "model_type": "qwen2",
+    "hidden_size": 896,
+    "num_hidden_layers": 24,
+    "vocab_size": 151665,
+    "confirmed_bos_token_id": null,
+    "stop_token_ids": [
+      151643,
+      151645
+    ],
+    "load_dtype": "torch.float32",
+    "files_sha256": {
+      "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "torch_version": "2.15.0+cpu",
+    "transformers_version": "4.57.6"
+  },
+  "frozen_params": {
+    "n_surface_sets": 8,
+    "cycles": 3,
+    "gap_steps": 4,
+    "post_tail_silence": 128,
+    "n_streams": 64,
+    "obs_steps": 256,
+    "noise_seed_base": 130000,
+    "noise_sigma": 0.12,
+    "obs_plastic": false,
+    "variants": [
+      {
+        "name": "raw_v2_stdp",
+        "a_plus": 0.0005,
+        "a_minus": 0.0005,
+        "enable_synaptic_scaling": false,
+        "enable_ip_threshold": false,
+        "ip_eta": 0.0,
+        "ip_target_rate": 0.05,
+        "theta_limit": 0.4
+      },
+      {
+        "name": "sorn_homeostatic_stdp",
+        "a_plus": 0.005,
+        "a_minus": 0.005,
+        "enable_synaptic_scaling": true,
+        "enable_ip_threshold": true,
+        "ip_eta": 0.002,
+        "ip_target_rate": 0.05,
+        "theta_limit": 0.4
+      }
+    ]
+  },
+  "bit_array_shape_per_key": [
+    64,
+    256,
+    64
+  ],
+  "empirical_baselines_aggregate": {
+    "ordered": {
+      "mean_markov_dir_seen": 0.9375,
+      "sum_markov_unseen_hits": 0,
+      "mean_markov_dir_unseen_renamed": 0.0,
+      "mean_recency_seen_dir_score": 0.0,
+      "mean_recency_unseen_dir_score": 0.0,
+      "mean_recency_online_next_accuracy": 0.0
+    },
+    "reversed": {
+      "mean_markov_dir_seen": -0.9375,
+      "sum_markov_unseen_hits": 0,
+      "mean_markov_dir_unseen_renamed": 0.0,
+      "mean_recency_seen_dir_score": 0.0,
+      "mean_recency_unseen_dir_score": 0.0,
+      "mean_recency_online_next_accuracy": 0.0
+    },
+    "shuffled": {
+      "mean_markov_dir_seen": -0.0026041666666666644,
+      "sum_markov_unseen_hits": 0,
+      "mean_markov_dir_unseen_renamed": 0.0,
+      "mean_recency_seen_dir_score": 0.0,
+      "mean_recency_unseen_dir_score": 0.0,
+      "mean_recency_online_next_accuracy": 0.20833333333333331
+    }
+  },
+  "empirical_baselines_per_env": [
+    {
+      "env_id": 0,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "风吹过楼间的空地。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "风吹过楼间的空地。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.16666666666666666,
+          "markov_rev_prob": 0.14583333333333331,
+          "markov_dir_score_seen": 0.020833333333333343,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "风吹过楼间的空地。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "env_id": 1,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "电线在风里轻晃。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "电线在风里轻晃。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.3125,
+          "markov_rev_prob": 0.3333333333333333,
+          "markov_dir_score_seen": -0.020833333333333315,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "电线在风里轻晃。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "env_id": 2,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "水管轻响了半秒。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "水管轻响了半秒。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.31249999999999994,
+          "markov_rev_prob": 0.31249999999999994,
+          "markov_dir_score_seen": 0.0,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "水管轻响了半秒。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "env_id": 3,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "空调外机短暂转动。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "空调外机短暂转动。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.14583333333333331,
+          "markov_rev_prob": 0.16666666666666666,
+          "markov_dir_score_seen": -0.020833333333333343,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "空调外机短暂转动。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "env_id": 4,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "铁桶被风吹倒。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "铁桶被风吹倒。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.25,
+          "markov_rev_prob": 0.25,
+          "markov_dir_score_seen": 0.0,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "铁桶被风吹倒。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "env_id": 5,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "钟楼报了半点。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "钟楼报了半点。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.25,
+          "markov_rev_prob": 0.22916666666666663,
+          "markov_dir_score_seen": 0.02083333333333337,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "钟楼报了半点。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "env_id": 6,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "屋角传来轻轻的风声。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "屋角传来轻轻的风声。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.25,
+          "markov_rev_prob": 0.25,
+          "markov_dir_score_seen": 0.0,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "屋角传来轻轻的风声。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "env_id": 7,
+      "baselines": {
+        "ordered": {
+          "markov_fwd_prob": 0.9375,
+          "markov_rev_prob": 0.0,
+          "markov_dir_score_seen": 0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "院里的沙土干了些。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "reversed": {
+          "markov_fwd_prob": 0.0,
+          "markov_rev_prob": 0.9375,
+          "markov_dir_score_seen": -0.9375,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "院里的沙土干了些。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        },
+        "shuffled": {
+          "markov_fwd_prob": 0.37499999999999994,
+          "markov_rev_prob": 0.3958333333333333,
+          "markov_dir_score_seen": -0.02083333333333337,
+          "markov_unseen_lookup_hits": 0,
+          "markov_unseen_fwd_prob": 0.25,
+          "markov_unseen_rev_prob": 0.25,
+          "markov_dir_score_unseen_renamed": 0.0,
+          "recency_last_seen_text": "院里的沙土干了些。",
+          "recency_seen_dir_score": 0.0,
+          "recency_unseen_dir_score": 0.0,
+          "recency_online_next_accuracy": 0.0
+        }
+      }
+    }
+  ],
+  "aggregate_by_variant": {
+    "raw_v2_stdp": {
+      "mean_w_ord_vs_rev_fro": 0.017802106610886638,
+      "mean_theta_ord_vs_rev_l2": 0.0,
+      "branch_agg": {
+        "keep_ord_W_ord_theta": {
+          "mean_triggered_streams": 41.0,
+          "total_untriggered_over_512": 184,
+          "mean_total_spikes": 74.0,
+          "mean_lag1_dir_bias": 1.3980047688882203e-05
+        },
+        "swap_rev_W_ord_theta": {
+          "mean_triggered_streams": 41.0,
+          "total_untriggered_over_512": 184,
+          "mean_total_spikes": 74.0,
+          "mean_lag1_dir_bias": 1.3980047688882203e-05
+        },
+        "swap_init_W_ord_theta": {
+          "mean_triggered_streams": 41.0,
+          "total_untriggered_over_512": 184,
+          "mean_total_spikes": 74.0,
+          "mean_lag1_dir_bias": 1.3980047688882203e-05
+        },
+        "keep_ord_W_rev_theta": {
+          "mean_triggered_streams": 41.0,
+          "total_untriggered_over_512": 184,
+          "mean_total_spikes": 74.0,
+          "mean_lag1_dir_bias": 1.3980047688882203e-05
+        },
+        "keep_rev_W_rev_theta": {
+          "mean_triggered_streams": 41.0,
+          "total_untriggered_over_512": 184,
+          "mean_total_spikes": 74.0,
+          "mean_lag1_dir_bias": 1.3980047688882203e-05
+        },
+        "always_no_learning": {
+          "mean_triggered_streams": 41.0,
+          "total_untriggered_over_512": 184,
+          "mean_total_spikes": 74.0,
+          "mean_lag1_dir_bias": 1.3980047688882203e-05
+        }
+      },
+      "comparison_agg": {
+        "ordW_vs_revW_same_theta": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 0,
+          "sum_exact_identical_streams": 512,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 184,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 0,
+          "envs_lag1_a_gt_b": 0,
+          "envs_lag1_a_lt_b": 0,
+          "envs_lag1_equal": 8,
+          "mean_lag1_a": 1.3980047688882203e-05,
+          "mean_lag1_b": 1.3980047688882203e-05
+        },
+        "ordW_vs_initW_same_theta": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 0,
+          "sum_exact_identical_streams": 512,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 184,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 0,
+          "envs_lag1_a_gt_b": 0,
+          "envs_lag1_a_lt_b": 0,
+          "envs_lag1_equal": 8,
+          "mean_lag1_a": 1.3980047688882203e-05,
+          "mean_lag1_b": 1.3980047688882203e-05
+        },
+        "revW_vs_initW_same_theta": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 0,
+          "sum_exact_identical_streams": 512,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 184,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 0,
+          "envs_lag1_a_gt_b": 0,
+          "envs_lag1_a_lt_b": 0,
+          "envs_lag1_equal": 8,
+          "mean_lag1_a": 1.3980047688882203e-05,
+          "mean_lag1_b": 1.3980047688882203e-05
+        },
+        "ordTheta_vs_revTheta_same_W": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 0,
+          "sum_exact_identical_streams": 512,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 184,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 0,
+          "envs_lag1_a_gt_b": 0,
+          "envs_lag1_a_lt_b": 0,
+          "envs_lag1_equal": 8,
+          "mean_lag1_a": 1.3980047688882203e-05,
+          "mean_lag1_b": 1.3980047688882203e-05
+        },
+        "ord_full_vs_rev_full_same_fast": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 0,
+          "sum_exact_identical_streams": 512,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 184,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 0,
+          "envs_lag1_a_gt_b": 0,
+          "envs_lag1_a_lt_b": 0,
+          "envs_lag1_equal": 8,
+          "mean_lag1_a": 1.3980047688882203e-05,
+          "mean_lag1_b": 1.3980047688882203e-05
+        },
+        "ord_full_vs_always_no_learning": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 0,
+          "sum_exact_identical_streams": 512,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 184,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 0,
+          "envs_lag1_a_gt_b": 0,
+          "envs_lag1_a_lt_b": 0,
+          "envs_lag1_equal": 8,
+          "mean_lag1_a": 1.3980047688882203e-05,
+          "mean_lag1_b": 1.3980047688882203e-05
+        },
+        "initW_ordTheta_vs_always_no_learning": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 0,
+          "sum_exact_identical_streams": 512,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 184,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 0,
+          "envs_lag1_a_gt_b": 0,
+          "envs_lag1_a_lt_b": 0,
+          "envs_lag1_equal": 8,
+          "mean_lag1_a": 1.3980047688882203e-05,
+          "mean_lag1_b": 1.3980047688882203e-05
+        }
+      }
+    },
+    "sorn_homeostatic_stdp": {
+      "mean_w_ord_vs_rev_fro": 0.1690577464760441,
+      "mean_theta_ord_vs_rev_l2": 0.008125224312940684,
+      "branch_agg": {
+        "keep_ord_W_ord_theta": {
+          "mean_triggered_streams": 64.0,
+          "total_untriggered_over_512": 0,
+          "mean_total_spikes": 1815.125,
+          "mean_lag1_dir_bias": 4.6758998242408485e-06
+        },
+        "swap_rev_W_ord_theta": {
+          "mean_triggered_streams": 64.0,
+          "total_untriggered_over_512": 0,
+          "mean_total_spikes": 1815.75,
+          "mean_lag1_dir_bias": -3.944068634024407e-06
+        },
+        "swap_init_W_ord_theta": {
+          "mean_triggered_streams": 64.0,
+          "total_untriggered_over_512": 0,
+          "mean_total_spikes": 1818.0,
+          "mean_lag1_dir_bias": 1.7780280723066508e-06
+        },
+        "keep_ord_W_rev_theta": {
+          "mean_triggered_streams": 64.0,
+          "total_untriggered_over_512": 0,
+          "mean_total_spikes": 1809.875,
+          "mean_lag1_dir_bias": 1.0986884654729306e-06
+        },
+        "keep_rev_W_rev_theta": {
+          "mean_triggered_streams": 64.0,
+          "total_untriggered_over_512": 0,
+          "mean_total_spikes": 1810.25,
+          "mean_lag1_dir_bias": -1.056769590554448e-06
+        },
+        "always_no_learning": {
+          "mean_triggered_streams": 41.0,
+          "total_untriggered_over_512": 184,
+          "mean_total_spikes": 74.0,
+          "mean_lag1_dir_bias": 1.3980047688882203e-05
+        }
+      },
+      "comparison_agg": {
+        "ordW_vs_revW_same_theta": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 49,
+          "sum_exact_identical_streams": 463,
+          "sum_both_triggered": 512,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 0,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 8,
+          "envs_lag1_a_gt_b": 7,
+          "envs_lag1_a_lt_b": 1,
+          "envs_lag1_equal": 0,
+          "mean_lag1_a": 4.6758998242408485e-06,
+          "mean_lag1_b": -3.944068634024407e-06
+        },
+        "ordW_vs_initW_same_theta": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 73,
+          "sum_exact_identical_streams": 439,
+          "sum_both_triggered": 512,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 0,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 8,
+          "envs_lag1_a_gt_b": 6,
+          "envs_lag1_a_lt_b": 2,
+          "envs_lag1_equal": 0,
+          "mean_lag1_a": 4.6758998242408485e-06,
+          "mean_lag1_b": 1.7780280723066508e-06
+        },
+        "revW_vs_initW_same_theta": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 70,
+          "sum_exact_identical_streams": 442,
+          "sum_both_triggered": 512,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 0,
+          "sum_first_spike_step_diff_among_both": 0,
+          "envs_with_any_bit_diff": 8,
+          "envs_lag1_a_gt_b": 3,
+          "envs_lag1_a_lt_b": 5,
+          "envs_lag1_equal": 0,
+          "mean_lag1_a": -3.944068634024407e-06,
+          "mean_lag1_b": 1.7780280723066508e-06
+        },
+        "ordTheta_vs_revTheta_same_W": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 261,
+          "sum_exact_identical_streams": 251,
+          "sum_both_triggered": 512,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 0,
+          "sum_first_spike_step_diff_among_both": 15,
+          "envs_with_any_bit_diff": 8,
+          "envs_lag1_a_gt_b": 4,
+          "envs_lag1_a_lt_b": 4,
+          "envs_lag1_equal": 0,
+          "mean_lag1_a": 4.6758998242408485e-06,
+          "mean_lag1_b": 1.0986884654729306e-06
+        },
+        "ord_full_vs_rev_full_same_fast": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 283,
+          "sum_exact_identical_streams": 229,
+          "sum_both_triggered": 512,
+          "sum_only_a_triggered": 0,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 0,
+          "sum_first_spike_step_diff_among_both": 15,
+          "envs_with_any_bit_diff": 8,
+          "envs_lag1_a_gt_b": 4,
+          "envs_lag1_a_lt_b": 4,
+          "envs_lag1_equal": 0,
+          "mean_lag1_a": 4.6758998242408485e-06,
+          "mean_lag1_b": -1.056769590554448e-06
+        },
+        "ord_full_vs_always_no_learning": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 512,
+          "sum_exact_identical_streams": 0,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 184,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 0,
+          "sum_first_spike_step_diff_among_both": 320,
+          "envs_with_any_bit_diff": 8,
+          "envs_lag1_a_gt_b": 3,
+          "envs_lag1_a_lt_b": 5,
+          "envs_lag1_equal": 0,
+          "mean_lag1_a": 4.6758998242408485e-06,
+          "mean_lag1_b": 1.3980047688882203e-05
+        },
+        "initW_ordTheta_vs_always_no_learning": {
+          "total_streams": 512,
+          "sum_any_bit_diff_streams": 512,
+          "sum_exact_identical_streams": 0,
+          "sum_both_triggered": 328,
+          "sum_only_a_triggered": 184,
+          "sum_only_b_triggered": 0,
+          "sum_neither_triggered": 0,
+          "sum_first_spike_step_diff_among_both": 320,
+          "envs_with_any_bit_diff": 8,
+          "envs_lag1_a_gt_b": 4,
+          "envs_lag1_a_lt_b": 4,
+          "envs_lag1_equal": 0,
+          "mean_lag1_a": 1.7780280723066508e-06,
+          "mean_lag1_b": 1.3980047688882203e-05
+        }
+      }
+    }
+  },
+  "files": [
+    "r3_summary.json",
+    "r3_env_branch_rows.jsonl",
+    "r3_per_stream_rows.jsonl",
+    "spike_bit_arrays.npz"
+  ]
+}
