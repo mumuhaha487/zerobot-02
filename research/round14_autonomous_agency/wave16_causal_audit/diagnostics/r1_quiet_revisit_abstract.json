@@ -1,0 +1,6687 @@
+{
+  "run_id": "wave16_causal_audit_20261225T0115Z",
+  "utc": "2026-12-25T01:21:26Z",
+  "abstract_simulation": {
+    "model": "abstract_v3_l18_equations_conditional_upper_bound_not_original_step_tick",
+    "frozen_thresholds": {
+      "energy_gate": 0.35,
+      "min_cooldown_ticks": 8,
+      "quiet_cooldown_extra": 4,
+      "raw_threshold": 0.26,
+      "eff_threshold": 0.26,
+      "select_floor": 0.22,
+      "select_ratio": 0.78,
+      "hab_mult": 0.45,
+      "hab_floor": 0.15,
+      "energy_mult": 0.45
+    },
+    "fixed_materials": {
+      "E1_raw_cos": 1.0,
+      "E2_raw_cos": 0.6
+    },
+    "initial_state": "preloaded external thought/energy=1, last_llm_tick=0, gains=1; no new input after tick 0",
+    "scenarios": [
+      {
+        "scenario": "cooldown_only_no_habituation_no_energy_decay",
+        "horizon_ticks": 80,
+        "called_ticks": [
+          12,
+          24,
+          36,
+          48,
+          60,
+          72
+        ],
+        "called_count": 6,
+        "quiet_successes": 6,
+        "rows": [
+          {
+            "tick": 1,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 2,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 3,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 4,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 5,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 6,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 7,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 8,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 9,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 10,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 11,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 12,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 13,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 14,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 15,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 16,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 17,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 18,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 19,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 20,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 21,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 22,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 23,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 24,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 25,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 26,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 27,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 28,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 29,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 30,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 31,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 32,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 33,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 34,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 35,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 36,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 37,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 38,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 39,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 40,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 41,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 42,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 43,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 44,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 45,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 46,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 47,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 48,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 49,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 50,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 51,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 52,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 53,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 54,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 55,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 56,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 57,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 58,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 59,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 60,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 61,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 62,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 63,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 64,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 65,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 66,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 67,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 68,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 69,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 70,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 71,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 72,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 73,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 74,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 75,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 76,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 77,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 78,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 79,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 80,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          }
+        ]
+      },
+      {
+        "scenario": "full_state",
+        "horizon_ticks": 80,
+        "called_ticks": [
+          12,
+          24
+        ],
+        "called_count": 2,
+        "quiet_successes": 2,
+        "rows": [
+          {
+            "tick": 1,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 2,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 3,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 4,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 5,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 6,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 7,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 8,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 9,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 10,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 11,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 12,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 13,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 14,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 15,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 16,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 17,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 18,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 19,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 20,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 21,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 22,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 23,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 24,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E2"
+            ],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 25,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 26,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 27,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 28,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 29,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 30,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 31,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 32,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 33,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 34,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 35,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 36,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 37,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 38,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 39,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 40,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 41,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 42,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 43,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 44,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 45,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 46,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 47,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 48,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 49,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 50,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 51,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 52,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 53,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 54,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 55,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 56,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 57,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 58,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 59,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 60,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 61,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 62,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 63,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 64,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 65,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 66,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 67,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 68,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 69,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 70,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 71,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 72,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 73,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 74,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 75,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 76,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 77,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 78,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 79,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 80,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          }
+        ]
+      },
+      {
+        "scenario": "full_state_plus_external_surprisal_at_36",
+        "horizon_ticks": 80,
+        "called_ticks": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "called_count": 4,
+        "quiet_successes": 3,
+        "rows": [
+          {
+            "tick": 1,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 2,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 3,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 4,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 5,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 6,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 7,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 8,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 9,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 10,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 11,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 12,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 13,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 14,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 15,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 16,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 17,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 18,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 19,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 20,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 21,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 22,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 23,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 24,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E2"
+            ],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 25,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 26,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 27,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 28,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 29,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 30,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 31,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 32,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 33,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 34,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 35,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 36,
+            "trigger": "external_predictive_surprisal",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "outcome": "external_refresh",
+            "opportunity": false
+          },
+          {
+            "tick": 37,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 38,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 39,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 40,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 41,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 42,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 43,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 44,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 45,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 46,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 47,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 48,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.45,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 49,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 50,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 51,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 52,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 53,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 54,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 55,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 56,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 57,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 58,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 59,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 60,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 61,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 62,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 63,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 64,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 65,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 66,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 67,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 68,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 69,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 70,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 71,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 72,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 73,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 74,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 75,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 76,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 77,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 78,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 79,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 80,
+            "hop_mode": "l18_below_habituated_basin",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.2025,
+              "E2": 0.45
+            },
+            "peak_eff": 0.1215,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          }
+        ]
+      },
+      {
+        "scenario": "restart_after_two_no_new_thought",
+        "horizon_ticks": 80,
+        "called_ticks": [
+          12,
+          24
+        ],
+        "called_count": 2,
+        "quiet_successes": 2,
+        "rows": [
+          {
+            "tick": 1,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 2,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 3,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 4,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 5,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 6,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 7,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 8,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 9,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 10,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 11,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 12,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 13,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 14,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 15,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 16,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 17,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 18,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 19,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 20,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 21,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 22,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 23,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 24,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E2"
+            ],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 25,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 26,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 27,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 28,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 29,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 30,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 31,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 32,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 33,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 34,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 35,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 36,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 37,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 38,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 39,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 40,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 41,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 42,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 43,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 44,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 45,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 46,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 47,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 48,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 49,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 50,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 51,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 52,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 53,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 54,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 55,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 56,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 57,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 58,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 59,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 60,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 61,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 62,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 63,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 64,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 65,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 66,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 67,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 68,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 69,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 70,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 71,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 72,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 73,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 74,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 75,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 76,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 77,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 78,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 79,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 80,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          }
+        ]
+      },
+      {
+        "scenario": "restart_after_two_with_new_thought",
+        "horizon_ticks": 80,
+        "called_ticks": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "called_count": 4,
+        "quiet_successes": 4,
+        "rows": [
+          {
+            "tick": 1,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 2,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 3,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 4,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 5,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 6,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 7,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 8,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 9,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 10,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 11,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 12,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 13,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 14,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 15,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 16,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 17,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 18,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 19,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 20,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 21,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 22,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 23,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 24,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E2"
+            ],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 25,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 26,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 27,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 28,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 29,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 30,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 31,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 32,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 33,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 34,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 35,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 1.0,
+            "gains": {
+              "E1": 1.0,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 36,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E1"
+            ],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 1.0,
+            "peak_raw": 1.0,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 37,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 38,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 39,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 40,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 41,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 42,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 43,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 44,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 45,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 46,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 47,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.45,
+            "gains": {
+              "E1": 0.45,
+              "E2": 1.0
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": true
+          },
+          {
+            "tick": 48,
+            "hop_mode": "l18_two_axis_neural_recalled",
+            "trigger": "l18_two_axis_neural_quiet_recall",
+            "called": true,
+            "selected": [
+              "E2"
+            ],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.27,
+            "peak_raw": 0.6,
+            "outcome": "quiet_recall_called",
+            "opportunity": false
+          },
+          {
+            "tick": 49,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 50,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 51,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 52,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 53,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 54,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 55,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 56,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 57,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 58,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 59,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 60,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 61,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 62,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 63,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 64,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 65,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 66,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 67,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 68,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 69,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 70,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 71,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 72,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 73,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 74,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 75,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 76,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 77,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 78,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 79,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          },
+          {
+            "tick": 80,
+            "hop_mode": "l18_no_open_thought",
+            "trigger": "none",
+            "called": false,
+            "selected": [],
+            "energy": 0.2025,
+            "gains": {
+              "E1": 0.45,
+              "E2": 0.45
+            },
+            "peak_eff": 0.0,
+            "peak_raw": 0.0,
+            "outcome": "quiet_below_or_cooldown",
+            "opportunity": false
+          }
+        ]
+      }
+    ]
+  },
+  "historical_snapshot_cross_check": {
+    "quiet_recall_count": 12,
+    "quiet_rows": [
+      {
+        "tick": 274,
+        "surfaced_ids": [
+          "ev_24",
+          "ev_26"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.6748,
+        "theta": 0.6763
+      },
+      {
+        "tick": 295,
+        "surfaced_ids": [
+          "ev_26",
+          "ev_29"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.6748,
+        "theta": 0.6764
+      },
+      {
+        "tick": 307,
+        "surfaced_ids": [
+          "ev_26",
+          "ev_29"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.7109,
+        "theta": 0.6984
+      },
+      {
+        "tick": 358,
+        "surfaced_ids": [
+          "ev_37",
+          "ev_52"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.552,
+        "theta": 0.6757
+      },
+      {
+        "tick": 445,
+        "surfaced_ids": [
+          "ev_54"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.5385,
+        "theta": 0.5818
+      },
+      {
+        "tick": 962,
+        "surfaced_ids": [
+          "ev_116"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.5357,
+        "theta": 0.6921
+      },
+      {
+        "tick": 1162,
+        "surfaced_ids": [
+          "ev_147"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.5547,
+        "theta": 0.5823
+      },
+      {
+        "tick": 1244,
+        "surfaced_ids": [
+          "ev_145",
+          "ev_154"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.4821,
+        "theta": 0.594
+      },
+      {
+        "tick": 1394,
+        "surfaced_ids": [
+          "ev_156",
+          "ev_168"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.6099,
+        "theta": 0.6737
+      },
+      {
+        "tick": 1527,
+        "surfaced_ids": [
+          "ev_172"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.4551,
+        "theta": 0.5545
+      },
+      {
+        "tick": 2204,
+        "surfaced_ids": [
+          "ev_236",
+          "ev_239"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.4473,
+        "theta": 0.5527
+      },
+      {
+        "tick": 2527,
+        "surfaced_ids": [
+          "ev_268"
+        ],
+        "outcome_bucket": "open_natural_speech_recorded",
+        "hopfield_mode": "l18_two_axis_neural_recalled",
+        "peak_residual": 0.5423,
+        "theta": 0.5513
+      }
+    ],
+    "shared_ids_consecutive_pairs": [
+      {
+        "prev_tick": 274,
+        "tick": 295,
+        "shared_ids": [
+          "ev_26"
+        ]
+      },
+      {
+        "prev_tick": 295,
+        "tick": 307,
+        "shared_ids": [
+          "ev_26",
+          "ev_29"
+        ]
+      }
+    ],
+    "repeated_surfaced_id_counts": {
+      "ev_26": 3,
+      "ev_29": 2
+    },
+    "same_id_reoffered_count": 3,
+    "three_same_ids_consecutive": true
+  },
+  "limits": [
+    "abstract_simulation is a conditional upper-bound model, not original step_tick execution",
+    "historical rows store no L18 vectors; only IDs/ticks/counts are compared",
+    "r2 separately runs original step_tick in isolated temp DB"
+  ]
+}

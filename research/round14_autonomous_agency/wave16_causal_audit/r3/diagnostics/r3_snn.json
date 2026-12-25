@@ -1,0 +1,177 @@
+{
+  "run_id": "wave16_r3_20261225T014119Z",
+  "utc": "2026-12-25T01:47:19Z",
+  "fixture_note": "orig FixtureBackend CPU non-language fixture only; not 9B; no real model executed",
+  "frozen_protocol_id": "ZeroBot02_SelfGeneratedReentry_Minimal_v2",
+  "frozen_protocol_sha256": "0b0dfbaed754a5a29ee0280021ae45f0675e636ad54a0f2bc99458efd376f7e1",
+  "probe_config_sha256": "b65f13263a9dc0e6c58046b2ed32a2fd51c1ce669502c3302124be10754a7443",
+  "baseline_run": {
+    "arms": [
+      "normal"
+    ],
+    "silence_modes": [
+      "silent_exact"
+    ],
+    "probe_present": true,
+    "audit": {
+      "invariants_ok": true,
+      "invariant_error_count": 0,
+      "invariant_errors": [],
+      "prefix_identical_across_arms": true,
+      "probe_present": true,
+      "probe_invariants_ok": true
+    },
+    "fixture_identity_class": "FixtureBackendNotAModel"
+  },
+  "tamper_audit": {
+    "original_unchanged": {
+      "invariants_ok": true,
+      "invariant_error_count": 0,
+      "invariant_errors": [],
+      "prefix_identical_across_arms": true,
+      "probe_present": true,
+      "probe_invariants_ok": true
+    },
+    "tamper_output_text_and_ids_same_length_old_digest": {
+      "invariants_ok": true,
+      "invariant_error_count": 0,
+      "invariant_errors": [],
+      "prefix_identical_across_arms": true,
+      "probe_present": true,
+      "probe_invariants_ok": true,
+      "lengths_preserved": true,
+      "output_ids_changed": true,
+      "output_text_changed": true,
+      "prompt_fields_untouched": true,
+      "old_output_sha256_kept": true,
+      "changed_output_detected_as_invariant_error": false
+    },
+    "positive_digest_only_mismatch": {
+      "invariants_ok": false,
+      "invariant_error_count": 1,
+      "invariant_errors": [
+        "probe: normal: probe prefix first output hash mismatch"
+      ],
+      "prefix_identical_across_arms": true,
+      "probe_present": true,
+      "probe_invariants_ok": false,
+      "output_content_untouched": true,
+      "digest_changed": true,
+      "digest_mismatch_detected_as_invariant_error": true
+    }
+  },
+  "first_token_decoupling": {
+    "label": "FixtureBackend_non_language_CPU_fixture_not_9B",
+    "fixed": {
+      "input_text_len": 13,
+      "max_new_tokens": 64,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "same_input_ids": true,
+      "same_step_count": true
+    },
+    "run_a": {
+      "seed": 73001,
+      "input_ids_digest": "84c3af9efe8c1413663793dd360abb2e9c89d3ffbf374d2b7a24eb3838f7b666",
+      "prompt_ids_length": 13,
+      "max_new_tokens": 64,
+      "step_count": 4,
+      "callback_kinds": [
+        [
+          0,
+          "scene_prefill"
+        ],
+        [
+          1,
+          "generated_token_feedback"
+        ],
+        [
+          2,
+          "generated_token_feedback"
+        ],
+        [
+          3,
+          "generated_token_feedback"
+        ]
+      ],
+      "output_ids": [
+        123,
+        39,
+        75,
+        122
+      ],
+      "output_length": 4,
+      "first_token": 123,
+      "step1_hidden_sha256": "c9381b127b389fef1838f4fb254b37d624939293b7f0e30e31a4c375e217bcc7",
+      "step1_input_l2": 2.243601289769555,
+      "snn_digest_after_scene": "bc99bfad112b050c24b46c5e54ac016454e16c3c7ca4f1982e62f05d5758e6c5",
+      "snn_digest_after_step1": "828aa01eab13b5a9e62ddbf8ab67f1b2a85f57039393497d095408b821d38f16",
+      "snn_step1_trace_l2": 0.0,
+      "snn_step1_spikes": 0
+    },
+    "run_b": {
+      "seed": 1,
+      "input_ids_digest": "84c3af9efe8c1413663793dd360abb2e9c89d3ffbf374d2b7a24eb3838f7b666",
+      "prompt_ids_length": 13,
+      "max_new_tokens": 64,
+      "step_count": 4,
+      "callback_kinds": [
+        [
+          0,
+          "scene_prefill"
+        ],
+        [
+          1,
+          "generated_token_feedback"
+        ],
+        [
+          2,
+          "generated_token_feedback"
+        ],
+        [
+          3,
+          "generated_token_feedback"
+        ]
+      ],
+      "output_ids": [
+        76,
+        115,
+        15,
+        121
+      ],
+      "output_length": 4,
+      "first_token": 76,
+      "step1_hidden_sha256": "c9381b127b389fef1838f4fb254b37d624939293b7f0e30e31a4c375e217bcc7",
+      "step1_input_l2": 2.243601289769555,
+      "snn_digest_after_scene": "bc99bfad112b050c24b46c5e54ac016454e16c3c7ca4f1982e62f05d5758e6c5",
+      "snn_digest_after_step1": "828aa01eab13b5a9e62ddbf8ab67f1b2a85f57039393497d095408b821d38f16",
+      "snn_step1_trace_l2": 0.0,
+      "snn_step1_spikes": 0
+    },
+    "pair_result": {
+      "first_token_differs": true,
+      "output_ids_differ": true,
+      "step1_hidden_exactly_identical": true,
+      "step1_hidden_sha256_identical": true,
+      "step1_input_l2_identical": true,
+      "snn_digest_after_scene_identical": true,
+      "snn_digest_after_step1_identical": true,
+      "snn_step1_trace_l2_identical": true,
+      "conclusion": "First sampled token value does not reach FixtureBackend step1 hidden or frozen SNN step1 state; first-token content is decoupled in this fixture."
+    }
+  },
+  "real_backend_static": {
+    "source_file": "reentry/model_entry.py",
+    "source_sha256": "fce60672bc306108efa9691213d89975afd42aacea467a0bee84467b722e5881",
+    "static_checks": {
+      "appends_sampled_next_token": 421,
+      "next_step_uses_previous_next_token": 387,
+      "scene_vs_generated_input_kind": 406,
+      "passes_captured_hidden_to_on_step": 408
+    },
+    "tiny_cpu_language_model_executed": false,
+    "tiny_cpu_language_model_reason": "No local CPU tiny language-model assets were identified/authorized for this run; not downloaded; FixtureBackend is not a language model and is not 9B.",
+    "interpretation": "Static code path shows real backend would feed previous sampled token as next forward input; execution on a real micro-model remains untested."
+  },
+  "wall_seconds": 0.094
+}

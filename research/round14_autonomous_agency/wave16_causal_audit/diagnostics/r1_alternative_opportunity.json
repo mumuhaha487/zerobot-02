@@ -1,0 +1,168 @@
+{
+  "run_id": "wave16_causal_audit_20261225T0115Z",
+  "utc": "2026-12-25T01:21:27Z",
+  "snapshot": {
+    "decisions_total": 4450,
+    "events_total": 419,
+    "dedicated_natural_budget_rows": 182,
+    "dedicated_natural_budget_ok": 168,
+    "tool_call_decisions": 0,
+    "tool_calls_executed_local": 0,
+    "tool_calls_pending_external_unauthorized": 0
+  },
+  "counterexample_reoffer": {
+    "quiet_recall_rows": 12,
+    "rows_with_surfaced_material_reappearing_in_same_prompt": 12,
+    "reoffered_material_instances": 19,
+    "per_row": [
+      {
+        "tick": 274,
+        "surfaced_ids": [
+          "ev_24",
+          "ev_26"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_24",
+          "ev_26"
+        ]
+      },
+      {
+        "tick": 295,
+        "surfaced_ids": [
+          "ev_26",
+          "ev_29"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_26",
+          "ev_29"
+        ]
+      },
+      {
+        "tick": 307,
+        "surfaced_ids": [
+          "ev_26",
+          "ev_29"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_26",
+          "ev_29"
+        ]
+      },
+      {
+        "tick": 358,
+        "surfaced_ids": [
+          "ev_37",
+          "ev_52"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_37",
+          "ev_52"
+        ]
+      },
+      {
+        "tick": 445,
+        "surfaced_ids": [
+          "ev_54"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_54"
+        ]
+      },
+      {
+        "tick": 962,
+        "surfaced_ids": [
+          "ev_116"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_116"
+        ]
+      },
+      {
+        "tick": 1162,
+        "surfaced_ids": [
+          "ev_147"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_147"
+        ]
+      },
+      {
+        "tick": 1244,
+        "surfaced_ids": [
+          "ev_145",
+          "ev_154"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_145",
+          "ev_154"
+        ]
+      },
+      {
+        "tick": 1394,
+        "surfaced_ids": [
+          "ev_156",
+          "ev_168"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_156",
+          "ev_168"
+        ]
+      },
+      {
+        "tick": 1527,
+        "surfaced_ids": [
+          "ev_172"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_172"
+        ]
+      },
+      {
+        "tick": 2204,
+        "surfaced_ids": [
+          "ev_236",
+          "ev_239"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_236",
+          "ev_239"
+        ]
+      },
+      {
+        "tick": 2527,
+        "surfaced_ids": [
+          "ev_268"
+        ],
+        "reoffered_in_prompt_ids": [
+          "ev_268"
+        ]
+      }
+    ],
+    "interpretation": "When a quiet-recalled event appears in the same prompt, output change cannot distinguish 'still caring' from 'old material shown again'."
+  },
+  "opportunity_cost_audit": {
+    "source_evidence": [
+      "r14_open_v2_natural_daemon.py: only one tool workbench is created per explicit tool call with resource_credits=1; no persisted single-resource ledger across calls",
+      "dedicated_natural_budget_v2 tracks hourly natural model calls separately; it is not an individual resource-allocation budget",
+      "OpenWorkbenchEnv tool branch handles archive/calc local lookups; no competing action cost or foregone alternative is recorded",
+      "H3 partial h3c_initial=0 and h3c_receipt_controls=0; no real action/receipt result"
+    ],
+    "real_alternative_opportunity_cost_observed": false,
+    "can_evaluate_C_or_D_autonomy": false,
+    "gap": "System does not expose a real, recorded tradeoff between two feasible investments with consequences; therefore L3/C/D cannot be attributed from this archive."
+  },
+  "alternative_mechanism_proposal": {
+    "name": "matched_offer_persistent_resource_ledger",
+    "principle": "Two feasible objects compete for one persistent credit across calls; old continuous state vs matched new material vs re-offered text are compared at the same later opportunity with identical prompt, seed, cost and budget.",
+    "pre_registered_falsifiers": [
+      "If same old material is re-included in prompt and choice is explained by cooldown/recency/lexical overlap, reject 'still cares'.",
+      "If choice follows matched new material with equal readout and offer history, reject old-state causality.",
+      "If no persistent alternative cost/real receipt exists, leave not evaluable rather than score as preference.",
+      "If old-state-only swap changes allocation only when budget/cost/opportunity differ, reject."
+    ],
+    "status": "proposed_not_executed_no_9B_no_new_items"
+  },
+  "limits": [
+    "No new 9B run; archive only; raw texts not copied to public diagnostics."
+  ]
+}

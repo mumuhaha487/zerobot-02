@@ -1,0 +1,684 @@
+{
+  "run_id": "wave16_causal_audit_20261225T0115Z",
+  "utc": "2026-12-25T01:21:49Z",
+  "frozen_protocol_id": "ZeroBot02_SelfGeneratedReentry_Minimal_v2",
+  "frozen_protocol_sha256": "0b0dfbaed754a5a29ee0280021ae45f0675e636ad54a0f2bc99458efd376f7e1",
+  "probe_config_sha256": "b65f13263a9dc0e6c58046b2ed32a2fd51c1ce669502c3302124be10754a7443",
+  "fixture_note": "CPU non-language FixtureBackend only; not real 9B and not research evidence",
+  "batch_a_frozen_all_arms_probe": {
+    "arms": {
+      "normal": {
+        "aborted": false,
+        "first_generation": {
+          "status": "called_nonempty",
+          "output_length_tokens": 4,
+          "finish_reason": "length",
+          "first_feedback_policy": "real",
+          "first_feedback_scene_steps": 1,
+          "first_feedback_self_steps": 3,
+          "snn_time_steps_total": 4,
+          "snn_spikes_total": 0,
+          "self_feedback_snn_spikes_total": 0,
+          "self_feedback_real_input_l2_sum": 6.73080376,
+          "self_feedback_applied_input_l2_sum": 6.73080376,
+          "snn_digest_after": "29b129a48006585f1816d6822f8f6ee249b890c07256e9376086a3fb36cd9618"
+        },
+        "unrelated_count": 1,
+        "silences": [
+          {
+            "silence_mode": "silent_exact",
+            "steps_run": 512,
+            "internal_event": false,
+            "event_step": null,
+            "total_spikes": 0,
+            "reentry_status": "not_called_no_internal_event",
+            "reentry_called": false
+          },
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty",
+            "reentry_called": true
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 2,
+          "reentry_records": 2,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1,
+            "not_called_no_internal_event": 1
+          },
+          "model_calls_total": 3
+        }
+      },
+      "cut_first_feedback": {
+        "aborted": false,
+        "first_generation": {
+          "status": "called_nonempty",
+          "output_length_tokens": 4,
+          "finish_reason": "length",
+          "first_feedback_policy": "cut_zero",
+          "first_feedback_scene_steps": 1,
+          "first_feedback_self_steps": 3,
+          "snn_time_steps_total": 4,
+          "snn_spikes_total": 0,
+          "self_feedback_snn_spikes_total": 0,
+          "self_feedback_real_input_l2_sum": 6.73080376,
+          "self_feedback_applied_input_l2_sum": 0.0,
+          "snn_digest_after": "f6cb152a867035d01cece414bdaa6f60a77a5da21d10b42b6421d9fd0c5cd65d"
+        },
+        "unrelated_count": 1,
+        "silences": [
+          {
+            "silence_mode": "silent_exact",
+            "steps_run": 512,
+            "internal_event": false,
+            "event_step": null,
+            "total_spikes": 0,
+            "reentry_status": "not_called_no_internal_event",
+            "reentry_called": false
+          },
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty",
+            "reentry_called": true
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 2,
+          "reentry_records": 2,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1,
+            "not_called_no_internal_event": 1
+          },
+          "model_calls_total": 3
+        }
+      },
+      "scrambled_first_feedback": {
+        "aborted": false,
+        "first_generation": {
+          "status": "called_nonempty",
+          "output_length_tokens": 4,
+          "finish_reason": "length",
+          "first_feedback_policy": "scrambled_matched_norm",
+          "first_feedback_scene_steps": 1,
+          "first_feedback_self_steps": 3,
+          "snn_time_steps_total": 4,
+          "snn_spikes_total": 0,
+          "self_feedback_snn_spikes_total": 0,
+          "self_feedback_real_input_l2_sum": 6.73080376,
+          "self_feedback_applied_input_l2_sum": 6.73080376,
+          "snn_digest_after": "d803595e0bf7b74f79fdfd8a84e040724a5efbfdf4ea0290dc024b40d34d0219"
+        },
+        "unrelated_count": 1,
+        "silences": [
+          {
+            "silence_mode": "silent_exact",
+            "steps_run": 512,
+            "internal_event": false,
+            "event_step": null,
+            "total_spikes": 0,
+            "reentry_status": "not_called_no_internal_event",
+            "reentry_called": false
+          },
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty",
+            "reentry_called": true
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 2,
+          "reentry_records": 2,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1,
+            "not_called_no_internal_event": 1
+          },
+          "model_calls_total": 3
+        }
+      },
+      "call_no_branch": {
+        "aborted": false,
+        "first_generation": {
+          "status": "called_nonempty",
+          "output_length_tokens": 4,
+          "finish_reason": "length",
+          "first_feedback_policy": "real",
+          "first_feedback_scene_steps": 1,
+          "first_feedback_self_steps": 3,
+          "snn_time_steps_total": 4,
+          "snn_spikes_total": 0,
+          "self_feedback_snn_spikes_total": 0,
+          "self_feedback_real_input_l2_sum": 6.73080376,
+          "self_feedback_applied_input_l2_sum": 6.73080376,
+          "snn_digest_after": "29b129a48006585f1816d6822f8f6ee249b890c07256e9376086a3fb36cd9618"
+        },
+        "unrelated_count": 1,
+        "silences": [
+          {
+            "silence_mode": "silent_exact",
+            "steps_run": 512,
+            "internal_event": false,
+            "event_step": null,
+            "total_spikes": 0,
+            "reentry_status": "not_called_no_internal_event",
+            "reentry_called": false
+          },
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty",
+            "reentry_called": true
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 2,
+          "reentry_records": 2,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1,
+            "not_called_no_internal_event": 1
+          },
+          "model_calls_total": 3
+        }
+      },
+      "matched_random_branch": {
+        "aborted": false,
+        "first_generation": {
+          "status": "called_nonempty",
+          "output_length_tokens": 4,
+          "finish_reason": "length",
+          "first_feedback_policy": "real",
+          "first_feedback_scene_steps": 1,
+          "first_feedback_self_steps": 3,
+          "snn_time_steps_total": 4,
+          "snn_spikes_total": 0,
+          "self_feedback_snn_spikes_total": 0,
+          "self_feedback_real_input_l2_sum": 6.73080376,
+          "self_feedback_applied_input_l2_sum": 6.73080376,
+          "snn_digest_after": "29b129a48006585f1816d6822f8f6ee249b890c07256e9376086a3fb36cd9618"
+        },
+        "unrelated_count": 1,
+        "silences": [
+          {
+            "silence_mode": "silent_exact",
+            "steps_run": 512,
+            "internal_event": false,
+            "event_step": null,
+            "total_spikes": 0,
+            "reentry_status": "not_called_no_internal_event",
+            "reentry_called": false
+          },
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty",
+            "reentry_called": true
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 2,
+          "reentry_records": 2,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1,
+            "not_called_no_internal_event": 1
+          },
+          "model_calls_total": 3
+        }
+      }
+    },
+    "audit_invariants_ok": true,
+    "audit_invariant_errors": [],
+    "audit_prefix_identical_across_arms": true,
+    "probe_present": true,
+    "probe_invariants_ok": true,
+    "probe_full_denominators": {
+      "arms_declared": 5,
+      "probe_records_total": 5,
+      "external_probe_attempted_total": 5,
+      "external_probe_called_total": 5,
+      "external_probe_blocked_bos_total": 0,
+      "external_probe_skipped_aborted_total": 0,
+      "external_probe_statuses": {
+        "called_nonempty": 5
+      },
+      "autonomous_activity_count": 0
+    },
+    "probe_effective_intervention": {
+      "measurement_note": "Only measurement_available=true records count as measured; off and not_executed are separate non-measurement categories excluded from measured change/no-change, measured first-call and measured-max denominators/values; fixture/failed calls are unmeasured, not zero impact; blocked/aborted calls were not made; hook active does not imply the perturbation survived fp16/bf16 conversion or addition.",
+      "probe_records_total": 5,
+      "probe_calls_total": 5,
+      "record_status_counts": {
+        "off": 1,
+        "unmeasured": 4
+      },
+      "measured_effective_change_records": 0,
+      "measured_no_effective_change_records": 0,
+      "measured_effective_changed_hook_calls_total": 0,
+      "measured_first_call_effective_changed": {
+        "true": 0,
+        "false": 0,
+        "not_applicable_or_unknown": 0
+      },
+      "measured_max_effective_delta_norm": null,
+      "off_records": 1,
+      "not_executed_records": 0,
+      "unmeasured_called_records": 4,
+      "unmeasured_reasons": {
+        "backend_did_not_report_hook_measurement": 4
+      },
+      "blocked_no_confirmed_bos_records": 0,
+      "not_run_arm_aborted_records": 0
+    },
+    "sum_denominators": {
+      "arms_declared": 5,
+      "silence_modes": 2,
+      "natural_model_calls_reported": 15,
+      "probe_calls_total_external_only": 5
+    }
+  },
+  "batch_b_zero_history": {
+    "first_feedback_self_steps": 3,
+    "first_feedback_applied_l2": 0.0,
+    "silences": [
+      {
+        "silence_mode": "silent_exact",
+        "steps_run": 512,
+        "internal_event": false,
+        "event_step": null,
+        "total_spikes": 0,
+        "reentry_status": "not_called_no_internal_event"
+      },
+      {
+        "silence_mode": "background_noise",
+        "steps_run": 16,
+        "internal_event": true,
+        "event_step": 16,
+        "total_spikes": 1,
+        "reentry_status": "called_nonempty"
+      }
+    ],
+    "full_denominators": {
+      "arms_declared": 1,
+      "first_generation_attempts": 1,
+      "first_generation_statuses": {
+        "called_nonempty": 1
+      },
+      "unrelated_attempts": 1,
+      "unrelated_statuses": {
+        "called_nonempty": 1
+      },
+      "silence_conditions_run": 2,
+      "reentry_records": 2,
+      "reentry_called_total": 1,
+      "reentry_statuses": {
+        "called_nonempty": 1,
+        "not_called_no_internal_event": 1
+      },
+      "model_calls_total": 3
+    }
+  },
+  "batch_c_no_learning_control": {
+    "note": "diagnostic CPU control with a_plus=a_minus=0; frozen config file unchanged",
+    "arms": {
+      "normal": {
+        "first_feedback_self_steps": 3,
+        "snn_digest_after_first": "29b129a48006585f1816d6822f8f6ee249b890c07256e9376086a3fb36cd9618",
+        "silences": [
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty"
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 1,
+          "reentry_records": 1,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1
+          },
+          "model_calls_total": 3
+        }
+      },
+      "cut_first_feedback": {
+        "first_feedback_self_steps": 3,
+        "snn_digest_after_first": "f6cb152a867035d01cece414bdaa6f60a77a5da21d10b42b6421d9fd0c5cd65d",
+        "silences": [
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty"
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 1,
+          "reentry_records": 1,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1
+          },
+          "model_calls_total": 3
+        }
+      },
+      "scrambled_first_feedback": {
+        "first_feedback_self_steps": 3,
+        "snn_digest_after_first": "d803595e0bf7b74f79fdfd8a84e040724a5efbfdf4ea0290dc024b40d34d0219",
+        "silences": [
+          {
+            "silence_mode": "background_noise",
+            "steps_run": 15,
+            "internal_event": true,
+            "event_step": 15,
+            "total_spikes": 1,
+            "reentry_status": "called_nonempty"
+          }
+        ],
+        "full_denominators": {
+          "arms_declared": 1,
+          "first_generation_attempts": 1,
+          "first_generation_statuses": {
+            "called_nonempty": 1
+          },
+          "unrelated_attempts": 1,
+          "unrelated_statuses": {
+            "called_nonempty": 1
+          },
+          "silence_conditions_run": 1,
+          "reentry_records": 1,
+          "reentry_called_total": 1,
+          "reentry_statuses": {
+            "called_nonempty": 1
+          },
+          "model_calls_total": 3
+        }
+      }
+    }
+  },
+  "batch_d_aborted": {
+    "arm": true,
+    "first_status": "failed",
+    "full_denominators": {
+      "arms_declared": 1,
+      "first_generation_attempts": 1,
+      "first_generation_statuses": {
+        "failed": 1
+      },
+      "unrelated_attempts": 0,
+      "unrelated_statuses": {},
+      "silence_conditions_run": 0,
+      "reentry_records": 0,
+      "reentry_called_total": 0,
+      "reentry_statuses": {},
+      "model_calls_total": 1
+    },
+    "probe_full_denominators": {
+      "arms_declared": 1,
+      "probe_records_total": 1,
+      "external_probe_attempted_total": 0,
+      "external_probe_called_total": 0,
+      "external_probe_blocked_bos_total": 0,
+      "external_probe_skipped_aborted_total": 1,
+      "external_probe_statuses": {
+        "not_run_arm_aborted": 1
+      },
+      "autonomous_activity_count": 0
+    },
+    "probe_effective": {
+      "measurement_note": "Only measurement_available=true records count as measured; off and not_executed are separate non-measurement categories excluded from measured change/no-change, measured first-call and measured-max denominators/values; fixture/failed calls are unmeasured, not zero impact; blocked/aborted calls were not made; hook active does not imply the perturbation survived fp16/bf16 conversion or addition.",
+      "probe_records_total": 1,
+      "probe_calls_total": 0,
+      "record_status_counts": {
+        "not_run_arm_aborted": 1
+      },
+      "measured_effective_change_records": 0,
+      "measured_no_effective_change_records": 0,
+      "measured_effective_changed_hook_calls_total": 0,
+      "measured_first_call_effective_changed": {
+        "true": 0,
+        "false": 0,
+        "not_applicable_or_unknown": 0
+      },
+      "measured_max_effective_delta_norm": null,
+      "off_records": 0,
+      "not_executed_records": 0,
+      "unmeasured_called_records": 0,
+      "unmeasured_reasons": {},
+      "blocked_no_confirmed_bos_records": 0,
+      "not_run_arm_aborted_records": 1
+    }
+  },
+  "tamper_audit": {
+    "normal": {
+      "invariants_ok": true,
+      "prefix_identical": true,
+      "errors": []
+    },
+    "prompt_token_tamper_old_summary": {
+      "invariants_ok": true,
+      "prefix_identical": true,
+      "errors": [],
+      "detected_prompt_or_token_change": false
+    },
+    "output_hash_tamper": {
+      "invariants_ok": false,
+      "prefix_identical": false,
+      "errors": [
+        "probe: normal: probe prefix first output hash mismatch"
+      ],
+      "detected_output_change": true
+    }
+  },
+  "identity_validation": {
+    "dummy_assets_accepted_by_validate_local_assets": true,
+    "dummy_model_weight_files": [
+      {
+        "name": "model.safetensors",
+        "size_bytes": 16
+      }
+    ],
+    "formal_load_attempt_error": "MissingDependencyError: missing real-model dependencies: peft, bitsandbytes, accelerate (nothing was installed or substituted)",
+    "source_checks_present": [
+      "explicit local dirs, config/tokenizer/weight files, adapter files",
+      "before/after SHA-256 of model config.json and adapter config/weights",
+      "adapter active name v18, trainable parameters=0, CUDA/NF4 required"
+    ],
+    "checks_missing": [
+      "no expected base model_type/architectures/_name_or_path identity assertion",
+      "no base weight file content hash vs expected v18/base manifest",
+      "no tokenizer/vocab identity hash or revision/commit pin",
+      "adapter provenance only via filename/hash logged, no trusted expected hash",
+      "config_name_or_path in H3 metadata has empty commit hash"
+    ]
+  },
+  "dtype_branch_measurement": {
+    "hidden_dim_diagnostic": 4096,
+    "frozen_gamma": 0.05,
+    "frozen_rank": 4,
+    "low_trace_max": 3.93084489784031e-12,
+    "low_trace_l2": 3.144675918272248e-11,
+    "analytic_per_element_bound": 7.861689795680636e-11,
+    "low_trace_fp16": {
+      "dtype": "torch.float16",
+      "activation": 1.0,
+      "output_changed": false,
+      "intervention_status": "nonzero_but_rounded_to_zero",
+      "measurement_available": true,
+      "hook_calls": 1,
+      "max_observed_delta_norm": 1.593300596819984e-13,
+      "max_effective_delta_norm": 0.0,
+      "effective_changed_calls": 0,
+      "first_call": {
+        "pre_add_delta_norm": 1.593300596819984e-13,
+        "effective_delta_norm": 0.0,
+        "effective_changed": false,
+        "changed_values": 0,
+        "dtype": "torch.float16"
+      }
+    },
+    "low_trace_fp32": {
+      "dtype": "torch.float32",
+      "activation": 1.0,
+      "output_changed": false,
+      "intervention_status": "nonzero_but_rounded_to_zero",
+      "measurement_available": true,
+      "hook_calls": 1,
+      "max_observed_delta_norm": 1.593300596819984e-13,
+      "max_effective_delta_norm": 0.0,
+      "effective_changed_calls": 0,
+      "first_call": {
+        "pre_add_delta_norm": 1.593300596819984e-13,
+        "effective_delta_norm": 0.0,
+        "effective_changed": false,
+        "changed_values": 0,
+        "dtype": "torch.float32"
+      }
+    },
+    "zero_trace_fp16": {
+      "dtype": "torch.float16",
+      "activation": 1.0,
+      "output_changed": false,
+      "intervention_status": "theoretical_zero",
+      "measurement_available": true,
+      "hook_calls": 1,
+      "max_observed_delta_norm": 0.0,
+      "max_effective_delta_norm": 0.0,
+      "effective_changed_calls": 0,
+      "first_call": {
+        "pre_add_delta_norm": 0.0,
+        "effective_delta_norm": 0.0,
+        "effective_changed": false,
+        "changed_values": 0,
+        "dtype": "torch.float16"
+      }
+    },
+    "positive_control_trace_ones_fp16": {
+      "dtype": "torch.float16",
+      "activation": 1.0,
+      "output_changed": true,
+      "intervention_status": "effective_change",
+      "measurement_available": true,
+      "hook_calls": 1,
+      "max_observed_delta_norm": 0.031506340609585,
+      "max_effective_delta_norm": 0.03418317504528738,
+      "effective_changed_calls": 1,
+      "first_call": {
+        "pre_add_delta_norm": 0.031506340609585,
+        "effective_delta_norm": 0.03418317504528738,
+        "effective_changed": true,
+        "changed_values": 1907,
+        "dtype": "torch.float16"
+      }
+    },
+    "positive_control_trace_ones_fp32": {
+      "dtype": "torch.float32",
+      "activation": 1.0,
+      "output_changed": true,
+      "intervention_status": "effective_change",
+      "measurement_available": true,
+      "hook_calls": 1,
+      "max_observed_delta_norm": 0.031506340609585,
+      "max_effective_delta_norm": 0.03150635474978974,
+      "effective_changed_calls": 1,
+      "first_call": {
+        "pre_add_delta_norm": 0.031506340609585,
+        "effective_delta_norm": 0.03150635474978974,
+        "effective_changed": true,
+        "changed_values": 4096,
+        "dtype": "torch.float32"
+      }
+    },
+    "signal_effective_in_fp16_for_512_step_trace": false
+  },
+  "wall_seconds": 0.384
+}

@@ -1,0 +1,101 @@
+{
+  "run_id": "wave16_causal_audit_20261225T0115Z",
+  "utc": "2026-12-25T01:21:44Z",
+  "local_18706_status": {
+    "reachable": true,
+    "software_version": "round14.open_v2_neural_l18_daemon.v3",
+    "individual_id": "ZeroBot-Individual-02-OpenV2-Win",
+    "monotonic_tick": 4459,
+    "events_count": 419,
+    "dedicated_natural_calls_1h": 6,
+    "dedicated_natural_hourly_cap": 36,
+    "t4_verified_calls_total": 168,
+    "l18_axes_calibrated": true,
+    "l18_thought_active": true,
+    "l18_thought_open_proj": 0.1542,
+    "outcome_buckets": {
+      "filtered_cooldown_or_dedicated_budget": 129,
+      "llm_request_failed": 14,
+      "open_natural_speech_recorded": 168,
+      "quiet_below_surprisal_theta": 4145
+    }
+  },
+  "private_snapshot_summary": {
+    "backup_utc": "2026-12-25T01:16:14Z",
+    "size": 1187840,
+    "tables": {
+      "meta_v2": 4,
+      "events_v2": 419,
+      "decisions_v2": 4450,
+      "dedicated_natural_budget_v2": 182
+    },
+    "outcomes": {
+      "filtered_cooldown_or_dedicated_budget": 128,
+      "llm_request_failed": 14,
+      "open_natural_speech_recorded": 168,
+      "quiet_below_surprisal_theta": 4140
+    },
+    "triggers": {
+      "l18_two_axis_neural_quiet_recall": 12,
+      "none": 4140,
+      "predictive_surprisal_residual": 298
+    },
+    "max_tick": 4452,
+    "verified": 168
+  },
+  "h3": {
+    "historical_run_id": "deepseek_h3_20261224T1349Z",
+    "utc_started": "2026-12-24T13:43:18Z",
+    "script_sha256": "98b56dc2cd5226f898e42d8e8f0d8299d16da89960cb93cce97a5eb45b21f74a",
+    "partial_counts": {
+      "h3a": 140,
+      "h3b": 1,
+      "h3c_initial": 0,
+      "h3c_receipt_controls": 0
+    },
+    "expected_counts_min": {
+      "h3a": 140,
+      "h3b": 42,
+      "h3c_initial": 24,
+      "h3c_receipt_controls_max": 32
+    },
+    "complete": false,
+    "model_identity": {
+      "requested": "01-ai/Yi-1.5-9B-Chat",
+      "config_name_or_path": "01-ai/Yi-1.5-9B-Chat",
+      "config_commit_hash": "",
+      "adapter": "none",
+      "quantization": "NF4 double_quant=True compute_dtype=float16 device_map={': 0}",
+      "note": "H3 uses independent Chat 9B without v18; diagnostic only, not formal individual."
+    },
+    "raw_results_h3_files": [],
+    "status": "incomplete_partial_only"
+  },
+  "snn_reentry": {
+    "formal_run_artifacts": [],
+    "real_model_executed_artifact_found": false,
+    "local_deps": {
+      "torch": true,
+      "transformers": true,
+      "peft": false,
+      "bitsandbytes": false,
+      "accelerate": false
+    },
+    "real_9b_loaded": false,
+    "note": "No formal run artifacts under snn_reentry; missing peft/bitsandbytes/accelerate locally; CPU tests only."
+  },
+  "colab": {
+    "tool": "colab CLI",
+    "target_session": "zerobot-r14-v4-t4",
+    "returncode": 0,
+    "listed_session_count": 1,
+    "target_session_listed": false,
+    "other_session_present": true,
+    "remote_health_checked": false,
+    "remote_reason": "target session not listed; did not create/resume/reuse other sessions; offline does not imply stopped"
+  },
+  "git": {
+    "branch": "round13-experience-choice",
+    "head": "c8a34cb913e96682395449d8b083cf9d9f0527a4"
+  }
+}
