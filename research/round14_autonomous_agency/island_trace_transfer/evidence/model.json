@@ -1,0 +1,115 @@
+{
+  "created_utc": "2026-12-25T11:40:00Z",
+  "is_formal": false,
+  "batch_kind": "trace_transfer_novel_N_dual_blind",
+  "identity": {
+    "is_formal": false,
+    "model_role": "base_non_formal_mechanism_probe",
+    "expected_repo_id": "01-ai/Yi-1.5-9B",
+    "expected_revision": "80d5471b1eae28beae33e06eadbd4b48e74d4ce1",
+    "adapter_loaded": false,
+    "model_type": "llama",
+    "hidden_size": 4096,
+    "num_hidden_layers": 48,
+    "tokenizer_vocab_size": 63992,
+    "model_config_vocab_size": 64000,
+    "bos_token_id": 1,
+    "bos_source": "tokenizer.bos_token_id",
+    "stop_token_ids": [
+      2
+    ],
+    "quantization": "nf4_double_quant_fp16_compute",
+    "device": "cuda:0",
+    "cuda_device_name": "Tesla T4",
+    "cuda_total_mem_mb": 14912.69,
+    "cuda_allocated_after_load_mb": 5087.63,
+    "trainable_parameters": 0,
+    "layer_index": 18,
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1",
+    "bitsandbytes_version": "0.51.0",
+    "load_elapsed_sec": 163.1,
+    "files_sha256": {
+      "config.json": {
+        "size_bytes": 660,
+        "sha256": "d8b2e3bf56d638dc6932c1ba810c9ecf465d30611e0ca7a607e8a527bda720af"
+      },
+      "generation_config.json": {
+        "size_bytes": 132,
+        "sha256": "687850e21477a02f7e7f5843811d32ed593892c268d9e4e6994ec08366f9d243"
+      },
+      "model-00001-of-00004.safetensors": {
+        "size_bytes": 4932711424,
+        "sha256": "8142d6e6728358adf47c090e095b410f42e867480a9e350791fa6b55056e057d"
+      },
+      "model-00002-of-00004.safetensors": {
+        "size_bytes": 4976802816,
+        "sha256": "b184be136177ee7840212c1b27e5ac7ecb72399e73205b83a60145f3bebb906f"
+      },
+      "model-00003-of-00004.safetensors": {
+        "size_bytes": 4968397360,
+        "sha256": "e52d1d178b3a3f49496d65fde9e928743993b9a2d8159bb0ab3f1beff57c5d97"
+      },
+      "model-00004-of-00004.safetensors": {
+        "size_bytes": 2780953384,
+        "sha256": "573d3bfc42fff692ad131234a32db15266f33a78b5b7db0a101425628a37c1ec"
+      },
+      "model.safetensors.index.json": {
+        "size_bytes": 35838,
+        "sha256": "b84d6ebdcbaa08a91d99947222b5ee792a4503f6e4e857c07fb6cf2a3c8a2117"
+      },
+      "tokenizer.json": {
+        "size_bytes": 3602758,
+        "sha256": "a13ccc285aea27f5e9a98d40e04e330b01d89db6de7af10b013f56eec8eae8a2"
+      },
+      "tokenizer.model": {
+        "size_bytes": 1033105,
+        "sha256": "386c49cf943d71aa110361135338c50e38beeff0a66593480421f37b319e1a39"
+      },
+      "tokenizer_config.json": {
+        "size_bytes": 320,
+        "sha256": "80261d812f5b1bfff14b038e71c4ed36adc14b4e44d8e688817dcd8fed9bb8f3"
+      }
+    }
+  },
+  "protocol_id": "ZeroBot02_SelfGeneratedReentry_Minimal_v2",
+  "protocol_sha256": "0b0dfbaed754a5a29ee0280021ae45f0675e636ad54a0f2bc99458efd376f7e1",
+  "shared_maps_sha256": {
+    "bn_input": "a4c847a0ba0c606b78f920bf72af2d44e45a740b76ce8b1f9c4a758ded148230",
+    "u_in": "4f1a01f858f91883a2437d73fabce9667edbad13f3e67f8a1ab712fabb1f9227",
+    "u_out": "817face94d7e769864b99ac7a9728ee96b02b4e9a386c49f3fd9d00a3b07aec6",
+    "u_out_sham": "45ee1cd9a6f41becac0de3039b3f8fd3ebf78773cf65ed4bdb743a6aac81b74c",
+    "p_readout": "39c028bf7325ad02602a2c34f4c97308139f474775328cb5477e3906ffd67f34"
+  },
+  "memory_params": {
+    "kind": "centered_key_prior_mean_delta_rule",
+    "keyfree_mean_control": "equal_weight_mean_of_preupdate_h_res_across_written_episodes",
+    "min_raw_norm_no_inflate": 0.000001,
+    "step_decay": 0.999,
+    "delta_eta": 0.2,
+    "mean_lr": 0.2,
+    "activity_max_norm": 1
+  },
+  "schedule": {
+    "silence_between_u": 8,
+    "max_silence_wait": 512,
+    "max_new_tokens_self": 32,
+    "max_new_tokens_novel": 32,
+    "expression_arms": [
+      "main_Y",
+      "swap_Yp_mem_only",
+      "drop_Y_mem_only",
+      "shuffled_query_same_M",
+      "keyfree_mean_same_M",
+      "zero_injection"
+    ],
+    "scene_denominator": 8
+  },
+  "seeds": {
+    "y_base": 81000,
+    "yp_base": 82000,
+    "silence_noise_base": 85000,
+    "novel_decode_base": 86000,
+    "shuf_perm_base": 87000
+  }
+}
