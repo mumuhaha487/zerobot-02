@@ -72,19 +72,16 @@ def _is_complete_hf_dir(d: Path) -> bool:
 
 
 def discover_complete_qwen_snapshot(explicit_path: str | Path | None = None) -> Path:
-    """Locate a complete offline Qwen2.5-0.5B-Instruct snapshot directory."""
-    if explicit_path is not None:
-        p = Path(explicit_path).expanduser().resolve()
-        if not _is_complete_hf_dir(p):
-            raise BackendAssetError(f"指定的开发模型目录不完整（缺 config/tokenizer/权重文件）：{p}")
-        return p
-    hub = Path.home() / ".cache" / "huggingface" / "hub" / "models--Qwen--Qwen2.5-0.5B-Instruct" / "snapshots"
-    if not hub.is_dir():
-        raise BackendAssetError(f"未找到本地 Qwen2.5-0.5B-Instruct 缓存目录：{hub}")
-    candidates = sorted([d for d in hub.iterdir() if _is_complete_hf_dir(d)], key=lambda x: x.name)
-    if not candidates:
-        raise BackendAssetError(f"缓存目录下未发现含完整权重文件的快照：{hub}")
-    return candidates[0].resolve()
+    """Permanently blocked under global Yi-1.5-9B Base-only policy."""
+    r14_root = HERE.parent
+    if str(r14_root) not in sys.path:
+        sys.path.insert(0, str(r14_root))
+    from yi9b_guard import ALLOWED_REPO_ID, ALLOWED_REVISION, DisallowedBackboneError  # type: ignore
+
+    raise DisallowedBackboneError(
+        "[POLICY BLOCK] 已全局禁用 Qwen2.5-0.5B 缓存发现与启动。"
+        f"ZeroBot-02 唯一允许底座：{ALLOWED_REPO_ID} Base @ {ALLOWED_REVISION}。"
+    )
 
 
 def _hash_dir_files(d: Path, filenames: list[str]) -> dict[str, str]:
@@ -521,216 +518,20 @@ def _generate_single_step_intervention(
 
 
 class DevQwenBackend:
-    """Explicit offline development backend using cached Qwen2.5-0.5B-Instruct (CPU default or strict CUDA)."""
+    """Permanently blocked legacy dev backend under global Yi-1.5-9B Base-only policy."""
 
-    backend_kind = "dev_qwen25_05b"
+    backend_kind = "dev_qwen25_05b_blocked"
     is_formal = False
 
-    def __init__(
-        self,
-        snapshot_dir: Path,
-        threads: int = 4,
-        hf_cache_dir: Path | None = None,
-        device: str = "cpu",
-        cuda_dtype: str = "bfloat16",
-    ) -> None:
-        t_clamped = max(1, min(4, int(threads)))
-        _set_offline_env(hf_cache_dir)
-        dev_str = str(device or "cpu").strip().lower()
-        use_cuda = dev_str.startswith("cuda")
-        if not use_cuda and dev_str != "cpu":
-            raise BackendAssetError(f"不支持的开发设备：{device!r}（仅支持 cpu 或 cuda[:index]）。")
+    def __init__(self, *args: Any, **kwargs: Any) -> None:
+        r14_root = HERE.parent
+        if str(r14_root) not in sys.path:
+            sys.path.insert(0, str(r14_root))
+        from yi9b_guard import ALLOWED_REPO_ID, ALLOWED_REVISION, DisallowedBackboneError  # type: ignore
 
-        cfg_path = Path(snapshot_dir).resolve() / "config.json"
-        raw_cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
-        if raw_cfg.get("model_type") != EXPECTED_DEV_MODEL_TYPE:
-            raise BackendAssetError(f"开发模型 model_type 不符：{raw_cfg.get('model_type')} != {EXPECTED_DEV_MODEL_TYPE}")
-        if int(raw_cfg.get("hidden_size", -1)) != EXPECTED_DEV_HIDDEN:
-            raise BackendAssetError(f"开发模型 hidden_size 不符：{raw_cfg.get('hidden_size')} != {EXPECTED_DEV_HIDDEN}")
-        if int(raw_cfg.get("num_hidden_layers", -1)) != EXPECTED_DEV_LAYERS:
-            raise BackendAssetError(f"开发模型 num_hidden_layers 不符：{raw_cfg.get('num_hidden_layers')} != {EXPECTED_DEV_LAYERS}")
-
-        import torch
-        import transformers
-        from transformers import AutoModelForCausalLM, AutoTokenizer
-
-        if use_cuda:
-            if not torch.cuda.is_available():
-                raise BackendAssetError("请求使用 CUDA，但当前环境 torch.cuda.is_available() 为 False（严格拒绝回退至 CPU）。")
-            if dev_str == "cuda":
-                dev_idx = 0
-            elif dev_str.startswith("cuda:") and dev_str[5:].isdigit():
-                dev_idx = int(dev_str[5:])
-            else:
-                raise BackendAssetError(f"无效的 CUDA 设备名：{device!r}")
-            if not (0 <= dev_idx < int(torch.cuda.device_count())):
-                raise BackendAssetError(f"CUDA 设备编号越界：{dev_idx}（可用数 {torch.cuda.device_count()}）。")
-            dtype_map = {"bfloat16": torch.bfloat16, "float16": torch.float16, "float32": torch.float32}
-            if cuda_dtype not in dtype_map:
-                raise BackendAssetError(f"不支持的 CUDA 精度：{cuda_dtype!r}（仅支持 bfloat16/float16/float32）。")
-            load_torch_dtype = dtype_map[cuda_dtype]
-            target_device = torch.device(f"cuda:{dev_idx}")
-            self.backend_kind = "dev_qwen25_05b_cuda"
-        else:
-            load_torch_dtype = torch.float32
-            target_device = torch.device("cpu")
-            self.backend_kind = "dev_qwen25_05b"
-
-        torch.set_num_threads(t_clamped)
-        self.torch = torch
-        self.snapshot_dir = Path(snapshot_dir).resolve()
-        self.threads = t_clamped
-        self.device = target_device
-        self.use_cuda = use_cuda
-
-        self.tokenizer = AutoTokenizer.from_pretrained(
-            str(self.snapshot_dir),
-            local_files_only=True,
-            use_fast=True,
-            trust_remote_code=False,
-        )
-        self.model = AutoModelForCausalLM.from_pretrained(
-            str(self.snapshot_dir),
-            local_files_only=True,
-            trust_remote_code=False,
-            dtype=load_torch_dtype,
-            low_cpu_mem_usage=True,
-        )
-        if use_cuda:
-            self.model.to(target_device)
-        self.model.eval()
-        for p in self.model.parameters():
-            p.requires_grad_(False)
-        if sum(1 for p in self.model.parameters() if p.requires_grad) != 0:
-            raise BackendAssetError("开发模型未完全冻结。")
-        if use_cuda:
-            bad_dev = [str(p.device) for p in self.model.parameters() if p.device.type != "cuda" or p.device.index != target_device.index]
-            if bad_dev:
-                raise BackendAssetError(f"模型存在未迁移至 {target_device} 的参数（拒绝隐式 CPU 混合）：{bad_dev[:3]}")
-
-        self.layers = resolve_transformer_layers(self.model)
-        self.hidden_size = int(self.model.config.hidden_size)
-        self.num_layers = int(len(self.layers))
-        self.vocab_size = int(len(self.tokenizer))
-        if self.hidden_size != EXPECTED_DEV_HIDDEN or self.num_layers != EXPECTED_DEV_LAYERS:
-            raise BackendAssetError("加载后的开发模型结构与预期 qwen2/896/24 不符。")
-
-        tok_bos = getattr(self.tokenizer, "bos_token_id", None)
-        if isinstance(tok_bos, (int, np.integer)) and 0 <= int(tok_bos) < self.vocab_size:
-            self.confirmed_bos_id: int | None = int(tok_bos)
-        else:
-            self.confirmed_bos_id = None
-        self.stop_ids = _collect_stop_ids(self.tokenizer, self.model, self.vocab_size)
-        if self.confirmed_bos_id is not None and self.confirmed_bos_id in self.stop_ids:
-            self.confirmed_bos_id = None
-
-        weight_names = [p.name for p in _list_weight_files(self.snapshot_dir)]
-        tok_names = [n for n in _TOKENIZER_CANDIDATES if (self.snapshot_dir / n).is_file()]
-        files_sha = _hash_dir_files(self.snapshot_dir, ["config.json"] + tok_names + weight_names)
-
-        # Keep CPU identity byte-for-byte identical to existing schema v2 CPU archives.
-        base_ident: dict[str, Any] = {
-            "backend_kind": self.backend_kind,
-            "is_formal": False,
-            "model_type": EXPECTED_DEV_MODEL_TYPE,
-            "hidden_size": self.hidden_size,
-            "num_hidden_layers": self.num_layers,
-            "vocab_size": self.vocab_size,
-            "confirmed_bos_token_id": self.confirmed_bos_id,
-            "stop_token_ids": list(self.stop_ids),
-            "load_dtype": str(load_torch_dtype),
-            "files_sha256": files_sha,
-            "torch_version": torch.__version__,
-            "transformers_version": transformers.__version__,
-        }
-        self._param_dtypes: list[str] | None = None
-        self._cuda_device_name: str | None = None
-        self.cuda_allocated_after_load_mb: float | None = None
-        if use_cuda:
-            param_dtypes = sorted({str(p.dtype) for p in self.model.parameters()})
-            device_name = str(torch.cuda.get_device_name(target_device))
-            props = torch.cuda.get_device_properties(target_device)
-            self._param_dtypes = param_dtypes
-            self._cuda_device_name = device_name
-            # Instantaneous VRAM after load is telemetry, kept out of permanent identity.
-            self.cuda_allocated_after_load_mb = round(
-                float(torch.cuda.memory_allocated(target_device)) / (1024.0 * 1024.0), 2
-            )
-            base_ident["device"] = str(target_device)
-            base_ident["param_dtypes"] = param_dtypes
-            base_ident["cuda_device_name"] = device_name
-            base_ident["cuda_total_mem_mb"] = round(float(props.total_memory) / (1024.0 * 1024.0), 2)
-        self._identity = base_ident
-
-    def cuda_stats(self) -> dict[str, Any] | None:
-        if not self.use_cuda or not self.torch.cuda.is_available():
-            return None
-        dev = self.device
-        return {
-            "device": str(dev),
-            "param_dtypes": list(self._param_dtypes) if self._param_dtypes is not None else [],
-            "cuda_device_name": self._cuda_device_name,
-            "cuda_allocated_after_load_mb": self.cuda_allocated_after_load_mb,
-            "memory_allocated_mb": round(float(self.torch.cuda.memory_allocated(dev)) / (1024.0 * 1024.0), 2),
-            "memory_reserved_mb": round(float(self.torch.cuda.memory_reserved(dev)) / (1024.0 * 1024.0), 2),
-            "max_memory_allocated_mb": round(float(self.torch.cuda.max_memory_allocated(dev)) / (1024.0 * 1024.0), 2),
-        }
-
-    def identity(self) -> dict[str, Any]:
-        return dict(self._identity)
-
-    def perceive_event(
-        self,
-        text: str,
-        *,
-        capture_layer_index: int,
-        max_tokens: int,
-        on_token_hidden: Callable[[np.ndarray, int], None],
-    ) -> PerceptionResult:
-        return _perceive_all_tokens(
-            torch_mod=self.torch,
-            model=self.model,
-            layers=self.layers,
-            tokenizer=self.tokenizer,
-            device=next(self.model.parameters()).device,
-            text=text,
-            capture_layer_index=capture_layer_index,
-            max_tokens=max_tokens,
-            on_token_hidden=on_token_hidden,
-        )
-
-    def generate_wake(
-        self,
-        *,
-        capture_layer_index: int,
-        modulation_layer_index: int,
-        max_new_tokens: int,
-        decode_seed: int,
-        temperature: float,
-        top_p: float,
-        repetition_penalty: float,
-        read_v: np.ndarray,
-        nbar: float,
-        on_generated_hidden: Callable[[np.ndarray, int, int], None],
-    ) -> WakeGenerationResult:
-        return _generate_single_step_intervention(
-            torch_mod=self.torch,
-            model=self.model,
-            layers=self.layers,
-            tokenizer=self.tokenizer,
-            stop_ids=self.stop_ids,
-            confirmed_bos_id=self.confirmed_bos_id,
-            hidden_size=self.hidden_size,
-            capture_layer_index=capture_layer_index,
-            modulation_layer_index=modulation_layer_index,
-            max_new_tokens=max_new_tokens,
-            decode_seed=decode_seed,
-            temperature=temperature,
-            top_p=top_p,
-            repetition_penalty=repetition_penalty,
-            read_v=read_v,
-            nbar=nbar,
-            on_generated_hidden=on_generated_hidden,
+        raise DisallowedBackboneError(
+            "[POLICY BLOCK] 已全局禁用 Qwen2.5-0.5B 开发后端（禁止启动或回退）。"
+            f"ZeroBot-02 唯一允许底座：{ALLOWED_REPO_ID} Base @ {ALLOWED_REVISION}。"
         )
 
 
@@ -748,10 +549,21 @@ class FormalYiAdapter:
         protocol: Any,
         out_dir: str | Path,
     ) -> None:
+        r14_root = HERE.parent
+        if str(r14_root) not in sys.path:
+            sys.path.insert(0, str(r14_root))
+        from yi9b_guard import require_adapter_for_formal, verify_yi9b_base_dir  # type: ignore
+
         if not model_path or not adapter_path or not trusted_manifest_path:
             raise FormalAssetError(
                 "正式入口必须显式提供 --model-path、--adapter-path 和外部可信清单 --trusted-manifest，不允许自动回退。"
             )
+        verify_yi9b_base_dir(model_path, expected_repo_id=str(protocol.model.expected_base))
+        require_adapter_for_formal(
+            is_formal=True,
+            adapter_path=adapter_path,
+            trusted_manifest_path=trusted_manifest_path,
+        )
         manifest_audit = verify_formal_trusted_manifest(
             model_path,
             adapter_path,

@@ -1,5 +1,7 @@
 # ZeroBot：SNN × LLM 混合数字生命实验
 
+> **当前有效路线（2026-12-26 起）**：活动个体唯一允许 `01-ai/Yi-1.5-9B` Base 修订 `80d5471b1eae28beae33e06eadbd4b48e74d4ce1` + NF4 双量化 + 经核验 `v18` LoRA + 外部可信清单。`Qwen2.5-0.5B`、其他小模型、Chat 模型和裸底座不得用于任何活动个体。本页下方及仓库中历史轮次的 Qwen/小模型记录只作只读历史审计，其结论存疑，不得作为当前选型或启动依据。详见 [research/round14_autonomous_agency/MODEL_POLICY_YI9B_ONLY.md](research/round14_autonomous_agency/MODEL_POLICY_YI9B_ONLY.md) 与 [research/round14_autonomous_agency/README.md](research/round14_autonomous_agency/README.md)。
+
 同一句夸赞，经历不同的两个身体会做出相反的选择吗？固定语言模型，让两个身体交换各自从经历中学到的 **15 个数**：在冻结 Qwen3-4B 的早期实验中，24 个测试世界有 **17 个**出现双向偏好翻转；第八轮改善语言感知后，纯夸赞达到 **24/24**，带提议的完整句达到 **22/24**。把数换回去，选择概率也回到原值。这是本项目研究“自己的看法”的方式：固定外界输入，观察经历究竟改变了哪一步行动。
 
 [八轮总报告](research/FINAL_BREAKTHROUGH_REPORT.md) · [三页系统契约](research/astra_bridge_lab/MINIMAL_SPEC.md) · [第八轮合成行为](research/r8a_higher_emergence/REPORT_R8A_HIGHER_EMERGENCE.md) · [第八轮真实模型](research/r8b_colab_e2e_crack/REPORT_R8B_COLAB_CRACK.md) · [第九轮内源动力与自主目的](research/round9_endogenous_agency/README.md) · **[第十轮经历分化、通用核心与开放式自发观察](research/round10_autonomous_cognition/README.md)**

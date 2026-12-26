@@ -47,10 +47,38 @@ def _format_speeches(speeches: list[dict[str, Any]]) -> str:
     if not speeches:
         return "最近真实发言：暂无。"
     lines = ["最近真实发言："]
+    stop_labels = {
+        "native_eos": "原生结束符(已核词元)",
+        "eos": "原生结束符(本地词元命中)",
+        "stop": "停止原因未核(服务端stop缺EOS词元证据)",
+        "stop_unverified": "停止原因未核(缺EOS词元证据)",
+        "stop_string_hit": "命中停止词",
+        "forced_stop": "人工/系统强制停止",
+        "length": "达长度上限截断",
+        "machine_wall_limit": "时间片暂停",
+        "disconnect": "断线中断",
+        "abort": "明确中止",
+        "error": "异常失败",
+        "in_flight": "调用中断未完成",
+        "context_window_rollover": "上下文窗口滑动",
+        "ui_preview_only": "界面预览截断(非完整原文)",
+    }
     for ev in speeches:
         raw_txt = ev["output_text"] or ""
         shown = raw_txt.replace("\r", "\\r").replace("\n", "\\n")
-        trunc_note = "（末尾可能截断）" if raw_txt.endswith("\ufffd") else ""
+        fin_raw = str(ev.get("finish_reason") or "unknown")
+        fin_zh = stop_labels.get(fin_raw, f"未知原因({fin_raw})")
+        trunc_note = ""
+        if fin_raw == "length":
+            trunc_note = "（已截断：达长度上限，非自然结束）"
+        elif fin_raw in ("stop", "stop_unverified"):
+            trunc_note = "（原因未核：仅凭 stop 标记不能判定为原生结束符）"
+        elif fin_raw == "stop_string_hit":
+            trunc_note = "（非自然结束：命中停止词）"
+        elif fin_raw in ("machine_wall_limit", "disconnect", "error", "forced_stop", "abort", "in_flight"):
+            trunc_note = f"（未说完：{fin_zh}）"
+        elif raw_txt.endswith("\ufffd"):
+            trunc_note = "（末尾可能截断：UTF-8 替换符）"
         st_label = {
             "called_nonempty": "有输出",
             "called_direct_end": "直接结束",
@@ -61,7 +89,7 @@ def _format_speeches(speeches: list[dict[str, Any]]) -> str:
         extra = f" 原话：{shown}{trunc_note}" if shown else ""
         err = f" 错误：{ev['error']}" if ev["error"] else ""
         lines.append(
-            f"  #{ev['seq']} 步{ev['step_at']} [{st_label}] 写回={ev['writeback_count']} "
+            f"  #{ev['seq']} 步{ev['step_at']} [{st_label}|停止={fin_zh}({fin_raw})] 写回={ev['writeback_count']} "
             f"预算={ev['budget_before']}->{ev['budget_after']}{extra}{err}"
         )
     return "\n".join(lines)
@@ -90,24 +118,18 @@ def _format_status(st: dict[str, Any]) -> str:
 
 
 def _build_backend(args: argparse.Namespace, proto: Any, home: Path) -> Any:
-    if args.backend == "formal":
-        return FormalYiAdapter(
-            model_path=args.model_path or "",
-            adapter_path=args.adapter_path or "",
-            trusted_manifest_path=args.trusted_manifest or "",
-            protocol=proto,
-            out_dir=home / "_formal_offline_env",
+    if args.backend != "formal":
+        raise RuntimeError(
+            "[POLICY BLOCK] isolated_life_v1 已禁用 dev / dev-cuda (Qwen2.5-0.5B)。"
+            "ZeroBot-02 唯一允许底座为 01-ai/Yi-1.5-9B Base (80d5471b1eae28beae33e06eadbd4b48e74d4ce1)。"
         )
-    snap = discover_complete_qwen_snapshot(args.model_path)
-    if args.backend == "dev-cuda":
-        return DevQwenBackend(
-            snap,
-            threads=args.threads,
-            hf_cache_dir=home / "_hf_offline_env",
-            device=args.cuda_device,
-            cuda_dtype=args.cuda_dtype,
-        )
-    return DevQwenBackend(snap, threads=args.threads, hf_cache_dir=home / "_hf_offline_env", device="cpu")
+    return FormalYiAdapter(
+        model_path=args.model_path or "",
+        adapter_path=args.adapter_path or "",
+        trusted_manifest_path=args.trusted_manifest or "",
+        protocol=proto,
+        out_dir=home / "_formal_offline_env",
+    )
 
 
 def _print_help() -> None:

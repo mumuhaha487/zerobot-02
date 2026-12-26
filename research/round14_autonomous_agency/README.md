@@ -4,7 +4,7 @@
 
 给持续存在的个体一个开放世界，观察它如何从自己的经历中形成联想、喜恶、观点和追求。研究者不指定它应该在意什么。一个平淡、奇怪、暂时没有用途的想法也值得记录；个体可以一直沉默。
 
-**[在 Windows 上启动离线个体](isolated_life_v1/README.md)**：双击 [start_island_dev.cmd](isolated_life_v1/start_island_dev.cmd)。程序用本机缓存的 Qwen2.5-0.5B 运行，独立保存脉冲状态、关联记忆、发言和剩余预算。它接收新的环境描述，不要求当场回答。正式 9B 使用单独入口与存档。
+> **当前底座硬约束**：活动个体只允许 `01-ai/Yi-1.5-9B` Base（修订 `80d5471b1eae28beae33e06eadbd4b48e74d4ce1`）+ NF4 双量化 + 经核验 `v18` LoRA + 外部可信清单。`Qwen2.5-0.5B`、其他小模型、Chat 模型和未核验裸底座一律禁用。旧 `isolated_life_v1/start_island_dev.cmd` 已永久阻断，只保留历史记录；详见 [MODEL_POLICY_YI9B_ONLY.md](MODEL_POLICY_YI9B_ONLY.md) 与 [AUDIT_05B_AND_INHERITANCE_R14.md](AUDIT_05B_AND_INHERITANCE_R14.md)。
 
 **[Wave 18 静默后的放电时机与读出](wave18_silent_transfer/REVIEW.md)**（基线 `5f7d01a`）：冻结随机小模型的 24 个场景在 512 步无输入、无噪声期间均没有放电。每场景另加 8 条噪声探测，167 对同拍触发且分数相同，5 对异拍，20 对均未触发。换门槛能改变时机，单换连接未改变随后 7 拍。8 个场景在首段结束时还没有慢变量差异，差异到后面的共同输入才出现。
 

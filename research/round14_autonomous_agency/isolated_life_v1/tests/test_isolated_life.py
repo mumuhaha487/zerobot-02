@@ -16,6 +16,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT.parent))
 
 from backends import (
     FORMAL_MANIFEST_KIND,
@@ -38,6 +39,7 @@ from engine import (
     write_episode_memory,
 )
 from reentry.protocol import FormalAssetError, load_protocol, sha256_file  # type: ignore
+from yi9b_guard import DisallowedBackboneError  # type: ignore
 from store import (
     ArchiveExistsError,
     ConcurrentWriterError,
@@ -170,11 +172,12 @@ class _FakeBackend:
 
 class TestIsolatedLifeV2Contracts(unittest.TestCase):
     def test_snapshot_discovery_and_default_homes_isolated(self):
-        snap = discover_complete_qwen_snapshot()
-        self.assertTrue((snap / "config.json").is_file())
+        # Policy: Qwen2.5-0.5B snapshot discovery is permanently blocked (historical archives remain read-only).
+        with self.assertRaises(DisallowedBackboneError):
+            discover_complete_qwen_snapshot()
         self.assertNotEqual(default_home_for_backend("dev"), default_home_for_backend("formal"))
         with tempfile.TemporaryDirectory() as td:
-            with self.assertRaises(BackendAssetError):
+            with self.assertRaises(DisallowedBackboneError):
                 discover_complete_qwen_snapshot(Path(td))
 
     def test_formal_trusted_manifest_checks(self):
@@ -481,9 +484,10 @@ class TestIsolatedLifeV2Contracts(unittest.TestCase):
             with self.assertRaises(ValueError, msg=str(bad_argv)):
                 cli.main(bad_argv)
 
-        # 2) start_island_dev.cmd is pure ASCII and checks missing python
+        # 2) start_island_dev.cmd is pure ASCII and fails closed with a policy block
         cmd_text = (ROOT / "start_island_dev.cmd").read_text(encoding="ascii")
-        self.assertIn("where python", cmd_text)
+        self.assertIn("POLICY BLOCK", cmd_text)
+        self.assertIn("exit /b 2", cmd_text)
 
         # 3) Truncated trailing U+FFFD display hint never modifies raw stored text
         raw_trunc = "测试文本\ufffd"
@@ -566,109 +570,11 @@ class TestIsolatedLifeV2Contracts(unittest.TestCase):
             eng3.close()
 
     def test_cuda_backend_isolation_and_no_cpu_fallback(self):
-        from unittest.mock import patch
-        import torch
-        from backends import DevQwenBackend
-
-        self.assertEqual(cli._expected_backend_kind("dev"), "dev_qwen25_05b")
-        self.assertEqual(cli._expected_backend_kind("dev-cuda"), "dev_qwen25_05b_cuda")
-        self.assertEqual(cli._expected_backend_kind("formal"), "formal_yi15_9b_v18")
-        homes = {
-            default_home_for_backend("dev"),
-            default_home_for_backend("dev-cuda"),
-            default_home_for_backend("formal"),
-        }
-        self.assertEqual(len(homes), 3)
-
-        # CLI rejects CPU device or invalid dtype when --backend dev-cuda
-        with self.assertRaises(ValueError):
-            cli.main(["--backend", "dev-cuda", "--cuda-device", "cpu", "--steps", "1"])
-        with self.assertRaises(SystemExit):
-            cli.parse_args(["--backend", "dev-cuda", "--cuda-dtype", "int4"])
-
-        # DevQwenBackend refuses CPU fallback when CUDA unavailable
-        snap = discover_complete_qwen_snapshot()
-        with patch.object(torch.cuda, "is_available", return_value=False):
-            with self.assertRaises(BackendAssetError):
-                DevQwenBackend(snap, device="cuda:0")
-
-        # Mocked CUDA: cuda_allocated_after_load_mb stays out of permanent identity (telemetry only),
-        # and cuda_stats() does NOT iterate model.parameters().
-        import types
-        import transformers
-
-        param_iter_calls = 0
-
-        class _FakeParam:
-            def __init__(self):
-                self.dtype = torch.bfloat16
-                self.device = torch.device("cuda", 0)
-                self.requires_grad = False
-
-            def requires_grad_(self, flag):
-                self.requires_grad = flag
-                return self
-
-        class _FakeLayer:
-            pass
-
-        class _FakeModel:
-            def __init__(self):
-                self.config = types.SimpleNamespace(hidden_size=896, eos_token_id=151645)
-                self._p = _FakeParam()
-
-            def to(self, dev):
-                self._p.device = torch.device(dev)
-                return self
-
-            def eval(self):
-                return self
-
-            def parameters(self):
-                nonlocal param_iter_calls
-                param_iter_calls += 1
-                return iter([self._p])
-
-        class _FakeTok:
-            bos_token_id = None
-            eos_token_id = 151645
-
-            def __len__(self):
-                return 151665
-
-            def convert_tokens_to_ids(self, tok):
-                return 151645 if tok == "<|im_end|>" else 151643
-
-        alloc_seq = iter([1024.0 * 1024.0 * 101.0, 1024.0 * 1024.0 * 222.0])
-        props_obj = types.SimpleNamespace(total_memory=int(8192 * 1024 * 1024))
-        with (
-            patch.object(torch.cuda, "is_available", return_value=True),
-            patch.object(torch.cuda, "device_count", return_value=1),
-            patch.object(torch.cuda, "get_device_name", return_value="Mock RTX 3070"),
-            patch.object(torch.cuda, "get_device_properties", return_value=props_obj),
-            patch.object(torch.cuda, "memory_allocated", side_effect=lambda dev: next(alloc_seq, 1024.0 * 1024.0 * 333.0)),
-            patch.object(torch.cuda, "memory_reserved", return_value=1024.0 * 1024.0 * 444.0),
-            patch.object(torch.cuda, "max_memory_allocated", return_value=1024.0 * 1024.0 * 555.0),
-            patch.object(transformers.AutoTokenizer, "from_pretrained", return_value=_FakeTok()),
-            patch.object(transformers.AutoModelForCausalLM, "from_pretrained", side_effect=lambda *a, **kw: _FakeModel()),
-            patch("backends.resolve_transformer_layers", return_value=[_FakeLayer() for _ in range(24)]),
-        ):
-            b1 = DevQwenBackend(snap, device="cuda:0", cuda_dtype="bfloat16")
-            b2 = DevQwenBackend(snap, device="cuda:0", cuda_dtype="bfloat16")
-            self.assertEqual(b1.identity(), b2.identity())
-            self.assertNotIn("cuda_allocated_after_load_mb", b1.identity())
-            self.assertEqual(b1.identity()["cuda_device_name"], "Mock RTX 3070")
-            self.assertEqual(b1.identity()["device"], "cuda:0")
-            self.assertEqual(b1.identity()["param_dtypes"], ["torch.bfloat16"])
-            self.assertEqual(b1.cuda_allocated_after_load_mb, 101.0)
-            self.assertEqual(b2.cuda_allocated_after_load_mb, 222.0)
-
-            calls_before_stats = param_iter_calls
-            cs = b1.cuda_stats()
-            self.assertEqual(param_iter_calls, calls_before_stats)
-            self.assertEqual(cs["cuda_allocated_after_load_mb"], 101.0)
-            self.assertEqual(cs["param_dtypes"], ["torch.bfloat16"])
-            self.assertEqual(cs["cuda_device_name"], "Mock RTX 3070")
+        # Policy: Qwen dev/dev-cuda backends are permanently retired; only formal Yi-9B+v18 is allowed.
+        with self.assertRaises(RuntimeError):
+            cli._build_backend(type("A", (), {"backend": "dev-cuda"})(), None, Path(tempfile.gettempdir()))
+        with self.assertRaises(DisallowedBackboneError):
+            discover_complete_qwen_snapshot()
 
     def test_timed_runner_monotonic_pacing_fresh_only_budget_and_failure_seal(self):
         import time

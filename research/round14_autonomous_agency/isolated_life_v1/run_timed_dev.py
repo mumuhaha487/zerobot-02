@@ -53,16 +53,10 @@ def _auto_fresh_home(backend_choice: str) -> Path:
 
 
 def _build_dev_backend(args: argparse.Namespace, home: Path) -> DevQwenBackend:
-    snap = discover_complete_qwen_snapshot(args.model_path)
-    if args.backend == "dev-cuda":
-        return DevQwenBackend(
-            snap,
-            threads=args.threads,
-            hf_cache_dir=home / "_hf_offline_env",
-            device=args.cuda_device,
-            cuda_dtype=args.cuda_dtype,
-        )
-    return DevQwenBackend(snap, threads=args.threads, hf_cache_dir=home / "_hf_offline_env", device="cpu")
+    raise RuntimeError(
+        "[POLICY BLOCK] run_timed_dev.py 已禁用 Qwen2.5-0.5B 开发个体启动。"
+        "ZeroBot-02 唯一允许底座为 01-ai/Yi-1.5-9B Base (80d5471b1eae28beae33e06eadbd4b48e74d4ce1)。"
+    )
 
 
 def _next_report_time(t_start: float, now: float, report_every: float) -> float:

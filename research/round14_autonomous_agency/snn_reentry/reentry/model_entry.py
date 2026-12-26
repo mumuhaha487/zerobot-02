@@ -223,6 +223,9 @@ class FormalBackend:
                 str(mp), local_files_only=True, use_fast=True, trust_remote_code=False
             )
             if protocol.model.load_4bit_nf4:
+                req_cd = str(protocol.model.bnb_compute_dtype or "").strip().lower().replace("torch.", "")
+                if req_cd != "float16":
+                    raise ProtocolError(f"frozen T4 protocol requires bnb_compute_dtype='float16', got {protocol.model.bnb_compute_dtype!r}")
                 bnb = BitsAndBytesConfig(
                     load_in_4bit=True,
                     bnb_4bit_quant_type="nf4",
@@ -316,8 +319,15 @@ class FormalBackend:
             "asset_audit": self.asset_audit,
             "versions": versions,
             "cuda_device_name": self.torch.cuda.get_device_name(0) if self.torch.cuda.is_available() else None,
-            "cuda_memory_allocated_mb": round(self.torch.cuda.memory_allocated() / (1024 * 1024), 2)
-            if self.torch.cuda.is_available() else None,
+        }
+
+    def cuda_telemetry(self) -> dict[str, float | None]:
+        """Transient per-call VRAM telemetry kept strictly separate from invariant model identity."""
+        if not self.torch.cuda.is_available():
+            return {"cuda_memory_allocated_mb": None, "cuda_max_memory_allocated_mb": None}
+        return {
+            "cuda_memory_allocated_mb": round(self.torch.cuda.memory_allocated() / (1024 * 1024), 2),
+            "cuda_max_memory_allocated_mb": round(self.torch.cuda.max_memory_allocated() / (1024 * 1024), 2),
         }
 
     def bos_token_id(self) -> int | None:

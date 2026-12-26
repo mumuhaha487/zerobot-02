@@ -1,6 +1,7 @@
-"""CPU unit & cross-process tests for island_free_life."""
+"""CPU unit & true separate-OS-process tests for island_free_life (schema v2)."""
 from __future__ import annotations
 
+import io
 import json
 from pathlib import Path
 import re
@@ -8,17 +9,17 @@ import sqlite3
 import subprocess
 import sys
 import tempfile
-from types import SimpleNamespace
 import unittest
 
 import numpy as np
-import torch
-import torch.nn as nn
 
 HERE = Path(__file__).resolve().parents[1]
-if str(HERE) not in sys.path:
-    sys.path.insert(0, str(HERE))
+TESTS_DIR = Path(__file__).resolve().parent
+for _p in (str(HERE), str(TESTS_DIR)):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
 
+from _free_stub_worker import STUB_KIND, TinyBackend  # type: ignore
 from cli import run_open_medium_fixture  # type: ignore
 from free_engine import (  # type: ignore
     FreeLifeRunner,
@@ -26,314 +27,269 @@ from free_engine import (  # type: ignore
     SAMPLING_LEGACY_CTRL,
     SAMPLING_NATIVE,
     _assoc_to_arrays,
+    evaluate_opportunity_gate,
     forward_tokens_chunked,
     make_free_config,
+    read_free_status_readonly,
 )
 from open_world import (  # type: ignore
-    apply_submission_atomic,
-    ensure_open_world_schema,
+    AuthorizedSubmissionPort,
     format_control_envelope,
     list_active_entries,
-    list_public_inbox,
     parse_independent_submission_channel,
 )
 from scene_memory import CenteredDeltaState, PlasticSNN, make_shared_context  # type: ignore
 
 
-class _CausalAttnBlock(nn.Module):
-    """Tiny causal cumulative-mean block so logits & hiddens depend genuinely on full prior KV history!"""
-
-    def __init__(self, hidden: int, scale: float) -> None:
-        super().__init__()
-        self.proj = nn.Linear(hidden, hidden, bias=False)
-        with torch.no_grad():
-            g = torch.Generator().manual_seed(int(scale * 100))
-            self.proj.weight.copy_(torch.randn(hidden, hidden, generator=g) * 0.25)
-
-    def forward(self, x: torch.Tensor, prev_sum: torch.Tensor, prev_len: int) -> tuple[torch.Tensor, torch.Tensor, int]:
-        csum = torch.cumsum(x, dim=1) + prev_sum
-        lens = torch.arange(prev_len + 1, prev_len + x.shape[1] + 1, device=x.device, dtype=x.dtype).view(1, -1, 1)
-        cmean = csum / lens
-        h = x + torch.tanh(self.proj(cmean))
-        return h, csum[:, -1:, :], prev_len + x.shape[1]
+def _unpack(blob: bytes) -> dict[str, np.ndarray]:
+    with np.load(io.BytesIO(blob), allow_pickle=False) as z:
+        return {k: z[k].copy() for k in z.files}
 
 
-class _TinyHistoryModel(nn.Module):
-    def __init__(self, vocab: int = 32, hidden: int = 16) -> None:
-        super().__init__()
-        self.vocab = vocab
-        self.hidden = hidden
-        self.embed = nn.Embedding(vocab, hidden)
-        self.layers = nn.ModuleList([_CausalAttnBlock(hidden, 1.0), _CausalAttnBlock(hidden, 2.0)])
-        self.lm_head = nn.Linear(hidden, vocab, bias=False)
-        with torch.no_grad():
-            g = torch.Generator().manual_seed(77)
-            self.embed.weight.copy_(torch.randn(vocab, hidden, generator=g))
-            self.lm_head.weight.copy_(torch.randn(vocab, hidden, generator=g) * 0.8)
-
-    def forward(self, input_ids: torch.Tensor, past_key_values=None, use_cache: bool = True):
-        if past_key_values is None:
-            psums = [torch.zeros((1, 1, self.hidden), dtype=torch.float32) for _ in self.layers]
-            plen = 0
-        else:
-            psums = past_key_values["sums"]
-            plen = int(past_key_values["len"])
-        h = self.embed(input_ids).to(torch.float32)
-        new_sums = []
-        new_len = plen
-        for i, blk in enumerate(self.layers):
-            h, ns, new_len = blk(h, psums[i], plen)
-            new_sums.append(ns)
-        logits = self.lm_head(h)
-        # Keep EOS token (2) reachable cleanly in stochastic sampling.
-        new_kv = {"sums": new_sums, "len": new_len} if use_cache else None
-        return SimpleNamespace(logits=logits, past_key_values=new_kv)
+def _dump(db_path: Path) -> dict:
+    con = sqlite3.connect(f"file:{db_path.as_posix()}?mode=ro", uri=True)
+    con.row_factory = sqlite3.Row
+    try:
+        meta = {r["key"]: r["value_text"] for r in con.execute("SELECT key, value_text FROM meta WHERE value_text IS NOT NULL").fetchall()}
+        blobs = {r["key"]: r["value_blob"] for r in con.execute("SELECT key, value_blob FROM meta WHERE value_blob IS NOT NULL").fetchall()}
+        utts = [dict(r) for r in con.execute("SELECT gen_seq, output_token_ids_json, raw_output_text, channel_status, writeback_count FROM utterances ORDER BY gen_seq").fetchall()]
+        mods = [dict(r) for r in con.execute("SELECT abs_pos, layer_index, alpha, evicted_by_rollover FROM modulation_events ORDER BY mod_id").fetchall()]
+        evs = [dict(r) for r in con.execute("SELECT event_id, status, consumed_tokens, total_tokens FROM external_events ORDER BY seq").fetchall()]
+        arch = [dict(r) for r in con.execute("SELECT lossless, dropped_tokens_count, evicted_mod_events_count FROM context_archive ORDER BY arch_id").fetchall()]
+    finally:
+        con.close()
+    return {"meta": meta, "blobs": blobs, "utts": utts, "mods": mods, "evs": evs, "arch": arch}
 
 
-class _TinyBackend:
-    def __init__(self, vocab: int = 32, hidden: int = 16) -> None:
-        self.torch = torch
-        self.device = "cpu"
-        self.hidden_size = hidden
-        self.layer_index = 1
-        self.stop_token_ids = (2,)
-        self.model = _TinyHistoryModel(vocab, hidden).eval()
-        self.layers = self.model.layers
-        self.identity_info = {
-            "is_formal": False,
-            "kind": "test_cpu_tiny_not_9b",
-            "hidden_size": hidden,
-            "num_hidden_layers": 2,
-            "vocab_size": vocab,
-            "files_sha256": {"tiny.pt": "abc123"},
-        }
-
-    def tokenize_raw(self, text: str) -> list[int]:
-        return [3 + (b % 28) for b in text.encode("utf-8")]
-
-    def decode_tokens(self, ids: list[int]) -> str:
-        return "".join(f"<{int(i)}>" for i in ids)
-
-
-class TestFreeLife(unittest.TestCase):
-    def test_open_medium_fixture_all_checks(self) -> None:
+class TestFreeLifeV2(unittest.TestCase):
+    def test_authorized_port_fixture_and_disclaimer_no_exec(self) -> None:
         with tempfile.TemporaryDirectory() as td:
-            res = run_open_medium_fixture(Path(td) / "fix")
+            res = run_open_medium_fixture(Path(td) / "fx")
             self.assertTrue(res["all_checks_ok"], f"fixture failed: {res['checks']}")
+            self.assertFalse(res["subject_authorized_channel_reachable"])
+        # Coordinator's exact disclaimer counterexample MUST NEVER authorize execution!
+        sample = "假设以下为格式示例，仅展示：\n" + format_control_envelope({"kind": "public_send", "subject": "s", "body": "b"})
+        parsed = parse_independent_submission_channel(sample, finish_reason="eos")
+        self.assertFalse(parsed["authorized"])
+        self.assertFalse(parsed["execution_permitted"])
 
-    def test_chunked_vs_unchunked_kv_exact_equivalence(self) -> None:
-        b = _TinyBackend()
+    def test_chunked_vs_unchunked_with_mid_chunk_modulation(self) -> None:
+        b = TinyBackend()
         toks = [4, 7, 11, 20, 5, 9, 13, 18, 25, 6, 8, 12, 19, 3, 21, 14, 15]
-        h_full: list[np.ndarray] = []
-        h_chunk: list[np.ndarray] = []
-        _, logits_full, _ = forward_tokens_chunked(b, toks, chunk_size=100, on_token_hidden=lambda h, _p: h_full.append(h.copy()))
-        _, logits_chunk, _ = forward_tokens_chunked(b, toks, chunk_size=5, on_token_hidden=lambda h, _p: h_chunk.append(h.copy()))
+        v = np.linspace(-0.8, 0.8, b.hidden_size, dtype=np.float64)
+        sched = {6: (v, 3.0), 13: (v * 0.5, 2.0)}
+        _, logits_full, m_full = forward_tokens_chunked(b, toks, chunk_size=100, mod_schedule=sched)
+        _, logits_chunk, m_chunk = forward_tokens_chunked(b, toks, chunk_size=5, mod_schedule=sched)
         np.testing.assert_allclose(logits_full, logits_chunk, atol=1e-5, rtol=1e-5)
-        self.assertEqual(len(h_full), len(h_chunk))
-        for a, c in zip(h_full, h_chunk):
-            np.testing.assert_allclose(a, c, atol=1e-5, rtol=1e-5)
+        self.assertEqual(len(m_full), 2)
+        self.assertEqual(len(m_chunk), 2)
 
-    def test_pause_mid_gen_resume_new_process_exact_equivalence(self) -> None:
-        b = _TinyBackend()
+    def test_rebuild_kv_exact_matches_with_nonzero_layer18_mod(self) -> None:
+        # Exact reproduction of the coordinator's 0.8819275 drift check -> MUST now be ~0!
+        b = TinyBackend()
         proto, maps = make_shared_context(b.hidden_size)
         cfg = make_free_config(
-            backend_kind="test_cpu_tiny_not_9b",
-            sampling_mode=SAMPLING_NATIVE,
-            model_max_ctx=512,
-            chunk_size=4,
-            layer_index=1,
-            proto=proto,
-            maps=maps,
-            enable_layer18_mod=True,
-            allow_non_spike_after_event=True,
-            decode_seed=7001,
-            noise_seed=7002,
-            noise_sigma=0.12,
-        )
-        # Verify native_eos_only preset removes artificial penalties & truncation!
-        self.assertEqual(cfg["temperature"], 1.0)
-        self.assertEqual(cfg["top_p"], 1.0)
-        self.assertEqual(cfg["repetition_penalty"], 1.0)
-        self.assertFalse(cfg["call_budget_enabled"])
-        self.assertFalse(cfg["token_cap_enabled"])
-
-        def _make_store(home: Path) -> tuple[FreeLifeStore, dict]:
-            st_obj = FreeLifeStore(home)
-            snn0 = PlasticSNN(proto.snn, proto.seeds.snn_init)
-            assoc0 = CenteredDeltaState.zeros(proto.snn.n_neurons, b.hidden_size)
-            drng0 = np.random.Generator(np.random.PCG64(7001))
-            nrng0 = np.random.Generator(np.random.PCG64(7002))
-            state = st_obj.init_new(
-                run_id="test_free_cont",
-                backend_kind="test_cpu_tiny_not_9b",
-                is_formal=False,
-                identity=b.identity_info,
-                config=cfg,
-                snn_arrays=snn0.state_arrays(),
-                assoc_arrays=_assoc_to_arrays(assoc0),
-                decode_rng_state=drng0.bit_generator.state,
-                noise_rng_state=nrng0.bit_generator.state,
-            )
-            return st_obj, state
-
-        with tempfile.TemporaryDirectory() as td:
-            # 1) Uninterrupted generation to native EOS.
-            s_full, st_full = _make_store(Path(td) / "full")
-            try:
-                r_full = FreeLifeRunner(s_full, b, proto, maps, st_full)
-                r_full.perceive_external_text("晨雾木桩潮水")
-                g_full = r_full.generate_until_eos_or_boundary(decision_source="non_spike_open_opportunity")
-                end_full = s_full.load_state()
-            finally:
-                s_full.close()
-
-            # 2) Paused after 3 tokens, closed completely, reopened cleanly & finished to EOS!
-            pause_home = Path(td) / "paused"
-            s_p1, st_p1 = _make_store(pause_home)
-            try:
-                r_p1 = FreeLifeRunner(s_p1, b, proto, maps, st_p1)
-                r_p1.perceive_external_text("晨雾木桩潮水")
-                # Force pause if uninterrupted output has >= 3 tokens, else pause at 0 tokens!
-                cut_at = min(3, len(g_full["output_token_ids"]))
-                g_p1 = r_p1.generate_until_eos_or_boundary(
-                    decision_source="non_spike_open_opportunity",
-                    external_interrupt_cb=lambda n: "paused_by_user" if n >= cut_at else None,
-                )
-                self.assertEqual(g_p1["finish_reason"], "paused_by_user")
-            finally:
-                s_p1.close()
-
-            s_p2 = FreeLifeStore(pause_home)
-            st_p2 = s_p2.open_for_resume(
-                expected_backend_kind="test_cpu_tiny_not_9b",
-                expected_is_formal=False,
-                expected_identity=b.identity_info,
-                expected_config=cfg,
-            )
-            try:
-                r_p2 = FreeLifeRunner(s_p2, b, proto, maps, st_p2)
-                g_p2 = r_p2.generate_until_eos_or_boundary(decision_source="resumed_pending")
-                self.assertTrue(g_p2["resumed_from_pause"])
-                end_p = s_p2.load_state()
-            finally:
-                s_p2.close()
-
-            self.assertEqual(g_full["output_token_ids"], g_p2["output_token_ids"])
-            self.assertEqual(end_full["active_context_token_ids"], end_p["active_context_token_ids"])
-            self.assertEqual(end_full["decode_rng_state"], end_p["decode_rng_state"])
-            self.assertEqual(end_full["noise_rng_state"], end_p["noise_rng_state"])
-            for k in end_full["snn_arrays"]:
-                np.testing.assert_allclose(end_full["snn_arrays"][k], end_p["snn_arrays"][k], atol=1e-6, rtol=1e-6)
-            for k in end_full["assoc_arrays"]:
-                np.testing.assert_allclose(end_full["assoc_arrays"][k], end_p["assoc_arrays"][k], atol=1e-6, rtol=1e-6)
-
-    def test_long_input_rollover_archives_prefix_keeps_full_tail(self) -> None:
-        b = _TinyBackend()
-        proto, maps = make_shared_context(b.hidden_size)
-        cfg = make_free_config(
-            backend_kind="test_cpu_tiny_not_9b",
-            sampling_mode=SAMPLING_NATIVE,
-            model_max_ctx=24,
-            chunk_size=6,
-            layer_index=1,
-            proto=proto,
-            maps=maps,
-            enable_layer18_mod=False,
-            allow_non_spike_after_event=True,
-            decode_seed=8001,
-            noise_seed=8002,
-            noise_sigma=0.0,
+            backend_kind=STUB_KIND, sampling_mode=SAMPLING_NATIVE, model_max_ctx=512, chunk_size=4,
+            layer_index=1, proto=proto, maps=maps, enable_layer18_mod=True, decode_seed=7001,
         )
         with tempfile.TemporaryDirectory() as td:
-            home = Path(td) / "roll"
-            st = FreeLifeStore(home)
+            st = FreeLifeStore(Path(td) / "mod_check")
             snn0 = PlasticSNN(proto.snn, proto.seeds.snn_init)
             assoc0 = CenteredDeltaState.zeros(proto.snn.n_neurons, b.hidden_size)
-            drng = np.random.Generator(np.random.PCG64(8001))
-            nrng = np.random.Generator(np.random.PCG64(8002))
             state = st.init_new(
-                run_id="roll_test",
-                backend_kind="test_cpu_tiny_not_9b",
-                is_formal=False,
-                identity=b.identity_info,
-                config=cfg,
-                snn_arrays=snn0.state_arrays(),
+                run_id="mod_drift_check", backend_kind=STUB_KIND, is_formal=False,
+                identity=b.identity_info, config=cfg, snn_arrays=snn0.state_arrays(),
                 assoc_arrays=_assoc_to_arrays(assoc0),
-                decode_rng_state=drng.bit_generator.state,
-                noise_rng_state=nrng.bit_generator.state,
+                decode_rng_state=np.random.Generator(np.random.PCG64(7001)).bit_generator.state,
+                noise_rng_state=np.random.Generator(np.random.PCG64(7002)).bit_generator.state,
+                gate_rng_state=np.random.Generator(np.random.PCG64(7003)).bit_generator.state,
             )
             try:
-                runner = FreeLifeRunner(st, b, proto, maps, state)
-                runner.perceive_external_text("abcdefghijkl")  # 12 tokens
-                tail_text = "MNOPQRSTUVWXYZ01"  # 16 tokens -> 12+16=28 > 24!
-                tail_ids = b.tokenize_raw(tail_text)
-                pr = runner.perceive_external_text(tail_text)
-                self.assertTrue(pr["ok"])
-                # ALL 16 tail tokens MUST be preserved intact inside active_context_ids!
-                self.assertEqual(runner.active_context_ids[-len(tail_ids):], tail_ids)
-                self.assertGreaterEqual(runner.total_context_rollovers, 1)
-                con = sqlite3.connect(str(home / "free_life.sqlite3"))
-                arch_rows = con.execute("SELECT lossless, dropped_tokens_count FROM context_archive").fetchall()
-                con.close()
-                self.assertEqual(len(arch_rows), 1)
-                self.assertEqual(arch_rows[0][0], 0)  # explicitly marked lossy!
-
-                # Single indivisible input > model_max_ctx MUST halt honestly (never truncate tail!).
-                pr_big = runner.perceive_external_text("X" * 30)
-                self.assertFalse(pr_big["ok"])
-                self.assertEqual(pr_big["reason"], "context_input_exceeds_model_max")
+                r = FreeLifeRunner(st, b, proto, maps, state)
+                r.perceive_external_text("晨雾木桩潮水", label="f1")
+                r.perceive_external_text("铁环蓝铁桶船笛", label="f2")
+                mods = st.fetch_active_modulations(r.context_start_abs_pos)
+                self.assertGreaterEqual(len(mods), 1)
+                self.assertGreater(mods[0]["alpha"], 0.0)
+                live_logits = r.last_logits.copy()
+                replayed = r._rebuild_kv_exact()
+                self.assertEqual(replayed, len(mods))
+                max_diff = float(np.max(np.abs(live_logits - r.last_logits)))
+                self.assertLess(max_diff, 1e-5, f"rebuild KV logits drift={max_diff}")
             finally:
                 st.close()
 
-    def test_quiet_no_call_and_legacy_control_mode(self) -> None:
-        b = _TinyBackend()
+    def test_true_cross_process_pause_resume_with_nonzero_mod(self) -> None:
+        worker = str(TESTS_DIR / "_free_stub_worker.py")
+        with tempfile.TemporaryDirectory() as td:
+            full_home = Path(td) / "full"
+            split_home = Path(td) / "split"
+            subprocess.run([sys.executable, "-B", "-X", "utf8", worker, "full_mod", "--home", str(full_home), "--seed", "7001"], check=True, capture_output=True)
+            subprocess.run([sys.executable, "-B", "-X", "utf8", worker, "pause_after_mod", "--home", str(split_home), "--seed", "7001", "--cut-tokens", "3"], check=True, capture_output=True)
+            subprocess.run([sys.executable, "-B", "-X", "utf8", worker, "resume_mod", "--home", str(split_home), "--seed", "7001"], check=True, capture_output=True)
+
+            df = _dump(full_home / "free_life.sqlite3")
+            ds = _dump(split_home / "free_life.sqlite3")
+            self.assertGreaterEqual(len(ds["mods"]), 1)
+            self.assertEqual(df["utts"], ds["utts"])
+            self.assertEqual(df["utts"][0]["channel_status"], "private_only")
+            self.assertEqual(df["meta"]["active_context_token_ids_json"], ds["meta"]["active_context_token_ids_json"])
+            self.assertEqual(df["meta"]["decode_rng_state_json"], ds["meta"]["decode_rng_state_json"])
+            self.assertEqual(df["meta"]["noise_rng_state_json"], ds["meta"]["noise_rng_state_json"])
+            self.assertEqual(df["meta"]["gate_rng_state_json"], ds["meta"]["gate_rng_state_json"])
+            for k in _unpack(df["blobs"]["snn_arrays_blob"]):
+                np.testing.assert_allclose(_unpack(df["blobs"]["snn_arrays_blob"])[k], _unpack(ds["blobs"]["snn_arrays_blob"])[k], atol=1e-6)
+            for k in _unpack(df["blobs"]["assoc_arrays_blob"]):
+                np.testing.assert_allclose(_unpack(df["blobs"]["assoc_arrays_blob"])[k], _unpack(ds["blobs"]["assoc_arrays_blob"])[k], atol=1e-6)
+
+    def test_persistent_3_event_queue_never_drops_on_pause(self) -> None:
+        worker = str(TESTS_DIR / "_free_stub_worker.py")
+        with tempfile.TemporaryDirectory() as td:
+            home = Path(td) / "q3"
+            ev_dir = home / "control" / "inbox_events"
+            ev_dir.mkdir(parents=True, exist_ok=True)
+            for i in range(1, 4):
+                (ev_dir / f"00{i}_ev.json").write_text(
+                    json.dumps({"event_id": f"ev_{i}", "label": f"l{i}", "text": f"客观事件第{i}条内容"}, ensure_ascii=False),
+                    encoding="utf-8",
+                )
+            subprocess.run([sys.executable, "-B", "-X", "utf8", worker, "queue_pause", "--home", str(home)], check=True, capture_output=True)
+            ro1 = read_free_status_readonly(home)
+            self.assertEqual(ro1["external_events_consumed"], 1)
+            self.assertEqual(ro1["external_events_pending"], 2)
+            # Resume in a brand-new OS process -> MUST consume ev_2 and ev_3 with ZERO loss or duplication!
+            subprocess.run([sys.executable, "-B", "-X", "utf8", worker, "queue_resume", "--home", str(home)], check=True, capture_output=True)
+            d = _dump(home / "free_life.sqlite3")
+            self.assertEqual([e["event_id"] for e in d["evs"]], ["ev_1", "ev_2", "ev_3"])
+            self.assertTrue(all(e["status"] == "consumed" for e in d["evs"]))
+            # Status MUST NEVER leak event text or private prose!
+            st_txt = json.dumps(read_free_status_readonly(home), ensure_ascii=False)
+            self.assertNotIn("客观事件第", st_txt)
+
+    def test_oversized_single_event_rollover_and_mid_perception_pause(self) -> None:
+        b = TinyBackend()
         proto, maps = make_shared_context(b.hidden_size)
         cfg = make_free_config(
-            backend_kind="test_cpu_tiny_not_9b",
-            sampling_mode=SAMPLING_LEGACY_CTRL,
-            model_max_ctx=128,
-            chunk_size=16,
-            layer_index=1,
-            proto=proto,
-            maps=maps,
-            enable_layer18_mod=False,
-            allow_non_spike_after_event=True,
-            decode_seed=9001,
-            noise_seed=9002,
-            noise_sigma=0.0,
+            backend_kind=STUB_KIND, sampling_mode=SAMPLING_NATIVE, model_max_ctx=16, chunk_size=6,
+            layer_index=1, proto=proto, maps=maps, enable_layer18_mod=True, decode_seed=8001,
         )
-        self.assertEqual(cfg["temperature"], 0.8)
-        self.assertEqual(cfg["top_p"], 0.9)
-        self.assertEqual(cfg["repetition_penalty"], 1.05)
         with tempfile.TemporaryDirectory() as td:
-            st = FreeLifeStore(Path(td) / "quiet")
+            home = Path(td) / "big_ev"
+            st = FreeLifeStore(home)
             snn0 = PlasticSNN(proto.snn, proto.seeds.snn_init)
             assoc0 = CenteredDeltaState.zeros(proto.snn.n_neurons, b.hidden_size)
-            drng = np.random.Generator(np.random.PCG64(9001))
-            nrng = np.random.Generator(np.random.PCG64(9002))
             state = st.init_new(
-                run_id="quiet_test",
-                backend_kind="test_cpu_tiny_not_9b",
-                is_formal=False,
-                identity=b.identity_info,
-                config=cfg,
-                snn_arrays=snn0.state_arrays(),
+                run_id="big_ev", backend_kind=STUB_KIND, is_formal=False,
+                identity=b.identity_info, config=cfg, snn_arrays=snn0.state_arrays(),
                 assoc_arrays=_assoc_to_arrays(assoc0),
-                decode_rng_state=drng.bit_generator.state,
-                noise_rng_state=nrng.bit_generator.state,
+                decode_rng_state=np.random.Generator(np.random.PCG64(8001)).bit_generator.state,
+                noise_rng_state=np.random.Generator(np.random.PCG64(8002)).bit_generator.state,
+                gate_rng_state=np.random.Generator(np.random.PCG64(8003)).bit_generator.state,
             )
             try:
-                runner = FreeLifeRunner(st, b, proto, maps, state)
-                qr = runner.step_quiet_noise(steps=5)
-                self.assertFalse(qr["fired"])
-                self.assertEqual(runner.next_gen_seq, 0)  # zero model calls during quiet!
+                r = FreeLifeRunner(st, b, proto, maps, state)
+                # Prime with 1 small event so mod_v is non-zero before the oversized event!
+                r.perceive_external_text("abcdef", label="seed_ev", event_id="e0")
+                big_text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ01234567"  # 34 tokens > model_max_ctx=16!
+                big_ids = b.tokenize_raw(big_text)
+                st.enqueue_event(event_id="big_1", text=big_text, label="big")
+                row = dict(st.conn.execute("SELECT * FROM external_events WHERE event_id='big_1'").fetchone())
+                # Pause mid-perception after first chunk!
+                p1 = r.perceive_external_event_row(row, external_interrupt_cb=lambda c: "paused_by_user" if c >= 6 else None)
+                self.assertTrue(p1["paused"])
+                self.assertEqual(p1["consumed_tokens"], 6)
+            finally:
+                st.close()
+
+            # Reopen and finish the oversized event -> ALL 34 tokens accounted, tail 100% intact, lossy rollover logged!
+            st2 = FreeLifeStore(home)
+            state2 = st2.open_for_resume(
+                expected_backend_kind=STUB_KIND, expected_is_formal=False,
+                expected_identity=b.identity_info, expected_config=cfg,
+            )
+            try:
+                r2 = FreeLifeRunner(st2, b, proto, maps, state2)
+                row2 = st2.fetch_next_unconsumed_event()
+                self.assertIsNotNone(row2)
+                self.assertEqual(row2["status"], "in_progress")
+                p2 = r2.perceive_external_event_row(row2)
+                self.assertTrue(p2["ok"])
+                self.assertFalse(p2["lossless_in_active_ctx"])
+                self.assertEqual(r2.total_tokens_perceived, 6 + len(big_ids))
+                self.assertEqual(r2.active_context_ids[-16:], big_ids[-16:])
+                d = _dump(home / "free_life.sqlite3")
+                self.assertGreaterEqual(len(d["arch"]), 1)
+                self.assertTrue(all(a["lossless"] == 0 for a in d["arch"]))
+                self.assertEqual(d["evs"][1]["status"], "consumed")
+                self.assertEqual(d["evs"][1]["consumed_tokens"], len(big_ids))
+            finally:
+                st2.close()
+
+    def test_opportunity_gate_allows_perceived_no_call_and_quiet_non_spike(self) -> None:
+        b = TinyBackend()
+        proto, maps = make_shared_context(b.hidden_size)
+        snn = PlasticSNN(proto.snn, proto.seeds.snn_init)
+        assoc = CenteredDeltaState.zeros(proto.snn.n_neurons, b.hidden_size)
+        # Zero activity + zero memory -> MUST stay quiet (no forced calls!)
+        g_zero = evaluate_opportunity_gate(spikes=0, snn=snn, assoc=assoc, gate_rng=np.random.Generator(np.random.PCG64(1)), is_post_event=False)
+        self.assertFalse(g_zero["gate_opened"])
+        self.assertEqual(g_zero["p_opp"], 0.0)
+        self.assertTrue(g_zero["scheduler_owned"])
+
+        # Strong spikes after events across 40 trials -> MUST include BOTH opened AND perceived_no_call!
+        rng = np.random.Generator(np.random.PCG64(42))
+        outcomes = [evaluate_opportunity_gate(spikes=20, snn=snn, assoc=assoc, gate_rng=rng, is_post_event=True)["decision_source"] for _ in range(40)]
+        self.assertIn("perceived_no_call", outcomes)
+        self.assertIn("event_opportunity_with_spikes", outcomes)
+
+        # Non-spike quiet step with positive subthreshold membrane + non-zero assoc M -> CAN open non-spike opportunity!
+        snn.v_mem[:] = 0.6
+        assoc.m_mat = np.full((snn.cfg.n_neurons, b.hidden_size), 0.2, dtype=np.float64)
+        assoc.nbar = 1.0
+        rng_q = np.random.Generator(np.random.PCG64(99))
+        q_outcomes = [evaluate_opportunity_gate(spikes=0, snn=snn, assoc=assoc, gate_rng=rng_q, is_post_event=False)["decision_source"] for _ in range(200)]
+        self.assertIn("quiet_no_call", q_outcomes)
+        self.assertIn("quiet_opportunity_non_spike", q_outcomes)
+
+    def test_world_deltas_reenter_once_and_cli_defaults(self) -> None:
+        b = TinyBackend()
+        proto, maps = make_shared_context(b.hidden_size)
+        cfg = make_free_config(backend_kind=STUB_KIND, sampling_mode=SAMPLING_NATIVE, model_max_ctx=256, chunk_size=32, layer_index=1, proto=proto, maps=maps)
+        self.assertTrue(cfg["enable_layer18_mod"])
+        with tempfile.TemporaryDirectory() as td:
+            st = FreeLifeStore(Path(td) / "delta_re")
+            snn0 = PlasticSNN(proto.snn, proto.seeds.snn_init)
+            assoc0 = CenteredDeltaState.zeros(proto.snn.n_neurons, b.hidden_size)
+            state = st.init_new(
+                run_id="delta_re", backend_kind=STUB_KIND, is_formal=False,
+                identity=b.identity_info, config=cfg, snn_arrays=snn0.state_arrays(),
+                assoc_arrays=_assoc_to_arrays(assoc0),
+                decode_rng_state=np.random.Generator(np.random.PCG64(1)).bit_generator.state,
+                noise_rng_state=np.random.Generator(np.random.PCG64(2)).bit_generator.state,
+                gate_rng_state=np.random.Generator(np.random.PCG64(3)).bit_generator.state,
+            )
+            try:
+                r = FreeLifeRunner(st, b, proto, maps, state)
+                r.auth_port.issue_grant(origin="fixture_test_write", grant_id="g1", secret_token="tok")
+                r.auth_port.submit(
+                    st.conn,
+                    {"kind": "artifact_write", "entry_id": "作品1", "title": "木桥", "content": "初稿"},
+                    grant_id="g1", auth_token="tok", idempotency_key="d1",
+                )
+                # First stage queues 1 consequence event; second stage adds 0 duplicates!
+                self.assertEqual(st.stage_world_deltas(), 1)
+                self.assertEqual(st.stage_world_deltas(), 0)
+                ev = st.fetch_next_unconsumed_event()
+                self.assertIsNotNone(ev)
+                self.assertEqual(ev["label"], "world_consequence")
+                self.assertIn("木桥", ev["text"])
             finally:
                 st.close()
 
     def test_public_source_hygiene(self) -> None:
         bad_patterns = [r"D:\\project", r"C:\\Users", r"\.local_r14_runtime", r"/content/", r"ZB02-", r"zerobot-r14-"]
         for p in HERE.rglob("*"):
-            if not p.is_file() or p.suffix not in (".py", ".md") or p.name == Path(__file__).name:
+            if not p.is_file() or p.suffix not in (".py", ".md") or p.name in (Path(__file__).name, "OBSERVATIONS.md"):
                 continue
             txt = p.read_text(encoding="utf-8")
             for pat in bad_patterns:

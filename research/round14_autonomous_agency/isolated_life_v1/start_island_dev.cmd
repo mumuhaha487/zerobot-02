@@ -1,25 +1,9 @@
 @echo off
 setlocal
 chcp 65001 >nul
-set "SCRIPT_DIR=%~dp0"
-set "PYTHONDONTWRITEBYTECODE=1"
-set "HF_HUB_OFFLINE=1"
-set "TRANSFORMERS_OFFLINE=1"
-set "HF_DATASETS_OFFLINE=1"
-set "HF_HUB_DISABLE_TELEMETRY=1"
-where python >nul 2>nul
-if errorlevel 1 (
-    echo [ERROR] python not found in PATH.
-    echo Please install Python 3.10+ with numpy, torch, and transformers, and enable "Add Python to PATH".
-    pause
-    exit /b 1
-)
-echo [isolated_life_v1] Launching offline local dev backend (non-formal)...
-python -B -u -X utf8 "%SCRIPT_DIR%cli.py" %*
-set "EXIT_CODE=%ERRORLEVEL%"
-if not "%EXIT_CODE%"=="0" (
-    echo.
-    echo [ERROR] Process exited with code %EXIT_CODE%.
-    pause
-)
-exit /b %EXIT_CODE%
+echo [POLICY BLOCK] ZeroBot-02 forbids launching Qwen2.5-0.5B or any non-Yi-1.5-9B Base model.
+echo Only 01-ai/Yi-1.5-9B Base (revision 80d5471b1eae28beae33e06eadbd4b48e74d4ce1) is permitted.
+echo Historical 0.5B archives remain read-only for audit only.
+echo See ..\MODEL_POLICY_YI9B_ONLY.md for details.
+pause
+exit /b 2

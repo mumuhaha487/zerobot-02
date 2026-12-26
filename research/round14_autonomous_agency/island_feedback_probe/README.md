@@ -1,5 +1,7 @@
 # 静默记忆与弱回流隔离探针（CPU 离线）
 
+> **历史只读**：本目录基于 `Qwen2.5-0.5B` 的诊断结果已停用，运行入口已阻断；其结论存疑，不得作为活动个体、选型或参数依据。唯一允许的活动底座见 [../MODEL_POLICY_YI9B_ONLY.md](../MODEL_POLICY_YI9B_ONLY.md)。
+
 本目录为独立隔离诊断脚本，不修改 `isolated_life_v1`、旧测试或任何常驻个体。所有路径均通过命令行参数传入，禁止写死本机路径、运行号或外部服务；运行强制 `CUDA_VISIBLE_DEVICES=""`、`local_files_only=True`、`trust_remote_code=False`、最多 3 个 CPU 线程。
 
 ## 一、冻结参数（未根据输出调参）

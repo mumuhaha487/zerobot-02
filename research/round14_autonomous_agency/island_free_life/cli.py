@@ -1,13 +1,31 @@
-"""Standalone pure-text control CLI for island_free_life (start/status/pause/stop/resume/inject-event/fixture)."""
+"""Standalone pure-text control CLI for island_free_life (schema v2).
+
+Only formal 01-ai/Yi-1.5-9B Base revision 80d5471b1eae28beae33e06eadbd4b48e74d4ce1
++ NF4 double quant + verified v18 LoRA + external trusted manifest is allowed on active
+start/resume paths. Bare base, Qwen2.5-0.5B and Chat models fail closed before loading.
+
+Key properties:
+- `start` / `resume` default `enable_layer18_mod=True` (SNN modulation layer is ON by default)
+  and `--max-wall-sec` defaults to `None` (no artificial short researcher cap; set explicitly
+  only for authorized machine/session limits).
+- Reliable one-by-one persistent `external_events` queue (never drops queued events on pause).
+- Non-forced `activity_modulated_opportunity_v1` scheduler (allows `perceived_no_call` and
+  non-spike opportunities; disclosed honestly as scheduler-owned).
+- Zero private prose printed in `status` or default progress logs.
+- `fixture` uses explicit out-of-band `AuthorizedSubmissionPort` (never prose tail parsing!).
+"""
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
 from pathlib import Path
+import sqlite3
 import sys
 import time
 from typing import Any
+
+import numpy as np
 
 HERE = Path(__file__).resolve().parent
 R14_ROOT = HERE.parent
@@ -27,11 +45,12 @@ from free_engine import (  # type: ignore
     read_free_status_readonly,
 )
 from open_world import (  # type: ignore
-    apply_submission_atomic,
+    AuthorizedSubmissionPort,
     ensure_open_world_schema,
     format_control_envelope,
     list_active_entries,
     list_public_inbox,
+    list_undelivered_world_deltas,
     parse_independent_submission_channel,
     render_open_world_snapshot,
     utc_now,
@@ -40,9 +59,7 @@ from scene_memory import CenteredDeltaState, PlasticSNN, make_shared_context  # 
 
 
 def run_open_medium_fixture(home_dir: str | Path) -> dict[str, Any]:
-    """Deterministic engineering fixture for open medium + independent submission channel (NOT model output)."""
-    import sqlite3
-
+    """Engineering fixture proving out-of-band authorization, idempotency, rejections, receipts, and delta re-entry."""
     home = Path(home_dir).expanduser().resolve()
     home.mkdir(parents=True, exist_ok=True)
     db = home / "fixture_world.sqlite3"
@@ -55,85 +72,144 @@ def run_open_medium_fixture(home_dir: str | Path) -> dict[str, Any]:
         ensure_open_world_schema(con)
         checks: dict[str, bool] = {}
 
-        # 1) Plain prose stays private_only.
-        c_prose = parse_independent_submission_channel("今天木板有点潮湿，我想先看看。", finish_reason="eos")
-        checks["plain_prose_private"] = (c_prose["status"] == "private_only" and c_prose["envelope"] is None)
+        port = AuthorizedSubmissionPort("fixture_run_r4")
+        port.issue_grant(origin="fixture_test_write", grant_id="g_fix", secret_token="fix-secret-nonce-1")
 
-        # 2) Reject code fence, inline quote, trailing prose/retraction, multiple frames, non-EOS truncation.
-        env_good = format_control_envelope({"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头", "content": "三行记录\n水面平静"})
-        checks["reject_code_fence"] = (parse_independent_submission_channel(f"```text\n{env_good}\n```", finish_reason="eos")["status"] == "envelope_rejected")
-        checks["reject_inline_quote"] = (parse_independent_submission_channel(f"比如我说：{env_good}", finish_reason="eos")["status"] == "envelope_rejected")
-        checks["reject_trailing_retraction"] = (parse_independent_submission_channel(f"{env_good}\n算了撤回。", finish_reason="eos")["status"] == "envelope_rejected")
-        checks["reject_multiple_frames"] = (parse_independent_submission_channel(f"{env_good}\n{env_good}", finish_reason="eos")["status"] == "envelope_rejected")
-        checks["reject_truncated_non_eos"] = (parse_independent_submission_channel(env_good, finish_reason="machine_wall_limit")["status"] == "envelope_rejected")
-        checks["reject_duplicate_key"] = (parse_independent_submission_channel('\x1eZB_SUBMIT_V1\n{"kind":"public_send","subject":"a","subject":"b","body":"x"}\n\x1eEND_SUBMIT_V1', finish_reason="eos")["status"] == "envelope_rejected")
-        checks["reject_path_traversal_id"] = (not apply_submission_atomic(
-            con, {"kind": "artifact_write", "entry_id": "../evil", "title": "x", "content": "y"},
-            origin="fixture_test_write", idempotency_key="fix:bad_id",
-        )["accepted"])
-
-        # 3) Natural prose FIRST, then closed EOS-terminated envelope -> accepted!
-        full_with_prose = f"先记下刚才的想法，颜色偏灰蓝。\n{env_good}"
-        c_ok = parse_independent_submission_channel(full_with_prose, finish_reason="eos")
-        checks["prose_then_frame_valid"] = (c_ok["status"] == "envelope_valid" and "灰蓝" in c_ok["private_text"])
-
-        r_create = apply_submission_atomic(
-            con, c_ok["envelope"], origin="fixture_test_write", idempotency_key="fix:create1",
-            source_gen_seq=0, inbox_mirror_path=inbox_mirror,
+        # 1) Disclaimer + valid-syntax tail frame in private text MUST NEVER authorize execution!
+        env_ex = format_control_envelope({"kind": "artifact_write", "entry_id": "示例草稿", "title": "演示", "content": "不要执行"})
+        disclaimer_text = f"假设以下为格式示例，仅展示：\n{env_ex}"
+        syn = parse_independent_submission_channel(disclaimer_text, finish_reason="eos")
+        checks["syntax_parser_never_authorizes"] = (
+            syn["authorized"] is False
+            and syn["execution_permitted"] is False
+            and syn["status"] == "envelope_syntax_only_unauthorized"
         )
-        checks["artifact_create_ok"] = (r_create["accepted"] and r_create["receipt"]["after_version"] == 1)
-
-        # 4) Restart idempotency: same idempotency_key never applies twice!
-        r_dup = apply_submission_atomic(
-            con, c_ok["envelope"], origin="fixture_test_write", idempotency_key="fix:create1",
-            source_gen_seq=0, inbox_mirror_path=inbox_mirror,
+        # Unauthorized attempt through port without valid token is rejected & leaves entries empty.
+        r_unauth = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "未授权件", "title": "t", "content": "c"},
+            grant_id=None,
+            auth_token=None,
+            idempotency_key="fix:unauth1",
         )
-        checks["idempotency_no_double_apply"] = (r_dup["duplicate"] is True and list_active_entries(con)[0]["version"] == 1)
-
-        # 5) Revise with version guard + stale conflict rejected.
-        r_stale = apply_submission_atomic(
-            con, {"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头", "content": "旧冲突", "expected_version": 9},
-            origin="fixture_test_write", idempotency_key="fix:stale",
+        checks["unauthorized_submit_rejected"] = (not r_unauth["accepted"] and len(list_active_entries(con)) == 0)
+        # Bad token also rejected.
+        r_badtok = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "错令牌", "title": "t", "content": "c"},
+            grant_id="g_fix",
+            auth_token="wrong",
+            idempotency_key="fix:badtok1",
         )
-        r_rev = apply_submission_atomic(
-            con, {"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头v2", "content": "改写后的段落", "expected_version": 1},
-            origin="fixture_test_write", idempotency_key="fix:rev2",
-        )
-        snap = render_open_world_snapshot(list_active_entries(con))
-        checks["revise_and_reperceive_ok"] = (not r_stale["accepted"] and r_rev["accepted"] and "改写后的段落" in snap)
+        checks["bad_token_rejected"] = (not r_badtok["accepted"] and len(list_active_entries(con)) == 0)
 
-        # 6) Explicit local inbox delivery (private prose NOT mirrored!).
-        r_pub = apply_submission_atomic(
-            con, {"kind": "public_send", "subject": "夹具测试信", "body": "仅投递本地隔离收件箱"},
-            origin="fixture_test_write", idempotency_key="fix:pub1", inbox_mirror_path=inbox_mirror,
+        # 2) Valid authorized create + restart idempotency + noop check!
+        r_create = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头", "content": "三行记录\n水面平静"},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:create1",
+            source_gen_seq=0,
+            inbox_mirror_path=inbox_mirror,
+        )
+        r_dup = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头", "content": "三行记录\n水面平静"},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:create1",
+            source_gen_seq=0,
+            inbox_mirror_path=inbox_mirror,
+        )
+        r_noop = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头", "content": "三行记录\n水面平静"},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:noop1",
+        )
+        checks["authorized_create_and_idempotent"] = (
+            r_create["accepted"]
+            and r_create["receipt"]["after_version"] == 1
+            and r_dup["duplicate"] is True
+            and r_noop["accepted"] is True
+            and r_noop["reason"] == "noop_identical_content"
+            and list_active_entries(con)[0]["version"] == 1
+        )
+
+        # 3) Path traversal & stale version rejected cleanly.
+        r_trav = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "../evil", "title": "x", "content": "y"},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:trav",
+        )
+        r_stale = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头", "content": "冲突", "expected_version": 9},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:stale",
+        )
+        r_rev = port.submit(
+            con,
+            {"kind": "artifact_write", "entry_id": "潮汐草稿", "title": "旧码头v2", "content": "改写后的段落", "expected_version": 1},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:rev2",
+        )
+        checks["rejections_and_revise_ok"] = (
+            not r_trav["accepted"]
+            and not r_stale["accepted"]
+            and r_rev["accepted"]
+            and "改写后的段落" in render_open_world_snapshot(list_active_entries(con))
+        )
+
+        # 4) Local isolated public inbox delivery + remove keeping revision history.
+        r_pub = port.submit(
+            con,
+            {"kind": "public_send", "subject": "夹具测试信", "body": "仅投递本地隔离收件箱"},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:pub1",
+            inbox_mirror_path=inbox_mirror,
+        )
+        r_rem = port.submit(
+            con,
+            {"kind": "artifact_remove", "entry_id": "潮汐草稿", "expected_version": 2},
+            grant_id="g_fix",
+            auth_token="fix-secret-nonce-1",
+            idempotency_key="fix:rem",
         )
         inbox = list_public_inbox(con)
-        checks["public_inbox_isolated_ok"] = (
+        deltas = list_undelivered_world_deltas(con)
+        revs = int(con.execute("SELECT COUNT(*) FROM entry_revisions").fetchone()[0])
+        checks["public_inbox_remove_and_world_deltas_ok"] = (
             r_pub["accepted"]
             and len(inbox) == 1
             and inbox[0]["origin"] == "fixture_test_write"
             and r_pub["receipt"]["external_sent"] is False
-            and "灰蓝" not in inbox[0]["body"]
+            and r_rem["accepted"]
+            and len(list_active_entries(con)) == 0
+            and revs == 3
+            and any(d["kind"] == "entry_created" for d in deltas)
+            and any(d["kind"] == "public_inbox_delivered" for d in deltas)
+            and any(d["kind"] == "submission_rejected" for d in deltas)
+            and any(d["kind"] == "noop" for d in deltas)
         )
-
-        # 7) Remove (tombstone keeping revision history).
-        r_rem = apply_submission_atomic(
-            con, {"kind": "artifact_remove", "entry_id": "潮汐草稿", "expected_version": 2},
-            origin="fixture_test_write", idempotency_key="fix:rem",
-        )
-        revs = int(con.execute("SELECT COUNT(*) FROM entry_revisions").fetchone()[0])
-        checks["remove_keeps_revisions_ok"] = (r_rem["accepted"] and len(list_active_entries(con)) == 0 and revs == 3)
     finally:
         con.close()
 
     return {
-        "column": "open_medium_engineering_fixture",
+        "column": "open_medium_authorized_port_fixture",
         "origin_tag": "fixture_test_write",
         "home_dir": str(home),
         "all_checks_ok": all(checks.values()),
         "checks": checks,
-        "channel_reachable_by_open_base_9b": False,
-        "note": "工程夹具仅证明开放媒介与独立尾帧接口可靠，不代表裸底座模型已打通自主发起。",
+        "subject_authorized_channel_reachable": False,
+        "note": "仅验证独立授权端口、拒因、去重、本地收件与后果回流；私下自然文本永不自动执行，当前裸底座无独立授权通道。",
     }
 
 
@@ -147,41 +223,37 @@ def _write_flag(home: Path, name: str) -> Path:
     return p
 
 
-def _drain_external_events(store: FreeLifeStore) -> list[dict[str, Any]]:
-    if not store.inbox_events_dir.is_dir():
-        return []
-    out: list[dict[str, Any]] = []
-    done_dir = store.inbox_events_dir / "_consumed"
-    for p in sorted(store.inbox_events_dir.glob("*.json")):
-        try:
-            obj = json.loads(p.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        done_dir.mkdir(parents=True, exist_ok=True)
-        p.replace(done_dir / p.name)
-        if isinstance(obj, dict) and isinstance(obj.get("text"), str) and obj["text"].strip():
-            out.append(obj)
-    return out
-
-
-def _run_loop(runner: FreeLifeRunner, store: FreeLifeStore, *, max_wall_sec: float, quiet_poll_sec: float = 0.5) -> dict[str, Any]:
-    deadline = time.monotonic() + float(max_wall_sec)
-    events_seen = 0
+def _run_loop(
+    runner: FreeLifeRunner,
+    store: FreeLifeStore,
+    *,
+    max_wall_sec: float | None = None,
+    quiet_poll_sec: float = 0.5,
+) -> dict[str, Any]:
+    deadline = (time.monotonic() + float(max_wall_sec)) if (max_wall_sec is not None) else None
+    events_consumed = 0
     gens_done = 0
-    quiet_steps = 0
+    perceived_no_calls = 0
+    quiet_no_calls = 0
+    quiet_non_spike_opps = 0
     exit_reason = "running"
+
     while True:
+        # Durably ingest incoming files and real world deltas into SQLite first (never drops!).
+        store.stage_inbox_event_files()
+        store.stage_world_deltas()
+
         if store.stop_flag.exists():
             exit_reason = "stopped_by_user"
             break
         if store.pause_flag.exists():
             exit_reason = "paused_by_user"
             break
-        if time.monotonic() >= deadline:
+        if deadline is not None and time.monotonic() >= deadline:
             exit_reason = "machine_wall_limit"
             break
 
-        # Resume any pending mid-generation utterance FIRST (no lost state!).
+        # 1) Resume any pending mid-generation utterance first (exact KV/mod/RNG continuity).
         if runner.pending_gen is not None:
             gr = runner.generate_until_eos_or_boundary(decision_source="resumed_pending", deadline_mono=deadline)
             if gr["finish_reason"] in ("paused_by_user", "stopped_by_user", "machine_wall_limit"):
@@ -190,99 +262,113 @@ def _run_loop(runner: FreeLifeRunner, store: FreeLifeStore, *, max_wall_sec: flo
             gens_done += 1
             continue
 
-        ext_events = _drain_external_events(store)
-        if ext_events:
-            for ev in ext_events:
-                events_seen += 1
-                pr = runner.perceive_external_text(str(ev["text"]), label=str(ev.get("label", "external_event")))
-                if not pr["ok"]:
-                    exit_reason = str(pr.get("reason", "perception_failed"))
-                    break
-                if pr["spikes"] >= int(runner.proto.snn.event_min_spikes) or bool(runner.cfg["allow_non_spike_after_event"]):
-                    src = "snn_perception_spike" if pr["spikes"] >= int(runner.proto.snn.event_min_spikes) else "non_spike_open_opportunity"
-                    gr = runner.generate_until_eos_or_boundary(decision_source=src, deadline_mono=deadline)
-                    if gr["finish_reason"] in ("paused_by_user", "stopped_by_user", "machine_wall_limit"):
-                        exit_reason = gr["finish_reason"]
-                        break
-                    gens_done += 1
-            if exit_reason != "running":
+        # 2) Consume at most ONE pending/in_progress external event reliably per iteration.
+        ev_row = store.fetch_next_unconsumed_event()
+        if ev_row is not None:
+            pr = runner.perceive_external_event_row(ev_row, deadline_mono=deadline)
+            if pr["paused"]:
+                exit_reason = str(pr["pause_reason"])
                 break
+            events_consumed += 1
+            gate = runner.decide_opportunity(spikes=int(pr["spikes"]), is_post_event=True)
+            if not gate["gate_opened"]:
+                perceived_no_calls += 1
+                continue
+            gr = runner.generate_until_eos_or_boundary(decision_source=gate["decision_source"], deadline_mono=deadline)
+            if gr["finish_reason"] in ("paused_by_user", "stopped_by_user", "machine_wall_limit"):
+                exit_reason = gr["finish_reason"]
+                break
+            gens_done += 1
             continue
 
-        # Quiet interval: content-free background SNN evolution (no forced calls, quiet allowed!).
-        qr = runner.step_quiet_noise(steps=1)
-        quiet_steps += 1
-        if qr["fired"] and runner.last_logits is not None:
-            gr = runner.generate_until_eos_or_boundary(decision_source="snn_silence_spike", deadline_mono=deadline)
+        # 3) Quiet interval: content-free background SNN evolution + non-forced opportunity gate.
+        gate = runner.step_quiet_and_decide(snn_steps=1)
+        if gate["gate_opened"] and runner.last_logits is not None:
+            if gate["decision_source"] == "quiet_opportunity_non_spike":
+                quiet_non_spike_opps += 1
+            gr = runner.generate_until_eos_or_boundary(decision_source=gate["decision_source"], deadline_mono=deadline)
             if gr["finish_reason"] in ("paused_by_user", "stopped_by_user", "machine_wall_limit"):
                 exit_reason = gr["finish_reason"]
                 break
             gens_done += 1
         else:
+            quiet_no_calls += 1
             time.sleep(max(0.05, float(quiet_poll_sec)))
 
     runner.run_state = "failed_halted" if runner.run_state == "failed_halted" else exit_reason
     runner._checkpoint()
     return {
         "exit_reason": exit_reason,
-        "events_seen": events_seen,
+        "events_consumed": events_consumed,
         "generations_completed": gens_done,
-        "quiet_steps": quiet_steps,
+        "perceived_no_calls": perceived_no_calls,
+        "quiet_no_calls": quiet_no_calls,
+        "quiet_non_spike_opportunities": quiet_non_spike_opps,
         "total_tokens_perceived": runner.total_tokens_perceived,
         "total_tokens_generated": runner.total_tokens_generated,
+        "total_context_rollovers": runner.total_context_rollovers,
         "active_context_tokens": len(runner.active_context_ids),
     }
 
 
-def _load_yi_backend(model_dir: Path, home: Path, device: str) -> Any:
-    from run_scene_trace import YiBaseBackend  # type: ignore
-    return YiBaseBackend(model_dir, home / "_hf_work", device=device, layer_index=18)
+def _load_yi_backend(model_dir: Path, adapter_dir: Path, trusted_manifest: Path, home: Path, device: str) -> Any:
+    """Load ONLY formal 01-ai/Yi-1.5-9B Base + NF4 + verified v18 (fail-closed before loading)."""
+    r14_root = Path(__file__).resolve().parent.parent
+    internet_root = r14_root / "island_internet"
+    for p in (r14_root, internet_root):
+        if str(p) not in sys.path:
+            sys.path.insert(0, str(p))
+    from model_bridge import FormalYi9BInternetAdapter  # type: ignore
+
+    return FormalYi9BInternetAdapter(
+        model_path=model_dir,
+        adapter_path=adapter_dir,
+        trusted_manifest_path=trusted_manifest,
+        out_dir=home / "_hf_cache",
+        device=device,
+        layer_index=18,
+    )
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="开放自由连续个体控制入口（无思考配额/无固定词元截断）")
+    ap = argparse.ArgumentParser(description="开放自由连续个体控制入口（schema v2，私语不授权行动，非强制调度）")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p_fix = sub.add_parser("fixture", help="运行开放媒介与独立尾帧通道工程夹具")
+    p_fix = sub.add_parser("fixture", help="运行开放媒介与独立授权端口工程夹具")
     p_fix.add_argument("--home", type=Path, required=True)
 
-    p_stat = sub.add_parser("status", help="只读查看运行状态（无需加载模型，不抢写锁）")
+    p_stat = sub.add_parser("status", help="只读查看运行状态（不加载模型、不抢锁、不泄露私语）")
     p_stat.add_argument("--home", type=Path, required=True)
 
-    p_pause = sub.add_parser("pause", help="请求在途个体按词元边界安全暂停")
+    p_pause = sub.add_parser("pause", help="请求在途个体按词元/分块边界安全暂停")
     p_pause.add_argument("--home", type=Path, required=True)
 
-    p_stop = sub.add_parser("stop", help="请求在途个体按词元边界安全停止")
+    p_stop = sub.add_parser("stop", help="请求在途个体按词元/分块边界安全停止")
     p_stop.add_argument("--home", type=Path, required=True)
 
-    p_inj = sub.add_parser("inject-event", help="向开放个体投递一条中性外部事件（绝非命令）")
+    p_inj = sub.add_parser("inject-event", help="向开放个体持久化队列投递一条中性外部事件（绝非命令）")
     p_inj.add_argument("--home", type=Path, required=True)
     p_inj.add_argument("--text", type=str, required=True)
     p_inj.add_argument("--label", type=str, default="external_event")
+    p_inj.add_argument("--event-id", type=str, default=None)
 
-    p_start = sub.add_parser("start", help="新建并启动开放自由连续个体（离线 Yi-1.5-9B Base）")
-    p_start.add_argument("--home", type=Path, required=True)
-    p_start.add_argument("--model-dir", type=Path, required=True)
-    p_start.add_argument("--device", type=str, default="cuda:0")
-    p_start.add_argument("--sampling-mode", choices=(SAMPLING_NATIVE, SAMPLING_LEGACY_CTRL), default=SAMPLING_NATIVE)
-    p_start.add_argument("--max-wall-sec", type=float, default=3600.0)
-    p_start.add_argument("--decode-seed", type=int, default=130001)
-    p_start.add_argument("--noise-seed", type=int, default=130501)
-    p_start.add_argument("--chunk-size", type=int, default=256)
-    p_start.add_argument("--enable-layer18-mod", action="store_true")
-    p_start.add_argument("--no-non-spike-entry", action="store_true")
-
-    p_res = sub.add_parser("resume", help="清除暂停/停止标志并跨进程原样恢复既有自由个体")
-    p_res.add_argument("--home", type=Path, required=True)
-    p_res.add_argument("--model-dir", type=Path, required=True)
-    p_res.add_argument("--device", type=str, default="cuda:0")
-    p_res.add_argument("--sampling-mode", choices=(SAMPLING_NATIVE, SAMPLING_LEGACY_CTRL), default=SAMPLING_NATIVE)
-    p_res.add_argument("--max-wall-sec", type=float, default=3600.0)
-    p_res.add_argument("--decode-seed", type=int, default=130001)
-    p_res.add_argument("--noise-seed", type=int, default=130501)
-    p_res.add_argument("--chunk-size", type=int, default=256)
-    p_res.add_argument("--enable-layer18-mod", action="store_true")
-    p_res.add_argument("--no-non-spike-entry", action="store_true")
+    for cname, chelp in (
+        ("start", "新建并启动开放自由连续个体（仅正式 Yi-1.5-9B Base + NF4 + 核验 v18，默认开启第18层调制）"),
+        ("resume", "清除暂停/停止标志并跨进程原样恢复既有 v2 自由个体"),
+    ):
+        pc = sub.add_parser(cname, help=chelp)
+        pc.add_argument("--home", type=Path, required=True)
+        pc.add_argument("--model-dir", type=Path, required=True)
+        pc.add_argument("--adapter-dir", type=Path, required=True)
+        pc.add_argument("--trusted-manifest", type=Path, required=True)
+        pc.add_argument("--device", type=str, default="cuda:0")
+        pc.add_argument("--sampling-mode", choices=(SAMPLING_NATIVE, SAMPLING_LEGACY_CTRL), default=SAMPLING_NATIVE)
+        pc.add_argument("--max-wall-sec", type=float, default=None, help="可选：真实系统授权运行时长上限（默认无人工短限）")
+        pc.add_argument("--decode-seed", type=int, default=130001)
+        pc.add_argument("--noise-seed", type=int, default=130501)
+        pc.add_argument("--gate-seed", type=int, default=130901)
+        pc.add_argument("--chunk-size", type=int, default=256)
+        pc.add_argument("--disable-layer18-mod", action="store_true", help="仅用于消融：显式关闭第 18 层调制（默认开启）")
 
     args = ap.parse_args()
     if args.cmd == "fixture":
@@ -301,33 +387,37 @@ def main() -> None:
     elif args.cmd == "inject-event":
         ev_dir = args.home.expanduser().resolve() / "control" / "inbox_events"
         ev_dir.mkdir(parents=True, exist_ok=True)
-        fname = f"{int(time.time() * 1000)}_{hashlib.sha256(args.text.encode('utf-8')).hexdigest()[:8]}.json"
+        eid = args.event_id or f"ev_{int(time.time() * 1000)}_{hashlib.sha256(args.text.encode('utf-8')).hexdigest()[:8]}"
+        fname = f"{int(time.time() * 1000)}_{hashlib.sha256(eid.encode('utf-8')).hexdigest()[:8]}.json"
         tmp = ev_dir / (fname + ".tmp")
-        tmp.write_text(json.dumps({"utc": utc_now(), "label": args.label, "text": args.text}, ensure_ascii=False), encoding="utf-8")
+        tmp.write_text(json.dumps({"utc": utc_now(), "event_id": eid, "label": args.label, "text": args.text}, ensure_ascii=False), encoding="utf-8")
         tmp.replace(ev_dir / fname)
-        print(json.dumps({"queued": True, "event_file": fname}, ensure_ascii=False))
+        print(json.dumps({"queued": True, "event_id": eid, "event_file": fname}, ensure_ascii=False))
     elif args.cmd in ("start", "resume"):
-        import numpy as np
-
-        if float(args.max_wall_sec) <= 0:
-            ap.error("--max-wall-sec 必须大于 0")
+        if args.max_wall_sec is not None and float(args.max_wall_sec) <= 0:
+            ap.error("--max-wall-sec 若指定则必须大于 0")
         home = args.home.expanduser().resolve()
-        backend = _load_yi_backend(args.model_dir, home, args.device)
-        cfg_file = json.loads((Path(args.model_dir) / "config.json").read_text(encoding="utf-8"))
-        model_max_ctx = int(cfg_file.get("max_position_embeddings", 4096))
+        backend = _load_yi_backend(
+            args.model_dir, args.adapter_dir, args.trusted_manifest, home, args.device
+        )
+        formal_backend_kind = "formal_yi15_9b_nf4_v18"
+        if not bool(getattr(backend, "is_formal", False)) or str(getattr(backend, "backend_kind", "")) != formal_backend_kind:
+            raise RuntimeError("[POLICY BLOCK] 自由个体启动仅允许已核验 formal_yi15_9b_nf4_v18。")
+        model_max_ctx = int(backend.model_max_ctx)
+        backend_identity = backend.identity()
         proto, maps = make_shared_context(backend.hidden_size)
         cfg = make_free_config(
-            backend_kind="dev_yi15_9b_base_nf4_non_formal",
+            backend_kind=formal_backend_kind,
             sampling_mode=args.sampling_mode,
             model_max_ctx=model_max_ctx,
             chunk_size=int(args.chunk_size),
             layer_index=18,
             proto=proto,
             maps=maps,
-            enable_layer18_mod=bool(args.enable_layer18_mod),
-            allow_non_spike_after_event=not bool(args.no_non_spike_entry),
+            enable_layer18_mod=not bool(args.disable_layer18_mod),
             decode_seed=int(args.decode_seed),
             noise_seed=int(args.noise_seed),
+            gate_seed=int(args.gate_seed),
             noise_sigma=float(proto.snn.noise_sigma),
         )
         store = FreeLifeStore(home)
@@ -336,30 +426,32 @@ def main() -> None:
             assoc0 = CenteredDeltaState.zeros(proto.snn.n_neurons, backend.hidden_size)
             drng0 = np.random.Generator(np.random.PCG64(int(args.decode_seed)))
             nrng0 = np.random.Generator(np.random.PCG64(int(args.noise_seed)))
+            grng0 = np.random.Generator(np.random.PCG64(int(args.gate_seed)))
             st = store.init_new(
                 run_id=f"free_life_yi9b_{time.strftime('%Y%m%dT%H%M%SZ', time.gmtime())}",
-                backend_kind="dev_yi15_9b_base_nf4_non_formal",
-                is_formal=False,
-                identity=backend.identity_info,
+                backend_kind=formal_backend_kind,
+                is_formal=True,
+                identity=backend_identity,
                 config=cfg,
                 snn_arrays=snn0.state_arrays(),
                 assoc_arrays=_assoc_to_arrays(assoc0),
                 decode_rng_state=drng0.bit_generator.state,
                 noise_rng_state=nrng0.bit_generator.state,
+                gate_rng_state=grng0.bit_generator.state,
             )
         else:
             for fl in (store.pause_flag, store.stop_flag):
                 if fl.exists():
                     fl.unlink()
             st = store.open_for_resume(
-                expected_backend_kind="dev_yi15_9b_base_nf4_non_formal",
-                expected_is_formal=False,
-                expected_identity=backend.identity_info,
+                expected_backend_kind=formal_backend_kind,
+                expected_is_formal=True,
+                expected_identity=backend_identity,
                 expected_config=cfg,
             )
         try:
             runner = FreeLifeRunner(store, backend, proto, maps, st)
-            summary = _run_loop(runner, store, max_wall_sec=float(args.max_wall_sec))
+            summary = _run_loop(runner, store, max_wall_sec=args.max_wall_sec)
             print(json.dumps(summary, ensure_ascii=False, indent=2))
         finally:
             store.close()
